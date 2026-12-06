@@ -59,3 +59,9 @@ Sur GitHub : fusionner la branche dans `main`, puis *Settings → Pages → Bran
 - Les pages rendues côté navigateur (JavaScript) sans sitemap ne sont vues que via les liens des pages hub.
 - Les titres des pages non anglaises viennent du nom d'URL tant qu'elles ne sont pas enrichies (enrichissement limité à l'anglais).
 - Les liens vers `github.com/anthropics` ne sont pris que s'ils figurent dans les pages hub ; les dépôts ne sont pas listés un à un.
+
+## Mise à jour : canaux, test sur le passé, résumé
+- **Test sur le passé** : 4 dates d'émission décalées de 90 jours (fenêtres recouvrantes). Résultat actuel : le site seul ne prédit rien de mesurable (signal 29 % contre témoin 30 %).
+- **Canal modèles Hugging Face** : modèles publiés sur 90 jours contre 90 jours précédents, pour 19 organisations.
+- **Précision des thèmes** : audit manuel cumulé de 140 étiquettes, voir `docs/data/signals/tag_audit.json`.
+- **Résumé quotidien** : `crawler/digest.py` écrit `docs/data/digest.md` et `digest.json` (lecture seule, rien n'est envoyé).

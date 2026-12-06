@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-06",
+ "changements": [],
+ "silencieuses": [],
+ "signaux_à_suivre": [
+  {
+   "org": "Amazon IA",
+   "thème": "agents",
+   "type": "CONFIRMÉ",
+   "canaux": [
+    "site",
+    "articles"
+   ]
+  },
+  {
+   "org": "Anthropic",
+   "thème": "sécurité-ia",
+   "type": "CONFIRMÉ",
+   "canaux": [
+    "site",
+    "emploi"
+   ]
+  },
+  {
+   "org": "Apple ML",
+   "thème": "agents",
+   "type": "CONFIRMÉ",
+   "canaux": [
+    "site",
+    "articles"
+   ]
+  },
+  {
+   "org": "Cohere",
+   "thème": "agents",
+   "type": "CONFIRMÉ",
+   "canaux": [
+    "site",
+    "emploi"
+   ]
+  },
+  {
+   "org": "LangChain",
+   "thème": "évaluation",
+   "type": "CONFIRMÉ",
+   "canaux": [
+    "site",
+    "emploi"
+   ]
+  },
+  {
+   "org": "NVIDIA",
+   "thème": "agents",
+   "type": "CONFIRMÉ",
+   "canaux": [
+    "site",
+    "articles"
+   ]
+  },
+  {
+   "org": "OpenAI",
+   "thème": "sécurité-ia",
+   "type": "CONFIRMÉ",
+   "canaux": [
+    "site",
+    "emploi"
+   ]
+  },
+  {
+   "org": "Together AI",
+   "thème": "infra-calcul",
+   "type": "CONFIRMÉ",
+   "canaux": [
+    "site",
+    "emploi"
+   ]
+  }
+ ],
+ "fiabilité": {
+  "précision_thèmes": null,
+  "test_passé": {
+   "signal": 0.29,
+   "témoin": 0.3,
+   "n": 49
+  }
+ },
+ "décisions_pour_le_fondateur": [
+  "Aucune décision automatique n'est prise. Tout envoi à un tiers attend un « oui »."
+ ]
+}
