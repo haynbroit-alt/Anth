@@ -1,0 +1,25 @@
+{
+ "name": "Apple ML",
+ "root": "Apple ML",
+ "sitemaps": {
+  "ml": "https://machinelearning.apple.com/sitemap.xml"
+ },
+ "hubs": {
+  "home": [
+   "https://machinelearning.apple.com/",
+   null
+  ]
+ },
+ "own": [
+  "machinelearning.apple.com"
+ ],
+ "external_kw": [
+  "apple"
+ ],
+ "priority": [
+  "machinelearning.apple.com"
+ ],
+ "labels": {
+  "machinelearning.apple.com": "machinelearning.apple.com"
+ }
+}

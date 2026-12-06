@@ -1,0 +1,81 @@
+# Atlas Ollama — index machine-lisible de tout ce qui existe publiquement chez Ollama
+
+> Généré le 2026-12-06 — 356 URL (dont 356 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+
+## Conférences et événements
+
+
+## ollama.com (353 pages en anglais)
+
+- [ergo](https://ollama.com/library/ergo) — Amazon's frontier open-weights model for software engineering and agentic workflows.
+- [flint-1.1](https://ollama.com/library/flint-1.1) — Recursive's mixture-of-experts model for coding agents, with 39.8B total parameters, about 2.5B active per token, and a 256K context window.
+- [glm-5.4](https://ollama.com/library/glm-5.4) — GLM-5.4 is Z.ai’s new flagship model built on a Loop Transformer architecture.
+- [inkling-2-mini](https://ollama.com/library/inkling-2-mini) — Thinking Machines' small open-weights model: 26B parameters, 5.4B active, with looped layers for more computation per token.
+- [medgemma2](https://ollama.com/library/medgemma2) — Google's most advanced open model for health AI, built for real-world clinical workflows.
+- [qwen4](https://ollama.com/library/qwen4) — Qwen 4 is Alibaba's newest open model, is fast and efficient, built for long, multi-step work like coding, agents and everyday knowledge tasks.
+- [molmo3](https://ollama.com/library/molmo3) — Ai2's fully open vision-language model, with stronger multi-image, 3D and spatial understanding.
+- [qwen3.8](https://ollama.com/library/qwen3.8) — Qwen3.8 delivers substantial gains across coding, professional work, research, and long-horizon agentic tasks.
+- [hy4](https://ollama.com/library/hy4) — Tencent's flagship 770B open-weight model for coding, office work and research, with a 1M-token context and image and video understanding.
+- [beam](https://ollama.com/library/beam) — Beam is an open model by Reflection designed to deliver strong performance for areas such as agentic tool use, coding and general reasoning with an emphasis on token efficient usage.
+- [Making open models work for long-horizon agentic workloads · Ollama Blog](https://ollama.com/blog/open-models-long-horizon-agents) — Prefix caching helps coding agents stay fast as conversations grow. Prompts, tool calls, and inference routing determine how much work the model can reuse.
+- [inkling-2-small](https://ollama.com/library/inkling-2-small) — 594B Mixture-of-Experts model (17B active) with image input and up to 1M tokens of context, built for agentic coding and knowledge work.
+- [qwen3.8-flash-next](https://ollama.com/library/qwen3.8-flash-next) — This experimental preview of the architecture that will underpin Qwen4.
+- [ripple-preview](https://ollama.com/library/ripple-preview) — 65B dense model built for agentic coding, with up to 1M tokens of context.
+- [autotrust-jev](https://ollama.com/library/autotrust-jev) — AutoTrust’s decision models return choices, yes/no probabilities, and ratings for the questions you supply
+- [kimi-k3.1-pro](https://ollama.com/library/kimi-k3.1-pro) — Kimi K3.1 Pro is an open-weight, natively multimodal agentic model and our most capable 3T-class model to date, with a 1M-token context window and major gains in coding, 3D creation, financial research, and factual accuracy.
+- [mimo-v2.6](https://ollama.com/library/mimo-v2.6) — MiMo-V2.6-Distill-Qwen-9B is Xiaomi MiMo’s 9B model for code and agent workflows
+- [pplx-decider](https://ollama.com/library/pplx-decider) — pplx-decider is a 27B decision model from Perplexity, fine-tuned from Qwen3.8-27B
+- [pplx-decider-flash](https://ollama.com/library/pplx-decider-flash) — pplx-decider-flash is a 4B decision model from Perplexity, built on Qwen3.5-4B
+- [D3](https://ollama.com/library/d3) — Turn text, structured data, and images into scored choices, yes/no answers, and ratings.
+- [mimo-v2.6-flash](https://ollama.com/library/mimo-v2.6-flash) — Xiaomi's efficiency-balanced MiMo-V2.6 checkpoint, with 309B total parameters, 15B active, omnimodal input, and a 1M token context.
+- [mimo-v2.6-pro](https://ollama.com/library/mimo-v2.6-pro) — Xiaomi's flagship MiMo-V2.6 checkpoint, with 1.02T total parameters, 42B active, omnimodal input, and a 1M token context.
+- [qwen3.6](https://ollama.com/library/qwen3.6) — Qwen3.6 delivers substantial upgrades in agentic coding and thinking preservation than previous Qwen models.
+- [lfm3](https://ollama.com/library/lfm3) — LFM3-1.7B is a tri-hybrid model for local agents and specialized applications.
+- [lfm3-audio](https://ollama.com/library/lfm3-audio) — LFM3-Audio-2B is a compact, fully featured audio model.
+- [lfm3-omni](https://ollama.com/library/lfm3-omni) — a single end-to-end model that understands text, images, video and audio, and answers in text and speech
+- [lfm3-vl](https://ollama.com/library/lfm3-vl) — LFM3-VL-2B is a vision-language model for on-device visual understanding.
+- [embeddinggemma-2](https://ollama.com/library/embeddinggemma-2) — EmbeddingGemma 2 is a multimodal embedding model from Google built on the Gemma 4 architecture.
+- [D1](https://ollama.com/library/d1) — d1 is a 3B decision model from Liquid AI, built on LFM2.5-VL-3B
+- [d1-omni](https://ollama.com/library/d1-omni) — d1-omni is a multimodal 600M decision model from Liquid AI
+- [Speech models in Ollama · Ollama Blog](https://ollama.com/blog/speech-models) — Ollama now supports speech models, starting with Phonon from Gradium. Read text aloud in five languages and dozens of voices, streamed as it is generated, over 100 times faster than real time on Apple Silicon.
+- [phonon](https://ollama.com/library/phonon) — Phonon is Gradium’s text-to-speech family. It turns written text into spoken audio as it generates, making it useful for reading assistant replies, narrating passages, and adding a voice to local apps.
+- [nemotron-3.5-bolt](https://ollama.com/library/nemotron-3.5-bolt) — Nemotron 3.5 Bolt is NVIDIA’s compact vision-language model for local coding, reasoning, and tool use.
+- [flint](https://ollama.com/library/flint) — Flint is a 39.8 billion-parameter mixture-of-experts model from Recursive, built for coding agents.
+- [ornith-1.5](https://ollama.com/library/ornith-1.5) — Chirp Chirp! 🐦 We are introducing Ornith-1.5, a major step toward building foundation models through end-to-end self-improvement.
+- [qwen3-vl](https://ollama.com/library/qwen3-vl) — The most powerful vision-language model in the Qwen model family to date.
+- [Clef is available on Ollama's cloud · Ollama Blog](https://ollama.com/blog/clef) — Clef, a 27B multimodal decision model from Cloudflare, is now available on Ollama. Run it locally or on Ollama's cloud.
+- [clef](https://ollama.com/library/clef) — Clef is a 27B multimodal model created by Cloudflare that turns a state and a schema of typed questions into decisions.
+- [deepseek-v4.1-flash](https://ollama.com/library/deepseek-v4.1-flash) — Designed for greater capability, faster inference, higher throughput, and scaling to larger models.
+- [minimax-m3.1-flash](https://ollama.com/library/minimax-m3.1-flash) — As a next-generation Flash model, M3.1 Flash delivers a generational leap in agentic tasks, coding, Computer Use and cybersecurity, while making online inference nearly three times faster and reducing usage costs by 70%.
+- [nemotron-cascade-2](https://ollama.com/library/nemotron-cascade-2) — An open 30B MoE model from NVIDIA with 3B activated parameters that delivers strong reasoning and agentic capabilities.
+- [nemotron3](https://ollama.com/library/nemotron3) — NVIDIA Nemotron 3 Nano Omni is a multimodal large language model that unifies video, audio, image, and text understanding to support enterprise-grade Q&A, summarization, transcription, and document intelligence workflows.
+- [kev](https://ollama.com/library/kev) — Kev scores answers to structured questions about a supplied text state in a single forward pass.
+- [nemotron-3-nano](https://ollama.com/library/nemotron-3-nano) — Nemotron-3-Nano is a new Standard for Efficient, Open, and Intelligent Agentic Models, now updated with a 4B parameter count model.
+- [Reflection's Beam is freely available on Ollama for a limited time · Ollama Blog](https://ollama.com/blog/reflection-beam) — Reflection's first open-weight model is now available on Ollama, and free for a limited time only. Beam is designed for software engineering, reasoning, and long-running agentic tasks. Access Beam through Ollama's cloud.
+- [bonsai-2](https://ollama.com/library/bonsai-2) — Bonsai 2 from Prism ML is a family of vision models built for ternary weights – smaller models with close to full-precision quality.
+- [laya](https://ollama.com/library/laya) — Laya is a 421M decision model from Convai Innovations, fine-tuned from ModernBERT-large.
+- [nemotron-3.5-lightning](https://ollama.com/library/nemotron-3.5-lightning) — NVIDIA Nemotron 3.5 Lightning is an open 30B mixture-of-experts (MoE) model with 3B active parameters built for always-on agents.
+- [lfm2.5](https://ollama.com/library/lfm2.5) — LFM2.5-8B-A1B, an edge model built for fast, reliable tool calling on consumer hardware.
+- [muse-spark-open](https://ollama.com/library/muse-spark-open) — Muse Spark Open is a natively multimodal model with 816B total parameters (42B active) and a 1M-token context window. Built for coding and agentic work, it excels at long-horizon tasks, complex software engineering, and multi-step reasoning
+- [nemotron-3.5-super](https://ollama.com/library/nemotron-3.5-super) — Nemotron 3.5 Super is NVIDIA’s vision-language model for coding, reasoning, tool use, and document understanding
+- [clef-flash](https://ollama.com/library/clef-flash) — Clef-Flash is a 9B multimodal model that turns a state and a schema of typed questions into decisions.
+- [gemma3n](https://ollama.com/library/gemma3n) — Gemma 3n models are designed for efficient execution on everyday devices such as laptops, tablets or phones.
+- [glm-ocr](https://ollama.com/library/glm-ocr) — GLM-OCR is a multimodal OCR model for complex document understanding, built on the GLM-V encoder–decoder architecture.
+- [nimble](https://ollama.com/library/nimble) — A 9B decision model from Bespoke Labs for fast, typed classification.
+- [tev1](https://ollama.com/library/tev1) — A 4B decision model from Together AI for fast classification.
+- [Run AI agents safely with Ollama and Fly.io · Ollama Blog](https://ollama.com/blog/fly-io-sprites) — AI agents can now use Ollama's cloud models safely inside Fly.io's cloud computers.
+- [nimble-v3](https://ollama.com/library/nimble-v3) — A 9B decision model from Bespoke Labs for fast classification, routing, and scoring.
+- [qwen3.5](https://ollama.com/library/qwen3.5) — Qwen 3.5 is a family of open-source multimodal models that delivers exceptional utility and performance.
+- [strands-decider](https://ollama.com/library/strands-decider) — A 2B decision model from Strands Agents for fast classification, routing, and scoring.
+
+## docs.ollama.com (1 pages en anglais)
+
+- [Ollama documentation - Ollama](https://docs.ollama.com/)
+
+## github.com (1 pages en anglais)
+
+- [Ollama](https://github.com/ollama/ollama)
+
+## twitter.com (1 pages en anglais)
+
+- [Ollama](https://twitter.com/ollama)

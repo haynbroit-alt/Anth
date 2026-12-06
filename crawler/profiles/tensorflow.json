@@ -1,0 +1,28 @@
+{
+ "name": "TensorFlow",
+ "root": "TensorFlow",
+ "sitemaps": {
+  "blog": "https://blog.tensorflow.org/sitemap.xml"
+ },
+ "hubs": {
+  "home": [
+   "https://blog.tensorflow.org/",
+   null
+  ]
+ },
+ "own": [
+  "blog.tensorflow.org",
+  "www.tensorflow.org"
+ ],
+ "external_kw": [
+  "tensorflow"
+ ],
+ "priority": [
+  "blog.tensorflow.org",
+  "www.tensorflow.org"
+ ],
+ "labels": {
+  "blog.tensorflow.org": "blog.tensorflow.org",
+  "www.tensorflow.org": "www.tensorflow.org"
+ }
+}

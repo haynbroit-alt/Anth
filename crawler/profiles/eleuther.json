@@ -1,0 +1,25 @@
+{
+ "name": "EleutherAI",
+ "root": "EleutherAI",
+ "sitemaps": {
+  "main": "https://eleuther.ai/sitemap.xml"
+ },
+ "hubs": {
+  "home": [
+   "https://eleuther.ai/",
+   null
+  ]
+ },
+ "own": [
+  "eleuther.ai"
+ ],
+ "external_kw": [
+  "eleuther"
+ ],
+ "priority": [
+  "eleuther.ai"
+ ],
+ "labels": {
+  "eleuther.ai": "eleuther.ai"
+ }
+}

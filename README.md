@@ -1,6 +1,6 @@
 # Atlas des IA
 
-Un seul moteur qui cartographie **tout ce qui existe publiquement** chez Anthropic, OpenAI, Google IA, Meta IA, xAI / Grok, DeepSeek, Mistral, Hugging Face, Qwen, Cohere et Perplexity (une organisation = un fichier dans `crawler/profiles/`). Pour Anthropic : site, recherche, conférences, documentation API, Claude Code, MCP, centre d'aide, académie, blogs d'alignement / red team / circuits, pages légales, carrières, liens externes (GitHub, réseaux).
+Un seul moteur qui cartographie **tout ce qui existe publiquement** chez 26 organisations : Anthropic, OpenAI, Google IA, Meta IA, xAI / Grok, DeepSeek, Mistral, Hugging Face, Qwen, Cohere, Perplexity ; grandes entreprises (Microsoft, NVIDIA, Amazon, Apple, IBM, Databricks) ; open source (PyTorch, TensorFlow, AI2, Ollama, Stability AI, Together AI, LangChain, EleutherAI, vLLM) (une organisation = un fichier dans `crawler/profiles/`). Pour Anthropic : site, recherche, conférences, documentation API, Claude Code, MCP, centre d'aide, académie, blogs d'alignement / red team / circuits, pages légales, carrières, liens externes (GitHub, réseaux).
 
 > Index **non officiel**, construit uniquement sur des données publiques (sitemaps + pages hub). Aucune affiliation avec Anthropic.
 
@@ -41,6 +41,8 @@ python3 -m http.server -d docs 8000           # puis ouvrir http://localhost:800
 Sur GitHub : fusionner la branche dans `main`, puis *Settings → Pages → Branch `main`, dossier `/docs`* pour obtenir une URL ouvrable sur téléphone. L'action planifiée ne tourne que sur la branche par défaut.
 
 ## Limites connues
+
+- Microsoft : seules les rubriques IA de news/blogs sont suivies (filtre par mots du lien) ; `microsoft.com/research` et `aws.amazon.com` ne sont pas couverts. IBM : les 82 000 fiches de publications sont exclues ; Amazon Science : pages auteurs/tags exclues.
 
 - `x.ai` refuse aussi les robots (403) : seuls `docs.x.ai` et `grok.com` sont couverts. Hugging Face : modèles/datasets/spaces exclus (millions de pages).
 - Thèmes attribués par mots-clés : indicatifs, pas des mesures exactes.

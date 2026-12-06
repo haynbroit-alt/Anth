@@ -1,0 +1,25 @@
+{
+ "name": "Stability AI",
+ "root": "Stability AI",
+ "sitemaps": {
+  "main": "https://stability.ai/sitemap.xml"
+ },
+ "hubs": {
+  "home": [
+   "https://stability.ai/",
+   null
+  ]
+ },
+ "own": [
+  "stability.ai"
+ ],
+ "external_kw": [
+  "stability"
+ ],
+ "priority": [
+  "stability.ai"
+ ],
+ "labels": {
+  "stability.ai": "stability.ai"
+ }
+}
