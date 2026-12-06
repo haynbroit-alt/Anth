@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-06",
+ "methode": "échantillon de 8 pages par thème (10 thèmes, graine 11), étiquetage manuel par l'IA, jamais utilisé pour régler les regex",
+ "n": 80,
+ "corrects": 54,
+ "precision": 0.675,
+ "ic95": [
+  0.566,
+  0.768
+ ],
+ "par_theme": {
+  "agents": "5/8",
+  "robotique": "8/8",
+  "interprétabilité": "5/8",
+  "sécurité-ia": "4/8",
+  "multimodal": "7/8",
+  "infra-calcul": "5/8",
+  "code": "4/8",
+  "raisonnement": "4/8",
+  "évaluation": "6/8",
+  "entraînement": "6/8"
+ },
+ "avant_reglage": {
+  "n": 100,
+  "precision": 0.61,
+  "note": "autre échantillon"
+ },
+ "limite": "étiqueteur = l'IA qui a écrit les règles : biais possible, pas d'humain tiers"
+}

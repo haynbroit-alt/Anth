@@ -159,6 +159,9 @@ def fetch_papers():
 
 
 # ------------------------------------------------------------------ canal GitHub
+ERR = []
+
+
 def fetch_github():
     """Dépôts créés sur 90 jours vs 90 jours précédents, par thème. Nécessite l'accès à api.github.com
     (jeton GITHUB_TOKEN dans Actions). Renvoie None si l'API est fermée."""
@@ -168,6 +171,7 @@ def fetch_github():
         hdr["Authorization"] = "Bearer " + tok
     c1, c0 = TODAY - dt.timedelta(days=90), TODAY - dt.timedelta(days=180)
     out, ok = {}, 0
+    ERR.clear()
     for pid, names in GH.items():
         e = {"recent": 0, "prior": 0, "themes": {t: {"recent": 0, "prior": 0} for t in THEMES}}
         try:
@@ -187,7 +191,8 @@ def fetch_github():
                             e["themes"][k][w] += 1
             out[pid] = e
             ok += 1
-        except Exception:  # noqa: BLE001
+        except Exception as ex:  # noqa: BLE001
+            ERR.append("%s: %s" % (pid, str(ex)[:80]))
             continue
     return out if ok else None
 
@@ -221,7 +226,7 @@ def main():
     gh = fetch_github()
     status = {"site": "OK", "emploi": "%d organisations" % sum(1 for v in jobs.values() if "total" in v),
               "articles": "%d organisations" % sum(1 for v in papers["orgs"].values() if "total" in v),
-              "brevets": "NON RÉALISÉ (clé d'API requise)", "github": ("%d organisations" % len(gh)) if gh else "NON DISPONIBLE ici (API fermée ; code écrit, non testé ; à valider dans GitHub Actions)"}
+              "brevets": "NON RÉALISÉ (clé d'API requise)", "github": ("%d organisations" % len(gh)) if gh else ("NON DISPONIBLE. Erreurs : " + (" | ".join(ERR[:4]) or "aucune organisation configurée") + (" (+%d)" % (len(ERR) - 4) if len(ERR) > 4 else ""))}
 
     # part moyenne des offres par thème (pairs)
     peers = {p: v for p, v in jobs.items() if v.get("total", 0) >= 50}
