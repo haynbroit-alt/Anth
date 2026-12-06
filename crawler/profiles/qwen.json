@@ -1,0 +1,34 @@
+{
+ "name": "Qwen (Alibaba)",
+ "root": "Qwen (Alibaba)",
+ "sitemaps": {
+  "blog": "https://qwenlm.github.io/sitemap.xml",
+  "qwenai": "https://qwen.ai/sitemap.xml"
+ },
+ "hubs": {
+  "qwenai-home": [
+   "https://qwen.ai/",
+   null
+  ],
+  "blog-home": [
+   "https://qwenlm.github.io/",
+   null
+  ]
+ },
+ "own": [
+  "qwenlm.github.io",
+  "qwen.ai"
+ ],
+ "external_kw": [
+  "qwen",
+  "alibaba"
+ ],
+ "priority": [
+  "qwen.ai",
+  "qwenlm.github.io"
+ ],
+ "labels": {
+  "qwen.ai": "qwen.ai",
+  "qwenlm.github.io": "Blog Qwen"
+ }
+}

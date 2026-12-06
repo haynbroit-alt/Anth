@@ -1,0 +1,29 @@
+{
+ "name": "Hugging Face",
+ "root": "Hugging Face",
+ "sitemaps": {
+  "static": "https://huggingface.co/sitemap-static.xml",
+  "docs": "https://huggingface.co/sitemap-doc.xml",
+  "blog": "https://huggingface.co/sitemap-blog.xml"
+ },
+ "hubs": {
+  "home": [
+   "https://huggingface.co/",
+   null
+  ]
+ },
+ "own": [
+  "huggingface.co"
+ ],
+ "external_kw": [
+  "huggingface",
+  "hf.co"
+ ],
+ "priority": [
+  "huggingface.co"
+ ],
+ "labels": {
+  "huggingface.co": "huggingface.co"
+ },
+ "note": "Modèles, datasets et spaces (millions de pages) volontairement exclus : seuls pages statiques, docs et blog."
+}

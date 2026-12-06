@@ -38,8 +38,8 @@ h1 small{font:400 10px var(--f-m);color:var(--mute);letter-spacing:.04em;text-tr
 main{flex:1;min-height:0;position:relative}
 .view{position:absolute;inset:0;display:none;overflow:auto;-webkit-overflow-scrolling:touch}
 .view.on{display:block}
-nav{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);background:var(--panel);padding-bottom:env(safe-area-inset-bottom)}
-nav button{padding:11px 4px 10px;font:600 12px var(--f-b);color:var(--mute);display:flex;flex-direction:column;align-items:center;gap:3px;border-top:2px solid transparent}
+nav{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);background:var(--panel);padding-bottom:env(safe-area-inset-bottom)}
+nav button{padding:11px 2px 10px;font:600 11px var(--f-b);color:var(--mute);display:flex;flex-direction:column;align-items:center;gap:3px;border-top:2px solid transparent}
 nav button svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 nav button[aria-selected="true"]{color:var(--amber);border-top-color:var(--amber)}
 /* carte */
@@ -87,6 +87,23 @@ details.sess ul{list-style:none;margin-top:10px;display:grid;gap:7px;font-size:1
 .empty{color:var(--mute);padding:30px 0;text-align:center}
 .runs{font:12px var(--f-m);color:var(--mute);display:grid;gap:4px;margin-bottom:6px}
 .runs b{color:var(--ink);font-weight:500}
+.heat{border-collapse:collapse;font:11px var(--f-m);min-width:100%}
+.heat th,.heat td{padding:5px 6px;text-align:right;white-space:nowrap}
+.heat th{color:var(--mute);font-weight:400;position:sticky;top:0;background:var(--bg)}
+.heat td:first-child,.heat th:first-child{text-align:left;position:sticky;left:0;background:var(--bg);color:var(--ink)}
+.heat td.c{border-radius:4px}
+.tw{overflow-x:auto;margin:0 -16px;padding:0 16px}
+.badge{display:inline-block;font:600 10px var(--f-m);letter-spacing:.05em;border:1px solid var(--warn);color:var(--warn);border-radius:4px;padding:1px 6px;margin-right:6px}
+.bar1{height:6px;border-radius:3px;background:var(--panel2);overflow:hidden;margin-top:6px}
+.bar1 i{display:block;height:100%;background:var(--amber)}
+.mix{display:flex;height:10px;border-radius:5px;overflow:hidden;margin:8px 0 4px;background:var(--panel2)}
+.mix i{display:block;height:100%}
+.lg{display:flex;flex-wrap:wrap;gap:2px 10px;font:10px var(--f-m);color:var(--mute)}
+.lg b{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:4px}
+.note{font-size:12px;color:var(--mute);margin:4px 0 10px}
+details.cav{font-size:12px;color:var(--mute);margin-bottom:6px}
+details.cav summary{cursor:pointer;color:var(--blue)}
+details.cav li{margin:4px 0 0 16px}
 #err{padding:40px 20px;text-align:center;color:var(--warn)}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 </style>
@@ -119,12 +136,14 @@ details.sess ul{list-style:none;margin-top:10px;display:grid;gap:7px;font-size:1
       <div id="res"></div>
     </div>
   </section>
+  <section class="view" id="v-ana" aria-label="Analyse comparée"><div class="wrap" id="anaBody"><div class="empty">Chargement de l'analyse…</div></div></section>
   <section class="view" id="v-new" aria-label="Nouveautés"><div class="wrap" id="newBody"></div></section>
 </main>
 <nav role="tablist" aria-label="Sections">
   <button role="tab" data-v="carte" aria-selected="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.5"/><circle cx="5" cy="6" r="1.8"/><circle cx="19" cy="7" r="1.8"/><circle cx="17" cy="19" r="1.8"/><path d="M10 11 6 7M14 11l4-3M13 14l3 4"/></svg>Carte</button>
   <button role="tab" data-v="conf" aria-selected="false"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg>Conférences</button>
   <button role="tab" data-v="search" aria-selected="false"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg>Chercher</button>
+  <button role="tab" data-v="ana" aria-selected="false"><svg viewBox="0 0 24 24"><path d="M5 20V10M12 20V4M19 20v-7"/></svg>Analyse</button>
   <button role="tab" data-v="new" aria-selected="false"><svg viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M18 6l-2.5 2.5M8.5 15.5 6 18"/></svg>Nouveau</button>
 </nav>
 <script>
@@ -134,7 +153,7 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",
 const fold=s=>s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
 const SOCIAL={"x.com":"X","github.com":"GitHub","www.linkedin.com":"LinkedIn","www.youtube.com":"YouTube","www.instagram.com":"Instagram","www.facebook.com":"Facebook","claude.ai":"claude.ai"};
 const hn=h=>(D&&D.meta.labels&&D.meta.labels[h])||SOCIAL[h]||h;
-const HASH=(location.hash||"").slice(1).match(/^([a-z0-9]+)-(carte|conf|search|new)$/);
+const HASH=(location.hash||"").slice(1).match(/^([a-z0-9]+)-(carte|conf|search|new|ana)$/);
 const PID=HASH?HASH[1]:"anthropic";
 const MOIS=["janv.","févr.","mars","avr.","mai","juin","juil.","août","sept.","oct.","nov.","déc."];
 let D=null, R=[], HOSTS=[], CL=[];
@@ -167,7 +186,7 @@ function show(v){
   if(v==="carte") resize();
 }
 document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>show(b.dataset.v));
-function route(){const m=(location.hash||"").slice(1).match(/^(?:([a-z0-9]+)-)?(carte|conf|search|new)$/);if(m&&m[1]&&m[1]!==PID){location.reload();return}show(m?m[2]:"carte");}
+function route(){const m=(location.hash||"").slice(1).match(/^(?:([a-z0-9]+)-)?(carte|conf|search|new|ana)$/);if(m&&m[1]&&m[1]!==PID){location.reload();return}show(m?m[2]:"carte");}
 addEventListener("hashchange",route);
 
 /* ----------------------------------------------------------------- recherche */
@@ -359,6 +378,48 @@ function choose(n){
   const sa=sh.querySelector("#seeAll");if(sa)sa.onclick=()=>{
     if(n.type==="host")goSearch({host:n.host});else if(n.type==="sec")goSearch({host:n.host,q:n.sec==="(accueil)"?"":n.sec});else goSearch({tag:n.tag})};
 }
+/* ------------------------------------------------------------------- analyse */
+const TG=t=>"#"+t;
+function spark(L,org,tag){
+  const tl=L.timeline[org];if(!tl)return"";const hs=L.halves.slice(-6);
+  const v=hs.map(h=>tl.total[h]?tl.tags[tag][h]/tl.total[h]:0),m=Math.max(...v,.001);
+  return `<svg width="84" height="26" viewBox="0 0 84 26" role="img" aria-label="Part de pages par semestre">${v.map((x,i)=>`<rect x="${i*14+1}" y="${25-Math.max(1,24*x/m)}" width="11" height="${Math.max(1,24*x/m)}" rx="2" fill="var(--amber)" opacity="${.35+.65*i/5}"/>`).join("")}</svg>`;
+}
+async function initAna(){
+  let L;try{const r=await fetch("data/landscape.json");if(!r.ok)throw 0;L=await r.json()}catch(e){$("#anaBody").innerHTML='<div class="empty">Analyse indisponible : lancez <code>python3 crawler/landscape.py</code>.</div>';return}
+  const id2n={};L.orgs.forEach(o=>id2n[o.id]=o.name);const n2id={};L.orgs.forEach(o=>n2id[o.name]=o.id);
+  const ns={};L.orgs.forEach(o=>ns[o.id]=o.pages_en);
+  const ids=L.orgs.filter(o=>o.pages_en>=40).map(o=>o.id);
+  let h=`<p class="note">${L.orgs.length} organisations · ${L.orgs.reduce((a,o)=>a+o.pages_en,0).toLocaleString("fr")} pages en anglais · calcul du ${esc(L.generated)}. Tout est calculé sur les pages publiques ; les pistes de marché sont des <span class="badge">HYPOTHÈSE</span></p>
+  <details class="cav"><summary>Limites de l'analyse (à lire)</summary><ul>${L.caveats.map(c=>`<li>${esc(c)}</li>`).join("")}</ul></details>`;
+  // 1. technologies communes
+  const order=[...L.common.map(c=>c.tag),...L.tech.filter(t=>!L.common.find(c=>c.tag===t))];
+  h+=`<h2 class="sec">Technologies communes <i>${L.common.length} thèmes</i></h2><p class="note">Part des pages de chaque organisation qui évoquent le thème. Les thèmes en tête sont présents chez la majorité (seuil : 8 pages et 1 %).</p>
+  <div class="tw"><table class="heat"><tr><th></th>${ids.map(i=>`<th>${esc(id2n[i].split(" ")[0].slice(0,9))}</th>`).join("")}</tr>`+
+  order.map(t=>`<tr><td>${esc(t)}${L.common.find(c=>c.tag===t)?"":" ·"}</td>${ids.map(i=>{const p=100*L.matrix[i][t]/ns[i];return `<td class="c" style="background:color-mix(in srgb,var(--amber) ${Math.min(80,p*2.4)}%,transparent)">${p<.5?"·":Math.round(p)}</td>`}).join("")}</tr>`).join("")+`</table></div>`;
+  // 2. délaissés
+  h+=`<h2 class="sec">Délaissés ou en recul <i>${L.stale.length}</i></h2>`;
+  h+=L.stale.length?L.stale.map(r=>`<div class="card"><h3>${esc(r.org)} · ${esc(TG(r.tag))}</h3><p>${esc(r.verdict)} : ${r.part_avant} % des pages datées il y a 12 à 24 mois, ${r.part_récente} % sur les 12 derniers mois (${r.avant} puis ${r.récent} pages). Dernière page : ${esc(r.dernière)}.</p></div>`).join(""):'<div class="empty">Aucun recul net détecté avec les seuils retenus (15 pages et division par 2,5). Les domaines abandonnés se voient mal sur des sites publics : un thème qui disparaît du blog peut vivre dans les produits.</div>';
+  // 3. tendances
+  h+=`<h2 class="sec">Nouvelles tendances <i>${L.rising.length}</i></h2><p class="note">Part des pages datées sur les 12 derniers mois comparée aux 12 mois précédents. Barre : multiplicateur.</p>`;
+  const mx=Math.max(...L.rising.map(r=>r.ratio),1);
+  h+=L.rising.slice(0,12).map(r=>`<div class="card" style="display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center"><div><h3>${esc(r.org)} · ${esc(TG(r.tag))}</h3><p>${r.avant} → ${r.récent} pages · part ${r.part_avant} % → ${r.part_récente} %</p><div class="bar1"><i style="width:${100*r.ratio/mx}%"></i></div></div><div>${spark(L,n2id[r.org],r.tag)}<div class="meta" style="justify-content:flex-end">×${r.ratio}</div></div></div>`).join("");
+  if(L.rising_by_tag.length)h+=`<p class="note">Thèmes qui montent chez plusieurs : ${L.rising_by_tag.filter(x=>x.n>1).map(x=>esc(TG(x.tag))+" ("+x.n+")").join(", ")||"aucun commun"}.</p>`;
+  // 4. stratégies
+  const COL=["#4f7cff","#f2b84b","#4fd18f","#e0658a","#9b7cff","#ff9a5c"];
+  const gn=Object.keys((L.strategy[0]||{}).mix||{});
+  h+=`<h2 class="sec">Différences de stratégie <i>${L.strategy.length}</i></h2><p class="note">Répartition des pages par famille de thèmes, et thèmes sur-représentés par rapport aux autres (lift : ×2 = deux fois la moyenne des autres).</p>
+  <div class="lg" style="margin-bottom:10px">${gn.map((g,i)=>`<span><b style="background:${COL[i%6]}"></b>${esc(g)}</span>`).join("")}</div>`;
+  h+=L.strategy.map(s=>{const tot=Object.values(s.mix).reduce((a,b)=>a+b,0)||1;
+    return `<div class="card"><h3>${esc(s.name)} <span class="meta" style="display:inline">${s.pages.toLocaleString("fr")} pages</span></h3>
+    <div class="mix">${gn.map((g,i)=>`<i style="width:${100*s.mix[g]/tot}%;background:${COL[i%6]}"></i>`).join("")}</div>
+    <p style="-webkit-line-clamp:unset;display:block">Signature : ${s.signature.map(x=>`<b>${esc(TG(x.tag))}</b> ×${x.lift}`).join(" · ")||"aucune"}${s.absents.length?`<br>Quasi absent : ${s.absents.map(t=>esc(TG(t))).join(" ")}`:""}</p></div>`}).join("");
+  // 5. opportunités
+  h+=`<h2 class="sec">Opportunités produits et marchés <i>${L.opportunities.length}</i></h2><p class="note">Thèmes peu couverts par les grands acteurs étudiés. Un trou dans leurs publications n'est pas un trou dans le marché : testez avec un vrai client avant de construire.</p>`;
+  h+=L.opportunities.map(o=>`<div class="card"><h3><span class="badge">HYPOTHÈSE</span>${esc(TG(o.tag))}</h3><p style="-webkit-line-clamp:unset;display:block">${esc(o.piste)}.</p><div class="meta"><span>${esc(o.preuve)}</span>${o.couvert_par.length?`<span>couvert par : ${o.couvert_par.map(esc).join(", ")}</span>`:""}</div></div>`).join("")||'<div class="empty">Aucun écart net avec les seuils retenus.</div>';
+  $("#anaBody").innerHTML=h;
+}
+initAna();
 load();
 </script>
 </body>

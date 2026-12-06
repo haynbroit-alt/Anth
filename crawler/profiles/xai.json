@@ -1,0 +1,38 @@
+{
+ "name": "xAI / Grok",
+ "root": "xAI / Grok",
+ "sitemaps": {
+  "docs": "https://docs.x.ai/sitemap.xml",
+  "grok": "https://grok.com/sitemap.xml"
+ },
+ "hubs": {
+  "docs-home": [
+   "https://docs.x.ai/",
+   null
+  ],
+  "grok-home": [
+   "https://grok.com/",
+   null
+  ]
+ },
+ "own": [
+  "x.ai",
+  "docs.x.ai",
+  "grok.com"
+ ],
+ "external_kw": [
+  "grok",
+  "xai"
+ ],
+ "priority": [
+  "docs.x.ai",
+  "grok.com",
+  "x.ai"
+ ],
+ "labels": {
+  "docs.x.ai": "Docs API",
+  "grok.com": "Grok",
+  "x.ai": "x.ai"
+ },
+ "note": "x.ai refuse les robots (HTTP 403) : non contourné ; seuls docs.x.ai et grok.com sont couverts."
+}
