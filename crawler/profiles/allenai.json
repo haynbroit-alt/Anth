@@ -1,0 +1,26 @@
+{
+ "name": "Allen AI (AI2)",
+ "root": "Allen AI (AI2)",
+ "sitemaps": {
+  "main": "https://allenai.org/sitemap.xml"
+ },
+ "hubs": {
+  "home": [
+   "https://allenai.org/",
+   null
+  ]
+ },
+ "own": [
+  "allenai.org"
+ ],
+ "external_kw": [
+  "allenai",
+  "olmo"
+ ],
+ "priority": [
+  "allenai.org"
+ ],
+ "labels": {
+  "allenai.org": "allenai.org"
+ }
+}

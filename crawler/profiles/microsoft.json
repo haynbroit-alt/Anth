@@ -1,0 +1,37 @@
+{
+ "name": "Microsoft IA",
+ "root": "Microsoft IA",
+ "sitemaps": {
+  "news": {
+   "url": "https://news.microsoft.com/sitemap_index.xml",
+   "include": "(?i)[-/](ai|a-i|copilot|azure|openai|machine-learning|agents?|llm|phi-\\d|foundry|gpt|gen-?ai|generative|research|responsible|model|security-copilot)[-/]"
+  },
+  "blogs": {
+   "url": "https://blogs.microsoft.com/sitemap_index.xml",
+   "include": "(?i)[-/](ai|a-i|copilot|azure|openai|machine-learning|agents?|llm|phi-\\d|foundry|gpt|gen-?ai|generative|research|responsible|model|security-copilot)[-/]"
+  }
+ },
+ "hubs": {
+  "home": [
+   "https://news.microsoft.com/",
+   null
+  ]
+ },
+ "own": [
+  "news.microsoft.com",
+  "blogs.microsoft.com"
+ ],
+ "external_kw": [
+  "microsoft",
+  "copilot"
+ ],
+ "priority": [
+  "news.microsoft.com",
+  "blogs.microsoft.com"
+ ],
+ "labels": {
+  "news.microsoft.com": "news.microsoft.com",
+  "blogs.microsoft.com": "blogs.microsoft.com"
+ },
+ "note": "Filtré sur les rubriques IA ; microsoft.com/research bloque les robots (301/accès restreint)."
+}

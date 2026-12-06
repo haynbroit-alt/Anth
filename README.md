@@ -1,6 +1,6 @@
 # Atlas des IA
 
-Un seul moteur qui cartographie **tout ce qui existe publiquement** chez Anthropic, OpenAI, Google IA, Meta IA, xAI / Grok, DeepSeek, Mistral, Hugging Face, Qwen, Cohere et Perplexity (une organisation = un fichier dans `crawler/profiles/`). Pour Anthropic : site, recherche, conférences, documentation API, Claude Code, MCP, centre d'aide, académie, blogs d'alignement / red team / circuits, pages légales, carrières, liens externes (GitHub, réseaux).
+Un seul moteur qui cartographie **tout ce qui existe publiquement** chez 26 organisations : Anthropic, OpenAI, Google IA, Meta IA, xAI / Grok, DeepSeek, Mistral, Hugging Face, Qwen, Cohere, Perplexity ; grandes entreprises (Microsoft, NVIDIA, Amazon, Apple, IBM, Databricks) ; open source (PyTorch, TensorFlow, AI2, Ollama, Stability AI, Together AI, LangChain, EleutherAI, vLLM) (une organisation = un fichier dans `crawler/profiles/`). Pour Anthropic : site, recherche, conférences, documentation API, Claude Code, MCP, centre d'aide, académie, blogs d'alignement / red team / circuits, pages légales, carrières, liens externes (GitHub, réseaux).
 
 > Index **non officiel**, construit uniquement sur des données publiques (sitemaps + pages hub). Aucune affiliation avec Anthropic.
 
@@ -20,6 +20,14 @@ Un seul moteur qui cartographie **tout ce qui existe publiquement** chez Anthrop
 ## Analyse comparée (`crawler/landscape.py`)
 
 Produit `docs/data/landscape.json` à partir des données collectées : technologies communes, thèmes délaissés ou en recul, tendances, différences de stratégie, pistes de marché (**hypothèses**). Garde-fous : une organisation dont les pages n'ont pas de vraie date de publication voit ses tendances déclarées *inconnues* ; les descriptions répétées sur toutes les pages d'un site sont ignorées ; les limites sont affichées dans l'onglet Analyse.
+
+## Signaux précoces (`crawler/signals.py`)
+
+Détecte les virages stratégiques en croisant des canaux indépendants : pages du site (communication), offres d'emploi (Greenhouse/Ashby), publications (OpenAlex). Classement CONFIRMÉ / PRÉCOCE / COMMUNICATION / NON VÉRIFIÉ ; **registre de prédictions** (`docs/data/signals/ledger.json`, jamais modifié sauf résolution à 180 jours) ; **test rétrospectif** de la règle « le site monte ». Non réalisés : brevets (clé requise), dépôts GitHub (à tester dans Actions).
+
+## Opportunités (`crawler/opportunities.py`)
+
+Classe les thèmes où un signal précoce existe alors que peu d'acteurs en parlent, puis associe à chacun un **test de revenu** : prépaiement encaissé sous 21 jours, sinon la piste est écartée. Prouvé (données) et hypothèse (acheteur, prix, probabilité) sont séparés. Le registre d'encaissements est `docs/data/signals/revenue.json`. Le canal GitHub est codé mais non testé hors GitHub Actions ; brevets non réalisés (clé d'API requise).
 
 ## Fusion + mise à jour automatique
 
@@ -41,6 +49,8 @@ python3 -m http.server -d docs 8000           # puis ouvrir http://localhost:800
 Sur GitHub : fusionner la branche dans `main`, puis *Settings → Pages → Branch `main`, dossier `/docs`* pour obtenir une URL ouvrable sur téléphone. L'action planifiée ne tourne que sur la branche par défaut.
 
 ## Limites connues
+
+- Microsoft : seules les rubriques IA de news/blogs sont suivies (filtre par mots du lien) ; `microsoft.com/research` et `aws.amazon.com` ne sont pas couverts. IBM : les 82 000 fiches de publications sont exclues ; Amazon Science : pages auteurs/tags exclues.
 
 - `x.ai` refuse aussi les robots (403) : seuls `docs.x.ai` et `grok.com` sont couverts. Hugging Face : modèles/datasets/spaces exclus (millions de pages).
 - Thèmes attribués par mots-clés : indicatifs, pas des mesures exactes.

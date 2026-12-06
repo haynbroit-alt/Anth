@@ -1,0 +1,99 @@
+# Atlas Together AI — index machine-lisible de tout ce qui existe publiquement chez Together AI
+
+> Généré le 2026-12-06 — 713 URL (dont 713 en anglais) sur 3 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+
+## Conférences et événements
+
+- [A Deep Dive into NVIDIA Blackwell | Together AI](https://www.together.ai/events/a-deep-dive-into-nvidia-blackwell) — date inconnue — Explore NVIDIA Blackwell’s architecture, key training and inference optimizations, and Together AI’s serverless and dedicated endpoint offerings.
+- [AI Engineer Europe | Together AI](https://www.together.ai/events/ai-engineer-europe-2026) — date inconnue — Join Together AI at AI Engineer Europe — April 8-10, in London. Come meet us at booth #G1 to learn more about accelerated compute, production inference, model shaping, and research.
+- [AI Engineer World’s Fair | Together AI](https://www.together.ai/events/ai-engineer-worlds-fair-2026) — date inconnue — Join Together AI at AI Engineer World’s Fair — JUNE 29 - JULY 2, in San Francisco, CA. Come meet us at booth #P1 to learn more about accelerated compute, production inference, model shaping, and research.
+- [How To Build a Coding Agent From Scratch | Together AI](https://www.together.ai/events/build-code-agent-from-scratch) — date inconnue — Sign up free to watch our on-demand webinar with Zain Hasan on building coding agents. See code demos, agent workflows, and LLM routing for real apps.
+- [Together Code Sandbox: How To Build AI Coding Agents | Together AI](https://www.together.ai/events/codesandbox-sdk-webinar) — date inconnue — Join this webinar to learn how Together Code Sandbox works and how to use it to integrate sandboxed coding environments into your own projects.
+- [DeepSeek-R1: How It Works, Simplified! | Together AI](https://www.together.ai/events/deepseek-r1-how-it-works-simplified-together-ai-webinar) — date inconnue — Whether you’re a developer, researcher, or AI enthusiast, this webinar will provide practical insights to help you get the most out of DeepSeek-R1.
+- [Everything you need to know about Kimi K3: A conversation with Moonshot AI and Together AI | Together AI](https://www.together.ai/events/everything-you-need-to-know-about-kimi-k3-a-conversation-with-moonshot-ai-and-together-ai) — date inconnue — Watch our technical session on how the Moonshot team built Kimi K3 for long-running agent workflows across code, tools, vision, and research, and how to actually run it on Together AI.
+- [GTC Berlin | Together AI](https://www.together.ai/events/gtc-berlin-2026) — date inconnue — Together AI was a platinum sponsor at GTC Berlin, October 20–22, 2026. Watch booth talks, customer stories and session recordings on demand.
+- [How advanced tool calling transforms agentic use cases | Together AI](https://www.together.ai/events/how-advanced-tool-calling-transforms-agentic-use-cases) — date inconnue — Why tool calling is a bottleneck for agentic apps and how K2 enables advanced workflows with multiple tool calls in single runs.
+- [HumanX | Together AI](https://www.together.ai/events/humanx-2026) — date inconnue — Join Together AI at HumanX — April 6-9, in San Francisco. Come meet us at booth #819 to learn more about accelerated compute, production inference, model shaping, and AI-native infrastructure.
+- [ICML 2026 | Together AI](https://www.together.ai/events/icml-2026) — date inconnue — Join Together AI at ICML 2026, July 6-11, 2026 in Seoul, South Korea. Meet our research team and learn about the papers we’re presenting.
+- [MLSys 2026 | Together AI](https://www.together.ai/events/mlsys-2026) — date inconnue — Join Together AI at MLSys 2026, May 18-22 in Bellevue, WA. Meet our research team and learn about the papers we’re presenting.
+- [NeurIPS Sydney | Together AI](https://www.together.ai/events/neurips-2026) — date inconnue — Join Together AI at NeurIPS 2026, starting December 6 in Sydney, Australia. Meet our research team and see what we are building in open-source AI.
+- [NVIDIA GTC 2026 | Together AI](https://www.together.ai/events/nvidia-gtc-2026) — date inconnue — Together AI is a diamond sponsor at NVIDIA GTC 2026. Find us at booth #1213, March 16–19 in San Jose — live demos, side events, and talks from our researchers.
+- [OpenAI’s GPT-OSS: Deep Dive Into How It Works | Together AI](https://www.together.ai/events/openais-gpt-oss-deep-dive-into-how-it-works) — date inconnue — Join Dominik Kundel from OpenAI and Zain Hasan from Together AI for a deep dive into gpt-oss: learn how this open source model works and how to best use it.
+- [RAISE Summit | Together AI](https://www.together.ai/events/raise-2026) — date inconnue — Watch Together AI’s sessions from RAISE Summit 2026 in Paris. Keynote fireside chat, open-source panel, and customer conversations, all on demand.
+- [Running open models in production: a live walkthrough of our new inference platform | Together AI](https://www.together.ai/events/running-open-models-in-production-a-live-walkthrough-of-our-new-inference-platform) — date inconnue — Take Together’s Dedicated Model Inference to production in minutes: deploy any open model from Hugging Face, S3, or local, then roll out safely with canary and blue-green deploys, shadow-traffic testing, and SLO-driven autoscaling. Live wal
+- [The AI Conference | Together AI](https://www.together.ai/events/the-ai-conference-2026) — date inconnue — Together AI is at The AI Conference, September 29 - October 1 in San Francisco. Find us at booth #147 for lightning talks, technical demos and custom comic books.
+- [The Science of Speed | Together AI](https://www.together.ai/events/the-science-of-speed) — date inconnue — Together AI, DTCP, and NVIDIA host AI leaders in a private waterfront chalet in San Francisco, front row for the Fleet Week Blue Angels air show.
+- [Together Table: AI Leaders | Together AI](https://www.together.ai/events/together-table-ai-leaders-nyc) — date inconnue — Join an invite-only dinner for AI leaders on Oct 13, 2026 at Carbone, New York City. Candid conversation over exceptional food and drinks with Together AI.
+- [Together Table: AI Leaders | Together AI](https://www.together.ai/events/together-table-ai-natives) — date inconnue — Join an invite-only dinner for engineering leaders on Sep 1, 2026 at Sorrel, San Francisco. Connect with AI Leaders and Together AI’s leadership team.
+- [Together Table: Digital natives | Together AI](https://www.together.ai/events/together-table-digital-natives) — date inconnue — An invite-only dinner for engineering leaders at digital-native companies moving to open-weight models. Aug 25, San Francisco. No panels, no pitches.
+
+## www.together.ai (711 pages en anglais)
+
+- [www.together.ai](https://www.together.ai/)
+- [Research](https://www.together.ai/research)
+- [Deepseek v4 1 flash](https://www.together.ai/models/deepseek-v4-1-flash)
+- [Deepseek v4 pro](https://www.together.ai/models/deepseek-v4-pro)
+- [Batch llm inference](https://www.together.ai/blog/batch-llm-inference)
+- [Nvidia h100 price](https://www.together.ai/blog/nvidia-h100-price)
+- [Open source llms](https://www.together.ai/blog/open-source-llms)
+- [Serverless ai inference](https://www.together.ai/blog/serverless-ai-inference)
+- [Gpu clusters](https://www.together.ai/gpu-clusters)
+- [Contact Sales | Together AI](https://www.together.ai/contact-sales) — Ready to build on the AI Native Cloud? Talk to our team about GPU clusters, inference, fine-tuning, and production AI workloads.
+- [Pricing](https://www.together.ai/pricing)
+- [Post training](https://www.together.ai/post-training)
+- [Preemptible](https://www.together.ai/gpu-clusters/preemptible)
+- [Step 5](https://www.together.ai/models/step-5)
+- [NeurIPS Sydney | Together AI](https://www.together.ai/events/neurips-2026) — Join Together AI at NeurIPS 2026, starting December 6 in Sydney, Australia. Meet our research team and see what we are building in open-source AI.
+- [Serverless inference](https://www.together.ai/serverless-inference)
+- [Deepseek v4 1 flash 1017](https://www.together.ai/models/deepseek-v4-1-flash-1017)
+- [Glm 5 3 flash](https://www.together.ai/models/glm-5-3-flash)
+- [Kimi k3 1 pro](https://www.together.ai/models/kimi-k3-1-pro)
+- [Minimax m3 1 flash](https://www.together.ai/models/minimax-m3-1-flash)
+- [Muse spark open](https://www.together.ai/models/muse-spark-open)
+- [Nemotron 3 5 lightning](https://www.together.ai/models/nemotron-3-5-lightning)
+- [Nemotron 3 5 super vl](https://www.together.ai/models/nemotron-3-5-super-vl)
+- [Orpheus tts](https://www.together.ai/models/orpheus-tts)
+- [Qwen3 6 35b a3b fp8](https://www.together.ai/models/qwen3-6-35b-a3b-fp8)
+- [Qwen3 8 27b](https://www.together.ai/models/qwen3-8-27b)
+- [Step 5 preview](https://www.together.ai/models/step-5-preview)
+- [GTC Berlin | Together AI](https://www.together.ai/events/gtc-berlin-2026) — Together AI was a platinum sponsor at GTC Berlin, October 20–22, 2026. Watch booth talks, customer stories and session recordings on demand.
+- [The Science of Speed | Together AI](https://www.together.ai/events/the-science-of-speed) — Together AI, DTCP, and NVIDIA host AI leaders in a private waterfront chalet in San Francisco, front row for the Fleet Week Blue Angels air show.
+- [About Us | Together AI](https://www.together.ai/about-us) — Meet the team building the AI Native Cloud. Together AI is the full-stack platform for production AI, powered by cutting-edge systems research.
+- [Glm 5 3](https://www.together.ai/models/glm-5-3)
+- [Kimi k3](https://www.together.ai/models/kimi-k3)
+- [Road to together compiler](https://www.together.ai/blog/road-to-together-compiler)
+- [Deepseek r1](https://www.together.ai/models/deepseek-r1)
+- [Deepseek r1 distilled llama 70](https://www.together.ai/models/deepseek-r1-distilled-llama-70)
+- [Deepseek r1 distilled qwen 14](https://www.together.ai/models/deepseek-r1-distilled-qwen-14)
+- [Deepseek v3](https://www.together.ai/models/deepseek-v3)
+- [Deepseek v4 flash 0731](https://www.together.ai/models/deepseek-v4-flash-0731)
+- [Gemma 3 12b](https://www.together.ai/models/gemma-3-12b)
+- [Gemma 3 1b](https://www.together.ai/models/gemma-3-1b)
+- [Gemma 3 27b](https://www.together.ai/models/gemma-3-27b)
+- [Gemma 3 4b](https://www.together.ai/models/gemma-3-4b)
+- [Gemma 4 31b](https://www.together.ai/models/gemma-4-31b)
+- [Glm 4 6](https://www.together.ai/models/glm-4-6)
+- [Glm 4 7](https://www.together.ai/models/glm-4-7)
+- [Glm 51](https://www.together.ai/models/glm-51)
+- [Glm 52](https://www.together.ai/models/glm-52)
+- [Gpt oss 120b](https://www.together.ai/models/gpt-oss-120b)
+- [Kimi k2 5](https://www.together.ai/models/kimi-k2-5)
+- [Kimi k2 instruct](https://www.together.ai/models/kimi-k2-instruct)
+- [Kimi k2 thinking](https://www.together.ai/models/kimi-k2-thinking)
+- [Kimi k26](https://www.together.ai/models/kimi-k26)
+- [Kimi k27 code](https://www.together.ai/models/kimi-k27-code)
+- [Llama 3 1](https://www.together.ai/models/llama-3-1)
+- [Llama 3 3 70b](https://www.together.ai/models/llama-3-3-70b)
+- [Llama 4 maverick](https://www.together.ai/models/llama-4-maverick)
+- [Mistral 7b instruct v0 2](https://www.together.ai/models/mistral-7b-instruct-v0-2)
+- [Qwen3 0 6b](https://www.together.ai/models/qwen3-0-6b)
+- [Qwen3 0 6b base](https://www.together.ai/models/qwen3-0-6b-base)
+- [Qwen3 1 7b](https://www.together.ai/models/qwen3-1-7b)
+
+## www.linkedin.com (1 pages en anglais)
+
+- [Togethercomputer](https://www.linkedin.com/company/togethercomputer)
+
+## x.com (1 pages en anglais)
+
+- [Togethercompute](https://x.com/togethercompute)

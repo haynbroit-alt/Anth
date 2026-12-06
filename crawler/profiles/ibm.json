@@ -1,0 +1,30 @@
+{
+ "name": "IBM Research",
+ "root": "IBM Research",
+ "sitemaps": {
+  "research": {
+   "url": "https://research.ibm.com/sitemap.xml",
+   "include": "^(?!.*/publications/)"
+  }
+ },
+ "hubs": {
+  "home": [
+   "https://research.ibm.com/",
+   null
+  ]
+ },
+ "own": [
+  "research.ibm.com"
+ ],
+ "external_kw": [
+  "ibm",
+  "granite"
+ ],
+ "priority": [
+  "research.ibm.com"
+ ],
+ "labels": {
+  "research.ibm.com": "research.ibm.com"
+ },
+ "note": "Les 82 000 fiches de publications sont exclues (trop volumineuses pour un téléphone)."
+}

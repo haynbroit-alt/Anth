@@ -1,0 +1,27 @@
+{
+ "name": "PyTorch (Linux Foundation)",
+ "root": "PyTorch (Linux Foundation)",
+ "sitemaps": {
+  "posts": "https://pytorch.org/post-sitemap.xml",
+  "pages": "https://pytorch.org/page-sitemap.xml",
+  "projects": "https://pytorch.org/pt_project-sitemap.xml"
+ },
+ "hubs": {
+  "home": [
+   "https://pytorch.org/",
+   null
+  ]
+ },
+ "own": [
+  "pytorch.org"
+ ],
+ "external_kw": [
+  "pytorch"
+ ],
+ "priority": [
+  "pytorch.org"
+ ],
+ "labels": {
+  "pytorch.org": "pytorch.org"
+ }
+}

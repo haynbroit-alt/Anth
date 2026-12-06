@@ -1,0 +1,25 @@
+{
+ "name": "vLLM",
+ "root": "vLLM",
+ "sitemaps": {
+  "main": "https://vllm.ai/sitemap.xml"
+ },
+ "hubs": {
+  "home": [
+   "https://vllm.ai/",
+   null
+  ]
+ },
+ "own": [
+  "vllm.ai"
+ ],
+ "external_kw": [
+  "vllm"
+ ],
+ "priority": [
+  "vllm.ai"
+ ],
+ "labels": {
+  "vllm.ai": "vllm.ai"
+ }
+}

@@ -1,0 +1,130 @@
+# Atlas vLLM — index machine-lisible de tout ce qui existe publiquement chez vLLM
+
+> Généré le 2026-12-06 — 313 URL (dont 313 en anglais) sur 10 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+
+## Conférences et événements
+
+- [First vLLM Conference at Ray Summit](https://vllm.ai/events/vllm-conference/2026) — date inconnue — Meet the speakers for the first vLLM Conference at Ray Summit, hosted by Inferact.
+
+## vllm.ai (280 pages en anglais)
+
+- [vLLM — Fast, Memory-Efficient LLM Inference & Serving](https://vllm.ai/) — High-throughput and memory-efficient inference and serving engine for Large Language Models. Deploy AI faster with state-of-the-art performance.
+- [vLLM Events - Meetups & Conferences](https://vllm.ai/events) — Join vLLM community events. Connect with developers, learn about the latest features, and stay engaged with the LLM inference community.
+- [First vLLM Conference at Ray Summit](https://vllm.ai/events/vllm-conference/2026) — Meet the speakers for the first vLLM Conference at Ray Summit, hosted by Inferact.
+- [vLLM Office Hours](https://vllm.ai/office-hours) — A bi-weekly livestream with vLLM committers: project updates, guest talks, and open Q&A. Includes recordings and slides from past sessions.
+- [Contact vLLM - Get in Touch](https://vllm.ai/contact) — Contact the vLLM team for collaborations, talent pool opportunities, social media partnerships, or website feedback.
+- [vLLM Releases - All Versions](https://vllm.ai/releases) — Browse all vLLM releases with installation commands and release notes.
+- [Blog](https://vllm.ai/blog)
+- [vLLM Blog](https://vllm.ai/blog/archive) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/performance) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/ecosystem) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/hardware) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/model-support) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/speculative-decoding) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/multimodal) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/large-scale-serving) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/disaggregation) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/moe) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/quantization) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/reinforcement-learning) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/kv_cache) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/vllm-omni) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/kernels) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/community) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/deepseek) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/models) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/developer) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/day-0-support) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/inference) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/amd) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [Prefix caching](https://vllm.ai/blog/tags/prefix%20caching)
+- [vLLM Blog](https://vllm.ai/blog/tags/rlhf) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/parallelism) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/nixl) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/speculators) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/post-training) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/attention) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/semantic-router) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/rocm) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/glm) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/kv-cache) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/minimax) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/elastic-ep) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/expert-parallelism) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/deployment) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/distributed) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/agentic) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/dflash) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/agentic-routing) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/generative-recommendation) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/image-generation) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/kimi) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/kinference) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/inference-control-plane) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/scalable-platforms) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/sparse-attention) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/disaggregated-serving) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/flint) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/cuda-graphs) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/NVIDIA) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+
+## discuss.vllm.ai (1 pages en anglais)
+
+- [vLLM Forums](https://discuss.vllm.ai/) — A high-throughput and memory-efficient inference and serving engine for LLMs
+
+## docs.vllm.ai (4 pages en anglais)
+
+- [vLLM](https://docs.vllm.ai/)
+- [CPU - vLLM](https://docs.vllm.ai/en/latest/getting_started/installation/cpu)
+- [Supported Models - vLLM](https://docs.vllm.ai/en/latest/models/supported_models.html)
+- [Overview - vLLM Hardware Plugin for Intel® Gaudi®](https://docs.vllm.ai/projects/gaudi)
+
+## github.com (22 pages en anglais)
+
+- [Vllm mlu](https://github.com/Cambricon/vllm-mlu)
+- [VLLM Kunlun](https://github.com/baidu/vLLM-Kunlun)
+- [Vllm playground](https://github.com/micytao/vllm-playground)
+- [Vllm project](https://github.com/sponsors/vllm-project)
+- [Aibrix](https://github.com/vllm-project/aibrix)
+- [Guidellm](https://github.com/vllm-project/guidellm)
+- [Llm compressor](https://github.com/vllm-project/llm-compressor)
+- [Production stack](https://github.com/vllm-project/production-stack)
+- [Semantic router](https://github.com/vllm-project/semantic-router)
+- [Speculators](https://github.com/vllm-project/speculators)
+- [Tpu inference](https://github.com/vllm-project/tpu-inference)
+- [Vllm](https://github.com/vllm-project/vllm)
+- [Vllm ascend](https://github.com/vllm-project/vllm-ascend)
+- [Vllm metal](https://github.com/vllm-project/vllm-metal)
+- [Vllm neuron](https://github.com/vllm-project/vllm-neuron)
+- [Vllm omni](https://github.com/vllm-project/vllm-omni)
+- [Vllm spyre](https://github.com/vllm-project/vllm-spyre)
+- [Contributors](https://github.com/vllm-project/vllm/graphs/contributors)
+- [Issues](https://github.com/vllm-project/vllm/issues)
+- [Releases](https://github.com/vllm-project/vllm/releases)
+- [V0.34.0](https://github.com/vllm-project/vllm/releases/tag/v0.34.0)
+- [Stargazers](https://github.com/vllm-project/vllm/stargazers)
+
+## perf.vllm.ai (1 pages en anglais)
+
+- [perf.vllm.ai](https://perf.vllm.ai/)
+
+## recipes.vllm.ai (1 pages en anglais)
+
+- [vLLM Recipes](https://recipes.vllm.ai/) — Deploy any model on any hardware with vLLM. Interactive command builder for model serving.
+
+## roadmap.vllm.ai (1 pages en anglais)
+
+- [roadmap.vllm.ai](https://roadmap.vllm.ai/)
+
+## slack.vllm.ai (1 pages en anglais)
+
+- [vLLM](https://slack.vllm.ai/) — Join our slack workspace to discuss features, coordinate collaboration, and get to know the follow community members!
+
+## www.linkedin.com (1 pages en anglais)
+
+- [Vllm project](https://www.linkedin.com/company/vllm-project)
+
+## x.com (1 pages en anglais)
+
+- [Vllm project](https://x.com/vllm_project)

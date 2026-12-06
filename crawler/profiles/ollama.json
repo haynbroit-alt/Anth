@@ -1,0 +1,26 @@
+{
+ "name": "Ollama",
+ "root": "Ollama",
+ "sitemaps": {
+  "main": "https://ollama.com/sitemap.xml"
+ },
+ "hubs": {
+  "home": [
+   "https://ollama.com/",
+   null
+  ]
+ },
+ "own": [
+  "ollama.com"
+ ],
+ "external_kw": [
+  "ollama"
+ ],
+ "priority": [
+  "ollama.com"
+ ],
+ "labels": {
+  "ollama.com": "ollama.com"
+ },
+ "note": "Inclut la bibliothèque de modèles."
+}

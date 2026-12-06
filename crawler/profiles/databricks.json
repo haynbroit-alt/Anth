@@ -1,0 +1,26 @@
+{
+ "name": "Databricks",
+ "root": "Databricks",
+ "sitemaps": {
+  "blog": "https://www.databricks.com/en-blog-assets/sitemap/sitemap-index.xml"
+ },
+ "hubs": {
+  "home": [
+   "https://www.databricks.com/",
+   null
+  ]
+ },
+ "own": [
+  "www.databricks.com"
+ ],
+ "external_kw": [
+  "databricks",
+  "mosaic"
+ ],
+ "priority": [
+  "www.databricks.com"
+ ],
+ "labels": {
+  "www.databricks.com": "www.databricks.com"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "name": "Together AI",
+ "root": "Together AI",
+ "sitemaps": {
+  "main": "https://www.together.ai/sitemap.xml"
+ },
+ "hubs": {
+  "home": [
+   "https://www.together.ai/",
+   null
+  ]
+ },
+ "own": [
+  "www.together.ai"
+ ],
+ "external_kw": [
+  "together"
+ ],
+ "priority": [
+  "www.together.ai"
+ ],
+ "labels": {
+  "www.together.ai": "www.together.ai"
+ }
+}

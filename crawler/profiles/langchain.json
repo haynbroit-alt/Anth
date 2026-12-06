@@ -1,0 +1,26 @@
+{
+ "name": "LangChain",
+ "root": "LangChain",
+ "sitemaps": {
+  "main": "https://www.langchain.com/sitemap.xml"
+ },
+ "hubs": {
+  "home": [
+   "https://www.langchain.com/",
+   null
+  ]
+ },
+ "own": [
+  "www.langchain.com"
+ ],
+ "external_kw": [
+  "langchain",
+  "langgraph"
+ ],
+ "priority": [
+  "www.langchain.com"
+ ],
+ "labels": {
+  "www.langchain.com": "www.langchain.com"
+ }
+}

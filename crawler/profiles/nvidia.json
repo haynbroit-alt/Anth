@@ -1,0 +1,31 @@
+{
+ "name": "NVIDIA",
+ "root": "NVIDIA",
+ "sitemaps": {
+  "blog": "https://blogs.nvidia.com/post-sitemap.xml",
+  "blog2": "https://blogs.nvidia.com/post-sitemap2.xml",
+  "blog3": "https://blogs.nvidia.com/post-sitemap3.xml",
+  "dev": "https://developer.nvidia.com/blog/wp-sitemap.xml"
+ },
+ "hubs": {
+  "home": [
+   "https://blogs.nvidia.com/",
+   null
+  ]
+ },
+ "own": [
+  "blogs.nvidia.com",
+  "developer.nvidia.com"
+ ],
+ "external_kw": [
+  "nvidia"
+ ],
+ "priority": [
+  "blogs.nvidia.com",
+  "developer.nvidia.com"
+ ],
+ "labels": {
+  "blogs.nvidia.com": "blogs.nvidia.com",
+  "developer.nvidia.com": "developer.nvidia.com"
+ }
+}

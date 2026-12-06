@@ -1,0 +1,30 @@
+{
+ "name": "Amazon IA",
+ "root": "Amazon IA",
+ "sitemaps": {
+  "science": {
+   "url": "https://www.amazon.science/sitemap.xml",
+   "include": "^(?!.*/(author|tag)/)"
+  }
+ },
+ "hubs": {
+  "home": [
+   "https://www.amazon.science/",
+   null
+  ]
+ },
+ "own": [
+  "www.amazon.science"
+ ],
+ "external_kw": [
+  "amazon",
+  "aws"
+ ],
+ "priority": [
+  "www.amazon.science"
+ ],
+ "labels": {
+  "www.amazon.science": "www.amazon.science"
+ },
+ "note": "aws.amazon.com non couvert (pas de sitemap exploitable)."
+}
