@@ -77,7 +77,7 @@
   }
  ],
  "fiabilité": {
-  "précision_thèmes": 0.657,
+  "précision_thèmes": null,
   "test_passé": {
    "signal": 0.29,
    "témoin": 0.3,
