@@ -203,20 +203,20 @@
 
 ## help.openai.com (14 pages en anglais)
 
-- [help.openai.com](https://help.openai.com/)
-- [En](https://help.openai.com/en)
-- [Sso scim and user management](https://help.openai.com/en/collections/11585137-sso-scim-and-user-management)
-- [Secure sign in](https://help.openai.com/en/collections/13193904-secure-sign-in)
-- [Open models gpt oss](https://help.openai.com/en/collections/14446186-open-models-gpt-oss)
-- [Codex](https://help.openai.com/en/collections/14937394-codex)
-- [Chatgpt ads](https://help.openai.com/en/collections/20001223-chatgpt-ads)
-- [Chatgpt sites](https://help.openai.com/en/collections/20001370-chatgpt-sites)
-- [Api](https://help.openai.com/en/collections/3675931-api)
-- [Chatgpt](https://help.openai.com/en/collections/3742473-chatgpt)
-- [Account login and billing](https://help.openai.com/en/collections/3943089-account-login-and-billing)
-- [Chatgpt enterprise and edu](https://help.openai.com/en/collections/5688074-chatgpt-enterprise-and-edu)
-- [Privacy and policies](https://help.openai.com/en/collections/6864268-privacy-and-policies)
-- [Chatgpt business](https://help.openai.com/en/collections/7835004-chatgpt-business)
+- [OpenAI Help Center](https://help.openai.com/) — OpenAI Help Center
+- [OpenAI Help Center](https://help.openai.com/en) — OpenAI Help Center
+- [SSO, SCIM, and User Management | OpenAI Help Center](https://help.openai.com/en/collections/11585137-sso-scim-and-user-management) — Guides for configuring SSO, SCIM, and User Management on Enterprise Accounts
+- [Secure sign in | OpenAI Help Center](https://help.openai.com/en/collections/13193904-secure-sign-in) — Signing into connected apps
+- [Open Models (gpt-oss) | OpenAI Help Center](https://help.openai.com/en/collections/14446186-open-models-gpt-oss) — Information regarding our open-weight models, gpt-oss
+- [Codex | OpenAI Help Center](https://help.openai.com/en/collections/14937394-codex) — Learn more about Codex, our AI coding agent that helps you write, review, and ship code faster.
+- [ChatGPT Ads | OpenAI Help Center](https://help.openai.com/en/collections/20001223-chatgpt-ads) — Learn how to set up, launch, and manage campaigns for  ChatGPT Ads.
+- [ChatGPT Sites | OpenAI Help Center](https://help.openai.com/en/collections/20001370-chatgpt-sites) — Learn how to create, publish, and manage websites and apps with ChatGPT Sites.
+- [API | OpenAI Help Center](https://help.openai.com/en/collections/3675931-api) — Common questions related to our APIs and models
+- [ChatGPT | OpenAI Help Center](https://help.openai.com/en/collections/3742473-chatgpt) — All things about ChatGPT
+- [Account, login and billing | OpenAI Help Center](https://help.openai.com/en/collections/3943089-account-login-and-billing) — Refund requests, billing and login issues
+- [ChatGPT Enterprise and Edu | OpenAI Help Center](https://help.openai.com/en/collections/5688074-chatgpt-enterprise-and-edu) — Guides for workspace setup, security, and day-to-day use in ChatGPT Enterprise and Edu.
+- [Privacy and policies | OpenAI Help Center](https://help.openai.com/en/collections/6864268-privacy-and-policies) — Details on data privacy and usage policies
+- [ChatGPT Business | OpenAI Help Center](https://help.openai.com/en/collections/7835004-chatgpt-business) — Guides and FAQs to help you manage your ChatGPT Business workspace, including billing, roles and permissions, and troubleshooting.
 
 ## chatgpt.com (6 pages en anglais)
 
@@ -237,11 +237,11 @@
 
 ## community.openai.com (1 pages en anglais)
 
-- [community.openai.com](https://community.openai.com/)
+- [OpenAI Developer Community](https://community.openai.com/) — Connect with other developers building with the OpenAI API Platform.
 
 ## deploymentsafety.openai.com (1 pages en anglais)
 
-- [deploymentsafety.openai.com](https://deploymentsafety.openai.com/)
+- [OpenAI Deployment Safety Hub: System cards](https://deploymentsafety.openai.com/) — Review OpenAI system cards for deployed AI systems. See how systems are evaluated, monitored, and improved over time.
 
 ## discord.gg (1 pages en anglais)
 
@@ -254,7 +254,7 @@
 
 ## learn.chatgpt.com (2 pages en anglais)
 
-- [Docs](https://learn.chatgpt.com/docs)
+- [ChatGPT | ChatGPT Learn](https://learn.chatgpt.com/docs) — Use ChatGPT for ambitious work and software development
 - [Use cases](https://learn.chatgpt.com/use-cases)
 
 ## status.openai.com (1 pages en anglais)

@@ -186,24 +186,24 @@
 
 ## developers.meta.com (29 pages en anglais)
 
-- [developers.meta.com](https://developers.meta.com/)
-- [Blog](https://developers.meta.com/blog)
-- [Connect](https://developers.meta.com/connect)
-- [Horizon](https://developers.meta.com/horizon)
-- [Horizon worlds](https://developers.meta.com/horizon-worlds)
-- [Learn](https://developers.meta.com/horizon-worlds/learn)
+- [Meta for Developers](https://developers.meta.com/) — Developers can build successfully for their future and grow their business globally with Meta by leveraging its industry-leading and open technologies, and a vast ecosystem of tools and tailored...
+- [Developer News | Meta for Developers](https://developers.meta.com/blog) — Get the latest developer news from Meta.
+- [Developer sessions | Meta Connect 2026 | Meta for Developers](https://developers.meta.com/connect) — Register for Meta Connect 2026 on Sept 23–24 to tune in to developer sessions, the keynote with Mark Zuckerberg and our developer state of the union.
+- [Create Games Without Code on Meta Horizon](https://developers.meta.com/horizon) — Get a first look at Meta Horizon’s no-code game tools. See how players can find your games on Facebook and Instagram, and explore ways to earn.
+- [Create Games Without Code on Meta Horizon](https://developers.meta.com/horizon-worlds) — Get a first look at Meta Horizon’s no-code game tools. See how players can find your games on Facebook and Instagram, and explore ways to earn.
+- [Meta](https://developers.meta.com/horizon-worlds/learn)
 - [Support](https://developers.meta.com/horizon-worlds/support)
 - [Unity](https://developers.meta.com/horizon/downloads/unity)
-- [Blog](https://developers.meta.com/resources/blog)
-- [Programs](https://developers.meta.com/resources/programs)
-- [Success stories](https://developers.meta.com/resources/success-stories)
-- [Videos](https://developers.meta.com/resources/videos)
-- [Vr](https://developers.meta.com/vr)
+- [Developer News | Meta for Developers](https://developers.meta.com/resources/blog) — Get the latest developer news from Meta.
+- [Programs | Meta for Developers](https://developers.meta.com/resources/programs) — Developers can build successfully for their future and grow their business globally with Meta by leveraging its industry-leading and open technologies, and a vast ecosystem of tools and tailored...
+- [Success stories | Meta for Developers](https://developers.meta.com/resources/success-stories) — Get the latest developer news from Meta.
+- [Video library | Meta for Developers](https://developers.meta.com/resources/videos) — Get the latest developer news from Meta.
+- [Meta VR Developer Center](https://developers.meta.com/vr) — Shape the future of spatial computing on Meta Quest with groundbreaking mixed reality technologies to reinvent how people connect, work, and play.
 - [Designing hand interactions for mixed reality games](https://developers.meta.com/vr/blog/designing-hand-interactions-for-mixed-reality-games)
 - [Instrumenting in app purchases iap measure your funnel](https://developers.meta.com/vr/blog/instrumenting-in-app-purchases-iap-measure-your-funnel)
-- [Android apps](https://developers.meta.com/vr/develop/android-apps)
-- [Unity](https://developers.meta.com/vr/develop/unity)
-- [Unreal](https://developers.meta.com/vr/develop/unreal)
+- [Meta for Developers](https://developers.meta.com/vr/develop/android-apps)
+- [Building with Unity](https://developers.meta.com/vr/develop/unity) — Use our development tools to create immersive mixed reality experiences for users in Unity.
+- [Building with Unreal Engine](https://developers.meta.com/vr/develop/unreal) — Successfully design, develop, test, and distribute your mixed reality app with the right technology.
 - [An explorer](https://developers.meta.com/vr/discover/success-stories/an-explorer)
 - [Beamxr live](https://developers.meta.com/vr/discover/success-stories/beamxr-live)
 - [Chess club odders lab](https://developers.meta.com/vr/discover/success-stories/chess-club-odders-lab)
@@ -214,22 +214,22 @@
 - [Table troopers](https://developers.meta.com/vr/discover/success-stories/table-troopers)
 - [Targo](https://developers.meta.com/vr/discover/success-stories/targo)
 - [Support](https://developers.meta.com/vr/support)
-- [Wearables](https://developers.meta.com/wearables)
+- [Build for AI glasses from Meta](https://developers.meta.com/wearables) — Build for AI glasses with the tools you already know. Extend a mobile app, launch a web app, or connect your service to Meta AI.
 
 ## ai.facebook.com (12 pages en anglais)
 
-- [A new model for word embeddings that are resilient to misspellings](https://ai.facebook.com/blog/-a-new-model-for-word-embeddings-that-are-resilient-to-misspellings-)
+- [A new model for word embeddings that are resilient to misspellings](https://ai.facebook.com/blog/-a-new-model-for-word-embeddings-that-are-resilient-to-misspellings-) — Misspelling Oblivious Embeddings (MOE) is a new model for word embeddings that are resilient to misspellings, improving the ability to apply word embeddings to real-world situations, where misspellings are common.
 - [Meta scalable video processor MSVP](https://ai.facebook.com/blog/meta-scalable-video-processor-MSVP)
 - [Meta training inference accelerator AI MTIA](https://ai.facebook.com/blog/meta-training-inference-accelerator-AI-MTIA)
-- [Ppl bench creating a standard for benchmarking probabilistic programming languages](https://ai.facebook.com/blog/ppl-bench-creating-a-standard-for-benchmarking-probabilistic-programming-languages)
-- [Pluribus first ai to beat pros in 6 player poker](https://ai.facebook.com/blog/pluribus-first-ai-to-beat-pros-in-6-player-poker)
-- [New advances in natural language processing to better connect people](https://ai.facebook.com/blog/new-advances-in-natural-language-processing-to-better-connect-people)
-- [Deepfake detection challenge](https://ai.facebook.com/blog/deepfake-detection-challenge)
-- [Dlrm an advanced open source deep learning recommendation model](https://ai.facebook.com/blog/dlrm-an-advanced-open-source-deep-learning-recommendation-model)
-- [Mapping roads through deep learning and weakly supervised training](https://ai.facebook.com/blog/mapping-roads-through-deep-learning-and-weakly-supervised-training)
-- [Neural code search evaluation dataset](https://ai.facebook.com/blog/neural-code-search-evaluation-dataset)
-- [Neural code search ml based code search using natural language queries](https://ai.facebook.com/blog/neural-code-search-ml-based-code-search-using-natural-language-queries)
-- [Powered by ai oculus insight](https://ai.facebook.com/blog/powered-by-ai-oculus-insight)
+- [PPL Bench: Creating a standard for benchmarking probabilistic programming languages](https://ai.facebook.com/blog/ppl-bench-creating-a-standard-for-benchmarking-probabilistic-programming-languages) — PPL Bench is an open-source, standardized benchmarking framework for measuring inference performance in probabilistic programming languages.
+- [Facebook, Carnegie Mellon build first AI that beats pros in 6-player poker](https://ai.facebook.com/blog/pluribus-first-ai-to-beat-pros-in-6-player-poker) — Facebook AI and Carnegie Mellon researchers have built Pluribus, the first AI bot to beat top pros in six-player Texas Hold’em poker.
+- [New advances in natural language processing to better connect people](https://ai.facebook.com/blog/new-advances-in-natural-language-processing-to-better-connect-people) — Recently, Facebook AI has advanced state-of-the-art results in key language understanding tasks and also launched a new benchmark to push AI systems further
+- [AI at Meta Blog](https://ai.facebook.com/blog/deepfake-detection-challenge) — Stay up to date on the latest artificial intelligence news from Meta.
+- [We are open-sourcing a state-of-the-art deep learning recommendation model to help AI researchers and the systems and hardware community develop new, more effic](https://ai.facebook.com/blog/dlrm-an-advanced-open-source-deep-learning-recommendation-model) — We are open-sourcing a state-of-the-art deep learning recommendation model to help AI researchers and the systems and hardware community develop new, more efficient ways to work with categorical data.
+- [Mapping roads through deep learning and weakly supervised training](https://ai.facebook.com/blog/mapping-roads-through-deep-learning-and-weakly-supervised-training) — Facebook AI has a new method for using deep learning and weakly supervised training to predict road networks from commercially available high-resolution satellite imagery.
+- [Releasing a new benchmark and dataset for evaluating neural code search models](https://ai.facebook.com/blog/neural-code-search-evaluation-dataset) — We are releasing a new benchmark and dataset to evaluate performance across various neural code search techniques to make it easier to evaluate a new model on a common set of questions.
+- [Neural Code Search: ML-based code search using natural language queries](https://ai.facebook.com/blog/neural-code-search-ml-based-code-search-using-natural-language-queries) — We’ve developed an internal tool that applies natural language processing and information retrieval techniques directly to source code text, in order to produce an machine learning-based code search system.
+- [Powered by AI: Oculus Insight](https://ai.facebook.com/blog/powered-by-ai-oculus-insight) — Oculus Insight is the revolutionary system that made our fully untethered Oculus Quest headset possible. Insight utilizes state-of-the-art CV algorithms for precise, real time SLAM-based room mapping and position tracking to keep players fu
 
 ## github.com (2 pages en anglais)
 
@@ -238,17 +238,17 @@
 
 ## research.facebook.com (1 pages en anglais)
 
-- [How to create impact through metas research intern program a qa with kevin lewi and jasleen malvai](https://research.facebook.com/blog/2022/11/how-to-create-impact-through-metas-research-intern-program-a-qa-with-kevin-lewi-and-jasleen-malvai)
+- [How to create impact through Meta's research intern program: A Q&A with Kevin Lewi and Jasleen Malvai | Meta Research](https://research.facebook.com/blog/2022/11/how-to-create-impact-through-metas-research-intern-program-a-qa-with-kevin-lewi-and-jasleen-malvai) — In this Q&A, we hear from Kevin Lewi, a Research Scientist in cryptography and security at Meta, and Harjasleen “Jasleen” Malvai, a PhD candidate in computer science...
 
 ## research.fb.com (1 pages en anglais)
 
-- [Qa with director of computational photography michael f cohen](https://research.fb.com/blog/2019/07/qa-with-director-of-computational-photography-michael-f-cohen)
+- [Q&A with Director of Computational Photography Michael F. Cohen - Meta Research | Meta Research](https://research.fb.com/blog/2019/07/qa-with-director-of-computational-photography-michael-f-cohen) — On July 29 at SIGGRAPH, Michael F. Cohen will receive the 2019 Steven A. Coons Award for Outstanding Creative Contributions...
 
 ## sustainability.atmeta.com (3 pages en anglais)
 
-- [Sustainability report](https://sustainability.atmeta.com/2025-sustainability-report)
-- [Accelerating the next wave of nuclear to power ai innovation](https://sustainability.atmeta.com/blog/2024/12/03/accelerating-the-next-wave-of-nuclear-to-power-ai-innovation)
-- [Sustainability report](https://sustainability.atmeta.com/2024-sustainability-report)
+- [Sustainability Report - Meta Sustainability](https://sustainability.atmeta.com/2025-sustainability-report) — Our annual Sustainability Report details how we are collaborating to address associated environmental challenges and opportunities and drive innovation throughout our industry.
+- [Accelerating the Next Wave of Nuclear to Power AI Innovation - Meta Sustainability](https://sustainability.atmeta.com/blog/2024/12/03/accelerating-the-next-wave-of-nuclear-to-power-ai-innovation) — Meta releases a Request for Proposals (RFP) to identify nuclear energy developers to support AI innovation and clean and renewable energy goals.
+- [Sustainability Report - Meta Sustainability](https://sustainability.atmeta.com/2024-sustainability-report) — Our annual Sustainability Report details how we are collaborating to address associated environmental challenges and opportunities and drive innovation throughout our industry.
 
 ## tech.fb.com (2 pages en anglais)
 
