@@ -1,0 +1,163 @@
+{
+ "source": "PatentsView (USPTO), g_patent + g_assignee_disambiguated + g_cpc_current, fichiers du 2025-12-09",
+ "dernier_brevet_accorde": "2025-09-30",
+ "premiere_annee": 2010,
+ "organisations": {
+  "allenai": {
+   "total": 2,
+   "ia": 2,
+   "dernier": "2022-09-13",
+   "note": null
+  },
+  "amazon": {
+   "total": 21303,
+   "ia": 4305,
+   "dernier": "2025-09-30",
+   "note": null
+  },
+  "anthropic": {
+   "total": 2,
+   "ia": 1,
+   "dernier": "2025-09-30",
+   "note": null
+  },
+  "apple": {
+   "total": 32583,
+   "ia": 2894,
+   "dernier": "2025-09-30",
+   "note": null
+  },
+  "cohere": {
+   "total": 0,
+   "ia": 0,
+   "dernier": null,
+   "note": null
+  },
+  "databricks": {
+   "total": 92,
+   "ia": 8,
+   "dernier": "2025-09-30",
+   "note": null
+  },
+  "deepseek": {
+   "total": 0,
+   "ia": 0,
+   "dernier": null,
+   "note": null
+  },
+  "eleuther": {
+   "total": 0,
+   "ia": 0,
+   "dernier": null,
+   "note": null
+  },
+  "google": {
+   "total": 29192,
+   "ia": 8342,
+   "dernier": "2025-09-30",
+   "note": null
+  },
+  "huggingface": {
+   "total": 0,
+   "ia": 0,
+   "dernier": null,
+   "note": null
+  },
+  "ibm": {
+   "total": 105822,
+   "ia": 14897,
+   "dernier": "2025-09-30",
+   "note": null
+  },
+  "langchain": {
+   "total": 0,
+   "ia": 0,
+   "dernier": null,
+   "note": null
+  },
+  "meta": {
+   "total": 9212,
+   "ia": 1911,
+   "dernier": "2025-09-30",
+   "note": null
+  },
+  "microsoft": {
+   "total": 38458,
+   "ia": 7507,
+   "dernier": "2025-09-30",
+   "note": null
+  },
+  "mistral": {
+   "total": 0,
+   "ia": 0,
+   "dernier": null,
+   "note": null
+  },
+  "nvidia": {
+   "total": 4472,
+   "ia": 687,
+   "dernier": "2025-09-30",
+   "note": null
+  },
+  "ollama": {
+   "total": 0,
+   "ia": 0,
+   "dernier": null,
+   "note": null
+  },
+  "openai": {
+   "total": 22,
+   "ia": 20,
+   "dernier": "2025-09-30",
+   "note": null
+  },
+  "perplexity": {
+   "total": 0,
+   "ia": 0,
+   "dernier": null,
+   "note": null
+  },
+  "pytorch": {
+   "total": 0,
+   "ia": 0,
+   "dernier": null,
+   "note": "aucun assigné propre : canal vide par construction"
+  },
+  "qwen": {
+   "total": 2506,
+   "ia": 508,
+   "dernier": "2025-09-30",
+   "note": null
+  },
+  "stability": {
+   "total": 0,
+   "ia": 0,
+   "dernier": null,
+   "note": null
+  },
+  "tensorflow": {
+   "total": 0,
+   "ia": 0,
+   "dernier": null,
+   "note": "aucun assigné propre : canal vide par construction"
+  },
+  "together": {
+   "total": 0,
+   "ia": 0,
+   "dernier": null,
+   "note": null
+  },
+  "vllm": {
+   "total": 0,
+   "ia": 0,
+   "dernier": null,
+   "note": "aucun assigné propre : canal vide par construction"
+  },
+  "xai": {
+   "total": 0,
+   "ia": 0,
+   "dernier": null,
+   "note": null
+  }
+ }
+}

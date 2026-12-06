@@ -1,0 +1,91 @@
+{
+ "microsoft": {
+  "Microsoft Corporation": 30299,
+  "MICROSOFT TECHNOLOGY LICENSING, LLC": 24393,
+  "Microsoft Mobile Oy": 42,
+  "MICROSOFT INTERNATIONAL HOLDINGS B.V.": 26,
+  "Microsoft Licensing Technology, LLC": 21,
+  "Microsoft Israel Research and Development (2002)": 13,
+  "Microsoft Technology, LLC.": 11,
+  "Microsoft Technology Learning, LLC": 1,
+  "MS1 - Microsoft Corporation": 1,
+  "Microsoft Corporation—One Microsoft Way": 1,
+  "Microsoft Systems Inc.": 1,
+  "Microsoft Patent Licensing, LLC": 1,
+  "Microsoft Mobile Internet AB": 1,
+  "Microsoft Licencing Corporation, LLC": 1,
+  "Microsoft Technology Beaming, LLC": 1
+ },
+ "ibm": {
+  "International Business Machines Corporation": 163547,
+  "IBM Corporation": 527,
+  "IBM INTERNATIONAL GROUP BV": 16,
+  "IBM Corporation (International Business Machines)": 5,
+  "IBM Japan Ltd.": 4,
+  "International Business Machines Machines Corporation": 3,
+  "IBM Business Machines Corporation": 3,
+  "IBM Japan Business Logistics Co., Ltd.": 2,
+  "IBM Corporation of Armonk": 1,
+  "International Business Machines Corporation Nuance Communications, Inc.": 1,
+  "Visa International Business Machines Corporation": 1,
+  "Oracle International Business Machines Corporation": 1,
+  "IBM Thomas J. Watson Search Center": 1,
+  "Honeywell International Business Machines": 1,
+  "International Business Machines Business": 1
+ },
+ "google": {
+  "Google LLC": 30998,
+  "DeepMind Technologies Limited": 304,
+  "Google PLLC": 3,
+  "Google LCC": 1,
+  "Google LLLC": 1
+ },
+ "amazon": {
+  "AMAZON TECHNOLOGIES, INC.": 22105,
+  "Amazon.com, Inc.": 163,
+  "Amazon Technology, Inc.": 8,
+  "Amazon Europe Holdings Technologies SCS": 3,
+  "Amazon Technologies. lac.": 1
+ },
+ "apple": {
+  "Apple Inc.": 38283,
+  "Apple Inc. Cupertino": 1
+ },
+ "nvidia": {
+  "NVIDIA Corporation": 5302,
+  "NVIDIA International, Inc.": 16,
+  "Nvidia Technology UK Limited": 11,
+  "NVIDIA U.S. Investment Company": 10,
+  "NVIDIA Technologies, Inc.": 3,
+  "Nvidia Denmark ApS": 1
+ },
+ "meta": {
+  "FACEBOOK, INC.": 5362,
+  "Facebook Technologies, LLC": 1950,
+  "Meta Platforms Technologies, LLC": 1569,
+  "Meta Platforms, Inc.": 807
+ },
+ "qwen": {
+  "Alibaba Group Holding Limited": 2439,
+  "Alibaba (China) Co., Ltd": 36,
+  "ALIBABA SINGAPORE HOLDING PRIVATE LIMITED": 15,
+  "Alibaba Damo (Hangzhou) Technology Co., Ltd.": 10,
+  "Alibaba Innovation Private Limited": 9,
+  "ALIBABA TECHNOLOGY (ISRAEL) LTD.": 6,
+  "Alibaba Cloud Computing Co., Ltd.": 5,
+  "Alibaba.com Limited": 4,
+  "ALIBABA TECHNOLOGIES (ISRAEL) LTD.": 2
+ },
+ "databricks": {
+  "Databricks, Inc.": 92
+ },
+ "anthropic": {
+  "Anthropic, PBC": 2
+ },
+ "openai": {
+  "OpenAI OpCo, LLC": 22
+ },
+ "allenai": {
+  "The Allen Institute for Artificial Intelligence": 2
+ }
+}
