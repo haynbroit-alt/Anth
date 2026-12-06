@@ -1,4 +1,4 @@
-{"meta":{"version":1,"profile":"cohere","name":"Cohere","root":"Cohere","labels":{"cohere.com":"cohere.com","docs.cohere.com":"Docs"},"generated":"2026-12-06","run":5,"total":1496,"live":1496,"sources":{"main":1166,"docs":315,"home":70},"enriched":1034},
+{"meta":{"version":1,"profile":"cohere","name":"Cohere","root":"Cohere","labels":{"cohere.com":"cohere.com","docs.cohere.com":"Docs"},"generated":"2026-12-06","run":6,"total":1496,"live":1496,"sources":{"main":1166,"docs":315,"home":70},"enriched":1034},
 "items":{
 "https://cohere.com/":{"d":"2026-11-16","e":1,"f":"2026-12-06","g":[],"h":"cohere.com","k":"home","l":"en","s":"(accueil)","src":"main","t":"cohere.com","v":"2026-12-06"},
 "https://cohere.com/about":{"d":"2026-11-24","e":1,"f":"2026-12-06","g":["code","entreprise"],"h":"cohere.com","k":"about","l":"en","s":"about","src":"main","t":"About Our Company | Cohere","v":"2026-12-06","x":"Cohere empowers every developer and enterprise to build high-impact applications with secure and scalable AI."},

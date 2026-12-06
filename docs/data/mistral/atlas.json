@@ -1,4 +1,4 @@
-{"meta":{"version":1,"profile":"mistral","name":"Mistral AI","root":"Mistral AI","labels":{"mistral.ai":"mistral.ai","docs.mistral.ai":"Docs","help.mistral.ai":"Aide","console.mistral.ai":"Console"},"generated":"2026-12-06","run":5,"total":2575,"live":2575,"sources":{"main":583,"docs":1828,"help":153,"home":42,"news":139},"enriched":1068},
+{"meta":{"version":1,"profile":"mistral","name":"Mistral AI","root":"Mistral AI","labels":{"mistral.ai":"mistral.ai","docs.mistral.ai":"Docs","help.mistral.ai":"Aide","console.mistral.ai":"Console"},"generated":"2026-12-06","run":6,"total":2575,"live":2575,"sources":{"main":583,"docs":1828,"help":153,"home":42,"news":139},"enriched":1068},
 "items":{
 "https://chat.mistral.ai/":{"d":"","e":0,"f":"2026-12-06","g":[],"h":"chat.mistral.ai","k":"home","l":"en","s":"(accueil)","src":"home","t":"chat.mistral.ai","v":"2026-12-06"},
 "https://console.mistral.ai/":{"d":"","e":1,"f":"2026-12-06","g":[],"h":"console.mistral.ai","k":"home","l":"en","s":"(accueil)","src":"home","t":"Login - Mistral AI","v":"2026-12-06"},
