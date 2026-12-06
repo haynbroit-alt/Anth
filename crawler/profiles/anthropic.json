@@ -1,0 +1,82 @@
+{
+ "name": "Anthropic",
+ "root": "Anthropic",
+ "sitemaps": {
+  "anthropic": "https://www.anthropic.com/sitemap.xml",
+  "platform": "https://platform.claude.com/sitemap.xml",
+  "support": "https://support.claude.com/sitemap.xml",
+  "academy": "https://academy.claude.com/sitemap.xml",
+  "claude": "https://claude.com/sitemap.xml",
+  "code": "https://code.claude.com/sitemap.xml",
+  "mcp": "https://modelcontextprotocol.io/sitemap.xml"
+ },
+ "hubs": {
+  "events": [
+   "https://www.anthropic.com/events",
+   "?939688b5_page={n}"
+  ],
+  "alignment": [
+   "https://alignment.anthropic.com/",
+   null
+  ],
+  "red": [
+   "https://red.anthropic.com/",
+   null
+  ],
+  "circuits": [
+   "https://transformer-circuits.pub/",
+   null
+  ],
+  "trust": [
+   "https://trust.anthropic.com/",
+   null
+  ],
+  "home": [
+   "https://www.anthropic.com/",
+   null
+  ],
+  "claude-home": [
+   "https://claude.com/",
+   null
+  ]
+ },
+ "own": [
+  "anthropic.com",
+  "claude.com",
+  "claude.ai",
+  "transformer-circuits.pub",
+  "modelcontextprotocol.io"
+ ],
+ "external_kw": [
+  "anthropic",
+  "claude"
+ ],
+ "priority": [
+  "www.anthropic.com",
+  "alignment.anthropic.com",
+  "red.anthropic.com",
+  "transformer-circuits.pub",
+  "claude.com",
+  "code.claude.com",
+  "platform.claude.com",
+  "modelcontextprotocol.io",
+  "academy.claude.com",
+  "support.claude.com"
+ ],
+ "labels": {
+  "www.anthropic.com": "anthropic.com",
+  "platform.claude.com": "Docs & API",
+  "support.claude.com": "Aide",
+  "academy.claude.com": "Académie",
+  "claude.com": "claude.com",
+  "code.claude.com": "Claude Code",
+  "modelcontextprotocol.io": "MCP",
+  "alignment.anthropic.com": "Alignement",
+  "red.anthropic.com": "Red team",
+  "transformer-circuits.pub": "Circuits",
+  "trust.anthropic.com": "Confiance",
+  "www.claude.com": "claude.com (www)",
+  "status.anthropic.com": "Statut",
+  "anthropic.com": "anthropic.com (nu)"
+ }
+}

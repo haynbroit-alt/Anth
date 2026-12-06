@@ -1,0 +1,78 @@
+{
+ "name": "Google IA",
+ "root": "Google IA",
+ "sitemaps": {
+  "deepmind": "https://deepmind.google/sitemap.xml",
+  "aigoogle": "https://ai.google/sitemap.xml",
+  "research": "https://research.google/sitemap.xml",
+  "aidev": "https://ai.google.dev/sitemap.xml",
+  "blog": {
+   "url": "https://blog.google/sitemap.xml",
+   "include": "/(technology/(ai|google-deepmind|developers|research)|products/gemini|products/search)/"
+  }
+ },
+ "hubs": {
+  "gemini": [
+   "https://gemini.google/",
+   null
+  ],
+  "deepmind-home": [
+   "https://deepmind.google/",
+   null
+  ],
+  "aidev-home": [
+   "https://ai.google.dev/",
+   null
+  ],
+  "devblog": [
+   "https://developers.googleblog.com/",
+   null
+  ],
+  "labs": [
+   "https://labs.google/",
+   null
+  ],
+  "vertex": [
+   "https://cloud.google.com/vertex-ai",
+   null
+  ]
+ },
+ "own": [
+  "deepmind.google",
+  "ai.google",
+  "ai.google.dev",
+  "research.google",
+  "blog.google",
+  "gemini.google",
+  "developers.googleblog.com",
+  "labs.google",
+  "notebooklm.google",
+  "aistudio.google.com",
+  "cloud.google.com"
+ ],
+ "external_kw": [
+  "google",
+  "deepmind",
+  "gemini"
+ ],
+ "priority": [
+  "deepmind.google",
+  "ai.google",
+  "research.google",
+  "ai.google.dev",
+  "blog.google",
+  "gemini.google",
+  "developers.googleblog.com"
+ ],
+ "labels": {
+  "deepmind.google": "DeepMind",
+  "ai.google": "Google AI",
+  "research.google": "Google Research",
+  "ai.google.dev": "Gemini API",
+  "blog.google": "Blog Google (IA)",
+  "gemini.google": "Gemini",
+  "developers.googleblog.com": "Blog développeurs",
+  "labs.google": "Labs",
+  "cloud.google.com": "Cloud / Vertex"
+ }
+}

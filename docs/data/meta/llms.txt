@@ -1,0 +1,304 @@
+# Atlas Meta IA — index machine-lisible de tout ce qui existe publiquement chez Meta IA
+
+> Généré le 2026-12-06 — 4110 URL (dont 4105 en anglais) sur 20 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+
+## Conférences et événements
+
+
+## ai.meta.com (6 pages en anglais)
+
+- [Next generation meta training inference accelerator AI MTIA](https://ai.meta.com/blog/next-generation-meta-training-inference-accelerator-AI-MTIA)
+- [Introducing Code Llama, a state-of-the-art large language model for coding](https://ai.meta.com/blog/code-llama-large-language-model-coding) — Code Llama, which is built on top of Llama 2, is free for research and commercial use.
+- [ai.meta.com](https://ai.meta.com/)
+- [Ai studio](https://ai.meta.com/ai-studio)
+- [Reimagining Independence: How Meta’s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics](https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino)
+- [Meta ai](https://ai.meta.com/meta-ai)
+
+## www.llama.com (41 pages en anglais)
+
+- [www.llama.com](https://www.llama.com/)
+- [Login](https://www.llama.com/api/auth/login)
+- [Community stories](https://www.llama.com/community-stories)
+- [Contact sales](https://www.llama.com/contact-sales)
+- [Docs](https://www.llama.com/docs)
+- [Community support and resources](https://www.llama.com/docs/community-support-and-resources)
+- [Cookbook](https://www.llama.com/docs/cookbook)
+- [Computer use](https://www.llama.com/docs/cookbook/computer-use)
+- [Github agent](https://www.llama.com/docs/cookbook/github-agent)
+- [Multi agent orchestration](https://www.llama.com/docs/cookbook/multi-agent-orchestration)
+- [Search grounding](https://www.llama.com/docs/cookbook/search-grounding)
+- [Subagent fanout](https://www.llama.com/docs/cookbook/subagent-fanout)
+- [Muse glimmer](https://www.llama.com/docs/muse-glimmer)
+- [Overview](https://www.llama.com/docs/overview)
+- [Help](https://www.llama.com/help)
+- [Acceptable use policy](https://www.llama.com/legal/acceptable-use-policy)
+- [Llama](https://www.llama.com/llama)
+- [Muse ember](https://www.llama.com/models/muse-ember)
+- [Muse glimmer](https://www.llama.com/models/muse-glimmer)
+- [Muse image](https://www.llama.com/models/muse-image)
+- [Muse spark](https://www.llama.com/models/muse-spark)
+- [Muse spark 1 1](https://www.llama.com/models/muse-spark-1-1)
+- [Muse spark 1 2](https://www.llama.com/models/muse-spark-1-2)
+- [Muse spark open](https://www.llama.com/models/muse-spark-open)
+- [Muse voice transcribe](https://www.llama.com/models/muse-voice-transcribe)
+- [Muse wonder](https://www.llama.com/models/muse-wonder)
+- [Sam 3 1](https://www.llama.com/models/sam-3-1)
+- [Cookie settings](https://www.llama.com/privacy/cookie_settings)
+- [Connectors](https://www.llama.com/products/connectors)
+- [Meta model api](https://www.llama.com/products/meta-model-api)
+- [Muse code](https://www.llama.com/products/muse-code)
+- [Blog](https://www.llama.com/resources/blog)
+- [Build with muse ember](https://www.llama.com/resources/blog/build-with-muse-ember)
+- [Build with muse spark open](https://www.llama.com/resources/blog/build-with-muse-spark-open)
+- [Build with muse wonder](https://www.llama.com/resources/blog/build-with-muse-wonder)
+- [Case studies](https://www.llama.com/resources/case-studies)
+- [Cookbook](https://www.llama.com/resources/cookbook)
+- [Videos](https://www.llama.com/resources/videos)
+- [Status](https://www.llama.com/status)
+- [Subscribe](https://www.llama.com/subscribe)
+- [Support](https://www.llama.com/support)
+
+## about.fb.com (1022 pages en anglais)
+
+- [Newsroom | Meta Newsroom](https://about.fb.com/news) — View the latest news, announcements and media resources from Meta.
+- [Messaging interoperability whatsapp brings group messaging to third party chats in europe](https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe)
+- [Meta continues sextortion crackdown with enhanced detection and law enforcement collaboration](https://about.fb.com/news/2026/12/meta-continues-sextortion-crackdown-with-enhanced-detection-and-law-enforcement-collaboration)
+- [Metas approach to labeling ai generated content and manipulated media](https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media)
+- [Build your facebook dating profile with instagram](https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram)
+- [Meet muse charm the on the go device made just for your muse](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse)
+- [New updates to messenger kids more control for parents](https://about.fb.com/news/2026/12/new-updates-to-messenger-kids-more-control-for-parents)
+- [King shah rukh khan at house of instagram storytelling lessons creative risk taking and a new song release](https://about.fb.com/news/2026/11/king-shah-rukh-khan-at-house-of-instagram-storytelling-lessons-creative-risk-taking-and-a-new-song-release)
+- [New ways to find start and join communities on threads](https://about.fb.com/news/2026/12/new-ways-to-find-start-and-join-communities-on-threads)
+- [Instagram for tv comes to india introducing new ways to watch reels together](https://about.fb.com/news/2026/11/instagram-for-tv-comes-to-india-introducing-new-ways-to-watch-reels-together)
+- [Introducing muse in the uk a personal ai agent you control](https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control)
+- [Muse now available in the uk muse does the work you stay in control](https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control)
+- [Advancing science together highlights from the open source ai for science summit](https://about.fb.com/news/2026/11/advancing-science-together-highlights-from-the-open-source-ai-for-science-summit)
+- [Researchers using meta open weight ai models medical breakthroughs](https://about.fb.com/news/2026/11/researchers-using-meta-open-weight-ai-models-medical-breakthroughs)
+- [Announcing petal meta petabit transoceanic cable](https://about.fb.com/news/2026/09/announcing-petal-meta-petabit-transoceanic-cable)
+- [Meta new agreements clean manufacturing data center supply chains](https://about.fb.com/news/2026/11/meta-new-agreements-clean-manufacturing-data-center-supply-chains)
+- [Forum a dedicated app for facebook groups is now available in indonesia](https://about.fb.com/news/2026/11/forum-a-dedicated-app-for-facebook-groups-is-now-available-in-indonesia)
+- [Meta premieres indias first government led microdrama series on scams awareness](https://about.fb.com/news/2026/11/meta-premieres-indias-first-government-led-microdrama-series-on-scams-awareness)
+- [94 of singapore small business owners surveyed say more ai guidance is needed](https://about.fb.com/news/2026/11/94-of-singapore-small-business-owners-surveyed-say-more-ai-guidance-is-needed)
+- [Meta welcomes loblaw as first canadian retail partner to muse](https://about.fb.com/news/2026/11/meta-welcomes-loblaw-as-first-canadian-retail-partner-to-muse)
+- [Muse is now available in australia](https://about.fb.com/news/2026/11/muse-is-now-available-in-australia)
+- [Our approach to updating our commercial terms of service](https://about.fb.com/news/2026/11/our-approach-to-updating-our-commercial-terms-of-service)
+- [An update on the content we recommend on instagram in india](https://about.fb.com/news/2026/11/an-update-on-the-content-we-recommend-on-instagram-in-india)
+- [Introducing direct an app just for messaging](https://about.fb.com/news/2026/11/introducing-direct-an-app-just-for-messaging)
+- [Creator fast track grow your audience earn money on facebook](https://about.fb.com/news/2026/03/creator-fast-track-grow-your-audience-earn-money-on-facebook)
+- [You can now have multiple personal profiles on facebook](https://about.fb.com/news/2023/09/you-can-now-have-multiple-personal-profiles-on-facebook)
+- [Powering ai strengthening the grid space solar energy and long duration storage](https://about.fb.com/news/2026/04/powering-ai-strengthening-the-grid-space-solar-energy-and-long-duration-storage)
+- [Introducing muse personal ai agent](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent)
+- [Metas compliance with australias social media ban](https://about.fb.com/news/2026/08/metas-compliance-with-australias-social-media-ban)
+- [Expanding teen account protections to teens around the world](https://about.fb.com/news/2026/11/expanding-teen-account-protections-to-teens-around-the-world)
+- [Meta partners with five us universities to accelerate medical and scientific breakthroughs](https://about.fb.com/news/2026/10/meta-partners-with-five-us-universities-to-accelerate-medical-and-scientific-breakthroughs)
+- [Introducing muse ai voice expressive avatars](https://about.fb.com/news/2026/11/introducing-muse-ai-voice-expressive-avatars)
+- [Introducing spaces customize muse app](https://about.fb.com/news/2026/11/introducing-spaces-customize-muse-app)
+- [Whatsapp events brings people together beyond the group chat](https://about.fb.com/news/2026/11/whatsapp-events-brings-people-together-beyond-the-group-chat)
+- [New meta alerts let parents know if teen may need support](https://about.fb.com/news/2026/02/new-meta-alerts-let-parents-know-if-teen-may-need-support)
+- [Keeping parents informed teens distress conversations meta ai](https://about.fb.com/news/2026/07/keeping-parents-informed-teens-distress-conversations-meta-ai)
+- [Lavenir appartient a tous meta et inca sassocient pour soutenir les personnes aveugles sourdes et aveugles ou ayant une basse vision au canada](https://about.fb.com/news/2026/10/lavenir-appartient-a-tous-meta-et-inca-sassocient-pour-soutenir-les-personnes-aveugles-sourdes-et-aveugles-ou-ayant-une-basse-vision-au-canada)
+- [The future is for everyone meta and cnib partner to support canadians who are blind deafblind or have low vision](https://about.fb.com/news/2026/10/the-future-is-for-everyone-meta-and-cnib-partner-to-support-canadians-who-are-blind-deafblind-or-have-low-vision)
+- [Muse is now available in singapore the worlds first personal ai agent built for everyone](https://about.fb.com/news/2026/10/muse-is-now-available-in-singapore-the-worlds-first-personal-ai-agent-built-for-everyone)
+- [Meta prepares for 2026 us midterms](https://about.fb.com/news/2026/02/meta-prepares-for-2026-us-midterms)
+- [New tools for the admins who build communities on forum](https://about.fb.com/news/2026/10/new-tools-for-the-admins-who-build-communities-on-forum)
+- [Meta milans pinacoteca di brera and essilorluxottica expand access to art through ai glasses](https://about.fb.com/news/2026/10/meta-milans-pinacoteca-di-brera-and-essilorluxottica-expand-access-to-art-through-ai-glasses)
+- [More than three quarters of small business owners say ai makes them more productive but most need more guidance](https://about.fb.com/news/2026/10/more-than-three-quarters-of-small-business-owners-say-ai-makes-them-more-productive-but-most-need-more-guidance)
+- [Farah khan at edits film festival content breakthroughs come from spontaneity relatability and realness](https://about.fb.com/news/2026/10/farah-khan-at-edits-film-festival-content-breakthroughs-come-from-spontaneity-relatability-and-realness)
+- [Introducing whatsapp guest calling](https://about.fb.com/news/2026/10/introducing-whatsapp-guest-calling)
+- [Announcing the official selection for the edits film festival](https://about.fb.com/news/2026/10/announcing-the-official-selection-for-the-edits-film-festival)
+- [Introducing muse wonder models](https://about.fb.com/news/2026/10/introducing-muse-wonder-models)
+- [Introducing your algorithm facebook](https://about.fb.com/news/2026/10/introducing-your-algorithm-facebook)
+- [Meta tech companies law enforcement crackdown global scam networks](https://about.fb.com/news/2026/10/meta-tech-companies-law-enforcement-crackdown-global-scam-networks)
+- [Introducing muse small business](https://about.fb.com/news/2026/09/introducing-muse-small-business)
+- [Debunking the biggest data center myths](https://about.fb.com/news/2026/10/debunking-the-biggest-data-center-myths)
+- [Meta donates 1000 ai glasses to singapores disability community](https://about.fb.com/news/2026/10/meta-donates-1000-ai-glasses-to-singapores-disability-community)
+- [Measures weve put in place to fight child exploitation](https://about.fb.com/news/2026/10/measures-weve-put-in-place-to-fight-child-exploitation)
+- [Meta data centers ai approach](https://about.fb.com/news/2026/10/meta-data-centers-ai-approach)
+- [Helping parents understand conversations their teens are having with ai](https://about.fb.com/news/2026/04/helping-parents-understand-conversations-their-teens-are-having-with-ai)
+- [Announcing ranveer singh as brand ambassador for ray ban and ray ban meta in india along with exciting new updates to our ai glasses](https://about.fb.com/news/2026/10/announcing-ranveer-singh-as-brand-ambassador-for-ray-ban-and-ray-ban-meta-in-india-along-with-exciting-new-updates-to-our-ai-glasses)
+- [Meta names dhruv vohra to lead southeast asia business](https://about.fb.com/news/2026/09/meta-names-dhruv-vohra-to-lead-southeast-asia-business)
+- [Expanding instagram school partnership program help teens stay informed](https://about.fb.com/news/2026/09/expanding-instagram-school-partnership-program-help-teens-stay-informed)
+- [Find community forum dedicated app facebook groups](https://about.fb.com/news/2026/09/find-community-forum-dedicated-app-facebook-groups)
+- [Meta one step ahead campaign](https://about.fb.com/news/2026/09/meta-one-step-ahead-campaign)
+
+## engineering.fb.com (2965 pages en anglais)
+
+- [Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling](https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search) — Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertis…
+- [Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L](https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l) — We used AI to take a sharper measure of the safety margin of AEGIS-128L, a fast industry-standard cipher. We beat the best published cryptanalysis results on two distinct fronts: Our attacks went f…
+- [Enabling static analysis of SQL queries at Meta](https://engineering.fb.com/2022/11/30/data-infrastructure/static-analysis-sql-queries) — UPM is our internal standalone library to perform static analysis of SQL code and enhance SQL authoring.  UPM takes SQL code as input and represents it as a data structure called a semantic tree. I…
+- [How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models](https://engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models) — Our previous post in this series introduced the Ranking Engineer Agent (REA), an autonomous system that generates hypotheses, designs experiments, and proves new machine learning (ML) techniques on…
+- [Design Once, Deploy at Scale: Building a Template-Driven ML Ecosystem](https://engineering.fb.com/2026/11/18/ml-applications/design-once-deploy-at-scale-template-driven-ml-ecosystem) — As ML ecosystems grow to a large number of production models, the bottleneck is no longer inventing new techniques to improve these models, but rather shipping them reliably and efficiently across …
+- [How We Built TLX: A Hardware-Native GPU Compiler for Production ML at Scale](https://engineering.fb.com/2026/11/10/open-source/tlx-a-hardware-native-gpu-compiler-for-production-ml) — Triton Low-Level Extensions (TLX), is an extension to Triton that helps engineers optimize GPU performance while preserving Triton’s productive programming model.  TLX introduces explicit war…
+- [Cuttlefish on Mac: Running Android’s Virtual Device Framework Natively on Apple Silicon](https://engineering.fb.com/2026/11/13/android/cuttlefish-on-mac) — How Meta’s Reality Labs brought Cuttlefish and its QEMU backend to macOS and Apple silicon.
+- [Intelligent Delivery: Making Every Unit of Compute Serve Better Ads](https://engineering.fb.com/2026/11/11/ml-applications/intelligent-delivery-serve-better-ads) — Ads ranking models are growing toward LLM scale faster than the hardware to run them can keep up. An extra unit of compute has more impact on some ad requests, models, and chips than on others. The…
+- [Meta Andromeda: Powering the Next Generation of Ads Retrieval Through Model-System Co-Design](https://engineering.fb.com/2026/10/28/ml-applications/meta-andromeda-next-gen-ads-retrieval-gpu-co-design) — This post describes the next generation of Meta Andromeda, Meta’s personalized ads retrieval engine, and how co-designing the model, system, and GPU hardware unlocks a new efficiency frontier…
+- [Extending LLDB to Debug Applications That Span CPUs and GPUs](https://engineering.fb.com/2026/11/09/developer-tools/extending-lldb-to-debug-applications-that-span-cpus-and-gpus) — We built a vendor-neutral accelerator plugin architecture in lldb-server for debugging applications that span CPUs and GPUs. It separates shared debugger infrastructure from hardware-specific devic…
+- [Your Algorithm: Giving People More Ways to Personalize Facebook Recommendations](https://engineering.fb.com/2026/11/10/ml-applications/your-algorithm-giving-people-more-ways-to-personalize-facebook-recommendations) — Your algorithm is a suite of AI-powered tools that makes Facebook recommendations more transparent and steerable, with a single editable view of the interests that shape Feed and Reels. We’re shari…
+- [PrivacyLib: Privacy Controls at the Data Access Boundary](https://engineering.fb.com/2026/10/27/security/privacylib) — This latest deep dive into Meta’s Privacy Aware Infrastructure (PAI) takes a look at PrivacyLib.  A privacy requirement must hold as data moves through Meta’s diverse data and processing syst…
+- [Catching Bugs Before They Land: JiTTesting’s Human-on-the-Loop Approach at Full Scale](https://engineering.fb.com/2026/10/29/security/catching-bugs-before-they-land-jittestings-human-on-the-loop-approach-at-full-scale) — Over the last year we’ve been sharing our work leveraging large language models to catch bugs on the fly — a novel approach we call Catching Just-in-Time Tests (JiTTests). Now, we’re sh…
+- [F3 Lightning: How Meta Accelerates Ads ML Features to Production at Scale](https://engineering.fb.com/2026/11/03/ml-applications/f3-lightning-how-meta-accelerates-ads-ml-features-to-production) — Facebook Feature Framework (F3) is Meta’s framework for authoring, compiling, and serving the machine learning features underlying ads ranking models, where a single request can require more …
+- [Inside Prometheus: Meta’s Journey to a Gigawatt-Scale Supercluster](https://engineering.fb.com/2026/10/19/data-center-engineering/inside-prometheus-meta-gigawatt-scale-supercluster) — With the recent release of the Muse family of foundational models, we want to take you inside the infrastructure that has made it all possible. The first phase of Prometheus, our gigawatt-scale sup…
+- [OCP Summit 2026: Powering AI with Open Innovations in Scale-Up, Scale-Out, and Scale-Across Networks](https://engineering.fb.com/2026/10/12/open-source/ocp-summit-2026-powering-ai-with-open-innovations-in-scale-up-scale-out-and-scale-across-networks) — At the 2026 Open Compute Project Global Summit, Meta is sharing the next generation of open networking infrastructure, including:  Our first liquid-cooled network rack (IcePack), and 102.4T switch …
+- [Python Typing Survey 2026: AI Tools and the Shifting Checker Landscape](https://engineering.fb.com/2026/10/27/developer-tools/python-typing-survey-2026-ai-tools-checker-landscape) — The 2026 Python Typing Survey received 1,794 responses.  Type hint use changed little across three years, but checker selection changed sharply.  Among respondents who reported which checkers they …
+- [Meta Networking at the 2026 OCP Global Summit: Open Innovation for Scale-Up, Scale-Out, and Scale-Across AI Networks](https://engineering.fb.com/2026/10/26/open-source/ocp-summit-2026-meta-networking-talks) — At the 2026 Open Compute Project (OCP) Global Summit, Meta shared the networking innovations that are directly supporting our latest AI models, including Muse Wonder and Muse Spark, and our gigawat…
+- [How Meta Engineered Ultra-Narrow Batteries for AI Glasses](https://engineering.fb.com/2026/06/23/production-engineering/how-meta-built-ultra-narrow-batteries-for-ai-glasses-meta-tech-podcast) — Smart glasses like the Ray-Ban Meta and Oakley Meta Vanguards need to pack enough energy to power features like cameras, speakers, AI workloads, and even a display. But it all has to fit into the g…
+- [GenRecs Tokenization: Transforming Ads Recommendation at Meta with Stable Model Vocabulary](https://engineering.fb.com/2026/10/19/ml-applications/genrecs-tokenization-transforming-ads-recommendation-at-meta-with-stable-model-vocabulary) — Generative Recommenders (GenRecs) represent a paradigm shift from scoring every ad to reasoning about ad content and user preferences together in order to predict the best outcome for advertisers. …
+- [Cookie settings](https://engineering.fb.com/cookie-settings)
+- [Privacy Policy](https://engineering.fb.com/privacy)
+- [Meta’s Generative Ads Model (GEM): Scaling the Central Model and Compute Engine for Frontier Ads AI](https://engineering.fb.com/2026/10/13/ml-applications/generative-ads-model-gem-scaling-frontier-ads-ai) — Last year, we introduced GEM, the industry’s largest recommendation system (RecSys) foundation model. GEM established Meta’s first LLM-inspired paradigm for ads recommendation, driving major …
+- [How Meta Built Forum With AI-Native Engineering](https://engineering.fb.com/2026/10/15/ml-applications/how-meta-built-forum-ai-native-engineering) — Meta’s newest app, Forum, is for anyone who wants to go deeper into the conversations in their Facebook groups. To build Forum, Meta engineers adopted a whole new way of working by bringing a…
+- [2026 World Cup: Breaking Records, Spiky Charts and Reliability at Scale](https://engineering.fb.com/2026/10/15/production-engineering/2026-world-cup-record-traffic-reliability-at-scale) — Every four years, the World Cup becomes the largest planned stress test of our infrastructure. This year it also set an all-time record! There are a few moments throughout the year, like New Years …
+- [Sapienz Receives ISSTA 2026 Impact Paper Award](https://engineering.fb.com/2026/10/15/developer-tools/sapienz-issta-2026-impact-paper-award-meta) — Ke Mao, Mark Harman, and Yue Jia have been recognized with the ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA) 2026 Most Influential Paper Award for their 2016 research…
+- [The Thin Orchestrator: How We Made Our AI Agents More Reliable by Giving the Router Less to Do](https://engineering.fb.com/2026/10/19/ml-applications/thin-orchestrator-ai-agent-architecture) — Sometimes, giving an AI agent all of the knowledge it needs is the wrong approach.  At Meta, we’ve seen notable improvements in efficiency and accuracy by keeping the orchestration layer of o…
+- [Turning Opportunistic AI Inference Capacity Into Better Ads Recommendations](https://engineering.fb.com/2026/10/12/ml-applications/turning-opportunistic-ai-inference-capacity-into-better-ads-recommendations) — At Meta, we’ve built a system that enhances ads recommendations by leveraging idle inference capacity in our fleet. Two elasticity levers in the system allow ads recommendation work to expand acros…
+- [Shipping Media Over QUIC at Meta Scale for Instagram Live Ingest](https://engineering.fb.com/2026/10/12/video-engineering/shipping-media-over-quic-at-meta-scale-for-instagram-live-ingest) — Meta has begun deploying Media over QUIC (MoQ), an emerging open protocol for real-time video streaming at scale. MoQ will help simplify our protocol stack for live streaming video and enhance over…
+- [NTS: Authenticated Time at Meta](https://engineering.fb.com/2026/10/06/production-engineering/nts-authenticated-time-at-meta) — Meta’s public time service now speaks NTS (Network Time Security, RFC 8915) at nts.meta.com. Packets are authenticated, so a device can verify the time came from us and was not modified on the way.…
+- [Bringing Private Processing to Meta AI Glasses](https://engineering.fb.com/2026/09/23/security/private-processing-meta-ai-glasses) — We believe glasses are the best form factor for having AI help throughout your day. They can understand your personal context better than other kinds of devices and keep you present without picking…
+- [Inside Petal: Building the World’s First Petabit-Class Transoceanic Subsea Cable](https://engineering.fb.com/2026/09/21/connectivity/petal-petabit-transoceanic-subsea-cable) — Petal, the next step in Meta’s subsea innovation, will be the first subsea cable to deliver petabit capacity at transoceanic distances, connecting France and the United States over approximately 7,…
+- [Open-Sourcing Rebalancer: A Generic, High-Performance Library for Solving Assignment Problems](https://engineering.fb.com/2026/09/21/open-source/rebalancer-generic-high-performance-library-assignment-problems) — We’re open-sourcing Rebalancer, the assignment-problem solver that has been used to solve resource allocation problems throughout Meta for over nine years. Rebalancer separates several relate…
+- [Modernizing the Meta Ads Service With an Open-Source Kernel Scheduler](https://engineering.fb.com/2026/07/13/ml-applications/modernizing-the-meta-ads-service-with-an-open-source-kernel-scheduler) — TL; DR At Meta’s scale, a few milliseconds of latency degradation can have a significant negative impact on ads performance.  When a Linux kernel upgrade risked regressing latency across Meta…
+- [Exploring Hierarchical Interest Representation For Meta Ads Deep Funnel Optimization](https://engineering.fb.com/2026/07/15/ai-research/exploring-hierarchical-interest-representation-for-meta-ads-deep-funnel-optimization) — Hierarchical Interest Representation is a research area for Meta Ads. We’re exploring an upstream representation layer over the universe of Ads entities – users, advertisers, products, services – l…
+- [ZGateway: Learnings from Putting a Proxy in Front of ZippyDB](https://engineering.fb.com/2026/09/03/core-infra/zgateway-proxy-zippydb-meta) — We’re introducing ZGateway, the proxy we are using to unify traffic through ZippyDB, Meta’s most widely-used key value store. As a bonus, it also enables admission control, load balancing, cross-re…
+- [An Organizational Second Brain: Building an AI That Learns From Experts](https://engineering.fb.com/2026/09/02/ml-applications/organizational-second-brain-ai-learns-from-experts) — We’ve built an AI agent that acts as a secondary expert for a given domain, making deep specialist knowledge readily available and preserved for anyone in an organization to access, share, and buil…
+- [MetaRoCE: A New RDMA Transport Built for AI-Scale Ethernet](https://engineering.fb.com/2026/08/24/networking-traffic/metaroce-rdma-transport-ai-ethernet) — Training and serving frontier AI models depends on fast, reliable networks that move data between GPUs without wasting compute cycles.  To meet this challenge at scale, Meta designed MetaRoCE – a c…
+- [MTIA 300: Meta’s First Training Chip with Built-in NICs and Communication-Offloading Engines](https://engineering.fb.com/2026/08/24/networking-traffic/mtia-300-meta-training-chip-built-in-nics) — MTIA 300 is the first of Meta’s family of in-house training and inference accelerators optimized for training ranking and recommendation models. We’re sharing how MTIA 300’s built-in NIC chiplets a…
+- [How We’re Building Scam Alert on WhatsApp With End-to-End Encryption and Verifiability Guarantees](https://engineering.fb.com/2026/08/12/security/how-were-building-scam-alert-whatsapp) — WhatsApp is committed to helping people stay safe while protecting the privacy of their messages. As scam tactics evolve — from impersonation to social engineering to AI-generated lures — we’…
+- [10 Years of Meta’s Commitment to Python](https://engineering.fb.com/2026/06/30/open-source/10-years-of-metas-commitment-to-python) — This year marks Meta’s 10th consecutive year as a sponsor of the Python Software Foundation (PSF), the charitable organization dedicated to advancing, supporting, and protecting the open-sour…
+- [GEM Training: How Meta Doubled the Efficiency of Its LLM-Scale Ads Foundation Model](https://engineering.fb.com/2026/08/03/ml-applications/training-gem-at-llm-scale-meta-ads-recommendation-foundation-model) — Meta’s Generative Ads Recommendation Model (GEM), the foundation model behind ads recommendations across Instagram and Facebook, now trains at LLM scale on several thousand of the latest-gene…
+- [From User Sequences to Scaling Laws: A Multi-Stage Architecture for Meta’s Ads Ranking](https://engineering.fb.com/2026/08/05/ml-applications/from-user-sequences-to-scaling-laws-a-multi-stage-architecture-for-metas-ads-ranking) — Every day, Meta’s recommendation platforms handle billions of user interactions, generating rich temporal signals that capture individual preferences and intent across products, ads, and content. I…
+- [Meta’s AI Storage Blueprint at Scale](https://engineering.fb.com/2026/07/01/data-infrastructure/metas-ai-storage-blueprint-at-scale) — Over the past several years, model capabilities and training dataset sizes have experienced exponential growth. During the past year or so, the time between new-frontier-model releases has gone dow…
+- [Privacy-Aware Infrastructure in the AI-Native Era: An Asset Classification Case Study](https://engineering.fb.com/2026/06/25/security/privacy-aware-infrastructure-in-the-ai-native-era-an-asset-classification-case-study) — Privacy controls — systems that enforce retention, access, allowed-purpose, downstream-sharing, or anonymization policies — require a reliable understanding of data to function. Before such …
+- [Adopting AV1 for Real-Time Communication (RTC) at Scale](https://engineering.fb.com/2026/06/22/video-engineering/adopting-av1-for-real-time-communication-rtc-meta) — Adopting AV1 for real-time communication at Meta has been a multi-year effort spanning codec selection, device eligibility, rate control, and error resilience. We’re sharing the technical and opera…
+- [AI for American-Produced Cement and Concrete](https://engineering.fb.com/2026/03/30/data-center-engineering/ai-for-american-produced-cement-and-concrete) — Meta is continuing its long-term roadmap to help the construction industry leverage AI to produce high-quality and more sustainable concrete mixes, as well as those exclusively produced in the Unit…
+- [Lights Out, Systems On: Validating Instant Power Loss Readiness](https://engineering.fb.com/2026/06/03/data-center-engineering/lights-out-systems-on-validating-instant-power-loss-readiness) — We’re introducing Instantaneous PowerLoss Storm, a new testing paradigm within Meta’s infrastructure for handling and mitigating instant or zero-notice power loss in our data centers.  We’re sharin…
+- [SilverTorch: Index as Model — A New Retrieval Paradigm for Recommendation Systems](https://engineering.fb.com/2026/05/26/ml-applications/silvertorch-index-as-model-new-retrieval-paradigm-recommendation-systems) — We’re introducing SilverTorch, a reimagining of recommendation systems that unifies all retrieval components for user generated content under a unified architecture.  SilverTorch shows up to 23.7x …
+- [Open sourcing Winterfell: A STARK prover and verifier](https://engineering.fb.com/2021/08/04/open-source/winterfell) — We are releasing Winterfell, our implementation of a STARK prover/verifier to Crates.io  Winterfell is an easy to use open source implementation of STARKs for security and privacy applications. One…
+- [Open-sourcing homomorphic hashing to secure update propagation](https://engineering.fb.com/2019/03/01/security/homomorphic-hashing) — Maintaining scalability and infrastructure reliability are important considerations for any large-scale network. Ensuring consistency when propagating updates across a large network of peers is a p…
+- [Reel Friends: Building Social Discovery that Scales to Billions](https://engineering.fb.com/2026/05/13/ml-applications/reel-friends-building-social-discovery-that-scales-to-billions) — On its face the new Friend Bubbles feature looks simple enough. It highlights Reels your friends have watched and reacted to. But sometimes the features that seem the most straightforward require t…
+- [Migrating Data Ingestion Systems at Meta Scale](https://engineering.fb.com/2026/05/12/data-infrastructure/migrating-data-ingestion-systems-at-meta-scale) — Meta’s data ingestion system, which our engineering teams leverage for up-to-date snapshots of the social graph, has recently undergone a significant revamp to enhance its reliability at scale.  Mo…
+- [Labyrinth 1.1: Making End-to-End Encrypted Backups Even More Reliable](https://engineering.fb.com/2026/05/11/security/labyrinth-1-1-end-to-end-encrypted-e2ee-backups-more-reliable) — We’re rolling out version 1.1 of Labyrinth, the encrypted storage system and protocol that secures messages and history on Messenger. Labyrinth 1.1 enhances the reliability of end-to-end encrypted …
+- [How Meta Is Strengthening End-to-End Encrypted Backups](https://engineering.fb.com/2026/05/01/security/meta-strengthening-end-to-end-encrypted-backups) — The HSM-based Backup Key Vault Meta’s HSM-based Backup Key Vault provides the foundation for end-to-end encrypted backups for WhatsApp and Messenger. The system allows people to protect their…
+- [Meta Adaptive Ranking Model: Bending the Inference Scaling Curve to Serve LLM-Scale Models for Ads](https://engineering.fb.com/2026/03/31/ml-applications/meta-adaptive-ranking-model-bending-the-inference-scaling-curve-to-serve-llm-scale-models-for-ads) — Meta continues to lead the industry in utilizing groundbreaking AI Recommendation Systems (RecSys) to deliver better experiences for people, and better results for advertisers. To reach the next fr…
+- [Post-Quantum Cryptography Migration at Meta: Framework, Lessons, and Takeaways](https://engineering.fb.com/2026/04/16/security/post-quantum-cryptography-migration-at-meta-framework-lessons-and-takeaways) — We’re sharing lessons learned from Meta’s post-quantum cryptography (PQC) migration to help other organizations strengthen their resilience as industry transitions to post-quantum cryptography stan…
+- [Modernizing the Facebook Groups Search to Unlock the Power of Community Knowledge](https://engineering.fb.com/2026/04/21/ml-applications/modernizing-the-facebook-groups-search-to-unlock-the-power-of-community-knowledge) — We’ve fundamentally transformed Facebook Groups Search to help people more reliably discover, sort through, and validate community content that’s most relevant to them. We’ve adopted a new hybrid r…
+- [Capacity Efficiency at Meta: How Unified AI Agents Optimize Performance at Hyperscale](https://engineering.fb.com/2026/04/16/developer-tools/capacity-efficiency-at-meta-how-unified-ai-agents-optimize-performance-at-hyperscale) — We’re sharing insights into Meta’s Capacity Efficiency Program, where we’ve built an AI agent platform that helps automate finding and fixing performance issues throughout our inf…
+- [Escaping the Fork: How Meta Modernized WebRTC Across 50+ Use Cases](https://engineering.fb.com/2026/04/09/developer-tools/escaping-the-fork-how-meta-modernized-webrtc-across-50-use-cases) — At Meta, WebRTC powers real-time audio and video across various platforms. But forking a large open-source project like WebRTC within our monorepo presents unique challenges – over time, an interna…
+
+## developers.meta.com (29 pages en anglais)
+
+- [developers.meta.com](https://developers.meta.com/)
+- [Blog](https://developers.meta.com/blog)
+- [Connect](https://developers.meta.com/connect)
+- [Horizon](https://developers.meta.com/horizon)
+- [Horizon worlds](https://developers.meta.com/horizon-worlds)
+- [Learn](https://developers.meta.com/horizon-worlds/learn)
+- [Support](https://developers.meta.com/horizon-worlds/support)
+- [Unity](https://developers.meta.com/horizon/downloads/unity)
+- [Blog](https://developers.meta.com/resources/blog)
+- [Programs](https://developers.meta.com/resources/programs)
+- [Success stories](https://developers.meta.com/resources/success-stories)
+- [Videos](https://developers.meta.com/resources/videos)
+- [Vr](https://developers.meta.com/vr)
+- [Designing hand interactions for mixed reality games](https://developers.meta.com/vr/blog/designing-hand-interactions-for-mixed-reality-games)
+- [Instrumenting in app purchases iap measure your funnel](https://developers.meta.com/vr/blog/instrumenting-in-app-purchases-iap-measure-your-funnel)
+- [Android apps](https://developers.meta.com/vr/develop/android-apps)
+- [Unity](https://developers.meta.com/vr/develop/unity)
+- [Unreal](https://developers.meta.com/vr/develop/unreal)
+- [An explorer](https://developers.meta.com/vr/discover/success-stories/an-explorer)
+- [Beamxr live](https://developers.meta.com/vr/discover/success-stories/beamxr-live)
+- [Chess club odders lab](https://developers.meta.com/vr/discover/success-stories/chess-club-odders-lab)
+- [Fitxr](https://developers.meta.com/vr/discover/success-stories/fitxr)
+- [Hand physics lab holonautic](https://developers.meta.com/vr/discover/success-stories/hand-physics-lab-holonautic)
+- [Nordvpn](https://developers.meta.com/vr/discover/success-stories/nordvpn)
+- [Owlchemy labs](https://developers.meta.com/vr/discover/success-stories/owlchemy-labs)
+- [Table troopers](https://developers.meta.com/vr/discover/success-stories/table-troopers)
+- [Targo](https://developers.meta.com/vr/discover/success-stories/targo)
+- [Support](https://developers.meta.com/vr/support)
+- [Wearables](https://developers.meta.com/wearables)
+
+## ai.facebook.com (12 pages en anglais)
+
+- [A new model for word embeddings that are resilient to misspellings](https://ai.facebook.com/blog/-a-new-model-for-word-embeddings-that-are-resilient-to-misspellings-)
+- [Meta scalable video processor MSVP](https://ai.facebook.com/blog/meta-scalable-video-processor-MSVP)
+- [Meta training inference accelerator AI MTIA](https://ai.facebook.com/blog/meta-training-inference-accelerator-AI-MTIA)
+- [Ppl bench creating a standard for benchmarking probabilistic programming languages](https://ai.facebook.com/blog/ppl-bench-creating-a-standard-for-benchmarking-probabilistic-programming-languages)
+- [Pluribus first ai to beat pros in 6 player poker](https://ai.facebook.com/blog/pluribus-first-ai-to-beat-pros-in-6-player-poker)
+- [New advances in natural language processing to better connect people](https://ai.facebook.com/blog/new-advances-in-natural-language-processing-to-better-connect-people)
+- [Deepfake detection challenge](https://ai.facebook.com/blog/deepfake-detection-challenge)
+- [Dlrm an advanced open source deep learning recommendation model](https://ai.facebook.com/blog/dlrm-an-advanced-open-source-deep-learning-recommendation-model)
+- [Mapping roads through deep learning and weakly supervised training](https://ai.facebook.com/blog/mapping-roads-through-deep-learning-and-weakly-supervised-training)
+- [Neural code search evaluation dataset](https://ai.facebook.com/blog/neural-code-search-evaluation-dataset)
+- [Neural code search ml based code search using natural language queries](https://ai.facebook.com/blog/neural-code-search-ml-based-code-search-using-natural-language-queries)
+- [Powered by ai oculus insight](https://ai.facebook.com/blog/powered-by-ai-oculus-insight)
+
+## github.com (2 pages en anglais)
+
+- [Llama](https://github.com/meta-llama/llama)
+- [Meta models](https://github.com/meta-models)
+
+## research.facebook.com (1 pages en anglais)
+
+- [How to create impact through metas research intern program a qa with kevin lewi and jasleen malvai](https://research.facebook.com/blog/2022/11/how-to-create-impact-through-metas-research-intern-program-a-qa-with-kevin-lewi-and-jasleen-malvai)
+
+## research.fb.com (1 pages en anglais)
+
+- [Qa with director of computational photography michael f cohen](https://research.fb.com/blog/2019/07/qa-with-director-of-computational-photography-michael-f-cohen)
+
+## sustainability.atmeta.com (3 pages en anglais)
+
+- [Sustainability report](https://sustainability.atmeta.com/2025-sustainability-report)
+- [Accelerating the next wave of nuclear to power ai innovation](https://sustainability.atmeta.com/blog/2024/12/03/accelerating-the-next-wave-of-nuclear-to-power-ai-innovation)
+- [Sustainability report](https://sustainability.atmeta.com/2024-sustainability-report)
+
+## tech.fb.com (2 pages en anglais)
+
+- [Inside the lab connectivity](https://tech.fb.com/inside-the-lab-connectivity)
+- [Sustainable computing](https://tech.fb.com/sustainable-computing)
+
+## twitter.com (1 pages en anglais)
+
+- [Aiatmeta](https://twitter.com/aiatmeta)
+
+## www.facebook.com (6 pages en anglais)
+
+- [AIatMeta](https://www.facebook.com/AIatMeta)
+- [MetaNewsroom](https://www.facebook.com/MetaNewsroom)
+- [MetaforDevelopers](https://www.facebook.com/MetaforDevelopers)
+- [Help](https://www.facebook.com/help)
+- [Messenger app](https://www.facebook.com/help/messenger-app)
+- [Work](https://www.facebook.com/help/work)
+
+## www.instagram.com (3 pages en anglais)
+
+- [MetaNewsroom](https://www.instagram.com/MetaNewsroom)
+- [Metafordevelopers](https://www.instagram.com/metafordevelopers)
+- [Metanewsroom](https://www.instagram.com/metanewsroom)
+
+## www.linkedin.com (2 pages en anglais)
+
+- [Aiatmeta](https://www.linkedin.com/showcase/aiatmeta)
+- [Meta for developers](https://www.linkedin.com/showcase/meta-for-developers)
+
+## www.meta.com (1 pages en anglais)
+
+- [Connect 2023 september 27 28 menlo park vr ai](https://www.meta.com/blog/quest/connect-2023-september-27-28-menlo-park-vr-ai)
+
+## www.metacareers.com (2 pages en anglais)
+
+- [Behind gen ai building an infrastructure for the future](https://www.metacareers.com/life/behind-gen-ai-building-an-infrastructure-for-the-future)
+- [Building custom silicon for the future of ai](https://www.metacareers.com/life/building-custom-silicon-for-the-future-of-ai)
+
+## www.youtube.com (2 pages en anglais)
+
+- [@aiatmeta](https://www.youtube.com/@aiatmeta)
+- [MetaDevelopers](https://www.youtube.com/MetaDevelopers)
+
+## x.com (3 pages en anglais)
+
+- [MetaNewsroom](https://x.com/MetaNewsroom)
+- [Metafordevs](https://x.com/metafordevs)
+- [Metanewsroom](https://x.com/metanewsroom)
+
+## youtube.com (1 pages en anglais)
+
+- [Meta](https://youtube.com/meta)

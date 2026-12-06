@@ -1,5 +1,5 @@
 name: atlas-auto
-# Chaque jour : recollecte tout Anthropic, FUSIONNE avec la base existante,
+# Chaque jour : recollecte chaque organisation (crawler/profiles/*.json), FUSIONNE avec la base existante,
 # enrichit titres/dates, puis enregistre le résultat dans docs/.
 on:
   schedule:
@@ -20,7 +20,14 @@ jobs:
         with:
           python-version: "3.12"
       - name: Collecte + fusion + enrichissement
-        run: python3 crawler/atlas.py run --enrich 1500
+        run: |
+          fail=0
+          for f in crawler/profiles/*.json; do
+            p=$(basename "$f" .json)
+            echo "== $p"
+            python3 crawler/atlas.py run --profile "$p" --enrich 1000 || fail=1
+          done
+          exit $fail
       - name: Enregistrer si quelque chose a changé
         run: |
           git config user.name "atlas-bot"

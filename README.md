@@ -1,6 +1,6 @@
-# Atlas Anthropic
+# Atlas des IA
 
-Un seul objet qui relie **tout ce qui existe publiquement chez Anthropic** : site, recherche, conférences, documentation API, Claude Code, MCP, centre d'aide, académie, blogs d'alignement / red team / circuits, pages légales, carrières, liens externes (GitHub, réseaux).
+Un seul moteur qui cartographie **tout ce qui existe publiquement** chez Anthropic, OpenAI, Google IA et Meta IA (une organisation = un fichier dans `crawler/profiles/`). Pour Anthropic : site, recherche, conférences, documentation API, Claude Code, MCP, centre d'aide, académie, blogs d'alignement / red team / circuits, pages légales, carrières, liens externes (GitHub, réseaux).
 
 > Index **non officiel**, construit uniquement sur des données publiques (sitemaps + pages hub). Aucune affiliation avec Anthropic.
 
@@ -9,10 +9,11 @@ Un seul objet qui relie **tout ce qui existe publiquement chez Anthropic** : sit
 | Fichier | Rôle |
 |---|---|
 | `crawler/atlas.py` | Moteur : collecte, **fusion**, enrichissement, export. Python seul, zéro dépendance. |
-| `docs/atlas.json` | Base complète, toutes langues, 1 URL par ligne (diff Git lisible). |
-| `docs/atlas.view.json` | Version compacte (anglais) pour le téléphone. |
-| `docs/changelog.json` | Journal de chaque collecte : nouvelles / modifiées / disparues pages. |
-| `docs/llms.txt` | Index lisible par une IA (conférences + pages par site). |
+| `crawler/profiles/*.json` | Une organisation = un profil (sitemaps, pages hub, libellés). Ajouter un fichier = ajouter une carte. |
+| `docs/data/<id>/atlas.json` | Base complète, toutes langues, 1 URL par ligne (diff Git lisible). |
+| `docs/data/<id>/atlas.view.json` | Version compacte (anglais) pour le téléphone. |
+| `docs/data/<id>/changelog.json` | Journal de chaque collecte : nouvelles / modifiées / disparues pages. |
+| `docs/data/<id>/llms.txt` | Index lisible par une IA (conférences + pages par site). |
 | `docs/index.html` | La carte interactive (constellation, conférences, recherche, nouveautés). |
 | `.github/workflows/atlas.yml` | **Mise à jour automatique** chaque jour. |
 
@@ -28,7 +29,8 @@ Chaque exécution :
 ## Utiliser
 
 ```bash
-python3 crawler/atlas.py run --enrich 1500   # collecte + fusion + enrichissement
+python3 crawler/atlas.py run --profile openai --enrich 1500   # (anthropic, openai, google, meta)
+# collecte + fusion + enrichissement
 python3 -m http.server -d docs 8000           # puis ouvrir http://localhost:8000
 ```
 
@@ -36,6 +38,8 @@ Sur GitHub : fusionner la branche dans `main`, puis *Settings → Pages → Bran
 
 ## Limites connues
 
+- `ai.meta.com` refuse les robots (HTTP 403) : seule sa page d'accueil est référencée, sans contournement. `chatgpt.com` ne renvoie aucun lien.
+- Google : `research.google` (publications) pèse ~21 000 pages et domine la carte ; le blog Google est filtré sur les rubriques IA.
 - Les pages rendues côté navigateur (JavaScript) sans sitemap ne sont vues que via les liens des pages hub.
 - Les titres des pages non anglaises viennent du nom d'URL tant qu'elles ne sont pas enrichies (enrichissement limité à l'anglais).
 - Les liens vers `github.com/anthropics` ne sont pris que s'ils figurent dans les pages hub ; les dépôts ne sont pas listés un à un.

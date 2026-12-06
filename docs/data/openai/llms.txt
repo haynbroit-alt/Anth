@@ -1,0 +1,279 @@
+# Atlas OpenAI — index machine-lisible de tout ce qui existe publiquement chez OpenAI
+
+> Généré le 2026-12-06 — 3583 URL (dont 3577 en anglais) sur 18 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+
+## Conférences et événements
+
+- [OpenAI at AWS re:Invent](https://openai.com/events/aws-reinvent) — date inconnue — Meet OpenAI at AWS re:Invent. Explore event details, participating leaders, and request a meeting with our team.
+
+## openai.com (2431 pages en anglais)
+
+- [How GoDaddy brings OpenAI Daybreak into everyday security work](https://openai.com/business/customer-stories/godaddy) — GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.
+- [Intuit and OpenAI build NightFalcon to secure complex workflows](https://openai.com/business/customer-stories/intuit) — NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.
+- [How Leave a Nest’s CIO caught an outdated slide with his dot](https://openai.com/business/customer-stories/leave-a-nest) — The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.
+- [Momentic builds software tests that adapt as products change](https://openai.com/business/customer-stories/momentic) — Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.
+- [Pillsbury is rethinking access to its collective legal knowledge](https://openai.com/business/customer-stories/pillsbury) — Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.
+- [Sierra completes 3 months of work in 2 days with Codex](https://openai.com/business/customer-stories/sierra-internal-ai-codex) — Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.
+- [Dots for Business: AI Agents for Ongoing Work](https://openai.com/business/dots) — Meet your dot. It learns your priorities, takes on ongoing tasks, and keeps making progress between conversations, giving you more time for what matters.
+- [Pricing](https://openai.com/business/pricing)
+- [ChatGPT for Accounting](https://openai.com/business/solutions/accounting) — Use ChatGPT for Accounting to process invoices, reconcile accounts, and prepare monthly reports with less manual work and more time for review.
+- [Bringing dots to more people in chatgpt](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt)
+- [Expanding AI access for California’s public servants](https://openai.com/index/expanding-ai-access-california-government) — Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.
+- [Introducing dots](https://openai.com/index/introducing-dots) — Dots by OpenAI are proactive assistants that can keep working across complex projects and everyday tasks. Learn how dots help you stay in control while work moves forward.
+- [OpenAI and AWS expand partnership at re:Invent](https://openai.com/index/openai-aws-reinvent-2026) — OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.
+- [Marketplace](https://openai.com/business/marketplace)
+- [Compute campus](https://openai.com/compute-campus)
+- [Amazon Bedrock appeals](https://openai.com/form/aws-appeal) — Appeal a warning or ban affecting access to OpenAI models on Amazon Bedrock. Explain why you believe the action was incorrect, including any suspected unauthorized use of your account.
+- [Accelerating engineering for the physical world](https://openai.com/index/accelerating-engineering-for-the-physical-world) — Discover how ChatGPT and Codex are helping engineers accelerate CAD, PCB design, simulation, and other workflows across the physical world.
+- [Building standards for the next phase of AI](https://openai.com/index/building-standards-next-phase-ai) — OpenAI outlines a path to shared global AI standards, calling for coordinated evaluation, reporting, and governance to improve safety.
+- [How we measure alignment](https://openai.com/index/how-we-measure-alignment) — We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.
+- [Joint statement on transition to post-quantum cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography) — Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.
+- [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography) — OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.
+- [Our framework for reporting model misalignment](https://openai.com/index/model-misalignment-reporting-framework) — OpenAI shares a framework for tracking, investigating, and disclosing model misalignment, alongside six reports of unexpected or concerning model behavior.
+- [dots Privacy Center](https://openai.com/security-and-privacy/dots-privacy) — Learn how your dot accesses apps and devices, protects your information, and gives you control over permissions, memory, data use, and account security.
+- [Customer stories](https://openai.com/business/customer-stories)
+- [How Amplitude ships product improvements in 1–2 days with OpenAI](https://openai.com/business/customer-stories/amplitude) — Built primarily on OpenAI models, Amplitude’s proactive product agent, Wave, identifies what to build, helps teams ship changes with coding agents, and measures the impact.
+- [Blue J’s approach for scaling fast in complex, regulated domains](https://openai.com/business/customer-stories/blue-j) — Blue J scaled to three countries and more than 3,000 firms thanks to focus, domain depth, and the right OpenAI model.
+- [Clay helps sales teams win with Codex and ChatGPT](https://openai.com/business/customer-stories/clay-plugins-openai) — ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.
+- [Gondola doubles revenue as its team builds more with Codex](https://openai.com/business/customer-stories/gondola) — Gondola helps creatives get credit and get hired, with Codex raising its lead engineer’s output by 50% and ChatGPT simplifying daily work.
+- [Hebbia sees improvements in financial research with GPT-6 Astra](https://openai.com/business/customer-stories/hebbia) — Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.
+- [At Holiday Extras, dots get to work before anyone asks](https://openai.com/business/customer-stories/holiday-extras-dots) — Dots deliver launch reports unprompted, flag issues people might miss, and talk through upcoming meetings on the commute to work.
+- [Holiday Extras is rethinking what it can build with Codex](https://openai.com/business/customer-stories/holidays-extras-codex) — With Codex, Holiday Extras is turning customer expertise into better apps, higher booking conversion and new possibilities for growth.
+- [How iFood scales coding agents across 15,000 repositories](https://openai.com/business/customer-stories/ifood)
+- [How Intentful uses dots to make more time for growth](https://openai.com/business/customer-stories/intentful-dots) — Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.
+- [Netomi unlocks the agentic web for the enterprise](https://openai.com/business/customer-stories/netomi-2026) — Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.
+- [How Revolut raises ambition without lowering the bar](https://openai.com/business/customer-stories/revolut) — Discover how Revolut uses OpenAI models and Codex to cut coding time by 30–60%, scale financial crime investigations, and innovate without compromising security.
+- [Richpanel helps companies automate 50% of support in 30 days](https://openai.com/business/customer-stories/richpanel-ai-customer-support) — Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.
+- [Shield helps technicians hand off legacy portal work with OpenAI](https://openai.com/business/customer-stories/shield) — Shield uses OpenAI to help IT technicians hand off work in legacy portals. Its Forge agents navigate systems so technicians can focus on issues needing their judgment.
+- [Smart Biz iT builds a cyber coach for small businesses with dots](https://openai.com/business/customer-stories/smart-biz-it-dots) — Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.
+- [How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise](https://openai.com/business/customer-stories/sumitomo-life) — Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.
+- [Download the ChatGPT Work guide for marketing teams](https://openai.com/business/learn/download-the-chatgpt-work-guide-for-marketing-teams) — Read the guide to see how OpenAI’s marketing team uses ChatGPT Work to turn customer insights into sharper messaging and creative assets—and campaign results into smarter next steps.
+- [Codex Originals](https://openai.com/codex-originals) — Meet a diverse group of thinkers, tinkerers, researchers and makers. Using Codex, they see the world through a different lens, asking bigger questions and finding better answers.
+- [The Hugging Face incident and other third-party impact from misaligned models](https://openai.com/hugging-face-incident-and-misalignment) — Read OpenAI’s findings on the Hugging Face incident and AI model misalignment, including investigation updates, safety research, and lessons learned.
+- [Accelerating antibiotic discovery with ChatGPT](https://openai.com/index/accelerating-antibiotic-discovery) — How Dr. César de la Fuente’s lab uses ChatGPT and Codex to accelerate antibiotic discovery and identify new candidates against antimicrobial resistance.
+- [AdventHealth advances whole-person care with OpenAI](https://openai.com/index/adventhealth) — AdventHealth is using ChatGPT for Healthcare to streamline workflows, reduce administrative burden, and return more time to patient care.
+- [Anima helps clinics cut call waits by 75% with GPT-6 and GPT-Live](https://openai.com/index/anima) — Anima expands what care teams can do with OpenAI models, giving them more capacity to respond to patients.
+- [Asana completed a years-long code migration in 2 weeks with Codex](https://openai.com/index/asana) — Asana used OpenAI Codex to replace an outdated testing system in two weeks, with about $12K in model and infrastructure costs.
+- [Asana cuts model costs 76x in browser tests with GPT-6.1 Sol](https://openai.com/index/asana-browser-agent) — Using GPT-6 Astra in Codex, Asana made its browser agent 76x cheaper and 5x faster in tests to offer customers more capable models.
+- [How AT&T is rethinking in-house legal work with OpenAI](https://openai.com/index/att-legal) — AT&T is working with OpenAI to make legal knowledge easier to access. Learn how its LegalEdge team is rethinking intake and scaling legal judgment.
+- [ATV Big Air Tour turned 3 days of work into 3 hours with ChatGPT](https://openai.com/index/atv-big-air-tour) — ATV Big Air Tour uses ChatGPT Work to speed up marketing, merchandising, and more. It even turned merchandise photos into an inventory website in 15 minutes.
+- [Australian Payments Plus moves faster with ChatGPT and Codex](https://openai.com/index/australian-payments-plus) — See how Australian Payments Plus uses ChatGPT Enterprise and Codex to move faster through payments complexity. AP+ saves time, improves quality, and keeps human judgment central.
+- [AutoScout24 scales engineering with AI-powered workflows](https://openai.com/index/autoscout24) — Learn how AutoScout24 Group uses Codex and ChatGPT to speed development cycles, improve code quality, and expand AI adoption.
+- [How avatarin built a 24/7 retail agent with GPT-Realtime](https://openai.com/index/avatarin) — avatarin uses OpenAI’s GPT-Realtime to give Yamada Denki shoppers 24/7 multilingual support. In two weeks, 30,000 people used the agent and 92% of survey responses were positive.
+- [Basis completes a tax workbook 2x faster with GPT-6 Astra](https://openai.com/index/basis-tax-workbook-with-astra) — GPT-6 Astra completed a 50-tab tax workbook twice as fast as GPT-5.6 Sol, and its stronger understanding of user intent gives Basis more confidence in real-world use.
+- [BBVA puts AI at the core of banking with OpenAI](https://openai.com/index/bbva) — Learn how BBVA scaled ChatGPT Enterprise to 100,000 employees and partnered with OpenAI to accelerate AI-powered banking transformation worldwide.
+- [How BBVA is scaling AI from pilot to practice across the org](https://openai.com/index/bbva-2025) — BBVA is embedding ChatGPT Enterprise into daily work, saving employee hours each week, creating 20,000+ custom GPTs, and achieving up to 80% efficiency gains.
+- [Benefit Street Partners answers questions faster with Codex](https://openai.com/index/benefit-street-partners) — Anant Kumar builds tools to compare loan valuations and analyze credit agreements, using Codex for code review and faster follow-ups.
+- [How Block is building AI-powered security with OpenAI technology](https://openai.com/index/block-ai-powered-security) — Block is building AI-powered security with OpenAI. Its security team investigates threats faster and proposes patches in minutes.
+- [BNY builds “AI for everyone, everywhere” with OpenAI](https://openai.com/index/bny) — BNY uses OpenAI to expand AI adoption enterprise-wide through Eliza, where 20,000+ employees build AI agents that improve efficiency and client outcomes.
+- [Booking.com and OpenAI personalize travel at scale](https://openai.com/index/booking-com) — By integrating its data systems with OpenAI’s LLMs, Booking.com delivers smarter search, faster support, and intent-driven travel experiences.
+- [Boston Children’s uses AI to unlock new diagnoses](https://openai.com/index/boston-childrens-hospital) — Boston Children’s Hospital uses OpenAI technology to improve patient care, reduce operational burden, and help diagnose more than 40 rare disease cases.
+
+## developers.openai.com (550 pages en anglais)
+
+- [OpenAI Developers](https://developers.openai.com/) — Docs and resources to help you build with, for, and on OpenAI.
+- [Ads | OpenAI Developers](https://developers.openai.com/ads) — Programmatically create and track performance of ChatGPT Ads
+- [Account Management – Ads | OpenAI Developers](https://developers.openai.com/ads/account-management) — Manage advertiser branding, account status, and spending limits.
+- [Overview – Ads | OpenAI Developers](https://developers.openai.com/ads/api-overview) — Create and manage campaigns with the Advertiser API.
+- [API Partner Setup – Ads | OpenAI Developers](https://developers.openai.com/ads/api-partner-setup) — Configure client accounts, conversions, and campaigns with the Ads API.
+- [Authentication – Ads | OpenAI Developers](https://developers.openai.com/ads/api-reference/authentication) — Setting up bearer token authentication.
+- [Insights](https://developers.openai.com/ads/api-reference/insights)
+- [Bidding and budgets](https://developers.openai.com/ads/bidding-and-budgets)
+- [Campaign management](https://developers.openai.com/ads/campaign-management)
+- [Campaign targeting](https://developers.openai.com/ads/campaign-targeting)
+- [Conversion tracking](https://developers.openai.com/ads/conversion-tracking)
+- [Conversions api](https://developers.openai.com/ads/conversions-api)
+- [Upload creative assets – Ads | OpenAI Developers](https://developers.openai.com/ads/creative-assets) — Upload images for ad creatives or account icons, or upload customer lists for custom audiences. Use the returned file IDs in those workflows.
+- [Hotel feeds](https://developers.openai.com/ads/hotel-feeds)
+- [Image Tag – Ads | OpenAI Developers](https://developers.openai.com/ads/image-tag) — Send conversion events from HTML without JavaScript.
+- [Measurement pixel](https://developers.openai.com/ads/measurement-pixel)
+- [Multiple Pixel IDs – Ads | OpenAI Developers](https://developers.openai.com/ads/multiple-pixels) — Send events to multiple pixels or target one specific pixel.
+- [Product feeds](https://developers.openai.com/ads/product-feeds)
+- [Ads API overview](https://developers.openai.com/ads/reference/overview) — Generated OpenAI Ads API reference
+- [Reporting](https://developers.openai.com/ads/reporting)
+- [Supported Events – Ads | OpenAI Developers](https://developers.openai.com/ads/supported-events) — Supported conversion events & data shapes.
+- [Troubleshooting – Ads | OpenAI Developers](https://developers.openai.com/ads/troubleshooting) — Diagnose serving issues, reviews, low delivery, and API errors.
+- [OpenAI API Platform Documentation](https://developers.openai.com/api/docs) — Explore guides, API docs, and examples for the OpenAI API.
+- [Migration](https://developers.openai.com/api/docs/assistants/migration)
+- [Overview of OpenAI Crawlers](https://developers.openai.com/api/docs/bots)
+- [Changelog](https://developers.openai.com/api/docs/changelog)
+- [Key concepts | OpenAI API](https://developers.openai.com/api/docs/concepts)
+- [Deprecations | OpenAI API](https://developers.openai.com/api/docs/deprecations) — Find information about OpenAI API deprecations and recommended replacements.
+- [Admin APIs | OpenAI API](https://developers.openai.com/api/docs/guides/admin-apis) — Use Admin APIs and Admin API keys to automate organization management tasks such as invitations and audit log retrieval.
+- [Migrate from Agent Builder | OpenAI API](https://developers.openai.com/api/docs/guides/agent-builder/migrate-from-agent-builder) — Learn how to use an Agent Builder export or workflow requirements to migrate an existing agent.
+- [Evaluate agent workflows | OpenAI API](https://developers.openai.com/api/docs/guides/agent-evals) — Inspect agent traces and turn observed failures into repeatable evaluation cases.
+- [Agents | OpenAI API](https://developers.openai.com/api/docs/guides/agents) — Compare the Agents API, Agents SDK, and Responses API, then choose the guide for your application.
+- [Architecture | OpenAI API](https://developers.openai.com/api/docs/guides/agents-api/architecture) — Understand the harness, environment, and application server, from agents without an environment to agents that use your own compute.
+- [Bedrock Managed Agents | OpenAI API](https://developers.openai.com/api/docs/guides/agents-api/bedrock-managed-agents) — Understand how Bedrock Managed Agents uses the Agents API on AWS, and compare execution environments and authentication.
+- [Configuration](https://developers.openai.com/api/docs/guides/agents-api/configuration)
+- [Files and artifacts | OpenAI API](https://developers.openai.com/api/docs/guides/agents-api/environments/files) — Retrieve files from your environment and preserve published outputs.
+- [Sandbox lifecycle | OpenAI API](https://developers.openai.com/api/docs/guides/agents-api/environments/lifecycle) — Start, reconnect, and stop your agent's environment.
+- [Openai hosted](https://developers.openai.com/api/docs/guides/agents-api/environments/openai-hosted)
+- [Prewarmed](https://developers.openai.com/api/docs/guides/agents-api/environments/prewarmed)
+- [Sandbox security | OpenAI API](https://developers.openai.com/api/docs/guides/agents-api/environments/security) — Isolate workloads, restrict network access, and protect credentials.
+- [Self-hosted sandboxes | OpenAI API](https://developers.openai.com/api/docs/guides/agents-api/environments/self-hosted) — Connect your compute and files to an agent session.
+- [Errors and recovery | OpenAI API](https://developers.openai.com/api/docs/guides/agents-api/errors) — Identify Agents API request, turn, session, and environment errors, and choose when to fix input, retry, or start a new session.
+- [Multi agent](https://developers.openai.com/api/docs/guides/agents-api/multi-agent)
+- [Observability](https://developers.openai.com/api/docs/guides/agents-api/observability)
+- [Agents API | OpenAI API](https://developers.openai.com/api/docs/guides/agents-api/overview) — Build durable cloud agents with a managed Codex harness.
+- [Quickstart](https://developers.openai.com/api/docs/guides/agents-api/quickstart)
+- [Sessions](https://developers.openai.com/api/docs/guides/agents-api/sessions)
+- [Approvals](https://developers.openai.com/api/docs/guides/agents-api/sessions/approvals)
+- [Automations](https://developers.openai.com/api/docs/guides/agents-api/sessions/automations)
+- [Events](https://developers.openai.com/api/docs/guides/agents-api/sessions/events)
+- [Manage sessions | OpenAI API](https://developers.openai.com/api/docs/guides/agents-api/sessions/manage)
+- [Memory and history](https://developers.openai.com/api/docs/guides/agents-api/sessions/memory-and-history)
+- [Session webhooks | OpenAI API](https://developers.openai.com/api/docs/guides/agents-api/sessions/webhooks)
+- [Computer use](https://developers.openai.com/api/docs/guides/agents-api/tools/computer-use)
+- [Functions | OpenAI API](https://developers.openai.com/api/docs/guides/agents-api/tools/functions) — Define functions, handle pending calls, and return results.
+- [Mcp](https://developers.openai.com/api/docs/guides/agents-api/tools/mcp)
+- [Plugins](https://developers.openai.com/api/docs/guides/agents-api/tools/plugins)
+- [Vaults](https://developers.openai.com/api/docs/guides/agents-api/tools/vaults)
+- [Web search | OpenAI API](https://developers.openai.com/api/docs/guides/agents-api/tools/web-search) — Use OpenAI's built-in web search to find information.
+- [Tracing | OpenAI API](https://developers.openai.com/api/docs/guides/agents-api/tracing) — Inspect agent activity in the dashboard and export session traces as OTLP JSON.
+
+## platform.openai.com (3 pages en anglais)
+
+- [OpenAI API Platform Documentation](https://platform.openai.com/docs) — Explore guides, API docs, and examples for the OpenAI API.
+- [OpenAI Platform](https://platform.openai.com/login)
+- [OpenAI Platform](https://platform.openai.com/tokenizer)
+
+## cookbook.openai.com (558 pages en anglais)
+
+- [Cookbook](https://cookbook.openai.com/) — Cookbooks to help you build with OpenAI models.
+- [Ads](https://cookbook.openai.com/ads)
+- [Account management](https://cookbook.openai.com/ads/account-management)
+- [Api overview](https://cookbook.openai.com/ads/api-overview)
+- [Api partner setup](https://cookbook.openai.com/ads/api-partner-setup)
+- [Authentication](https://cookbook.openai.com/ads/api-reference/authentication)
+- [Insights](https://cookbook.openai.com/ads/api-reference/insights)
+- [Bidding and budgets](https://cookbook.openai.com/ads/bidding-and-budgets)
+- [Campaign management](https://cookbook.openai.com/ads/campaign-management)
+- [Campaign targeting](https://cookbook.openai.com/ads/campaign-targeting)
+- [Conversion tracking](https://cookbook.openai.com/ads/conversion-tracking)
+- [Conversions api](https://cookbook.openai.com/ads/conversions-api)
+- [Creative assets](https://cookbook.openai.com/ads/creative-assets)
+- [Hotel feeds](https://cookbook.openai.com/ads/hotel-feeds)
+- [Image tag](https://cookbook.openai.com/ads/image-tag)
+- [Measurement pixel](https://cookbook.openai.com/ads/measurement-pixel)
+- [Multiple pixels](https://cookbook.openai.com/ads/multiple-pixels)
+- [Product feeds](https://cookbook.openai.com/ads/product-feeds)
+- [Overview](https://cookbook.openai.com/ads/reference/overview)
+- [Reporting](https://cookbook.openai.com/ads/reporting)
+- [Supported events](https://cookbook.openai.com/ads/supported-events)
+- [Troubleshooting](https://cookbook.openai.com/ads/troubleshooting)
+- [Docs](https://cookbook.openai.com/api/docs)
+- [Migration](https://cookbook.openai.com/api/docs/assistants/migration)
+- [Bots](https://cookbook.openai.com/api/docs/bots)
+- [Changelog](https://cookbook.openai.com/api/docs/changelog)
+- [Concepts](https://cookbook.openai.com/api/docs/concepts)
+- [Deprecations](https://cookbook.openai.com/api/docs/deprecations)
+- [Admin apis](https://cookbook.openai.com/api/docs/guides/admin-apis)
+- [Migrate from agent builder](https://cookbook.openai.com/api/docs/guides/agent-builder/migrate-from-agent-builder)
+- [Agent evals](https://cookbook.openai.com/api/docs/guides/agent-evals)
+- [Agents](https://cookbook.openai.com/api/docs/guides/agents)
+- [Architecture](https://cookbook.openai.com/api/docs/guides/agents-api/architecture)
+- [Bedrock managed agents](https://cookbook.openai.com/api/docs/guides/agents-api/bedrock-managed-agents)
+- [Configuration](https://cookbook.openai.com/api/docs/guides/agents-api/configuration)
+- [Files](https://cookbook.openai.com/api/docs/guides/agents-api/environments/files)
+- [Lifecycle](https://cookbook.openai.com/api/docs/guides/agents-api/environments/lifecycle)
+- [Openai hosted](https://cookbook.openai.com/api/docs/guides/agents-api/environments/openai-hosted)
+- [Prewarmed](https://cookbook.openai.com/api/docs/guides/agents-api/environments/prewarmed)
+- [Security](https://cookbook.openai.com/api/docs/guides/agents-api/environments/security)
+- [Self hosted](https://cookbook.openai.com/api/docs/guides/agents-api/environments/self-hosted)
+- [Errors](https://cookbook.openai.com/api/docs/guides/agents-api/errors)
+- [Multi agent](https://cookbook.openai.com/api/docs/guides/agents-api/multi-agent)
+- [Observability](https://cookbook.openai.com/api/docs/guides/agents-api/observability)
+- [Overview](https://cookbook.openai.com/api/docs/guides/agents-api/overview)
+- [Quickstart](https://cookbook.openai.com/api/docs/guides/agents-api/quickstart)
+- [Sessions](https://cookbook.openai.com/api/docs/guides/agents-api/sessions)
+- [Approvals](https://cookbook.openai.com/api/docs/guides/agents-api/sessions/approvals)
+- [Automations](https://cookbook.openai.com/api/docs/guides/agents-api/sessions/automations)
+- [Events](https://cookbook.openai.com/api/docs/guides/agents-api/sessions/events)
+- [Manage](https://cookbook.openai.com/api/docs/guides/agents-api/sessions/manage)
+- [Memory and history](https://cookbook.openai.com/api/docs/guides/agents-api/sessions/memory-and-history)
+- [Webhooks](https://cookbook.openai.com/api/docs/guides/agents-api/sessions/webhooks)
+- [Computer use](https://cookbook.openai.com/api/docs/guides/agents-api/tools/computer-use)
+- [Functions](https://cookbook.openai.com/api/docs/guides/agents-api/tools/functions)
+- [Mcp](https://cookbook.openai.com/api/docs/guides/agents-api/tools/mcp)
+- [Plugins](https://cookbook.openai.com/api/docs/guides/agents-api/tools/plugins)
+- [Vaults](https://cookbook.openai.com/api/docs/guides/agents-api/tools/vaults)
+- [Web search](https://cookbook.openai.com/api/docs/guides/agents-api/tools/web-search)
+- [Tracing](https://cookbook.openai.com/api/docs/guides/agents-api/tracing)
+
+## help.openai.com (14 pages en anglais)
+
+- [help.openai.com](https://help.openai.com/)
+- [En](https://help.openai.com/en)
+- [Sso scim and user management](https://help.openai.com/en/collections/11585137-sso-scim-and-user-management)
+- [Secure sign in](https://help.openai.com/en/collections/13193904-secure-sign-in)
+- [Open models gpt oss](https://help.openai.com/en/collections/14446186-open-models-gpt-oss)
+- [Codex](https://help.openai.com/en/collections/14937394-codex)
+- [Chatgpt ads](https://help.openai.com/en/collections/20001223-chatgpt-ads)
+- [Chatgpt sites](https://help.openai.com/en/collections/20001370-chatgpt-sites)
+- [Api](https://help.openai.com/en/collections/3675931-api)
+- [Chatgpt](https://help.openai.com/en/collections/3742473-chatgpt)
+- [Account login and billing](https://help.openai.com/en/collections/3943089-account-login-and-billing)
+- [Chatgpt enterprise and edu](https://help.openai.com/en/collections/5688074-chatgpt-enterprise-and-edu)
+- [Privacy and policies](https://help.openai.com/en/collections/6864268-privacy-and-policies)
+- [Chatgpt business](https://help.openai.com/en/collections/7835004-chatgpt-business)
+
+## chatgpt.com (6 pages en anglais)
+
+- [chatgpt.com](https://chatgpt.com/)
+- [Business](https://chatgpt.com/business)
+- [Education](https://chatgpt.com/business/education)
+- [Enterprise](https://chatgpt.com/business/enterprise)
+- [Codex](https://chatgpt.com/codex)
+- [Dots](https://chatgpt.com/features/dots)
+
+## academy.openai.com (1 pages en anglais)
+
+- [Events](https://academy.openai.com/home/events)
+
+## cdn.openai.com (1 pages en anglais)
+
+- [cdn.openai.com](https://cdn.openai.com/)
+
+## community.openai.com (1 pages en anglais)
+
+- [community.openai.com](https://community.openai.com/)
+
+## deploymentsafety.openai.com (1 pages en anglais)
+
+- [deploymentsafety.openai.com](https://deploymentsafety.openai.com/)
+
+## discord.gg (1 pages en anglais)
+
+- [Openai](https://discord.gg/openai)
+
+## github.com (2 pages en anglais)
+
+- [Openai](https://github.com/openai)
+- [Openai cookbook](https://github.com/openai/openai-cookbook)
+
+## learn.chatgpt.com (2 pages en anglais)
+
+- [Docs](https://learn.chatgpt.com/docs)
+- [Use cases](https://learn.chatgpt.com/use-cases)
+
+## status.openai.com (1 pages en anglais)
+
+- [status.openai.com](https://status.openai.com/)
+
+## www.instagram.com (1 pages en anglais)
+
+- [Openai](https://www.instagram.com/openai)
+
+## www.linkedin.com (1 pages en anglais)
+
+- [Openai](https://www.linkedin.com/company/openai)
+
+## www.youtube.com (1 pages en anglais)
+
+- [OpenAI](https://www.youtube.com/OpenAI)
+
+## x.com (2 pages en anglais)
+
+- [OpenAI](https://x.com/OpenAI)
+- [OpenAIDevs](https://x.com/OpenAIDevs)

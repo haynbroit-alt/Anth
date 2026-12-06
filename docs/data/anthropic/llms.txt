@@ -1,6 +1,6 @@
-# Atlas Anthropic — index machine-lisible de tout ce qui existe chez Anthropic
+# Atlas Anthropic — index machine-lisible de tout ce qui existe publiquement chez Anthropic
 
-> Généré le 2026-12-06 — 25592 URL (dont 7077 en anglais) sur 20 sites. Source : sitemaps officiels + pages hub.
+> Généré le 2026-12-06 — 25592 URL (dont 7077 en anglais) sur 20 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
