@@ -41,6 +41,13 @@ INST = {"anthropic": ["I4387930290"], "openai": ["I4210161460"], "google": ["I42
         "allenai": ["I4210156221"], "amazon": ["I1311688040"], "mistral": ["I4390039361"],
         "cohere": ["I4401726847"], "huggingface": ["I4387154989"], "deepseek": ["I4405257960"],
         "xai": ["I4401726768"], "databricks": ["I4401726825"]}
+GH = {"anthropic": ["anthropics"], "openai": ["openai"], "google": ["google-deepmind", "google-research"],
+      "meta": ["facebookresearch", "meta-llama"], "microsoft": ["microsoft"], "nvidia": ["NVIDIA"],
+      "huggingface": ["huggingface"], "mistral": ["mistralai"], "cohere": ["cohere-ai"], "xai": ["xai-org"],
+      "deepseek": ["deepseek-ai"], "qwen": ["QwenLM"], "allenai": ["allenai"], "apple": ["apple"], "ibm": ["IBM"],
+      "databricks": ["databricks"], "together": ["togethercomputer"], "langchain": ["langchain-ai"],
+      "ollama": ["ollama"], "vllm": ["vllm-project"], "pytorch": ["pytorch"], "stability": ["Stability-AI"],
+      "eleuther": ["EleutherAI"], "amazon": ["aws-samples", "amazon-science"]}
 JOB_RE = {
     "agents": r"\bagents?\b|agentic",
     "robotique": r"robot|embodied|manipulation",
@@ -151,6 +158,40 @@ def fetch_papers():
     return out
 
 
+# ------------------------------------------------------------------ canal GitHub
+def fetch_github():
+    """Dépôts créés sur 90 jours vs 90 jours précédents, par thème. Nécessite l'accès à api.github.com
+    (jeton GITHUB_TOKEN dans Actions). Renvoie None si l'API est fermée."""
+    tok = os.environ.get("GITHUB_TOKEN", "")
+    hdr = dict(UA, Accept="application/vnd.github+json")
+    if tok:
+        hdr["Authorization"] = "Bearer " + tok
+    c1, c0 = TODAY - dt.timedelta(days=90), TODAY - dt.timedelta(days=180)
+    out, ok = {}, 0
+    for pid, names in GH.items():
+        e = {"recent": 0, "prior": 0, "themes": {t: {"recent": 0, "prior": 0} for t in THEMES}}
+        try:
+            for n in names:
+                req = ur.Request("https://api.github.com/orgs/%s/repos?sort=created&direction=desc&per_page=100&type=public" % n, headers=hdr)
+                with ur.urlopen(req, timeout=30) as r:
+                    repos = json.loads(r.read())
+                for rp in repos:
+                    d = L.parse_date(rp.get("created_at", ""))
+                    if not d or d <= c0 or rp.get("fork"):
+                        continue
+                    w = "recent" if d > c1 else "prior"
+                    e[w] += 1
+                    txt = " ".join([rp.get("name", ""), rp.get("description") or "", " ".join(rp.get("topics", []))]).lower()
+                    for k, rx in JOB_RE.items():
+                        if re.search(rx, txt):
+                            e["themes"][k][w] += 1
+            out[pid] = e
+            ok += 1
+        except Exception:  # noqa: BLE001
+            continue
+    return out if ok else None
+
+
 # ------------------------------------------------------------------- canal site
 def site_window(dated, tag, a, b):
     """(pages du thème, pages datées) dans ]a, b]"""
@@ -177,9 +218,10 @@ def main():
     jobs = fetch_jobs()
     hist = update_history(jobs)
     papers = fetch_papers()
+    gh = fetch_github()
     status = {"site": "OK", "emploi": "%d organisations" % sum(1 for v in jobs.values() if "total" in v),
               "articles": "%d organisations" % sum(1 for v in papers["orgs"].values() if "total" in v),
-              "brevets": "NON RÉALISÉ (clé d'API requise)", "github": "NON RÉALISÉ (API fermée dans cet environnement ; à tester dans GitHub Actions)"}
+              "brevets": "NON RÉALISÉ (clé d'API requise)", "github": ("%d organisations" % len(gh)) if gh else "NON DISPONIBLE ici (API fermée ; code écrit, non testé ; à valider dans GitHub Actions)"}
 
     # part moyenne des offres par thème (pairs)
     peers = {p: v for p, v in jobs.items() if v.get("total", 0) >= 50}
@@ -217,9 +259,15 @@ def main():
                 det["articles"] = {"recent": th["recent"], "avant": th["prior"], "ratio": round(ratio, 1)}
                 if th["recent"] >= 15 and ratio >= 1.5:
                     ch.append("articles")
+            gv = (gh or {}).get(p)
+            if gv and gv["recent"] + gv["prior"] >= 10:
+                th = gv["themes"][t]
+                det["github"] = {"recent": th["recent"], "avant": th["prior"]}
+                if th["recent"] >= 4 and th["recent"] >= 2 * max(th["prior"], 1):
+                    ch.append("github")
             if not ch:
                 continue
-            other_available = ("emploi" in det) or ("articles" in det)
+            other_available = any(k in det for k in ("emploi", "articles", "github"))
             if len(ch) >= 2:
                 kind = "CONFIRMÉ"
             elif ch == ["site"]:

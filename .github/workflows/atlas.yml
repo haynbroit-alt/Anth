@@ -20,6 +20,8 @@ jobs:
         with:
           python-version: "3.12"
       - name: Collecte + fusion + enrichissement
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           fail=0
           for f in crawler/profiles/*.json; do
@@ -29,6 +31,7 @@ jobs:
           done
           python3 crawler/landscape.py || fail=1
           python3 crawler/signals.py || fail=1
+          python3 crawler/opportunities.py || fail=1
           exit $fail
       - name: Enregistrer si quelque chose a changé
         run: |

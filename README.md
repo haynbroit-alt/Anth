@@ -25,6 +25,10 @@ Produit `docs/data/landscape.json` à partir des données collectées : technolo
 
 Détecte les virages stratégiques en croisant des canaux indépendants : pages du site (communication), offres d'emploi (Greenhouse/Ashby), publications (OpenAlex). Classement CONFIRMÉ / PRÉCOCE / COMMUNICATION / NON VÉRIFIÉ ; **registre de prédictions** (`docs/data/signals/ledger.json`, jamais modifié sauf résolution à 180 jours) ; **test rétrospectif** de la règle « le site monte ». Non réalisés : brevets (clé requise), dépôts GitHub (à tester dans Actions).
 
+## Opportunités (`crawler/opportunities.py`)
+
+Classe les thèmes où un signal précoce existe alors que peu d'acteurs en parlent, puis associe à chacun un **test de revenu** : prépaiement encaissé sous 21 jours, sinon la piste est écartée. Prouvé (données) et hypothèse (acheteur, prix, probabilité) sont séparés. Le registre d'encaissements est `docs/data/signals/revenue.json`. Le canal GitHub est codé mais non testé hors GitHub Actions ; brevets non réalisés (clé d'API requise).
+
 ## Fusion + mise à jour automatique
 
 Chaque exécution :
