@@ -21,6 +21,10 @@ Un seul moteur qui cartographie **tout ce qui existe publiquement** chez 26 orga
 
 Produit `docs/data/landscape.json` à partir des données collectées : technologies communes, thèmes délaissés ou en recul, tendances, différences de stratégie, pistes de marché (**hypothèses**). Garde-fous : une organisation dont les pages n'ont pas de vraie date de publication voit ses tendances déclarées *inconnues* ; les descriptions répétées sur toutes les pages d'un site sont ignorées ; les limites sont affichées dans l'onglet Analyse.
 
+## Signaux précoces (`crawler/signals.py`)
+
+Détecte les virages stratégiques en croisant des canaux indépendants : pages du site (communication), offres d'emploi (Greenhouse/Ashby), publications (OpenAlex). Classement CONFIRMÉ / PRÉCOCE / COMMUNICATION / NON VÉRIFIÉ ; **registre de prédictions** (`docs/data/signals/ledger.json`, jamais modifié sauf résolution à 180 jours) ; **test rétrospectif** de la règle « le site monte ». Non réalisés : brevets (clé requise), dépôts GitHub (à tester dans Actions).
+
 ## Fusion + mise à jour automatique
 
 Chaque exécution :

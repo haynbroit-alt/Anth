@@ -38,8 +38,8 @@ h1 small{font:400 10px var(--f-m);color:var(--mute);letter-spacing:.04em;text-tr
 main{flex:1;min-height:0;position:relative}
 .view{position:absolute;inset:0;display:none;overflow:auto;-webkit-overflow-scrolling:touch}
 .view.on{display:block}
-nav{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);background:var(--panel);padding-bottom:env(safe-area-inset-bottom)}
-nav button{padding:11px 2px 10px;font:600 11px var(--f-b);color:var(--mute);display:flex;flex-direction:column;align-items:center;gap:3px;border-top:2px solid transparent}
+nav{display:grid;grid-template-columns:repeat(6,1fr);border-top:1px solid var(--line);background:var(--panel);padding-bottom:env(safe-area-inset-bottom)}
+nav button{padding:11px 0 10px;font:600 10px var(--f-b);min-width:0;overflow:hidden;color:var(--mute);display:flex;flex-direction:column;align-items:center;gap:3px;border-top:2px solid transparent}
 nav button svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 nav button[aria-selected="true"]{color:var(--amber);border-top-color:var(--amber)}
 /* carte */
@@ -137,13 +137,15 @@ details.cav li{margin:4px 0 0 16px}
     </div>
   </section>
   <section class="view" id="v-ana" aria-label="Analyse comparée"><div class="wrap" id="anaBody"><div class="empty">Chargement de l'analyse…</div></div></section>
+  <section class="view" id="v-sig" aria-label="Signaux"><div class="wrap" id="sigBody"><div class="empty">Chargement des signaux…</div></div></section>
   <section class="view" id="v-new" aria-label="Nouveautés"><div class="wrap" id="newBody"></div></section>
 </main>
 <nav role="tablist" aria-label="Sections">
   <button role="tab" data-v="carte" aria-selected="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.5"/><circle cx="5" cy="6" r="1.8"/><circle cx="19" cy="7" r="1.8"/><circle cx="17" cy="19" r="1.8"/><path d="M10 11 6 7M14 11l4-3M13 14l3 4"/></svg>Carte</button>
-  <button role="tab" data-v="conf" aria-selected="false"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg>Conférences</button>
+  <button role="tab" data-v="conf" aria-selected="false"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg>Confér.</button>
   <button role="tab" data-v="search" aria-selected="false"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg>Chercher</button>
   <button role="tab" data-v="ana" aria-selected="false"><svg viewBox="0 0 24 24"><path d="M5 20V10M12 20V4M19 20v-7"/></svg>Analyse</button>
+  <button role="tab" data-v="sig" aria-selected="false"><svg viewBox="0 0 24 24"><path d="M2 12h4l3-8 4 16 3-8h6"/></svg>Signaux</button>
   <button role="tab" data-v="new" aria-selected="false"><svg viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M18 6l-2.5 2.5M8.5 15.5 6 18"/></svg>Nouveau</button>
 </nav>
 <script>
@@ -153,7 +155,7 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",
 const fold=s=>s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
 const SOCIAL={"x.com":"X","github.com":"GitHub","www.linkedin.com":"LinkedIn","www.youtube.com":"YouTube","www.instagram.com":"Instagram","www.facebook.com":"Facebook","claude.ai":"claude.ai"};
 const hn=h=>(D&&D.meta.labels&&D.meta.labels[h])||SOCIAL[h]||h;
-const HASH=(location.hash||"").slice(1).match(/^([a-z0-9]+)-(carte|conf|search|new|ana)$/);
+const HASH=(location.hash||"").slice(1).match(/^([a-z0-9]+)-(carte|conf|search|new|ana|sig)$/);
 const PID=HASH?HASH[1]:"anthropic";
 const MOIS=["janv.","févr.","mars","avr.","mai","juin","juil.","août","sept.","oct.","nov.","déc."];
 let D=null, R=[], HOSTS=[], CL=[];
@@ -186,7 +188,7 @@ function show(v){
   if(v==="carte") resize();
 }
 document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>show(b.dataset.v));
-function route(){const m=(location.hash||"").slice(1).match(/^(?:([a-z0-9]+)-)?(carte|conf|search|new|ana)$/);if(m&&m[1]&&m[1]!==PID){location.reload();return}show(m?m[2]:"carte");}
+function route(){const m=(location.hash||"").slice(1).match(/^(?:([a-z0-9]+)-)?(carte|conf|search|new|ana|sig)$/);if(m&&m[1]&&m[1]!==PID){location.reload();return}show(m?m[2]:"carte");}
 addEventListener("hashchange",route);
 
 /* ----------------------------------------------------------------- recherche */
@@ -419,7 +421,27 @@ async function initAna(){
   h+=L.opportunities.map(o=>`<div class="card"><h3><span class="badge">HYPOTHÈSE</span>${esc(TG(o.tag))}</h3><p style="-webkit-line-clamp:unset;display:block">${esc(o.piste)}.</p><div class="meta"><span>${esc(o.preuve)}</span>${o.couvert_par.length?`<span>couvert par : ${o.couvert_par.map(esc).join(", ")}</span>`:""}</div></div>`).join("")||'<div class="empty">Aucun écart net avec les seuils retenus.</div>';
   $("#anaBody").innerHTML=h;
 }
+
+async function initSig(){
+  let S;try{const r=await fetch("data/signals.json");if(!r.ok)throw 0;S=await r.json()}catch(e){$("#sigBody").innerHTML='<div class="empty">Signaux indisponibles : lancez <code>python3 crawler/signals.py</code>.</div>';return}
+  const B=S.backtest,R=S.registre,pc=x=>x==null?"n/d":Math.round(100*x)+" %";
+  const KD={"CONFIRMÉ":"≥ 2 canaux indépendants concordent","PRÉCOCE":"emploi ou articles bougent, le site ne suit pas encore","COMMUNICATION":"seul le site monte, les autres canaux restent plats","NON VÉRIFIÉ":"seul le site monte, aucun autre canal disponible"};
+  const CN={"site":"site","emploi":"offres d'emploi","articles":"publications"};
+  let h=`<p class="note">Calcul du ${esc(S.generated)}. Un virage n'est retenu comme réel que si plusieurs canaux indépendants bougent ensemble. Toutes les recommandations sont des <span class="badge">HYPOTHÈSE</span>.</p>
+  <h2 class="sec">Fiabilité mesurée</h2>
+  <div class="card"><h3>Test sur le passé (site seul)</h3><p style="-webkit-line-clamp:unset;display:block">Règle : « la part d'un thème sur le site fait ×1,8 en 6 mois ». Épreuve : la part gagne-t-elle encore ×1,3 les 6 mois suivants ?<br><b>Thèmes qui montaient : ${pc(B.taux_signal)}</b> réussissent (sur ${B.n_signal}). <b>Thèmes qui ne montaient pas : ${pc(B.taux_controle)}</b> (sur ${B.n_controle}).<br>${B.taux_signal!=null&&B.taux_controle!=null&&B.taux_signal<B.taux_controle?"Lecture : une hausse récente sur le site ne prédit PAS la suite, elle retombe plutôt. C'est pourquoi la vérification par d'autres canaux compte.":"Lecture : la hausse récente se prolonge au moins autant que les autres."} Échantillon petit : indicatif.</p></div>
+  <div class="card"><h3>Registre des prédictions</h3><p style="-webkit-line-clamp:unset;display:block">${R.total} prédictions enregistrées, ${R.ouverts} ouvertes, ${R.réalisés} réalisées, ${R.manqués} manquées. Première échéance dans ${"180"} jours. Chaque signal ci-dessous y est inscrit avec sa date et n'est jamais modifié.</p></div>
+  <details class="cav"><summary>Canaux et limites (à lire)</summary><ul>${Object.entries(S.canaux).map(([k,v])=>`<li><b>${esc(k)}</b> : ${esc(v)}</li>`).join("")}${S.limites.map(c=>`<li>${esc(c)}</li>`).join("")}<li>Offres d'emploi : on mesure la concentration par rapport aux pairs à un instant donné, pas encore une variation.</li></ul></details>`;
+  const kinds=["CONFIRMÉ","PRÉCOCE","COMMUNICATION","NON VÉRIFIÉ"];
+  kinds.forEach(k=>{const L=S.signaux.filter(s=>s.kind===k);if(!L.length)return;
+    h+=`<h2 class="sec">${esc(k)} <i>${L.length}</i></h2><p class="note">${esc(KD[k])}.</p>`;
+    h+=L.slice(0,k==="COMMUNICATION"||k==="NON VÉRIFIÉ"?6:14).map(s=>{const d=s["détail"];
+      const ln=[];if(d.site)ln.push(`site : ${d.site.avant} → ${d.site.recent} pages (×${d.site.ratio})`);if(d.emploi)ln.push(`emploi : ${d.emploi.offres}/${d.emploi.sur} offres (×${d.emploi.lift} vs pairs)`);if(d.articles)ln.push(`articles : ${d.articles.avant} → ${d.articles.recent} (×${d.articles.ratio})`);
+      return `<div class="card"><h3>${esc(s.name)} · ${esc(TG(s.tag))}</h3><p style="-webkit-line-clamp:unset;display:block">${ln.map(esc).join("<br>")}</p><p style="-webkit-line-clamp:unset;display:block"><b>À surveiller :</b> ${esc(s.action.surveiller)}<br><b>À faire :</b> ${esc(s.action.faire)}</p><div class="meta"><span>${s.canaux.map(c=>esc(CN[c])).join(" + ")}</span></div></div>`}).join("");});
+  $("#sigBody").innerHTML=h;
+}
 initAna();
+initSig();
 load();
 </script>
 </body>
