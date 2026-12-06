@@ -1,4 +1,4 @@
-{"meta":{"version":1,"profile":"xai","name":"xAI / Grok","root":"xAI / Grok","labels":{"docs.x.ai":"Docs API","grok.com":"Grok","x.ai":"x.ai"},"generated":"2026-12-06","run":6,"total":1084,"live":1084,"sources":{"docs":612,"grok":371,"docs-home":97,"grok-home":2},"enriched":1070},
+{"meta":{"version":1,"profile":"xai","name":"xAI / Grok","root":"xAI / Grok","labels":{"docs.x.ai":"Docs API","grok.com":"Grok","x.ai":"x.ai"},"generated":"2026-12-06","run":7,"total":1084,"live":1084,"sources":{"docs":612,"grok":371,"docs-home":97,"grok-home":6},"enriched":1070},
 "items":{
 "https://console.x.ai/":{"d":"","e":0,"f":"2026-12-06","g":[],"h":"console.x.ai","k":"home","l":"en","s":"(accueil)","src":"docs-home","t":"console.x.ai","v":"2026-12-06"},
 "https://console.x.ai/playground/voice/agent":{"d":"","e":0,"f":"2026-12-06","g":["agents","multimodal"],"h":"console.x.ai","k":"playground","l":"en","s":"playground","src":"docs-home","t":"Agent","v":"2026-12-06"},

@@ -1,8 +1,8 @@
-{"meta":{"generated":"2026-12-06","run":1,"total":4754,"live":4754,"hosts":["www.databricks.com","twitter.com","www.facebook.com","www.linkedin.com","www.youtube.com"],"profile":"databricks","name":"Databricks","root":"Databricks","labels":{"www.databricks.com":"www.databricks.com"},"per_host_all_langs":{"www.databricks.com":4750,"twitter.com":1,"www.facebook.com":1,"www.linkedin.com":1,"www.youtube.com":1},"langs":{"en":4750,"de":1,"es":1,"fr":1,"it":1},"sources":{"blog":4655,"home":101},"enriched":400},"cols":["p","h","k","s","t","x","d","ev","g","f","cf","src"],"rows":[
+{"meta":{"generated":"2026-12-06","run":2,"total":4754,"live":4754,"hosts":["www.databricks.com","twitter.com","www.facebook.com","www.linkedin.com","www.youtube.com"],"profile":"databricks","name":"Databricks","root":"Databricks","labels":{"www.databricks.com":"www.databricks.com"},"per_host_all_langs":{"twitter.com":1,"www.databricks.com":4750,"www.facebook.com":1,"www.linkedin.com":1,"www.youtube.com":1},"langs":{"en":4750,"de":1,"es":1,"fr":1,"it":1},"sources":{"blog":4655,"home":101},"enriched":1400},"cols":["p","h","k","s","t","x","d","ev","g","f","cf","src"],"rows":[
 ["/",0,"home","(accueil)","www.databricks.com","","","","","2026-12-06","","home"],
 ["/500",0,"500","500","500","","","","","2026-12-06","","blog"],
 ["/500.html",0,"500.html","500.html","500","","","","","2026-12-06","","blog"],
-["/ai-days",0,"ai-days","ai-days","Ai days","","","","","2026-12-06","","home"],
+["/ai-days",0,"ai-days","ai-days","Databricks AI Days","Coming to a city near you | March–May","","","","2026-12-06","","home"],
 ["/blog",0,"blog","blog","Blog","","","","","2026-12-06","","blog"],
 ["/blog/10-data-warehouse-migration-myths-blocking-ai-readiness-and-your-blueprint-seamless",0,"blog","blog","10 data warehouse migration myths blocking ai readiness and your blueprint seamless","","","","","2026-12-06","","blog"],
 ["/blog/10-trillion-samples-day-scaling-beyond-traditional-monitoring-infra-databricks",0,"blog","blog","10 trillion samples day scaling beyond traditional monitoring infra databricks","","","","","2026-12-06","","blog"],

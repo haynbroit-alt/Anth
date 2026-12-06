@@ -25,8 +25,8 @@
 - [vLLM Singapore Meetup: Faster Prefill, Agent-Written Kernels and the Road to Vera Rubin - PyTorch](https://pytorch.org/blog/vllm-singapore-meetup-faster-prefill-agent-written-kernels-and-the-road-to-vera-rubin) — TL;DR At the Singapore vLLM meetup, engineers from Inferact, NVIDIA, and Alibaba Cloud showcased how the community is advancing open source AI inference through pipeline parallelism optimizations, agent-written kernels, real-time...
 - [ExecuTorch-TensorRT: PyTorch Robot Policies at NVIDIA TensorRT Speed - PyTorch](https://pytorch.org/blog/executorch-tensorrt-pytorch-robot-policies-at-nvidia-tensorrt-speed) — TL;DR With Torch-TensorRT 2.15 and ExecuTorch 1.6 you can compile a PyTorch model with TensorRT, save it as an ExecuTorch program, and run it from C++ or Python without loading...
 - [Celebrating the 2026 PyTorch Foundation Contributor Award Winners and Nominees - PyTorch](https://pytorch.org/blog/2026-pytorch-foundation-contributor-awards) — Meet the 15 winners and 11 nominees of the 2026 PyTorch Foundation Contributor Awards, recognizing contributions to PyTorch, vLLM, Ray, and DeepSpeed.
-- [Integrating SGLang into Spyre in Under a Week with AI - PyTorch](https://pytorch.org/blog/integrating-sglang-into-spyre-in-under-a-week-with-ai) — TL;DR With help from AI coding agents, our two-person team integrated SGLang with IBM Spyre in less than a week, building a plugin of roughly 1,500 lines. Existing Spyre support...
 - [Fast by Default: Compile-Time Heuristics for Helion Kernels - PyTorch](https://pytorch.org/blog/fast-by-default-compile-time-heuristics-for-helion-kernels) — TL;DR Helion now uses compile-time heuristics that analyze a kernel’s IR and dataflow to pick fast settings without slow autotuning. It classifies the kernel as matmul, reduction, or pointwise and...
+- [Integrating SGLang into Spyre in Under a Week with AI - PyTorch](https://pytorch.org/blog/integrating-sglang-into-spyre-in-under-a-week-with-ai) — TL;DR With help from AI coding agents, our two-person team integrated SGLang with IBM Spyre in less than a week, building a plugin of roughly 1,500 lines. Existing Spyre support...
 - [Training a 1T-Parameter MoE on EU public infrastructure with PyTorch and TorchTitan - PyTorch](https://pytorch.org/blog/training-a-1t-parameter-moe-on-eu-public-infrastructure-with-pytorch-and-torchtitan) — TL;DR Scaling pretraining for a ~1-trillion-parameter Mixture-of-Experts (MoE) model on shared, public infrastructure was previously considered unfeasible due to unique architectural and interconnect bottlenecks. However, by leveraging the 
 - [Ambassadors](https://pytorch.org/programs/ambassadors)
 - [ExecuTorch WebGPU: PyTorch Models on the GPU, in the Browser - PyTorch](https://pytorch.org/blog/executorch-webgpu-pytorch-models-on-the-gpu-in-the-browser) — TL;DR PyTorch models now run in the web browser on the GPU through ExecuTorch, with no conversion to another framework’s format. You export with torch.export to an ExecuTorch .pte file,...
@@ -39,8 +39,8 @@
 - [PyTorch 2.15 Release Blog - PyTorch](https://pytorch.org/blog/pytorch-2-15-release-blog) — Explore PyTorch 2.15, featuring a rewritten NCCL backend by default, NVGEMM decode improvements, FP8 on Apple Silicon, and expanded platform support.
 - [Get Started Locally - PyTorch](https://pytorch.org/get-started/locally) — Set up PyTorch easily with local installation or supported cloud platforms.
 - [Previous PyTorch Versions - PyTorch](https://pytorch.org/get-started/previous-versions) — Access and install previous PyTorch versions, including binaries and instructions for all platforms.
-- [Schedule Live! See What’s on the PyTorch Day Japan Agenda - PyTorch](https://pytorch.org/blog/schedule-live-see-whats-on-the-pytorch-day-japan-agenda) — Join us in Tokyo on December 10 for a full day dedicated to the open source AI ecosystem and the technologies shaping the future of AI. Proudly hosted by the...
 - [PyTorch Foundation - PyTorch](https://pytorch.org/) — PyTorch Foundation is the deep learning community home for the open source PyTorch framework and ecosystem.
+- [Schedule Live! See What’s on the PyTorch Day Japan Agenda - PyTorch](https://pytorch.org/blog/schedule-live-see-whats-on-the-pytorch-day-japan-agenda) — Join us in Tokyo on December 10 for a full day dedicated to the open source AI ecosystem and the technologies shaping the future of AI. Proudly hosted by the...
 - [PyTorch Ambassador Program – Application Process - PyTorch](https://pytorch.org/programs/ambassadors/application-process)
 - [Meet the 2026 PyTorch Foundation Ambassadors - PyTorch](https://pytorch.org/blog/meet-the-2026-pytorch-foundation-ambassadors)
 - [Optimizing Streaming Speech Recognition on Arm® Edge Devices with ExecuTorch - PyTorch](https://pytorch.org/blog/optimizing-streaming-speech-recognition-on-arm-edge-devices-with-executorch) — When you’re speaking to a device, you expect text to appear as you talk. That makes streaming automatic speech recognition (ASR) a different challenge from batch transcription, where the model...
@@ -53,16 +53,16 @@
 - [Contributor Award - PyTorch](https://pytorch.org/contributor-award)
 - [PyTorch Foundation Contributor Awards - PyTorch](https://pytorch.org/contributor-awards)
 - [A Ray-Focused Guide to PyTorch Conference North America - PyTorch](https://pytorch.org/blog/a-ray-focused-guide-to-pytorch-conference-north-america) — TL;DR In only a few weeks, PyTorch Conference North America 2026 will begin in San Jose, bringing together the open source AI community to share ideas and collaborate. If you’ve...
+- [Alibaba Cloud, Ant Group, Cambricon and Huawei Come Together in Shanghai to Advance the Open Source AI Stack at PyTorch Conference China - PyTorch](https://pytorch.org/blog/alibaba-cloud-ant-group-cambricon-and-huawei-come-together-in-shanghai-to-advance-the-open-source-ai-stack-at-pytorch-conference-china) — China’s leading AI technology companies Alibaba Cloud, Cambricon and Ant Group join the PyTorch Foundation as members Summary Alibaba Cloud and Cambricon joined the PyTorch Foundation as Platinum members, and...
 - [From ktir to spyrecode an mlir dataflow backend for ibm spyre](https://pytorch.org/blog/from-ktir-to-spyrecode-an-mlir-dataflow-backend-for-ibm-spyre)
 - [Introducing torchneuron native pytorch backend for aws trainium](https://pytorch.org/blog/introducing-torchneuron-native-pytorch-backend-for-aws-trainium)
-- [Alibaba Cloud, Ant Group, Cambricon and Huawei Come Together in Shanghai to Advance the Open Source AI Stack at PyTorch Conference China - PyTorch](https://pytorch.org/blog/alibaba-cloud-ant-group-cambricon-and-huawei-come-together-in-shanghai-to-advance-the-open-source-ai-stack-at-pytorch-conference-china) — China’s leading AI technology companies Alibaba Cloud, Cambricon and Ant Group join the PyTorch Foundation as members Summary Alibaba Cloud and Cambricon joined the PyTorch Foundation as Platinum members, and...
 - [Nebius Joins the PyTorch Foundation as a Platinum Member - PyTorch](https://pytorch.org/blog/nebius-joins-the-pytorch-foundation-as-a-platinum-member) — The PyTorch Foundation, the vendor-neutral home for the open source intelligence layer, is announcing today that Nebius has joined as a Platinum member. Nebius, the AI cloud company, is building...
 - [Nscale Joins the PyTorch Foundation as a Platinum Member - PyTorch](https://pytorch.org/blog/nscale-joins-the-pytorch-foundation-as-a-platinum-member) — London, U. K., 20 October 2026 – The PyTorch Foundation, the vendor-neutral home for the open source intelligence layer, is announcing today that Nscale has joined as a Platinum member....
 - [PyTorch Foundation Welcomes Nine New Members As Momentum Builds Around Open Source AI Center of Gravity - PyTorch](https://pytorch.org/blog/pytorch-foundation-welcomes-nine-new-members-as-momentum-builds-around-open-source-ai-center-of-gravity) — New Platinum members include Nebius, Nscale and Shopify, deepening the PyTorch Foundation’s role as the intelligence layer for open source AI development Summary The PyTorch Foundation announced nine new members,...
 - [PyTorch Foundation - PyTorch](https://pytorch.org/foundation) — Learn how the PyTorch Foundation supports collaboration and growth in the deep learning ecosystem.
 - [One Search, Two Layers: Compiler Controls Inside PyTorch Helion using NVIDIA CompileIQ - PyTorch](https://pytorch.org/blog/one-search-two-layers-compiler-controls-inside-pytorch-helion-using-nvidia-compileiq) — With Helion’s release last year, it aimed at enabling developers to write GPU kernels in PyTorch-native Python and let its powerful autotuner do the work that used to require hand-written...
-- [PyTorch Foundation Ambassador Program Standards of Excellence - PyTorch](https://pytorch.org/pytorch-foundation-ambassador-program-standards-of-excellence) — Why Are We Establishing Standards of Excellence? The PyTorch Foundation Ambassador Program recognizes outstanding contributors who actively support and grow the PyTorch Foundation projects and community. As an ambassador, you...
 - [Community Hub - PyTorch](https://pytorch.org/community-hub)
+- [PyTorch Foundation Ambassador Program Standards of Excellence - PyTorch](https://pytorch.org/pytorch-foundation-ambassador-program-standards-of-excellence) — Why Are We Establishing Standards of Excellence? The PyTorch Foundation Ambassador Program recognizes outstanding contributors who actively support and grow the PyTorch Foundation projects and community. As an ambassador, you...
 - [Bringing Elastically Deterministic Data Loading to TorchTitan with Zephon - PyTorch](https://pytorch.org/blog/bringing-elastically-deterministic-data-loading-to-torchtitan-with-zephon) — Zephon integrates with TorchTitan to preprocess training data on the fly and preserve identical global batches across GPU counts when the data recipe stays fixed.
 - [Bringing ExecuTorch to Arm Cortex-M CPUs - PyTorch](https://pytorch.org/blog/bringing-executorch-to-arm-cortex-m-cpus) — TL;DR Deploying PyTorch models on microcontrollers has historically required converting to other framework formats, maintaining separate toolchains, and debugging cross-framework numerical mismatches. ExecuTorch eliminates this conversion s
 - [Muse Spark Is Now an Open-Weights Model - PyTorch](https://pytorch.org/blog/muse-spark-open) — Meta releases Muse Spark Open with Helion kernels for inference and TorchTitan support for supervised fine-tuning and reinforcement learning.
@@ -70,11 +70,11 @@
 
 ## discuss.pytorch.org (1 pages en anglais)
 
-- [discuss.pytorch.org](https://discuss.pytorch.org/)
+- [PyTorch Forums](https://discuss.pytorch.org/) — A place to discuss PyTorch code, issues, install, research
 
 ## docs.pytorch.org (1 pages en anglais)
 
-- [Recipes index](https://docs.pytorch.org/tutorials/recipes_index.html)
+- [Recipes — PyTorch Tutorials 2.15.0+cu132 documentation](https://docs.pytorch.org/tutorials/recipes_index.html)
 
 ## github.com (1 pages en anglais)
 
@@ -82,7 +82,7 @@
 
 ## landscape.pytorch.org (1 pages en anglais)
 
-- [landscape.pytorch.org](https://landscape.pytorch.org/)
+- [PyTorch Landscape](https://landscape.pytorch.org/)
 
 ## twitter.com (1 pages en anglais)
 

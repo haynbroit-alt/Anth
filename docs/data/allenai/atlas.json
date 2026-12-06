@@ -1,4 +1,4 @@
-{"meta":{"version":1,"profile":"allenai","name":"Allen AI (AI2)","root":"Allen AI (AI2)","labels":{"allenai.org":"allenai.org"},"generated":"2026-12-06","run":1,"total":337,"live":337,"sources":{"main":334,"home":39},"enriched":336},
+{"meta":{"version":1,"profile":"allenai","name":"Allen AI (AI2)","root":"Allen AI (AI2)","labels":{"allenai.org":"allenai.org"},"generated":"2026-12-06","run":2,"total":337,"live":337,"sources":{"main":334,"home":39},"enriched":336},
 "items":{
 "https://allenai.org/":{"d":"2026-10-23","e":1,"f":"2026-12-06","g":[],"h":"allenai.org","k":"home","l":"en","s":"(accueil)","src":"main","t":"allenai.org","v":"2026-12-06"},
 "https://allenai.org/about":{"d":"2025-11-07","e":1,"f":"2026-12-06","g":[],"h":"allenai.org","k":"about","l":"en","s":"about","src":"main","t":"About","v":"2026-12-06"},

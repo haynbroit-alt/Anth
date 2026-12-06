@@ -30,21 +30,22 @@
 ## www.together.ai (711 pages en anglais)
 
 - [www.together.ai](https://www.together.ai/)
-- [Research](https://www.together.ai/research)
-- [Deepseek v4 1 flash](https://www.together.ai/models/deepseek-v4-1-flash)
-- [Deepseek v4 pro](https://www.together.ai/models/deepseek-v4-pro)
 - [Batch llm inference](https://www.together.ai/blog/batch-llm-inference)
 - [Nvidia h100 price](https://www.together.ai/blog/nvidia-h100-price)
 - [Open source llms](https://www.together.ai/blog/open-source-llms)
 - [Serverless ai inference](https://www.together.ai/blog/serverless-ai-inference)
-- [Gpu clusters](https://www.together.ai/gpu-clusters)
+- [Deepseek v4 1 flash](https://www.together.ai/models/deepseek-v4-1-flash)
+- [Deepseek v4 pro](https://www.together.ai/models/deepseek-v4-pro)
+- [Research](https://www.together.ai/research)
 - [Contact Sales | Together AI](https://www.together.ai/contact-sales) — Ready to build on the AI Native Cloud? Talk to our team about GPU clusters, inference, fine-tuning, and production AI workloads.
-- [Pricing](https://www.together.ai/pricing)
-- [Post training](https://www.together.ai/post-training)
+- [NeurIPS Sydney | Together AI](https://www.together.ai/events/neurips-2026) — Join Together AI at NeurIPS 2026, starting December 6 in Sydney, Australia. Meet our research team and see what we are building in open-source AI.
+- [Gpu clusters](https://www.together.ai/gpu-clusters)
 - [Preemptible](https://www.together.ai/gpu-clusters/preemptible)
 - [Step 5](https://www.together.ai/models/step-5)
-- [NeurIPS Sydney | Together AI](https://www.together.ai/events/neurips-2026) — Join Together AI at NeurIPS 2026, starting December 6 in Sydney, Australia. Meet our research team and see what we are building in open-source AI.
-- [Serverless inference](https://www.together.ai/serverless-inference)
+- [Post training](https://www.together.ai/post-training)
+- [Pricing](https://www.together.ai/pricing)
+- [GTC Berlin | Together AI](https://www.together.ai/events/gtc-berlin-2026) — Together AI was a platinum sponsor at GTC Berlin, October 20–22, 2026. Watch booth talks, customer stories and session recordings on demand.
+- [The Science of Speed | Together AI](https://www.together.ai/events/the-science-of-speed) — Together AI, DTCP, and NVIDIA host AI leaders in a private waterfront chalet in San Francisco, front row for the Fleet Week Blue Angels air show.
 - [Deepseek v4 1 flash 1017](https://www.together.ai/models/deepseek-v4-1-flash-1017)
 - [Glm 5 3 flash](https://www.together.ai/models/glm-5-3-flash)
 - [Kimi k3 1 pro](https://www.together.ai/models/kimi-k3-1-pro)
@@ -56,12 +57,11 @@
 - [Qwen3 6 35b a3b fp8](https://www.together.ai/models/qwen3-6-35b-a3b-fp8)
 - [Qwen3 8 27b](https://www.together.ai/models/qwen3-8-27b)
 - [Step 5 preview](https://www.together.ai/models/step-5-preview)
-- [GTC Berlin | Together AI](https://www.together.ai/events/gtc-berlin-2026) — Together AI was a platinum sponsor at GTC Berlin, October 20–22, 2026. Watch booth talks, customer stories and session recordings on demand.
-- [The Science of Speed | Together AI](https://www.together.ai/events/the-science-of-speed) — Together AI, DTCP, and NVIDIA host AI leaders in a private waterfront chalet in San Francisco, front row for the Fleet Week Blue Angels air show.
+- [Serverless inference](https://www.together.ai/serverless-inference)
 - [About Us | Together AI](https://www.together.ai/about-us) — Meet the team building the AI Native Cloud. Together AI is the full-stack platform for production AI, powered by cutting-edge systems research.
+- [Road to together compiler](https://www.together.ai/blog/road-to-together-compiler)
 - [Glm 5 3](https://www.together.ai/models/glm-5-3)
 - [Kimi k3](https://www.together.ai/models/kimi-k3)
-- [Road to together compiler](https://www.together.ai/blog/road-to-together-compiler)
 - [Deepseek r1](https://www.together.ai/models/deepseek-r1)
 - [Deepseek r1 distilled llama 70](https://www.together.ai/models/deepseek-r1-distilled-llama-70)
 - [Deepseek r1 distilled qwen 14](https://www.together.ai/models/deepseek-r1-distilled-qwen-14)

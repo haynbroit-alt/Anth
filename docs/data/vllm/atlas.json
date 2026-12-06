@@ -1,4 +1,4 @@
-{"meta":{"version":1,"profile":"vllm","name":"vLLM","root":"vLLM","labels":{"vllm.ai":"vllm.ai"},"generated":"2026-12-06","run":1,"total":313,"live":313,"sources":{"main":279,"home":42},"enriched":286},
+{"meta":{"version":1,"profile":"vllm","name":"vLLM","root":"vLLM","labels":{"vllm.ai":"vllm.ai"},"generated":"2026-12-06","run":2,"total":313,"live":313,"sources":{"main":279,"home":42},"enriched":287},
 "items":{
 "https://discuss.vllm.ai/":{"d":"","e":1,"f":"2026-12-06","g":["infra-calcul","mémoire-contexte","produit"],"h":"discuss.vllm.ai","k":"home","l":"en","s":"(accueil)","src":"home","t":"vLLM Forums","v":"2026-12-06","x":"A high-throughput and memory-efficient inference and serving engine for LLMs"},
 "https://docs.vllm.ai/":{"d":"","e":1,"f":"2026-12-06","g":[],"h":"docs.vllm.ai","k":"home","l":"en","s":"(accueil)","src":"home","t":"vLLM","v":"2026-12-06"},
@@ -29,7 +29,7 @@
 "https://github.com/vllm-project/vllm/stargazers":{"d":"","e":0,"f":"2026-12-06","g":[],"h":"github.com","k":"externe","l":"en","s":"github.com","src":"home","t":"Stargazers","v":"2026-12-06"},
 "https://perf.vllm.ai/":{"d":"","e":0,"f":"2026-12-06","g":[],"h":"perf.vllm.ai","k":"home","l":"en","s":"(accueil)","src":"home","t":"perf.vllm.ai","v":"2026-12-06"},
 "https://recipes.vllm.ai/":{"d":"","e":1,"f":"2026-12-06","g":["modèles"],"h":"recipes.vllm.ai","k":"home","l":"en","s":"(accueil)","src":"home","t":"vLLM Recipes","v":"2026-12-06","x":"Deploy any model on any hardware with vLLM. Interactive command builder for model serving."},
-"https://roadmap.vllm.ai/":{"d":"","e":0,"f":"2026-12-06","g":[],"h":"roadmap.vllm.ai","k":"home","l":"en","s":"(accueil)","src":"home","t":"roadmap.vllm.ai","v":"2026-12-06"},
+"https://roadmap.vllm.ai/":{"d":"","e":1,"f":"2026-12-06","g":[],"h":"roadmap.vllm.ai","k":"home","l":"en","s":"(accueil)","src":"home","t":"roadmap.vllm.ai","v":"2026-12-06"},
 "https://slack.vllm.ai/":{"d":"","e":1,"f":"2026-12-06","g":["économie"],"h":"slack.vllm.ai","k":"home","l":"en","s":"(accueil)","src":"home","t":"vLLM","v":"2026-12-06","x":"Join our slack workspace to discuss features, coordinate collaboration, and get to know the follow community members!"},
 "https://vllm.ai/":{"d":"2026-12-04","e":1,"f":"2026-12-06","g":["infra-calcul","modèles","mémoire-contexte","produit"],"h":"vllm.ai","k":"home","l":"en","s":"(accueil)","src":"main","t":"vLLM — Fast, Memory-Efficient LLM Inference & Serving","v":"2026-12-06","x":"High-throughput and memory-efficient inference and serving engine for Large Language Models. Deploy AI faster with state-of-the-art performance."},
 "https://vllm.ai/blog":{"d":"2026-12-04","e":1,"f":"2026-12-06","g":[],"h":"vllm.ai","k":"blog","l":"en","s":"blog","src":"main","t":"Blog","v":"2026-12-06"},

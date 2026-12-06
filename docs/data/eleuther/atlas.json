@@ -1,4 +1,4 @@
-{"meta":{"version":1,"profile":"eleuther","name":"EleutherAI","root":"EleutherAI","labels":{"eleuther.ai":"eleuther.ai"},"generated":"2026-12-06","run":1,"total":47,"live":47,"sources":{"main":20,"home":28},"enriched":42},
+{"meta":{"version":1,"profile":"eleuther","name":"EleutherAI","root":"EleutherAI","labels":{"eleuther.ai":"eleuther.ai"},"generated":"2026-12-06","run":2,"total":47,"live":47,"sources":{"main":20,"home":28},"enriched":42},
 "items":{
 "https://blog.eleuther.ai/":{"d":"","e":1,"f":"2026-12-06","g":[],"h":"blog.eleuther.ai","k":"home","l":"en","s":"(accueil)","src":"home","t":"EleutherAI Blog","v":"2026-12-06","x":"Research notes, announcements, and technical essays from EleutherAI."},
 "https://blog.eleuther.ai/aletheia-retrospective":{"d":"","e":1,"f":"2026-12-06","g":[],"h":"blog.eleuther.ai","k":"aletheia-retrospective","l":"en","s":"aletheia-retrospective","src":"home","t":"What We Learned Trying to Catch AI Liars: An Aletheia's Quest Retrospective | EleutherAI Blog","v":"2026-12-06","x":"What we learned while building black-box and white-box detectors for AI deception during Aletheia's Quest."},

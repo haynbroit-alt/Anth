@@ -1,4 +1,4 @@
-{"meta":{"version":1,"profile":"ollama","name":"Ollama","root":"Ollama","labels":{"ollama.com":"ollama.com"},"generated":"2026-12-06","run":1,"total":356,"live":356,"sources":{"main":350,"home":13},"enriched":353},
+{"meta":{"version":1,"profile":"ollama","name":"Ollama","root":"Ollama","labels":{"ollama.com":"ollama.com"},"generated":"2026-12-06","run":2,"total":356,"live":356,"sources":{"main":350,"home":13},"enriched":354},
 "items":{
 "https://docs.ollama.com/":{"d":"","e":1,"f":"2026-12-06","g":["modèles"],"h":"docs.ollama.com","k":"home","l":"en","s":"(accueil)","src":"home","t":"Ollama documentation - Ollama","v":"2026-12-06"},
 "https://github.com/ollama/ollama":{"d":"","e":0,"f":"2026-12-06","g":["modèles"],"h":"github.com","k":"externe","l":"en","s":"github.com","src":"home","t":"Ollama","v":"2026-12-06"},
@@ -352,7 +352,7 @@
 "https://ollama.com/privacy":{"d":"","e":1,"f":"2026-12-06","g":["juridique","modèles","politique"],"h":"ollama.com","k":"privacy","l":"en","s":"privacy","src":"main","t":"Privacy Policy","v":"2026-12-06","x":"Learn how Ollama handles data for local models, cloud-hosted models, accounts, and website use."},
 "https://ollama.com/search":{"d":"","e":1,"f":"2026-12-06","g":["modèles","recherche-web"],"h":"ollama.com","k":"search","l":"en","s":"search","src":"main","t":"Ollama","v":"2026-12-06","x":"Search for models on Ollama."},
 "https://ollama.com/signin":{"d":"","e":1,"f":"2026-12-06","g":["modèles"],"h":"ollama.com","k":"signin","l":"en","s":"signin","src":"home","t":"Sign in","v":"2026-12-06"},
-"https://ollama.com/signup":{"d":"","e":0,"f":"2026-12-06","g":["modèles"],"h":"ollama.com","k":"signup","l":"en","s":"signup","src":"home","t":"Signup","v":"2026-12-06"},
+"https://ollama.com/signup":{"d":"","e":1,"f":"2026-12-06","g":["modèles"],"h":"ollama.com","k":"signup","l":"en","s":"signup","src":"home","t":"Sign up","v":"2026-12-06"},
 "https://ollama.com/support":{"d":"","e":1,"f":"2026-12-06","g":["modèles"],"h":"ollama.com","k":"support","l":"en","s":"support","src":"home","t":"Support · Ollama","v":"2026-12-06","x":"Get help with Ollama, find out where to send common support requests, and learn what to include for a faster reply."},
 "https://ollama.com/terms":{"d":"","e":1,"f":"2026-12-06","g":["juridique","modèles"],"h":"ollama.com","k":"terms","l":"en","s":"terms","src":"main","t":"Terms of Service","v":"2026-12-06","x":"Terms governing Ollama's website, software, APIs, and cloud services."},
 "https://twitter.com/ollama":{"d":"","e":0,"f":"2026-12-06","g":["modèles"],"h":"twitter.com","k":"externe","l":"en","s":"twitter.com","src":"home","t":"Ollama","v":"2026-12-06"}

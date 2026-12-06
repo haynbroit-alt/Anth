@@ -24,29 +24,6 @@
 - [Staff | EleutherAI](https://eleuther.ai/staff) — Researchers, engineers, and operators supporting open AI science.
 - [Support independent AI research | EleutherAI](https://eleuther.ai/support) — Help put the tools, knowledge, and opportunity to do AI research in more people's hands.
 
-## www.eleuther.ai (20 pages en anglais)
-
-- [A Short Retrospective on the EleutherAI Summer of Open AI Research | EleutherAI](https://www.eleuther.ai/news/a-short-retrospective-on-the-eleutherai-summer-of-open-ai-research) — A look back at the first Summer of Open AI Research and what its participants accomplished
-- [EleutherAI](https://www.eleuther.ai/) — EleutherAI is a non-profit AI research lab advancing open science through models, datasets, tools, and research.
-- [News | EleutherAI](https://www.eleuther.ai/news) — EleutherAI is a non-profit AI research lab advancing open science through models, datasets, tools, and research.
-- [About EleutherAI | EleutherAI](https://www.eleuther.ai/about) — EleutherAI is a non-profit AI research lab. We train and release open models, datasets, and tools, and we study how models learn, how to measure them, and how to make open-weight systems safe.
-- [AI for Science | EleutherAI](https://www.eleuther.ai/research/ai-for-science) — Open models, datasets, and training tools that other researchers build on, from mathematical reasoning to protein structure prediction.
-- [Behavioral Safety | EleutherAI](https://www.eleuther.ai/research/behavioral-safety) — When a model's answer reflects what it knows, and when it reflects what it has learned is safe or rewarded to say.
-- [Community | EleutherAI](https://www.eleuther.ai/community) — EleutherAI is a non-profit AI research lab advancing open science through models, datasets, tools, and research.
-- [Evaluation | EleutherAI](https://www.eleuther.ai/research/evaluation) — EleutherAI's work on evaluation methods, benchmark validity, representational harms, and reproducible experiments.
-- [Interpretability Over Time | EleutherAI](https://www.eleuther.ai/research/interpretability) — How model behavior and internal structure emerge over the course of training, and what shaped them.
-- [Multilingual NLP | EleutherAI](https://www.eleuther.ai/research/multilingual) — Tokenization, data, and evaluation for languages beyond English.
-- [Multimodal | EleutherAI](https://www.eleuther.ai/research/multimodal) — Vision-language, audio, and music models.
-- [Open-Weight Safety | EleutherAI](https://www.eleuther.ai/research/open-weight-safety) — Safety methods designed for how open models are built, shared, modified, and deployed.
-- [Privacy and Security | EleutherAI](https://www.eleuther.ai/research/privacy-and-security) — Memorization, extraction, and the security properties of open systems.
-- [Putting the ability to do research in your hands | EleutherAI](https://www.eleuther.ai/research/open-models-and-data) — Open models and shared infrastructure that let researchers pursue their own questions, from our early language models to GPT-NeoX and the evaluation harness.
-- [Research at EleutherAI | EleutherAI](https://www.eleuther.ai/research) — We make AI systems legible, reproducible, and safer by training and releasing what the rest of the field needs to study them: models, datasets, evaluations, and tools.
-- [Research Library | EleutherAI](https://www.eleuther.ai/papers) — EleutherAI is a non-profit AI research lab advancing open science through models, datasets, tools, and research.
-- [Staff | EleutherAI](https://www.eleuther.ai/staff) — Researchers, engineers, and operators supporting open AI science.
-- [Summer of Open AI Research | EleutherAI](https://www.eleuther.ai/soar) — EleutherAI's five-week online research internship program
-- [Support independent AI research | EleutherAI](https://www.eleuther.ai/support) — Help put the tools, knowledge, and opportunity to do AI research in more people's hands.
-- [Training Data | EleutherAI](https://www.eleuther.ai/research/training-data) — Open training corpora, their composition, and the choices behind how they are built.
-
 ## blog.eleuther.ai (5 pages en anglais)
 
 - [EleutherAI Blog](https://blog.eleuther.ai/) — Research notes, announcements, and technical essays from EleutherAI.
@@ -72,3 +49,26 @@
 ## twitter.com (1 pages en anglais)
 
 - [AiEleuther](https://twitter.com/AiEleuther)
+
+## www.eleuther.ai (20 pages en anglais)
+
+- [EleutherAI](https://www.eleuther.ai/) — EleutherAI is a non-profit AI research lab advancing open science through models, datasets, tools, and research.
+- [News | EleutherAI](https://www.eleuther.ai/news) — EleutherAI is a non-profit AI research lab advancing open science through models, datasets, tools, and research.
+- [A Short Retrospective on the EleutherAI Summer of Open AI Research | EleutherAI](https://www.eleuther.ai/news/a-short-retrospective-on-the-eleutherai-summer-of-open-ai-research) — A look back at the first Summer of Open AI Research and what its participants accomplished
+- [About EleutherAI | EleutherAI](https://www.eleuther.ai/about) — EleutherAI is a non-profit AI research lab. We train and release open models, datasets, and tools, and we study how models learn, how to measure them, and how to make open-weight systems safe.
+- [Community | EleutherAI](https://www.eleuther.ai/community) — EleutherAI is a non-profit AI research lab advancing open science through models, datasets, tools, and research.
+- [Research Library | EleutherAI](https://www.eleuther.ai/papers) — EleutherAI is a non-profit AI research lab advancing open science through models, datasets, tools, and research.
+- [Research at EleutherAI | EleutherAI](https://www.eleuther.ai/research) — We make AI systems legible, reproducible, and safer by training and releasing what the rest of the field needs to study them: models, datasets, evaluations, and tools.
+- [AI for Science | EleutherAI](https://www.eleuther.ai/research/ai-for-science) — Open models, datasets, and training tools that other researchers build on, from mathematical reasoning to protein structure prediction.
+- [Behavioral Safety | EleutherAI](https://www.eleuther.ai/research/behavioral-safety) — When a model's answer reflects what it knows, and when it reflects what it has learned is safe or rewarded to say.
+- [Evaluation | EleutherAI](https://www.eleuther.ai/research/evaluation) — EleutherAI's work on evaluation methods, benchmark validity, representational harms, and reproducible experiments.
+- [Interpretability Over Time | EleutherAI](https://www.eleuther.ai/research/interpretability) — How model behavior and internal structure emerge over the course of training, and what shaped them.
+- [Multilingual NLP | EleutherAI](https://www.eleuther.ai/research/multilingual) — Tokenization, data, and evaluation for languages beyond English.
+- [Multimodal | EleutherAI](https://www.eleuther.ai/research/multimodal) — Vision-language, audio, and music models.
+- [Putting the ability to do research in your hands | EleutherAI](https://www.eleuther.ai/research/open-models-and-data) — Open models and shared infrastructure that let researchers pursue their own questions, from our early language models to GPT-NeoX and the evaluation harness.
+- [Open-Weight Safety | EleutherAI](https://www.eleuther.ai/research/open-weight-safety) — Safety methods designed for how open models are built, shared, modified, and deployed.
+- [Privacy and Security | EleutherAI](https://www.eleuther.ai/research/privacy-and-security) — Memorization, extraction, and the security properties of open systems.
+- [Training Data | EleutherAI](https://www.eleuther.ai/research/training-data) — Open training corpora, their composition, and the choices behind how they are built.
+- [Summer of Open AI Research | EleutherAI](https://www.eleuther.ai/soar) — EleutherAI's five-week online research internship program
+- [Staff | EleutherAI](https://www.eleuther.ai/staff) — Researchers, engineers, and operators supporting open AI science.
+- [Support independent AI research | EleutherAI](https://www.eleuther.ai/support) — Help put the tools, knowledge, and opportunity to do AI research in more people's hands.
