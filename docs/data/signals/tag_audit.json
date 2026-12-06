@@ -25,5 +25,37 @@
   "precision": 0.61,
   "note": "autre échantillon"
  },
- "limite": "étiqueteur = l'IA qui a écrit les règles : biais possible, pas d'humain tiers"
+ "limite": "étiqueteur = l'IA qui a écrit les règles : biais possible, pas d'humain tiers",
+ "audit_2": {
+  "description": "après correction des règles (agents, interprétabilité, code, inférence, raisonnement, pages clients) ; nouvel échantillon, graine 77",
+  "n": 60,
+  "corrects": 38,
+  "precision": 0.633,
+  "ic95": [
+   0.507,
+   0.744
+  ],
+  "par_theme": {
+   "agents": "5/6",
+   "robotique": "5/6",
+   "interprétabilité": "3/6",
+   "sécurité-ia": "2/6",
+   "multimodal": "3/6",
+   "infra-calcul": "6/6",
+   "code": "2/6",
+   "raisonnement": "3/6",
+   "évaluation": "4/6",
+   "entraînement": "5/6"
+  }
+ },
+ "cumul": {
+  "n": 140,
+  "corrects": 92,
+  "precision": 0.657,
+  "ic95": [
+   0.575,
+   0.731
+  ]
+ },
+ "conclusion": "Aucune amélioration mesurable : 68 % puis 63 %, les intervalles se recouvrent. Faiblesses persistantes : sécurité-ia, code, interprétabilité (correspondances dues au texte de description)."
 }

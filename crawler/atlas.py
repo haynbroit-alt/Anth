@@ -133,11 +133,11 @@ def classify(url):
 
 TAGS = [
     ("claude-code", r"claude-code|code\.claude\.com|claude_code"),
-    ("agents", r"agent"),
+    ("agents", r"\bagents?\b(?<!sleeper agent)(?<!sleeper agents)(?<!user agent)(?<!user-agent)|\bagentic|multi-agent|subagent"),
     ("mcp", r"\bmcp\b|model-context-protocol|modelcontextprotocol|connector"),
     ("api", r"/api\b|/api/|sdk|tool-use|tool_use|messages-api|prompt-caching|batch"),
     ("sécurité-ia", r"safety|responsible-scaling|\brsp\b|(?:ai|model|value)[- ]alignment|alignment[- ](?:research|science|faking|team|audit)|red-team|jailbreak|misuse|\basl|constitution|guard|sabotage|sycophan"),
-    ("interprétabilité", r"interpretab|explainab|transformer-circuits|circuits\.|/circuits|attribution[- ]graph|mech-interp|mechanistic|monosemantic|dictionary-learning|sparse[- ]autoencoder|introspect"),
+    ("interprétabilité", r"interpretability|explainab|transformer-circuits|circuits\.|/circuits|attribution[- ]graph|mech-interp|mechanistic|monosemantic|dictionary-learning|sparse[- ]autoencoder|introspect"),
     ("politique", r"polic|regulat|government|national-security|public-sector|election|legislat|export-control"),
     ("économie", r"econom|labor|jobs|workforce|future-of-work|\bwork\b"),
     ("cybersécurité", r"cyber|vulnerab|threat|exploit|malware|security|red\.anthropic"),
@@ -149,15 +149,15 @@ TAGS = [
     ("juridique", r"/legal/|terms|privacy|usage-polic|dpa|cookie"),
     ("carrières", r"/careers|fellows|jobs|hiring|program"),
     ("produit", r"claude-for-|artifacts|projects|computer-use|memory|skills|plugins|extended-thinking|research-feature|claude-app|desktop|mobile"),
-    ("raisonnement", r"\breasoning|\breasoner|\bthinking\b|chain-of-thought|\bo[134]\b|\br1\b|deep-?think|test-time"),
+    ("raisonnement", r"(?<!case-based )(?<!case based )(?<!automated )\breasoning|\breasoner|\bthinking\b|chain-of-thought|\bo[134]\b|\br1\b|deep-?think|test-time"),
     ("multimodal", r"multimodal|\bvision\b|\bimages?\b|\bvideos?\b|\baudio\b|\bvoice\b|\bspeech\b|\bsora\b|\bveo\b|imagen|diffusion|\btts\b|whisper|realtime"),
     ("open-source", r"open-source|open-weight|opensource|open weights|apache-?2|mit-license|gemma|llama-?[0-9]"),
-    ("code", r"\bcode\b|coding|codex|developer|copilot|\bide\b|swe-bench|devin"),
+    ("code", r"\bcode\b(?<!code of conduct)|\bcoding\b|codex|claude-code|copilot|swe-bench|devin\b|devtools|developer tools|\bsdk\b"),
     ("recherche-web", r"\bsearch\b|deep-research|browse|web-search|retrieval|\brag\b|embedding|rerank"),
     ("mémoire-contexte", r"memory|long-context|context-window|caching|\bcontext\b"),
     ("robotique", r"robot|embodied|physical-ai|humanoid|autonomous-driving"),
     ("entraînement", r"fine-?tun|distill|\blora\b|rlhf|reinforcement|post-training|pre-training"),
-    ("infra-calcul", r"\bgpus?\b|\btpus?\b|inference|data-?center|\bcompute\b|supercomput|\bchips?\b|latency|throughput|quantiz"),
+    ("infra-calcul", r"\bgpus?\b|\btpus?\b|(?:llm|model|gpu|ai|serving|batch|fast|faster)\w*[- ]+inference|inference[- ]+(?:engine|server|serving|api|cost|latency|speed|optimi|stack|time|acceleration|chip)|\bvllm\b|data-?center|\bcompute\b|supercomput|\bchips?\b|latency|throughput|quantiz"),
     ("prix-quotas", r"pricing|\bprice|rate-limit|billing|\bquota|\btiers?\b"),
     ("évaluation", r"\beval|benchmark|leaderboard|\barena\b"),
 ]
@@ -424,6 +424,8 @@ def retag(items):
         x = it.get("x", "")
         if dcount[(it["h"], x)] > 5:  # description répétée sur le site = boilerplate, pas un signal
             x = ""
+        if "/customers/" in u or "/customer-stories" in u:
+            x = ""  # pages clients : le sujet est le client, pas le thème
         g = tags_for(u, it.get("t", "") + " " + x)
         if it.get("k") == "session" and "conférence" not in g:
             g.append("conférence")
