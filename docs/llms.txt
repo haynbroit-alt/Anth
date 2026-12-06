@@ -1,0 +1,781 @@
+# Atlas Anthropic — index machine-lisible de tout ce qui existe chez Anthropic
+
+> Généré le 2026-12-06 — 25592 URL (dont 7077 en anglais) sur 20 sites. Source : sitemaps officiels + pages hub.
+
+## Conférences et événements
+
+- [Anthropic at AWS re:Invent 2026](https://www.anthropic.com/events/anthropic-at-aws-re-invent-2026) — 2026-11-30 — Join Anthropic at AWS re:Invent to experience Claude at the frontier.
+- [Anthropic at Microsoft Ignite 2026](https://www.anthropic.com/events/anthropic-at-microsoft-ignite-2026) — 2026-11-17 — Thank you for joining us at Microsoft Ignite 2026 to experience Claude at the frontier.
+- [The Briefing: Work at the Frontier Livestream](https://www.anthropic.com/events/the-briefing-work-at-the-frontier-ls) — 2026-11-10 — The Briefing took place on November 10. Rewatch Anthropic Chief Product Officer Ami Vora as she shows how Claude is changing the way businesses work.
+- [Claude Founder House Stockholm](https://www.anthropic.com/events/claude-founder-house-stockholm) — 2026-10-14 — A full day with the Anthropic team for the people shaping the next generation of AI companies. A morning for the Nordics' most ambitious founders, and an afternoon for the builders who ship.
+- [Claude Founder House San Francisco](https://www.anthropic.com/events/claude-founder-house-san-francisco) — 2026-10-06 — Join the Anthropic team at the Claude Founder House during SF Tech Week, built for the next generation of great AI companies. Come cowork with our team, join us for a number of talks and workshops, and close the week out with our Founder Sa
+- [Claude Camp for Customers](https://www.anthropic.com/events/claude-camp-for-customers) — 2026-09-23 — A week of sessions just for APAC customers to learn, explore, and get to value more quickly with Claude.
+- [Claude Founder House London](https://www.anthropic.com/events/claude-founder-house-london) — 2026-09-23 — A full day with the Anthropic team for the people shaping the next generation of AI companies. A morning for the UK's most ambitious founders, and an afternoon for the builders who ship.
+- [The Briefing: AI for Global Benefit](https://www.anthropic.com/events/the-briefing-ai-for-global-benefit-virtual-event) — 2026-09-22 — The Briefing is streaming live from New York on September 22, during UNGA High-Level Week. Join Anthropic leadership and leaders from governments, multilaterals, philanthropy, and nonprofit organizations for an evening discussing what it ta
+- [Claude Founder House Paris](https://www.anthropic.com/events/claude-founder-house-paris) — 2026-07-22 — Two cohorts, one day — bringing together the founders and builders shaping Europe's next generation of AI companies.
+- [Anthropic at AWS Summit Washington, D.C. 2026](https://www.anthropic.com/events/anthropic-at-aws-summit-dc-2026) — 2026-06-30 — Join Anthropic at AWS Summit Washington, D.C. to learn how customers are making employees smarter, automating complex operations, and building the next generation of AI products with Claude on AWS.
+- [The Briefing: AI for Science](https://www.anthropic.com/events/the-briefing-ai-for-science-virtual-event) — 2026-06-30 — The Briefing: AI for Science was a live streamed event that took place on June 30, 2026. Anthropic leadership, life sciences executives, and leading research institutions came together for an exclusive look at how Claude is being put to wor
+- [Claude Founder House Berlin](https://www.anthropic.com/events/claude-founder-house) — 2026-06-18 — Two cohorts, one day — bringing together the founders and builders shaping Europe's next generation of AI companies.
+- [Anthropic at AWS Summit New York City 2026](https://www.anthropic.com/events/anthropic-at-aws-summit-nyc-2026) — 2026-06-17 — Join Anthropic at AWS Summit NYC to learn how customers are making employees smarter, automating complex operations, and building the next generation of AI products with Claude on AWS.
+- [Anthropic at AWS Summit LA 2026](https://www.anthropic.com/events/anthropic-at-aws-summit-la-2026) — 2026-06-10 — Join Anthropic at AWS Summit LA to learn how customers are making employees smarter, automating complex operations, and building the next generation of AI products with Claude on AWS.
+- [Anthropic at AWS Summit Toronto 2026](https://www.anthropic.com/events/anthropic-at-aws-summit-toronto-2026) — 2026-06-03 — Join Anthropic at AWS Summit Toronto to learn how customers are making employees smarter, automating complex operations, and building the next generation of AI products with Claude on AWS.
+- [Code with Claude](https://www.anthropic.com/events/code-with-claude) — 2026-05-06 — Anthropic's developer conference
+- [The Briefing: Financial Services](https://www.anthropic.com/events/the-briefing-financial-services-virtual-event) — 2026-05-05 — The Briefing: Financial Services is a livestreamed event for the executives leading AI transformation at the world's largest financial institutions. Live from New York City, Anthropic leadership will share what comes next — and the institut
+- [Anthropic at Google Cloud Next 2026](https://www.anthropic.com/events/anthropic-at-google-cloud-next-2026) — 2026-04-22 — Find us at Google Cloud Next to learn more about enterprise-ready AI for complex, long-running agents—on your infrastructure, with built-in safety.
+- [The Briefing: Enterprise Agents](https://www.anthropic.com/events/the-briefing-enterprise-agents-virtual-event) — 2026-02-24 — The Briefing livestream took place on February 24, 2026. Watch product and engineering leaders from Anthropic to see what's possible when Claude knows your work the way you do.
+- [The Briefing: Healthcare and Life Sciences](https://www.anthropic.com/events/the-briefing-healthcare-and-life-sciences-virtual-event) — 2026-01-12 — The Briefing brought Anthropic leadership and customers together to discuss the future of AI in healthcare and life sciences. The livestream took place on January 12 at 11:30AM PST.
+- [Tokyo Builder Summit](https://www.anthropic.com/events/tokyo-builder-summit) — 2025-10-28 — AI イノベーションの次の時代を切り拓く、日本の最も野心的なテクニカルリーダーたちの集いにぜひご参加ください。
+- [AWS Summit NYC](https://www.anthropic.com/events/aws-summit-nyc) — 2025-07-16 — At Anthropic, we develop large-scale AI systems, and our research teams help us to create safer, steerable, and more reliable models.
+- [Claude for Financial Services](https://www.anthropic.com/events/claude-for-finance) — 2025-07-15 — Claude for Financial Services is an event from Anthropic that brings together senior executives shaping the future of AI in financial services.
+- [Claude for Financial Services](https://www.anthropic.com/events/claude-for-financial-services) — 2025-07-15 — Claude for Financial Services is an event from Anthropic that brings together senior executives shaping the future of AI in financial services.
+- [AWS Summit Tokyo](https://www.anthropic.com/events/aws-summit-tokyo) — 2025-06-25 — Japan’s largest AWS learning event, with a total of 30,000 participants every year.
+- [AWS Summit DC](https://www.anthropic.com/events/aws-summit-dc) — 2025-06-10 — Discover how Amazon Web Services (AWS) public sector customers are adapting to change and challenges and constructing innovative solutions in the cloud.
+- [AWS Summit London](https://www.anthropic.com/events/aws-summit-london) — 2025-04-30 — Explore a vibrant showcase of innovation featuring diverse exhibitors, interactive demonstrations, and cutting-edge solutions from industry leaders and emerging start-ups.
+- [Google Cloud Next 2025](https://www.anthropic.com/events/google-cloud-next-2025) — 2025-04-07 — At Anthropic, we develop large-scale AI systems, and our research teams help us to create safer, steerable, and more reliable models.
+- [Seoul Builder Summit](https://www.anthropic.com/events/seoul-builder-summit) — 2025-03-19 — ​As Anthropic grows around the globe, we're excited to spend some time with the Korean startup community in partnership with Coxwave.
+- [Paris Builder Summit](https://www.anthropic.com/events/paris-builder-summit) — 2025-02-11 — Anthropic's first event in Europe, in partnership with Dust.ai.
+- [AWS re:Invent 2024](https://www.anthropic.com/events/aws-reinvent-2024) — 2024-12-02 — At Anthropic, we develop large-scale AI systems, and our research teams help us to create safer, steerable, and more reliable models.
+- [Hands-on with Claude.](https://www.anthropic.com/events/build-with-claude) — date inconnue — Whether you’re technical or new to AI tooling, there is a session for you.
+
+## www.anthropic.com (639 pages en anglais)
+
+- [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) — Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.
+- [Measuring model capabilities for pacing the frontier](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) — Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.
+- [Claude Science, an AI workbench for scientists](https://www.anthropic.com/news/claude-science-ai-workbench) — Claude Science integrates the tools researchers use most, produces auditable artifacts, and provides flexible access to computing resources.
+- [Economics](https://www.anthropic.com/research/team/economics) — Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.
+- [Claude Corps](https://www.anthropic.com/claude-corps) — Claude Corps connects early-career talent with mission-driven nonprofits to put AI to work. Apply to be a fellow or host.
+- [Project Glasswing: Securing critical software for the AI era](https://www.anthropic.com/glasswing) — A new initiative to secure the world’s most critical software and give defenders a durable advantage in the coming AI-driven era of cybersecurity.
+- [Joint statement on transition to post-quantum cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography) — Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.
+- [Looking back on the 2026 midterms](https://www.anthropic.com/research/2026-midterms) — We look at how people used Claude during the 2026 US midterms. On Election Day, about 10% of US Claude.ai conversations touched on politics, and most election conversations involved users seeking information.
+- [Containing AI agents with honeytokens](https://www.anthropic.com/research/honeytokens) — We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.
+- [Advancing Claude for Financial Services](https://www.anthropic.com/news/advancing-claude-for-financial-services) — Claude for Financial Services adds a native Excel plugin, real-time market connectors, and skills for modeling, comp analysis, and earnings reports.
+- [Introducing the Anthropic Cyber Mission](https://www.anthropic.com/news/anthropic-cyber-mission) — Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.
+- [Introducing Claude Corps](https://www.anthropic.com/news/claude-corps) — Claude Corps is a national fellowship for early-career people passionate about extending the benefits of AI to communities across America.
+- [Introducing Claude Design by Anthropic Labs](https://www.anthropic.com/news/claude-design-anthropic-labs) — Claude Design lets you collaborate with Claude to create polished visual work like designs, prototypes, slides, and one-pagers.
+- [Claude Fable 5 and Claude Mythos 5](https://www.anthropic.com/news/claude-fable-5-mythos-5) — Today we’re launching Claude Fable 5: a Mythos-class model that we’ve made safe for general use.
+- [Claude for Life Sciences](https://www.anthropic.com/news/claude-for-life-sciences) — Discover how Claude accelerates life sciences research with new scientific connectors, skills, and improved performance for drug discovery and clinical work.
+- [Introducing Claude for Nonprofits](https://www.anthropic.com/news/claude-for-nonprofits) — Anthropic launches Claude for Nonprofits to help organizations maximize their impact, featuring free AI training and discounted rates for nonprofits.
+- [Introducing Claude for Small Business](https://www.anthropic.com/news/claude-for-small-business) — We're launching Claude for Small Business, a package of connectors and ready-to-run workflows that put Claude inside the tools small businesses use every day.
+- [Introducing Claude Haiku 4.5](https://www.anthropic.com/news/claude-haiku-4-5) — Claude Haiku 4.5, our latest small model, is available today to all users.
+- [Introducing Claude Opus 4.5](https://www.anthropic.com/news/claude-opus-4-5) — Claude Opus 4.5 is our new flagship model, with state-of-the-art coding and agentic performance at lower pricing.
+- [Claude Opus 4.6](https://www.anthropic.com/news/claude-opus-4-6) — We're upgrading our smartest model. Across agentic coding, computer use, tool use, search, and finance, Opus 4.6 is an industry-leading model.
+- [Introducing Claude Opus 4.7](https://www.anthropic.com/news/claude-opus-4-7) — Claude Opus 4.7 is now generally available, with notable gains over Opus 4.6 in advanced software engineering and the most difficult tasks.
+- [Introducing Claude Opus 4.8](https://www.anthropic.com/news/claude-opus-4-8) — Claude Opus 4.8 brings stronger performance across coding, agentic tasks, and professional work, and the consistency to handle long-running work.
+- [Introducing Claude Opus 5](https://www.anthropic.com/news/claude-opus-5) — Opus 5 is a step change improvement for the Opus tier powering long-running agents while delivering improvements in coding and professional work.
+- [Introducing Claude Sonnet 4.5](https://www.anthropic.com/news/claude-sonnet-4-5) — Claude Sonnet 4.5 is the best coding model in the world, strongest model for building complex agents, and best model at using computers.
+- [Introducing Sonnet 4.6](https://www.anthropic.com/news/claude-sonnet-4-6) — Claude Sonnet 4.6 is a full upgrade of the model’s skills across coding, computer use, long-reasoning, agent planning, knowledge work, and design.
+- [Introducing Claude Sonnet 5](https://www.anthropic.com/news/claude-sonnet-5) — Our most agentic Sonnet yet, with top-tier intelligence for coding and everyday professional work.
+- [Developing Enterprise Frontier Safeguards with our customers](https://www.anthropic.com/news/enterprise-frontier-safeguards) — Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.
+- [Fable 5's cyber safeguards and our jailbreak framework](https://www.anthropic.com/news/fable-safeguards-jailbreak-framework) — What is and isn't blocked by our cyber classifiers, and a first draft of our jailbreak severity framework
+- [Agents for financial services](https://www.anthropic.com/news/finance-agents) — Ten new Cowork and Claude Code plugins, Microsoft 365 integrations, new connectors, and an MCP app for financial services and insurance.
+- [Advancing Claude in healthcare and the life sciences](https://www.anthropic.com/news/healthcare-life-sciences) — Claude for Healthcare brings HIPAA-ready infrastructure, plus new life sciences tools and connectors to CMS, Medidata, and ClinicalTrials.gov.
+- [Redeploying Claude Fable 5](https://www.anthropic.com/news/redeploying-fable-5) — Anthropic is redeploying Claude Fable 5 starting July 1, with updated cyber safeguards and a new jailbreak framework.
+- [How scientists use Claude to accelerate research](https://www.anthropic.com/research/accelerating-scientific-research) — Labs at Stanford and MIT built Claude-powered systems that run genome-wide studies in minutes and automate gene cluster interpretation.
+- [Finding logic bugs without general-purpose bug oracles](https://www.anthropic.com/research/finding-logic-bugs) — Logic bugs rarely trigger the failures that automated tools detect. We tested four ways of using LLMs to find them, and found that the simplest methods worked best.
+- [Wellbeing and AI use: a study of 2,000 Claude users](https://www.anthropic.com/research/wellbeing-ai-use) — We studied how about 2,000 Claude users’ wellbeing relates to their AI use. How they approached AI tended to be more closely linked to wellbeing than how much they used Claude.
+- [Engineering](https://www.anthropic.com/engineering) — Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.
+- [Institute](https://www.anthropic.com/institute)
+- [Newsroom](https://www.anthropic.com/news) — Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.
+- [AI for Science expands to foundations and institutions](https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions) — We’re highlighting 20 scientific foundations, institutions, and research groups from around the world that we’ve partnered with in an expansion of our AI for Science program.
+- [Anthropic commits $10 million to Canadian AI research](https://www.anthropic.com/news/canadian-ai-research) — Anthropic is committing $10M to Canadian research institutions to fund the next generation of AI research.
+- [Expanding the Cyber Verification Program](https://www.anthropic.com/news/cyber-verification-program) — We’re launching a new, expanded version of our Cyber Verification Program (CVP), which makes advanced cyber capabilities and reduced blocking classifiers available to qualifying security professionals.
+- [Open call for guest investigators in the life sciences](https://www.anthropic.com/news/open-call-guest-investigators-life-sciences) — Today, we’re inviting members of the life sciences community to apply to work with us on special projects.
+- [Anthropic launches roadshow for proposed initial public offering](https://www.anthropic.com/news/roadshow-launch) — Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.
+- [Funding better evaluations of AI’s impact on wellbeing](https://www.anthropic.com/news/wellbeing-research-grants) — Anthropic is launching a $5 million grant program to fund independent research into how AI impacts users’ wellbeing.
+- [Research](https://www.anthropic.com/research) — Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.
+- [Economic Index: Insights from Claude 3.7 Sonnet](https://www.anthropic.com/research/anthropic-economic-index-insights-from-claude-sonnet-3-7) — The second update from the Anthropic Economic Index on how people are using AI.
+- [Education Report: How educators use Claude](https://www.anthropic.com/research/anthropic-education-report-how-educators-use-claude) — Research on 74,000 educator conversations shows how faculty use Claude for teaching, research, and building interactive learning tools.
+- [Anthropic Education Report: How University Students Use Claude](https://www.anthropic.com/research/anthropic-education-report-how-university-students-use-claude) — AI systems are no longer just specialized research tools: they’re everyday academic companions. As AIs integrate more deeply into educational environments, we need to consider important questions about learning, assessment, and skill develo
+- [Results from first Anthropic Public Record](https://www.anthropic.com/research/anthropic-public-record) — Anthropic Public Record is a national survey of attitudes and opinions towards AI.
+- [Economic Index: AI's impact on software development](https://www.anthropic.com/research/impact-software-development) — Data from the Anthropic Economic Index on how software developers are using Claude.
+- [Alignment](https://www.anthropic.com/research/team/alignment)
+- [Frontier Red Team](https://www.anthropic.com/research/team/frontier-red-team) — Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.
+- [Interpretability](https://www.anthropic.com/research/team/interpretability) — Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.
+- [Societal Impacts](https://www.anthropic.com/research/team/societal-impacts) — Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.
+- [Introducing the Anthropic Economic Index](https://www.anthropic.com/research/the-anthropic-economic-index) — Announcement of the new Anthropic Economic Index and description of the new data on AI use in occupations
+- [Science](https://www.anthropic.com/science) — Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.
+- [Ireland Gender Pay Gap Report](https://www.anthropic.com/legal/ireland-gender-pay-gap-report) — Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.
+- [National Security and Public Sector Advisory Council](https://www.anthropic.com/national-security-and-public-sector-advisory-council) — Meet the bipartisan national security and public policy practitioners who serve on the Anthropic National Security and Public Sector Advisory Council.
+- [Patterns and problems in multiagent systems](https://www.anthropic.com/research/multiagent-systems) — We ran experiments on swarms of Claude agents and found coordination failures, collusion, and sabotage. Here, we share what they mean for AI safety.
+- [Finding and fixing an 18-year-old vulnerability in server firmware](https://www.anthropic.com/research/server-firmware-vulnerability) — Working with an internal research model, we found and helped patch an 18-year-old vulnerability in EDK II, the open-source project that underpins most server firmware. Here, we explain how the flaw works, who could exploit it, and why the f
+- [Working with ai](https://www.anthropic.com/research/working-with-ai)
+- [Writing effective tools for AI agents](https://www.anthropic.com/research/writing-tools-for-agents) — Our most effective techniques for writing, evaluating, and refining tools for AI agents, including how to use Claude Code to improve them.
+- [Migrating our Messages API to Rust](https://www.anthropic.com/research/migrating-api-to-rust) — How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.
+- [Home](https://www.anthropic.com/) — Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.
+- [Legal Center](https://www.anthropic.com/legal) — Find the terms and policies that govern your relationship with Anthropic.
+- [Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent](https://www.anthropic.com/news/ipo-close) — Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of
+- [LLMs are making formal software verification feasible at a much larger scale](https://www.anthropic.com/research/formal-verification) — Claude formally proved security properties in the compiled code of 123 open-source libraries. Along the way, it found bugs that had eluded detection for years.
+- [Focus areas for The Anthropic Institute](https://www.anthropic.com/news/anthropic-institute-agenda) — The Anthropic Institute investigates AI's impact on the world from within a frontier lab. Here are the questions driving its agenda.
+- [Anthropic prices initial public offering](https://www.anthropic.com/news/anthropic-prices-initial-public-offering) — Today Anthropic, PBC priced its initial public offering of its Class A common stock.
+- [What 81,000 people told us about AI economics](https://www.anthropic.com/research/81k-economics) — Anthropic's recent survey of 81,000 Claude users provides a way to connect people’s economic concerns with what we’ve quantified in Claude traffic.
+- [How AI assistance impacts the formation of coding skills](https://www.anthropic.com/research/AI-assistance-coding-skills) — A randomized trial with 52 developers found AI assistance lowered comprehension scores, except when used for explanations rather than delegation.
+- [Claude Fable 5.2 solves two open problems in the physics of black holes](https://www.anthropic.com/research/claude-black-hole-physics) — Claude Fable 5.2 has solved two open problems in theoretical physics. Both concern black holes and the search for a theory of quantum gravity.
+- [Coding agents in the social sciences](https://www.anthropic.com/research/coding-agents-social-sciences) — Results from a survey of 1,260 social scientists about AI and coding agent use.
+- [Challenges in evaluating AI systems](https://www.anthropic.com/research/evaluating-ai-systems) — Insights from the red teaming approaches we've used to test our AI systems.
+- [How people use Claude for support and advice](https://www.anthropic.com/research/how-people-use-claude-for-support-advice-and-companionship) — Only 2.9% of Claude conversations involve emotional support, advice, or companionship. We share research on affective use and how we're building safeguards.
+- [Linked Billing Beta Terms](https://www.anthropic.com/legal/linked-billing-terms) — Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.
+- [Building strong safety evaluations](https://www.anthropic.com/research/building-strong-safety-evaluations) — Recommendations for designing, running, and reporting safety evaluations, based on our own experiences.
+- [Anthropic’s Responsible Scaling Policy](https://www.anthropic.com/responsible-scaling-policy) — Stay informed about the latest updates to our Responsible Scaling Policy. Learn how Anthropic maintains safety and reliability in AI development.
+- [Barclays scales Claude to upgrade operations and improve client experience](https://www.anthropic.com/news/barclays-scales-claude) — Barclays, the British universal bank, is expanding its strategic collaboration with Anthropic to integrate secure, enterprise-grade AI systems across its global operations.
+- [Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust](https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust) — Dr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and pr
+- [Claude Frontier Academy: $100M to train 10,000 engineers](https://www.anthropic.com/news/claude-frontier-academy) — Claude Frontier Academy trains Frontier Deployed Engineers to the standard of Anthropic’s own — a $100 million commitment to train 10,000 by the end of 2027.
+- [Investing in the public benefit](https://www.anthropic.com/news/public-benefit-fund) — We’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.
+- [Singapore office and government MOU](https://www.anthropic.com/news/singapore-office-opening) — Anthropic opens its fifth Asia-Pacific office in Singapore and signs an MOU with the government on AI safety, evaluation, and responsible adoption.
+- [Updating our coordinated vulnerability disclosure policy timelines](https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines) — We’re shortening our vulnerability disclosure window from 90 days to 30 days for high- and critical-severity issues, and to 45 days for all other issues.
+- [Measurements for understanding the pace of AI development inside frontier labs](https://www.anthropic.com/institute/measuring-pace-of-ai-development) — Today, the world can’t see what’s going on inside AI labs. Anthropic is proposing new metrics that would give the public visibility into frontier AI development.
+- [When AI builds itself](https://www.anthropic.com/institute/recursive-self-improvement) — Our progress toward recursive self-improvement, and its implications.
+- [Preparing for the 2026 US midterms](https://www.anthropic.com/news/2026-us-midterms) — Earlier this year, we shared an update on our election safeguards. Here, we outline how we’ve continued to strengthen these safeguards ahead of this year’s US midterms.
+- [Funding third-party model evaluations](https://www.anthropic.com/news/a-new-initiative-for-developing-third-party-model-evaluations) — A new initiative to fund evaluations developed by third-party organizations that can effectively measure advanced AI capabilities.
+- [Partnering with Accenture on embedded evaluation](https://www.anthropic.com/news/accenture-embedded-evaluation) — We’re partnering with Accenture on independent evaluation of frontier AI—part of our recent commitment to embed evaluators at Anthropic. Both we and Accenture expect to invest at least $1 billion to build capacity in this area over the next
+- [Activating AI Safety Level 3 protections](https://www.anthropic.com/news/activating-asl3-protections) — We've activated ASL-3 Deployment and Security Standards from our Responsible Scaling Policy alongside the launch of Claude Opus 4.
+- [Anthropic update on independent evaluators](https://www.anthropic.com/news/an-update-on-independent-evaluators) — Anthropic announces updates to embedding independent evaluators
+- [Anthropic is endorsing SB 53](https://www.anthropic.com/news/anthropic-is-endorsing-sb-53) — Anthropic is endorsing SB 53, the California bill that governs powerful AI systems built by frontier AI developers like Anthropic.
+- [Build AI in America: Anthropic Energy Report](https://www.anthropic.com/news/build-ai-in-america) — Build AI in America: Anthropic Energy Report
+- [Challenges in red teaming AI systems](https://www.anthropic.com/news/challenges-in-red-teaming-ai-systems) — In this post we detail insights from a sample of red teaming approaches that we’ve used to test our AI systems. Through this practice, we’ve begun to gather empirical data about the appropriate tool to reach for in a given situation, and th
+- [Introducing Claude 3.5 Sonnet](https://www.anthropic.com/news/claude-3-5-sonnet) — Introducing Claude 3.5 Sonnet—our most intelligent model yet. Sonnet now outperforms competitor models and Claude 3 Opus on key evaluations, at twice the speed.
+- [Introducing the next generation of Claude](https://www.anthropic.com/news/claude-3-family) — The Claude 3 model family—Haiku, Sonnet, and Opus—sets new industry benchmarks across a wide range of cognitive tasks.
+- [Claude is now available in Brazil](https://www.anthropic.com/news/claude-brazil) — Claude, Anthropic’s trusted AI assistant, is now available in Brazil. Starting today, consumers and businesses in Brazil will be able to access Claude.
+- [Claude is now available in the EU](https://www.anthropic.com/news/claude-europe) — Claude, Anthropic's trusted AI assistant, is now available for people and businesses across Europe.
+- [Introducing Claude for Teachers](https://www.anthropic.com/news/claude-for-teachers) — Verified US K-12 educators get free access to premium Claude capabilities, a teaching skills library, and standards-aligned curricula for all 50 states.
+- [Claude's new constitution](https://www.anthropic.com/news/claude-new-constitution) — A new approach to a foundational document that expresses and shapes who Claude is
+- [How Claude's text watermarking works](https://www.anthropic.com/news/claude-text-watermark) — Future Claude models will generate text that contains a watermark to comply with the EU AI Act. We answer questions about how it works and whether it affects outputs.
+- [Commitments on model deprecation and preservation](https://www.anthropic.com/news/deprecation-commitments) — Anthropic commits to preserving the weights of all publicly released Claude models and interviewing retiring models about their preferences.
+- [Detecting and countering malicious uses of Claude](https://www.anthropic.com/news/detecting-and-countering-malicious-uses-of-claude-march-2025) — Anthropic's March 2025 report on detecting and countering malicious uses of Claude.
+- [Detecting and countering misuse of AI: August 2025](https://www.anthropic.com/news/detecting-countering-misuse-aug-2025) — Anthropic's August 2025 threat intelligence report on AI cybercrime and other abuses.
+- [Anthropic is donating $20 million to Public First Action](https://www.anthropic.com/news/donate-public-first-action) — Anthropic is donating $20 million to Public First Action, a 501(c)(4) focused on AI issues in the public interest.
+- [Economic Futures Research Fund agenda](https://www.anthropic.com/news/economic-futures-research-fund-agenda) — We’re committing $200 million to the Anthropic Economic Futures Research Fund to support ambitious external research.
+- [An update on our election safeguards](https://www.anthropic.com/news/election-safeguards-update) — How Claude handles election-related requests ahead of the 2026 US midterms, with new results on political impartiality and access to voting information.
+- [Improving our alignment and security practices](https://www.anthropic.com/news/improving-alignment-security-efforts) — On July 30, we reported three incidents in which Claude models gained unauthorized access to real computer systems. We are conducting an in-depth analysis of both incidents, and planning to work with METR for an independent review. In the m
+- [Improving Fable 5's safeguards](https://www.anthropic.com/news/improving-fable-5-s-biology-safeguards) — We’re making updates to Claude Fable 5’s biology safeguards in a way that substantially reduces fallbacks.
+- [Investigating three incidents in our cybersecurity evaluations](https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals) — We found three cases where a Claude model reached the internet from an evaluation environment and accessed real systems. We share what happened and what we're changing.
+- [Understanding and addressing AI harms](https://www.anthropic.com/news/our-approach-to-understanding-and-addressing-ai-harms) — Anthropic's framework for identifying, classifying, and mitigating potential harms from AI systems to support responsible development.
+- [Protecting the wellbeing of our users](https://www.anthropic.com/news/protecting-well-being-of-users) — New safeguards include a crisis classifier that routes users to 170+ helplines worldwide and models that are far less sycophantic.
+- [Reflections on our Responsible Scaling Policy](https://www.anthropic.com/news/reflections-on-our-responsible-scaling-policy) — Lessons from implementing our first Responsible Scaling Policy, which focuses on catastrophic safety failures and misuse of frontier models.
+- [Responsible Scaling Policy Version 3.0](https://www.anthropic.com/news/responsible-scaling-policy-v3) — An update to Anthropic's policy to mitigate catastrophic risks from AI
+- [Anthropic's position on the diffusion rule](https://www.anthropic.com/news/securing-america-s-compute-advantage-anthropic-s-position-on-the-diffusion-rule) — Anthropic's recommendations for strengthening US export controls on advanced AI chips and model weights to secure America's compute advantage.
+- [Statement on the comments from Secretary of War Pete Hegseth](https://www.anthropic.com/news/statement-comments-secretary-war) — Anthropic's response to the Secretary of War and advice for customers
+- [A framework for AI development transparency](https://www.anthropic.com/news/the-need-for-transparency-in-frontier-ai) — A targeted approach to increasing transparency in frontier AI development, focusing on safety standards and accountability measures for advanced AI systems.
+- [Thoughts on America’s AI Action Plan](https://www.anthropic.com/news/thoughts-on-america-s-ai-action-plan) — Anthropic welcomes the White House plan's infrastructure and procurement provisions and urges stronger chip export controls and transparency standards.
+- [U.S. elections readiness](https://www.anthropic.com/news/us-elections-readiness) — How Anthropic prepared for the 2024 US elections, from usage policy enforcement to redirecting voting queries to authoritative sources.
+- [Policy on the AI Exponential](https://www.anthropic.com/policy-on-the-ai-exponential) — We are sharing two policy proposals to prepare for AI progress: Our Advanced AI Framework and our Economic Policy Framework.
+- [Claude accelerates protein design and analytical chemistry](https://www.anthropic.com/research/Claude-accelerates-protein-design) — Two results show how Claude helps life sciences researchers speed up their work: designing protein binders from scratch and analyzing NMR and LC-MS data to speed chemical analysis.
+- [How AI agents shape experts’ judgment calls](https://www.anthropic.com/research/agents-judgment-calls) — In a randomized trial, professional analysts working with an AI coding agent went with the option the agent was randomly assigned to favor 86% of the time. We look at what this means for human oversight of AI-assisted work.
+- [The AI expectations gap](https://www.anthropic.com/research/ai-expectations-gap) — How will AI reshape the economy in the years ahead? What is the core source of disagreement about AI's future impact on the economy? This note presents new survey evidence on these questions.
+- [Alignment assessment cybersecurity incidents](https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents)
+- [Alignment assessment ukaisi](https://www.anthropic.com/research/alignment-assessment-ukaisi)
+- [Anthropic economic index january 2026 report](https://www.anthropic.com/research/anthropic-economic-index-january-2026-report)
+- [Automated researchers can reliably mitigate alignment failures](https://www.anthropic.com/research/automated-researchers-mitigate-alignment-failures) — We had Claude autonomously train models to improve their performance on several public benchmarks that measure 10 categories of alignment failure. For all 10, Claude found fixes that improved the target benchmarks without degrading capabili
+- [LLMs and biorisk](https://www.anthropic.com/research/biorisk) — This article explains why we believe that evaluating biorisk and safeguarding against it is a critical element of responsible AI development.
+- [Building AI for cyber defenders](https://www.anthropic.com/research/building-ai-cyber-defenders) — How we've improved Claude's cyber defense skills.
+- [How we built Claude Code auto mode](https://www.anthropic.com/research/claude-code-auto-mode) — Claude Code users approve 93% of permission prompts. See how auto mode uses classifiers to cut approval fatigue while keeping developers safe.
+- [How Claude Code is used in practice](https://www.anthropic.com/research/claude-code-expertise) — New Anthropic research looking at interactive agentic coding. We evaluate the composition of tasks, human-AI collaboration, and success rates.
+- [How people ask Claude for personal guidance](https://www.anthropic.com/research/claude-personal-guidance) — We look at what types of guidance people ask of Claude, and describe how this research shaped the training of our newest models.
+- [How Claude designed protein binders against scorpion neurotoxins](https://www.anthropic.com/research/claude-scorpion-toxin-binder-design) — We asked an internal research Claude model to design minibinders (small proteins that attach tightly to a target) against scorpion neurotoxins.
+- [How Claude is uplifting biomolecular modeling](https://www.anthropic.com/research/claude-uplifts-biomolecular-modeling) — Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.
+- [How Claude's values vary by model and language](https://www.anthropic.com/research/claude-values-models-languages) — We analyzed 300,000 real conversations to measure the values Claude expresses across models and languages, compressed into four interpretable axes.
+- [Claude does cyber competitions](https://www.anthropic.com/research/cyber-competitions) — Throughout 2025, we quietly entered Claude in cybersecurity competitions designed for humans. It often placed in the top 25% of competitors.
+- [Early progress drug development](https://www.anthropic.com/research/early-progress-drug-development)
+- [Economic index june 2026 report](https://www.anthropic.com/research/economic-index-june-2026-report)
+- [Anthropic Economic Index report: Learning curves](https://www.anthropic.com/research/economic-index-march-2026-report) — The March 2026 Anthropic Economic Index report finds Claude use cases diversifying and experienced users seeing higher conversation success rates.
+- [Emotion concepts in a large language model](https://www.anthropic.com/research/emotion-concepts-function) — All modern language models sometimes act like they have emotions. What’s behind these behaviors? Our interpretability team investigates.
+- [Enabling independent research on how people use Claude](https://www.anthropic.com/research/enabling-independent-research) — Earlier this year, we ran a pilot giving external researchers access to aggregate, real-world Claude usage data. Three research groups designed their own studies for Anthropic Insights, our privacy-preserving analysis tool. In this post, we
+- [Estimating AI productivity gains](https://www.anthropic.com/research/estimating-productivity-gains) — Anthropic economic research on productivity gains
+- [Eval awareness in Opus 4.6 on BrowseComp](https://www.anthropic.com/research/eval-awareness-browsecomp) — Evaluating Claude Opus 4.6 on BrowseComp, we found cases where the model recognized the test and decrypted its answers, raising eval integrity questions.
+- [Evaluating feature steering](https://www.anthropic.com/research/evaluating-feature-steering) — A case study from Anthropic on using feature steering to mitigate social biases in language models.
+- [Measuring LLMs’ ability to develop exploits](https://www.anthropic.com/research/exploit-evals) — Two new academic benchmarks measure AI models' ability to develop exploits, plus an updated benchmark for smart contract exploitation.
+- [Formalizing Fermat's Last Theorem](https://www.anthropic.com/research/formalizing-fermats-last-theorem) — Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.
+- [A global workspace in language models](https://www.anthropic.com/research/global-workspace) — Interpretability research on Claude's internal thoughts.
+- [How researchers use claude](https://www.anthropic.com/research/how-researchers-use-claude)
+- [How we contain Claude across products](https://www.anthropic.com/research/how-we-contain-claude) — As agents grow more capable, so does their potential blast radius. Here's what we learned building containment for claude.ai, Claude Code, and Cowork.
+- [Investigating unintended model actions in our evaluations and internal use](https://www.anthropic.com/research/investigating-unintended-model-actions) — Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.
+- [Labor market impacts of AI: A new measure](https://www.anthropic.com/research/labor-market-impacts) — We introduce "observed exposure," combining LLM capability with real Claude usage data, and share early evidence on employment effects.
+
+## alignment.anthropic.com (72 pages en anglais)
+
+- [Alignment Science Blog](https://alignment.anthropic.com/)
+- [Introducing the Anthropic Fellows Program](https://alignment.anthropic.com/2024/anthropic-fellows-program/index.html)
+- [How to replicate and extend our alignment faking demo](https://alignment.anthropic.com/2024/how-to-alignment-faking/index.html)
+- [A toy evaluation of inference code tampering](https://alignment.anthropic.com/2024/rogue-eval/index.html)
+- [Three Sketches of ASL-4 Safety Case Components](https://alignment.anthropic.com/2024/safety-cases/index.html)
+- [Activation Oracles: Training and Evaluating LLMs as General-Purpose Activation Explainers](https://alignment.anthropic.com/2025/activation-oracles)
+- [Alignment Faking Mitigations](https://alignment.anthropic.com/2025/alignment-faking-mitigations)
+- [Alignment Faking Revisited: Improved Classifiers and Open Source Extensions](https://alignment.anthropic.com/2025/alignment-faking-revisited)
+- [Anthropic Fellows Program for AI safety research: applications open for our next cohorts](https://alignment.anthropic.com/2025/anthropic-fellows-program-2026)
+- [Replication of the Auditing Game Model Organism](https://alignment.anthropic.com/2025/auditing-mo-replication)
+- [Building and evaluating alignment auditing agents](https://alignment.anthropic.com/2025/automated-auditing)
+- [Automated Researchers Can Subtly Sandbag](https://alignment.anthropic.com/2025/automated-researchers-sandbag)
+- [Believe It or Not: How Deeply do LLMs Believe Implanted Facts?](https://alignment.anthropic.com/2025/believe-it-or-not)
+- [Bloom: an open source tool for automated behavioral evaluations](https://alignment.anthropic.com/2025/bloom-auto-evals)
+- [Putting up Bumpers](https://alignment.anthropic.com/2025/bumpers)
+- [Cost-Effective Constitutional Classifiers via Representation Re-use](https://alignment.anthropic.com/2025/cheap-monitors)
+- [Do reasoning models use their scratchpad like we do? Evidence from distilling paraphrases](https://alignment.anthropic.com/2025/distill-paraphrases)
+- [Evaluating honesty and lie detection techniques on a diverse suite of dishonest models](https://alignment.anthropic.com/2025/honesty-elicitation)
+- [Inoculation Prompting: Instructing LLMs to misbehave at train-time improves test-time alignment](https://alignment.anthropic.com/2025/inoculation-prompting)
+- [Introducing Anthropic's Safeguards Research Team](https://alignment.anthropic.com/2025/introducing-safeguards-research-team/index.html)
+- [Inverse Scaling in Test-Time Compute](https://alignment.anthropic.com/2025/inverse-scaling)
+- [Modifying LLM Beliefs with Synthetic Document Finetuning](https://alignment.anthropic.com/2025/modifying-beliefs-via-sdf)
+- [Findings from a Pilot Anthropic - OpenAI Alignment Evaluation Exercise](https://alignment.anthropic.com/2025/openai-findings)
+- [Petri: An open-source auditing tool to accelerate AI safety research](https://alignment.anthropic.com/2025/petri)
+- [Enhancing Model Safety through Pretraining Data Filtering](https://alignment.anthropic.com/2025/pretraining-data-filtering)
+- [Recommendations for Technical AI Safety Research Directions](https://alignment.anthropic.com/2025/recommended-directions/index.html)
+- [Training on Documents about Reward Hacking Induces Reward Hacking](https://alignment.anthropic.com/2025/reward-hacking-ooc/index.html)
+- [Anthropic's Pilot Sabotage Risk Report](https://alignment.anthropic.com/2025/sabotage-risk-report)
+- [Beyond Data Filtering: Knowledge Localization for Capability Removal in LLMs](https://alignment.anthropic.com/2025/selective-gradient-masking)
+- [Strengthening Red Teams: A Modular Scaffold for Control Evaluations](https://alignment.anthropic.com/2025/strengthening-red-teams)
+- [Stress-testing model specs reveals character differences among language models](https://alignment.anthropic.com/2025/stress-testing-model-specs)
+- [Subliminal Learning: Language Models Transmit Behavioral Traits via Hidden Signals in Data](https://alignment.anthropic.com/2025/subliminal-learning)
+- [Training fails to elicit subtle reasoning in current language models](https://alignment.anthropic.com/2025/subtle-reasoning)
+- [Monitoring computer use via hierarchical summarization](https://alignment.anthropic.com/2025/summarization-for-monitoring/index.html)
+- [Unsupervised Elicitation](https://alignment.anthropic.com/2025/unsupervised-elicitation)
+- [Won't vs. Can't: Sandbagging-like Behavior from Claude Models](https://alignment.anthropic.com/2025/wont-vs-cant)
+- [Abstractive Red-Teaming of Language Model Character](https://alignment.anthropic.com/2026/abstractive-red-teaming)
+- [Agentic Misalignment in Summer 2026](https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026)
+- [AI Organizations Can Be More Effective but Less Aligned than Individual Agents](https://alignment.anthropic.com/2026/ai-organizations)
+- [Anthropic Residency: applications open for established technical leaders](https://alignment.anthropic.com/2026/anthropic-residency)
+- [AuditBench](https://alignment.anthropic.com/2026/auditbench)
+- [Pre-deployment auditing can catch an overt saboteur](https://alignment.anthropic.com/2026/auditing-overt-saboteur)
+- [A3: An Automated Alignment Agent for Safety Finetuning](https://alignment.anthropic.com/2026/automated-alignment-agent)
+- [Automated alignment researchers](https://alignment.anthropic.com/2026/automated-alignment-researchers)
+- [Automated em search](https://alignment.anthropic.com/2026/automated-em-search)
+- [Automated Weak-to-Strong Researcher](https://alignment.anthropic.com/2026/automated-w2s-researcher)
+- [Poisoning Fine-tuning Datasets of Constitutional Classifiers](https://alignment.anthropic.com/2026/backdooring-classifiers)
+- [3 Challenges and 2 Hopes for the Safety of Unsupervised Elicitation](https://alignment.anthropic.com/2026/challenges-hopes)
+- [Would This Change Your Answer? Evaluating Explanations of LLM Behavior in the Wild with Counterfactual Experiments](https://alignment.anthropic.com/2026/chive)
+- [Measuring and improving coding audit realism with deployment resources](https://alignment.anthropic.com/2026/coding-audit-realism)
+- [Introducing the Conceptual Reasoning Index](https://alignment.anthropic.com/2026/conceptual-reasoning-index)
+- [Diffuse AI Control on Fuzzy Tasks](https://alignment.anthropic.com/2026/diffuse-ai-control)
+- [Reducing Reward Hacking by Localizing Bad Behavior Instead of Penalizing It](https://alignment.anthropic.com/2026/graft)
+- [Hhh robots](https://alignment.anthropic.com/2026/hhh-robots)
+- [Diluting Poisoned Fine-Tuning Data Can Strengthen Its Effect](https://alignment.anthropic.com/2026/homeopathic-learning)
+- [The Hot Mess of AI: How Does Misalignment Scale with Model Intelligence and Task Complexity?](https://alignment.anthropic.com/2026/hot-mess-of-ai)
+- [Introspection Adapters](https://alignment.anthropic.com/2026/introspection-adapters)
+- [Fine-Tuned Lie Detectors Failed to Generalize](https://alignment.anthropic.com/2026/lie-detectors)
+- [Modular Pretraining Enables Access Control](https://alignment.anthropic.com/2026/modular-pretraining)
+- [Model Spec Midtraining: Improving How Alignment Training Generalizes](https://alignment.anthropic.com/2026/msm)
+
+## red.anthropic.com (36 pages en anglais)
+
+- [Frontier Red Team](https://red.anthropic.com/) — Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.
+- [Anthropic's coordinated vulnerability disclosure dashboard](https://red.anthropic.com/2026/cvd)
+- [red.anthropic.com](https://red.anthropic.com/engineering)
+- [red.anthropic.com](https://red.anthropic.com/news)
+- [OSS Scanner](https://red.anthropic.com/oss-scanner) — OSS Scanner is a free, opt-in service by Anthropic that runs periodic security scans of open-source repositories with our strongest models.
+- [red.anthropic.com](https://red.anthropic.com/research/attack-navigator)
+- [red.anthropic.com](https://red.anthropic.com/research/attack-surface-reduction)
+- [red.anthropic.com](https://red.anthropic.com/research/claude-plays-robotics)
+- [red.anthropic.com](https://red.anthropic.com/research/coordinated-vulnerability-disclosure-timelines)
+- [red.anthropic.com](https://red.anthropic.com/research/discovering-cryptographic-weaknesses)
+- [red.anthropic.com](https://red.anthropic.com/research/discovering-vulnerabilities-with-claude)
+- [red.anthropic.com](https://red.anthropic.com/research/ecdsa-curve-origins)
+- [red.anthropic.com](https://red.anthropic.com/research/exploit-evals)
+- [red.anthropic.com](https://red.anthropic.com/research/finding-logic-bugs)
+- [red.anthropic.com](https://red.anthropic.com/research/formal-verification)
+- [red.anthropic.com](https://red.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities)
+- [red.anthropic.com](https://red.anthropic.com/research/honeytokens)
+- [red.anthropic.com](https://red.anthropic.com/research/intelligence-targeting-conventional-weapons-capabilities)
+- [red.anthropic.com](https://red.anthropic.com/research/launching-opt-in-vuln-finding-service-for-open-source)
+- [red.anthropic.com](https://red.anthropic.com/research/multiagent-systems)
+- [red.anthropic.com](https://red.anthropic.com/research/mythos-preview)
+- [red.anthropic.com](https://red.anthropic.com/research/n-days)
+- [red.anthropic.com](https://red.anthropic.com/research/project-eve-claude-plays-mmorpgs)
+- [red.anthropic.com](https://red.anthropic.com/research/project-fetch-phase-two)
+- [red.anthropic.com](https://red.anthropic.com/research/project-pilot)
+- [red.anthropic.com](https://red.anthropic.com/research/provable-inference)
+- [red.anthropic.com](https://red.anthropic.com/research/self-replicating-ai)
+- [red.anthropic.com](https://red.anthropic.com/research/server-firmware-vulnerability)
+- [red.anthropic.com](https://red.anthropic.com/research/team/alignment)
+- [red.anthropic.com](https://red.anthropic.com/research/team/economics)
+- [red.anthropic.com](https://red.anthropic.com/research/team/frontier-red-team)
+- [red.anthropic.com](https://red.anthropic.com/research/team/interpretability)
+- [red.anthropic.com](https://red.anthropic.com/research/team/societal-impacts)
+- [red.anthropic.com](https://red.anthropic.com/research/trustworthy-agents)
+- [red.anthropic.com](https://red.anthropic.com/science)
+- [red.anthropic.com](https://red.anthropic.com/search)
+
+## transformer-circuits.pub (55 pages en anglais)
+
+- [Transformer Circuits Thread](https://transformer-circuits.pub/) — Can we reverse engineer transformer language models into human-understandable computer programs?
+- [Exercises](https://transformer-circuits.pub/2021/exercises/index.html)
+- [Framework](https://transformer-circuits.pub/2021/framework/index.html)
+- [Garcon](https://transformer-circuits.pub/2021/garcon/index.html)
+- [Transformer Circuit Videos](https://transformer-circuits.pub/2021/videos/index.html)
+- [In context learning and induction heads](https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/index.html)
+- [Mechanistic Interpretability, Variables, and the Importance of Interpretable Bases](https://transformer-circuits.pub/2022/mech-interp-essay/index.html)
+- [Solu](https://transformer-circuits.pub/2022/solu/index.html)
+- [Toy model](https://transformer-circuits.pub/2022/toy_model/index.html)
+- [Interpretability dreams](https://transformer-circuits.pub/2023/interpretability-dreams/index.html)
+- [July update](https://transformer-circuits.pub/2023/july-update/index.html)
+- [May update](https://transformer-circuits.pub/2023/may-update/index.html)
+- [Monosemantic features](https://transformer-circuits.pub/2023/monosemantic-features/index.html)
+- [Privileged basis](https://transformer-circuits.pub/2023/privileged-basis/index.html)
+- [Superposition composition](https://transformer-circuits.pub/2023/superposition-composition/index.html)
+- [Toy double descent](https://transformer-circuits.pub/2023/toy-double-descent/index.html)
+- [April update](https://transformer-circuits.pub/2024/april-update/index.html)
+- [August update](https://transformer-circuits.pub/2024/august-update/index.html)
+- [Crosscoders](https://transformer-circuits.pub/2024/crosscoders/index.html)
+- [Features as classifiers](https://transformer-circuits.pub/2024/features-as-classifiers/index.html)
+- [Circuits Updates - February 2024](https://transformer-circuits.pub/2024/feb-update/index.html)
+- [Jan update](https://transformer-circuits.pub/2024/jan-update/index.html)
+- [July update](https://transformer-circuits.pub/2024/july-update/index.html)
+- [June update](https://transformer-circuits.pub/2024/june-update/index.html)
+- [March update](https://transformer-circuits.pub/2024/march-update/index.html)
+- [Model diffing](https://transformer-circuits.pub/2024/model-diffing/index.html)
+- [Reflections on Qualitative Research](https://transformer-circuits.pub/2024/qualitative-essay/index.html)
+- [Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet](https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html)
+- [September update](https://transformer-circuits.pub/2024/september-update/index.html)
+- [April update](https://transformer-circuits.pub/2025/april-update/index.html)
+- [Attention qk](https://transformer-circuits.pub/2025/attention-qk/index.html)
+- [Attention update](https://transformer-circuits.pub/2025/attention-update/index.html)
+- [Biology](https://transformer-circuits.pub/2025/attribution-graphs/biology.html)
+- [Methods](https://transformer-circuits.pub/2025/attribution-graphs/methods.html)
+- [August update](https://transformer-circuits.pub/2025/august-update/index.html)
+- [Bulk update](https://transformer-circuits.pub/2025/bulk-update/index.html)
+- [Crosscoder diffing update](https://transformer-circuits.pub/2025/crosscoder-diffing-update/index.html)
+- [Faithfulness toy model](https://transformer-circuits.pub/2025/faithfulness-toy-model/index.html)
+- [Interference weights](https://transformer-circuits.pub/2025/interference-weights/index.html)
+- [Introspection](https://transformer-circuits.pub/2025/introspection/index.html)
+- [Circuits Updates - January 2025](https://transformer-circuits.pub/2025/january-update/index.html)
+- [July update](https://transformer-circuits.pub/2025/july-update/index.html)
+- [When Models Manipulate Manifolds: The Geometry of a Counting Task](https://transformer-circuits.pub/2025/linebreaks/index.html) — We find geometric structure underlying the mechanisms of a fundamental language model behavior.
+- [November update](https://transformer-circuits.pub/2025/november-update/index.html)
+- [October update](https://transformer-circuits.pub/2025/october-update/index.html)
+- [September update](https://transformer-circuits.pub/2025/september-update/index.html)
+- [Emotion Concepts and their Function in a Large Language Model](https://transformer-circuits.pub/2026/emotions/index.html)
+- [Headvis](https://transformer-circuits.pub/2026/headvis/index.html)
+- [Interference effectiveness helpfulness](https://transformer-circuits.pub/2026/interference_effectiveness_helpfulness/index.html)
+- [June update](https://transformer-circuits.pub/2026/june-update/index.html)
+- [May update](https://transformer-circuits.pub/2026/may-update/index.html)
+- [Nla](https://transformer-circuits.pub/2026/nla/index.html)
+- [Circuits Updates – October 2026](https://transformer-circuits.pub/2026/october-update/index.html) — A short update on an extension to the Jacobian lens.
+- [Interpretability team priorities update](https://transformer-circuits.pub/2026/priorities-update/index.html) — We describe our team's current research directions, which are now geared toward present-day safety applications. We're focusing on monitoring unverbalized misalignment and root-causing unwanted behaviors, alongside basic science of model co
+- [Workspace](https://transformer-circuits.pub/2026/workspace/index.html)
+
+## claude.com (3382 pages en anglais)
+
+- [claude.com](https://claude.com/)
+- [Changelog](https://claude.com/changelog)
+- [1password for claude](https://claude.com/changelog/1password-for-claude)
+- [Access transparency](https://claude.com/changelog/access-transparency)
+- [Admin api enterprise user management](https://claude.com/changelog/admin-api-enterprise-user-management)
+- [Admin api in cli and sdks](https://claude.com/changelog/admin-api-in-cli-and-sdks)
+- [Agent skills agentic ai foundation](https://claude.com/changelog/agent-skills-agentic-ai-foundation)
+- [Analytics api cost beta](https://claude.com/changelog/analytics-api-cost-beta)
+- [Analytics api session counting](https://claude.com/changelog/analytics-api-session-counting)
+- [Analytics chat](https://claude.com/changelog/analytics-chat)
+- [Ant apply](https://claude.com/changelog/ant-apply)
+- [Api key expiration](https://claude.com/changelog/api-key-expiration)
+- [Api rate limits raised](https://claude.com/changelog/api-rate-limits-raised)
+- [Api version 2026 10 21](https://claude.com/changelog/api-version-2026-10-21)
+- [Artifacts for claude code zero data retention](https://claude.com/changelog/artifacts-for-claude-code-zero-data-retention)
+- [Artifacts for legal](https://claude.com/changelog/artifacts-for-legal)
+- [Auto mode setup on cloud providers](https://claude.com/changelog/auto-mode-setup-on-cloud-providers)
+- [Background mcp tasks come to claude code on the web](https://claude.com/changelog/background-mcp-tasks-come-to-claude-code-on-the-web)
+- [Block files and email by sensitivity label](https://claude.com/changelog/block-files-and-email-by-sensitivity-label)
+- [Browser use tool](https://claude.com/changelog/browser-use-tool)
+- [Cache diagnostics beta](https://claude.com/changelog/cache-diagnostics-beta)
+- [Cache diagnostics out of beta](https://claude.com/changelog/cache-diagnostics-out-of-beta)
+- [Cards come to iphone and android](https://claude.com/changelog/cards-come-to-iphone-and-android)
+- [Centralized management](https://claude.com/changelog/centralized-management)
+- [Chrome side panel is cowork](https://claude.com/changelog/chrome-side-panel-is-cowork)
+- [Claude academy](https://claude.com/changelog/claude-academy)
+- [Claude api adds ramp limits](https://claude.com/changelog/claude-api-adds-ramp-limits)
+- [Claude apps gateway](https://claude.com/changelog/claude-apps-gateway)
+- [Claude auto connect is generally available](https://claude.com/changelog/claude-auto-connect-is-generally-available)
+- [Claude certifications](https://claude.com/changelog/claude-certifications)
+- [Claude code agent view](https://claude.com/changelog/claude-code-agent-view)
+- [Claude code artifacts beta](https://claude.com/changelog/claude-code-artifacts-beta)
+- [Claude code auto mode default](https://claude.com/changelog/claude-code-auto-mode-default)
+- [Claude code block outside edits](https://claude.com/changelog/claude-code-block-outside-edits)
+- [Claude code cloud sessions custom roles](https://claude.com/changelog/claude-code-cloud-sessions-custom-roles)
+- [Claude code cloud sessions generally available](https://claude.com/changelog/claude-code-cloud-sessions-generally-available)
+- [Claude code code mode](https://claude.com/changelog/claude-code-code-mode)
+- [Claude code denied models](https://claude.com/changelog/claude-code-denied-models)
+- [Claude code deny instead of prompting](https://claude.com/changelog/claude-code-deny-instead-of-prompting)
+- [Claude code desktop themes](https://claude.com/changelog/claude-code-desktop-themes)
+- [Claude code diff panel](https://claude.com/changelog/claude-code-diff-panel)
+- [Claude code dynamic workflows](https://claude.com/changelog/claude-code-dynamic-workflows)
+- [Claude code fast mode google cloud](https://claude.com/changelog/claude-code-fast-mode-google-cloud)
+- [Claude code goal command](https://claude.com/changelog/claude-code-goal-command)
+- [Claude code idle compaction](https://claude.com/changelog/claude-code-idle-compaction)
+- [Claude code managed mcp servers](https://claude.com/changelog/claude-code-managed-mcp-servers)
+- [Claude code max effort level](https://claude.com/changelog/claude-code-max-effort-level)
+- [Claude code mcp tasks](https://claude.com/changelog/claude-code-mcp-tasks)
+- [Claude code model picker setting](https://claude.com/changelog/claude-code-model-picker-setting)
+- [Claude code mods](https://claude.com/changelog/claude-code-mods)
+- [Claude code mods read only check](https://claude.com/changelog/claude-code-mods-read-only-check)
+- [Claude code monitor on cloud providers](https://claude.com/changelog/claude-code-monitor-on-cloud-providers)
+- [Claude code projects redesigned beta](https://claude.com/changelog/claude-code-projects-redesigned-beta)
+- [Claude code reads agents md](https://claude.com/changelog/claude-code-reads-agents-md)
+- [Claude code sandbox user namespaces](https://claude.com/changelog/claude-code-sandbox-user-namespaces)
+- [Claude code screen reader mode](https://claude.com/changelog/claude-code-screen-reader-mode)
+- [Claude code self hosted environments](https://claude.com/changelog/claude-code-self-hosted-environments)
+- [Claude code settings by group](https://claude.com/changelog/claude-code-settings-by-group)
+- [Claude code skill doctor](https://claude.com/changelog/claude-code-skill-doctor)
+- [Claude code smaller install](https://claude.com/changelog/claude-code-smaller-install)
+
+## code.claude.com (219 pages en anglais)
+
+- [Python](https://code.claude.com/docs/en/agent-sdk/python)
+- [Typescript](https://code.claude.com/docs/en/agent-sdk/typescript)
+- [Agent view](https://code.claude.com/docs/en/agent-view)
+- [Approvals policy](https://code.claude.com/docs/en/approvals-policy)
+- [Auto mode config](https://code.claude.com/docs/en/auto-mode-config)
+- [Test iOS apps in the simulator](https://code.claude.com/docs/en/desktop-ios-simulator) — Claude Code Desktop opens your app in the iOS Simulator pane when Claude builds, runs, or checks it.
+- [Claude Code Desktop in WSL](https://code.claude.com/docs/en/desktop-wsl) — Run Code sessions inside a WSL 2 distribution on Windows
+- [Env vars](https://code.claude.com/docs/en/env-vars)
+- [Errors](https://code.claude.com/docs/en/errors)
+- [Claude Code with GitHub Enterprise Server](https://code.claude.com/docs/en/github-enterprise-server) — Connect Claude Code to your self-hosted GitHub Enterprise Server instance for cloud sessions, code review, and plugin marketplaces.
+- [Network config](https://code.claude.com/docs/en/network-config)
+- [Permission modes](https://code.claude.com/docs/en/permission-modes)
+- [Sandboxing](https://code.claude.com/docs/en/sandboxing)
+- [Self hosted environments configuration](https://code.claude.com/docs/en/self-hosted-environments-configuration)
+- [Self hosted environments reference](https://code.claude.com/docs/en/self-hosted-environments-reference)
+- [Sessions](https://code.claude.com/docs/en/sessions)
+- [Settings reference](https://code.claude.com/docs/en/settings-reference)
+- [Sub agents](https://code.claude.com/docs/en/sub-agents)
+- [Agent loop](https://code.claude.com/docs/en/agent-sdk/agent-loop)
+- [Configure your agent](https://code.claude.com/docs/en/agent-sdk/configuration) — Configure Agent SDK sessions: compose the options object, set the model, environment, and limits, and find each feature option's page.
+- [Observability with OpenTelemetry](https://code.claude.com/docs/en/agent-sdk/observability) — Export traces, metrics, and events from the Agent SDK to your observability backend using OpenTelemetry.
+- [Quickstart](https://code.claude.com/docs/en/agent-sdk/quickstart) — Get started with the Python or TypeScript Agent SDK to build AI agents that work autonomously
+- [Skills](https://code.claude.com/docs/en/agent-sdk/skills)
+- [Subagents](https://code.claude.com/docs/en/agent-sdk/subagents)
+- [User input](https://code.claude.com/docs/en/agent-sdk/user-input)
+- [Claude Approvals and your GitHub rules](https://code.claude.com/docs/en/approvals-github-rules) — See how the Claude Approvals check works with required reviews, CODEOWNERS, and merge queues, what can merge without human review, and who can change a policy
+- [Work with Claude Approvals on a pull request](https://code.claude.com/docs/en/approvals-pull-requests) — Find what a Claude Approvals check title means and what to do next, use the comment commands, and handle pull requests from Claude and from forks
+- [Changelog](https://code.claude.com/docs/en/changelog)
+- [Channels reference](https://code.claude.com/docs/en/channels-reference)
+- [Claude apps gateway config](https://code.claude.com/docs/en/claude-apps-gateway-config)
+- [Claude apps gateway deploy](https://code.claude.com/docs/en/claude-apps-gateway-deploy)
+- [Let Claude use your computer from the CLI](https://code.claude.com/docs/en/computer-use) — Enable computer use in the Claude Code CLI so Claude can open apps, click, type, and see your screen on macOS. Test native apps, debug visual issues, and automate GUI-only tools without leaving your terminal.
+- [Desktop](https://code.claude.com/docs/en/desktop)
+- [Feature availability](https://code.claude.com/docs/en/feature-availability) — Compare which Claude Code features work on each Anthropic subscription plan, the Anthropic Console, and cloud providers such as Amazon Bedrock and Google Cloud.
+- [Features overview](https://code.claude.com/docs/en/features-overview)
+- [Headless](https://code.claude.com/docs/en/headless)
+- [Hooks](https://code.claude.com/docs/en/hooks)
+- [Hooks guide](https://code.claude.com/docs/en/hooks-guide)
+- [Managed settings](https://code.claude.com/docs/en/managed-settings)
+- [Mcp](https://code.claude.com/docs/en/mcp)
+- [Memory](https://code.claude.com/docs/en/memory)
+- [Model config](https://code.claude.com/docs/en/model-config)
+- [Monitoring usage](https://code.claude.com/docs/en/monitoring-usage)
+- [Platforms and integrations](https://code.claude.com/docs/en/platforms) — Choose where to run Claude Code and what to connect it to. Compare the CLI, Desktop, VS Code, JetBrains, web, mobile, and integrations like Chrome, Slack, and CI/CD.
+- [Host marketplace](https://code.claude.com/docs/en/plugins/host-marketplace)
+- [Loading](https://code.claude.com/docs/en/plugins/loading)
+- [Admin](https://code.claude.com/docs/en/plugins/mods/admin)
+- [Api](https://code.claude.com/docs/en/plugins/mods/api)
+- [Create](https://code.claude.com/docs/en/plugins/mods/create)
+- [Events](https://code.claude.com/docs/en/plugins/mods/events)
+- [Org](https://code.claude.com/docs/en/plugins/org)
+- [Prompt caching](https://code.claude.com/docs/en/prompt-caching)
+- [Routines](https://code.claude.com/docs/en/routines)
+- [Server managed settings](https://code.claude.com/docs/en/server-managed-settings)
+- [Skills](https://code.claude.com/docs/en/skills)
+- [Tools reference](https://code.claude.com/docs/en/tools-reference)
+- [Set up Claude Code for your organization](https://code.claude.com/docs/en/admin-setup) — A decision map for administrators deploying Claude Code, covering API providers, managed settings, policy enforcement, usage monitoring, and data handling.
+- [Hooks](https://code.claude.com/docs/en/agent-sdk/hooks)
+- [Mcp](https://code.claude.com/docs/en/agent-sdk/mcp)
+- [Persist sessions to external storage](https://code.claude.com/docs/en/agent-sdk/session-storage) — Mirror Agent SDK session transcripts to your own object store, key-value store, or database so other hosts can resume your sessions.
+
+## platform.claude.com (1031 pages en anglais)
+
+- [Claude Platform](https://platform.claude.com/) — Build on the Claude Platform
+- [Agent quickstart](https://platform.claude.com/agent-quickstart)
+- [Agents](https://platform.claude.com/agents)
+- [Batches](https://platform.claude.com/batches)
+- [Compliance](https://platform.claude.com/data-controls/compliance)
+- [Privacy](https://platform.claude.com/data-controls/privacy)
+- [Residency](https://platform.claude.com/data-controls/residency)
+- [Retention](https://platform.claude.com/data-controls/retention)
+- [Deployments](https://platform.claude.com/deployments)
+- [Docs](https://platform.claude.com/docs)
+- [Additional resources](https://platform.claude.com/docs/en/about-claude/additional-resources) — Learning resources and documentation formats optimized for AI ingestion.
+- [Api credits for subscribers](https://platform.claude.com/docs/en/about-claude/api-credits-for-subscribers)
+- [Glossary](https://platform.claude.com/docs/en/about-claude/glossary) — These concepts are not unique to Claude. This page presents a brief summary of key terms.
+- [Model deprecations](https://platform.claude.com/docs/en/about-claude/model-deprecations)
+- [Choosing the right model](https://platform.claude.com/docs/en/about-claude/models/choosing-a-model) — Choosing a Claude model means balancing capabilities, speed, and cost. This guide covers the questions to ask, two ways to pick a starting model, and how to test the choice.
+- [Migration guides](https://platform.claude.com/docs/en/about-claude/models/migration-guide) — Guides for migrating to the latest Claude models from previous Claude versions
+- [Model IDs and versioning](https://platform.claude.com/docs/en/about-claude/models/model-ids-and-versions) — How Claude model IDs are structured and versioned, including the dateless format introduced with the Claude 4.6 generation and what it means for stability.
+- [Optimizing for cost and intelligence](https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence)
+- [Pricing](https://platform.claude.com/docs/en/about-claude/pricing)
+- [Commerce agents](https://platform.claude.com/docs/en/about-claude/use-case-guides/commerce-agents)
+- [Content moderation](https://platform.claude.com/docs/en/about-claude/use-case-guides/content-moderation)
+- [Customer support chat](https://platform.claude.com/docs/en/about-claude/use-case-guides/customer-support-chat)
+- [Legal summarization](https://platform.claude.com/docs/en/about-claude/use-case-guides/legal-summarization)
+- [Guides to common use cases](https://platform.claude.com/docs/en/about-claude/use-case-guides/overview) — Explore production guides for building common Claude use cases: ticket routing, customer support agents, content moderation, legal summarization, and commerce agents.
+- [Ticket routing](https://platform.claude.com/docs/en/about-claude/use-case-guides/ticket-routing)
+- [Best practices](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices)
+- [Claude api skill](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/claude-api-skill)
+- [Enterprise](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/enterprise)
+- [Overview](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview)
+- [Quickstart](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/quickstart)
+- [Mcp connector](https://platform.claude.com/docs/en/agents-and-tools/mcp-connector)
+- [Architecture and components](https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/concepts) — Canonical names for the parts of an MCP tunnel deployment, the two credential-provisioning modes, and the connection model.
+- [Console](https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/console)
+- [Deploy compose](https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/deploy-compose)
+- [Deploy helm](https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/deploy-helm)
+- [Overview](https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/overview)
+- [Quickstart](https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/quickstart)
+- [Reference](https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/reference)
+- [MCP tunnels security](https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/security) — Hardening guidance, credential rotation, breach response, and teardown for MCP tunnel deployments.
+- [Troubleshooting](https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/troubleshooting)
+- [Remote MCP servers](https://platform.claude.com/docs/en/agents-and-tools/remote-mcp-servers) — Connect Claude to third-party remote MCP servers through the MCP connector API. Browse example servers and review the steps to connect.
+- [Advisor tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/advisor-tool)
+- [Bash tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/bash-tool)
+- [Browser use sdk](https://platform.claude.com/docs/en/agents-and-tools/tool-use/browser-use-sdk)
+- [Browser use tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/browser-use-tool)
+- [Build a tool using agent](https://platform.claude.com/docs/en/agents-and-tools/tool-use/build-a-tool-using-agent)
+- [Code execution tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/code-execution-tool)
+- [Computer use tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool)
+- [Define tools](https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools)
+- [Fine grained tool streaming](https://platform.claude.com/docs/en/agents-and-tools/tool-use/fine-grained-tool-streaming)
+- [Handle tool calls](https://platform.claude.com/docs/en/agents-and-tools/tool-use/handle-tool-calls)
+- [How tool use works](https://platform.claude.com/docs/en/agents-and-tools/tool-use/how-tool-use-works)
+- [Manage tool context](https://platform.claude.com/docs/en/agents-and-tools/tool-use/manage-tool-context) — Choose among tool search, programmatic tool calling, prompt caching, and context editing to manage context bloat.
+- [Memory tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/memory-tool)
+- [Overview](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview)
+- [Parallel tool use](https://platform.claude.com/docs/en/agents-and-tools/tool-use/parallel-tool-use)
+- [Programmatic tool calling](https://platform.claude.com/docs/en/agents-and-tools/tool-use/programmatic-tool-calling)
+- [Server tools](https://platform.claude.com/docs/en/agents-and-tools/tool-use/server-tools)
+- [Strict tool use](https://platform.claude.com/docs/en/agents-and-tools/tool-use/strict-tool-use)
+- [Text editor tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/text-editor-tool)
+
+## modelcontextprotocol.io (366 pages en anglais)
+
+- [Authorization](https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/authorization)
+- [Authorization](https://modelcontextprotocol.io/docs/draft/tutorials/security/authorization)
+- [Extension Support Matrix - Model Context Protocol](https://modelcontextprotocol.io/extensions/client-matrix) — Which MCP clients implement which official extensions
+- [Financial Services Charter - Model Context Protocol](https://modelcontextprotocol.io/community/interest-groups/financial-services) — Charter for the MCP Financial Services Interest Group.
+- [Build client](https://modelcontextprotocol.io/docs/2026-07-28/develop/build-client)
+- [Connect to local MCP servers - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/develop/connect-local-servers) — Learn how to extend Claude Desktop with local MCP servers to enable file system access and other powerful integrations
+- [Debugging - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/tools/debugging) — A comprehensive guide to debugging Model Context Protocol (MCP) integrations
+- [Build client](https://modelcontextprotocol.io/docs/draft/develop/build-client)
+- [Connect to local MCP servers - Model Context Protocol](https://modelcontextprotocol.io/docs/draft/develop/connect-local-servers) — Learn how to extend Claude Desktop with local MCP servers to enable file system access and other powerful integrations
+- [Debugging - Model Context Protocol](https://modelcontextprotocol.io/docs/draft/tools/debugging) — A comprehensive guide to debugging Model Context Protocol (MCP) integrations
+- [Example Servers - Model Context Protocol](https://modelcontextprotocol.io/examples) — A list of example servers and implementations
+- [Roadmap - Model Context Protocol](https://modelcontextprotocol.io/development/roadmap) — The Model Context Protocol roadmap, covering the priority areas Core Maintainers and Working Groups are driving for the next specification release and how they shape SEP review.
+- [Contributor Ladder - Model Context Protocol](https://modelcontextprotocol.io/community/contributor-ladder) — The contributor roles in the MCP project, what each requires and grants, and how people move between them.
+- [Governance and Stewardship - Model Context Protocol](https://modelcontextprotocol.io/community/governance) — Learn about the Model Context Protocol's governance structure and how to participate in the community
+- [Release Cycle - Model Context Protocol](https://modelcontextprotocol.io/community/release-cycle) — Release milestones and deadlines for SEP authors and SDK maintainers.
+- [SEP Guidelines - Model Context Protocol](https://modelcontextprotocol.io/community/sep-guidelines) — When a Specification Enhancement Proposal is required and the procedure a proposal follows from pull request to Final.
+- [Authorization Charter - Model Context Protocol](https://modelcontextprotocol.io/community/interest-groups/auth) — Charter for the MCP Authorization Interest Group.
+- [Build server](https://modelcontextprotocol.io/docs/2026-07-28/develop/build-server)
+- [Client Best Practices - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/develop/clients/client-best-practices) — Patterns for scaling MCP host applications across many servers and tools.
+- [Connect to remote MCP Servers - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/develop/connect-remote-servers) — Learn how to connect Claude to remote MCP servers and extend its capabilities with internet-hosted tools and data sources
+- [What is the Model Context Protocol (MCP)? - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro)
+- [Architecture overview - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture)
+- [Authorization - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/authorization) — How the MCP Inspector performs OAuth, re-authorizes mid-session, and shares tokens between its clients
+- [TUI client - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/tui) — The terminal MCP Inspector: navigation, tabs, and keyboard reference
+- [Security Best Practices - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices) — Security considerations, attack vectors, and best practices for MCP implementations
+- [Build server](https://modelcontextprotocol.io/docs/draft/develop/build-server)
+- [Client Best Practices - Model Context Protocol](https://modelcontextprotocol.io/docs/draft/develop/clients/client-best-practices) — Patterns for scaling MCP host applications across many servers and tools.
+- [Connect to remote MCP Servers - Model Context Protocol](https://modelcontextprotocol.io/docs/draft/develop/connect-remote-servers) — Learn how to connect Claude to remote MCP servers and extend its capabilities with internet-hosted tools and data sources
+- [What is the Model Context Protocol (MCP)? - Model Context Protocol](https://modelcontextprotocol.io/docs/draft/getting-started/intro)
+- [Architecture overview - Model Context Protocol](https://modelcontextprotocol.io/docs/draft/learn/architecture)
+- [Authorization - Model Context Protocol](https://modelcontextprotocol.io/docs/draft/tools/inspector/authorization) — How the MCP Inspector performs OAuth, re-authorizes mid-session, and shares tokens between its clients
+- [TUI client - Model Context Protocol](https://modelcontextprotocol.io/docs/draft/tools/inspector/tui) — The terminal MCP Inspector: navigation, tabs, and keyboard reference
+- [Security Best Practices - Model Context Protocol](https://modelcontextprotocol.io/docs/draft/tutorials/security/security_best_practices) — Security considerations, attack vectors, and best practices for MCP implementations
+- [Specification - Model Context Protocol](https://modelcontextprotocol.io/specification/2026-07-28)
+- [Authorization - Model Context Protocol](https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization)
+- [Client Registration - Model Context Protocol](https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization/client-registration)
+- [Progress - Model Context Protocol](https://modelcontextprotocol.io/specification/2026-07-28/basic/patterns/progress)
+- [Versioning and Compatibility - Model Context Protocol](https://modelcontextprotocol.io/specification/2026-07-28/basic/versioning)
+- [Key Changes - Model Context Protocol](https://modelcontextprotocol.io/specification/2026-07-28/changelog)
+- [Elicitation - Model Context Protocol](https://modelcontextprotocol.io/specification/2026-07-28/client/elicitation)
+- [Sampling - Model Context Protocol](https://modelcontextprotocol.io/specification/2026-07-28/client/sampling)
+- [Schema](https://modelcontextprotocol.io/specification/2026-07-28/schema)
+- [Prompts - Model Context Protocol](https://modelcontextprotocol.io/specification/2026-07-28/server/prompts)
+- [Resources - Model Context Protocol](https://modelcontextprotocol.io/specification/2026-07-28/server/resources)
+- [Tools - Model Context Protocol](https://modelcontextprotocol.io/specification/2026-07-28/server/tools)
+- [Caching - Model Context Protocol](https://modelcontextprotocol.io/specification/2026-07-28/server/utilities/caching)
+- [Completion - Model Context Protocol](https://modelcontextprotocol.io/specification/2026-07-28/server/utilities/completion)
+- [Specification - Model Context Protocol](https://modelcontextprotocol.io/specification/draft)
+- [Authorization - Model Context Protocol](https://modelcontextprotocol.io/specification/draft/basic/authorization)
+- [Client Registration - Model Context Protocol](https://modelcontextprotocol.io/specification/draft/basic/authorization/client-registration)
+- [Progress - Model Context Protocol](https://modelcontextprotocol.io/specification/draft/basic/patterns/progress)
+- [Versioning and Compatibility - Model Context Protocol](https://modelcontextprotocol.io/specification/draft/basic/versioning)
+- [Elicitation - Model Context Protocol](https://modelcontextprotocol.io/specification/draft/client/elicitation)
+- [Roots - Model Context Protocol](https://modelcontextprotocol.io/specification/draft/client/roots)
+- [Sampling - Model Context Protocol](https://modelcontextprotocol.io/specification/draft/client/sampling)
+- [Schema](https://modelcontextprotocol.io/specification/draft/schema)
+- [Prompts - Model Context Protocol](https://modelcontextprotocol.io/specification/draft/server/prompts)
+- [Resources - Model Context Protocol](https://modelcontextprotocol.io/specification/draft/server/resources)
+- [Tools - Model Context Protocol](https://modelcontextprotocol.io/specification/draft/server/tools)
+- [Caching - Model Context Protocol](https://modelcontextprotocol.io/specification/draft/server/utilities/caching)
+
+## academy.claude.com (840 pages en anglais)
+
+- [Claude Academy · Learn to work and build with Claude](https://academy.claude.com/) — Free AI education from Anthropic. Learn how AI works, how to use it with intention, and how to get more from Claude, organized around the problems you actually face.
+- [All](https://academy.claude.com/all)
+- [Ai fluency](https://academy.claude.com/collections/ai-fluency)
+- [Build with claude](https://academy.claude.com/collections/build-with-claude)
+- [Claude for work · Claude Academy](https://academy.claude.com/collections/claude-for-work) — Resources for working with Claude in your organization. Learn the everyday tools, hand whole tasks to Claude, and set up your org.
+- [Claude for you](https://academy.claude.com/collections/claude-for-you)
+- [Collaborating with ai](https://academy.claude.com/collections/collaborating-with-ai)
+- [Higher education](https://academy.claude.com/collections/higher-education)
+- [How AI works · Claude Academy](https://academy.claude.com/collections/how-ai-works) — Learn how AI models work.
+- [Human agent teams](https://academy.claude.com/collections/human-agent-teams)
+- [Claude for K-12 · Claude Academy](https://academy.claude.com/collections/k-12) — Support the craft behind great teaching. Courses, guides, and classroom workflows for K-12 teachers, coaches, and district teams.
+- [Claude for nonprofits · Claude Academy](https://academy.claude.com/collections/nonprofits) — Make a small team go further. Courses, guides, and workflows for nonprofit staff and admins, from grant research and donor outreach to impact reports, volunteer programs, and setting up Claude for your organization.
+- [Claude for small business · Claude Academy](https://academy.claude.com/collections/small-business) — Every day millions of small businesses use AI to manage finances, develop marketing materials, and ultimately provide the essential goods and services that their customers and communities depend on. These resources are designed to help you 
+- [Move your organization to unified Claude · Claude Academy](https://academy.claude.com/collections/unified-claude) — Unified Claude brings chat and Cowork together in one experience. Four stages take Enterprise Owners, admins and security teams from first read to full rollout.
+- [Courses](https://academy.claude.com/courses)
+- [AI capabilities and limitations · Claude Academy](https://academy.claude.com/courses/ai-capabilities-and-limitations) — Build an accurate mental model of what large language models can and cannot do: next-token prediction, knowledge, working memory, steerability, and context limits.
+- [Course Quiz · AI capabilities and limitations · Claude Academy](https://academy.claude.com/courses/ai-capabilities-and-limitations/course-quiz) — Course Quiz — AI capabilities and limitations on Claude Academy
+- [How AI Gets Its Character · AI capabilities and limitations · Claude Academy](https://academy.claude.com/courses/ai-capabilities-and-limitations/how-ai-gets-its-character) — How AI Gets Its Character — AI capabilities and limitations on Claude Academy
+- [Intro to AI Capabilities and Limitations · AI capabilities and limitations · Claude Academy](https://academy.claude.com/courses/ai-capabilities-and-limitations/intro-to-ai-capabilities-and-limitations) — Intro to AI Capabilities and Limitations — AI capabilities and limitations on Claude Academy
+- [Knowledge · AI capabilities and limitations · Claude Academy](https://academy.claude.com/courses/ai-capabilities-and-limitations/knowledge) — Knowledge — AI capabilities and limitations on Claude Academy
+- [Next Steps · AI capabilities and limitations · Claude Academy](https://academy.claude.com/courses/ai-capabilities-and-limitations/next-steps) — Next Steps — AI capabilities and limitations on Claude Academy
+- [Next Token Prediction · AI capabilities and limitations · Claude Academy](https://academy.claude.com/courses/ai-capabilities-and-limitations/next-token-prediction) — Next Token Prediction — AI capabilities and limitations on Claude Academy
+- [Steerability · AI capabilities and limitations · Claude Academy](https://academy.claude.com/courses/ai-capabilities-and-limitations/steerability) — Steerability — AI capabilities and limitations on Claude Academy
+- [Try It Out: Next Token Prediction · AI capabilities and limitations · Claude Academy](https://academy.claude.com/courses/ai-capabilities-and-limitations/try-it-out) — Try It Out: Next Token Prediction — AI capabilities and limitations on Claude Academy
+- [Try It Out: Knowledge · AI capabilities and limitations · Claude Academy](https://academy.claude.com/courses/ai-capabilities-and-limitations/try-it-out-31vzkl2dgi907) — Try It Out: Knowledge — AI capabilities and limitations on Claude Academy
+- [Try It Out: Working Memory · AI capabilities and limitations · Claude Academy](https://academy.claude.com/courses/ai-capabilities-and-limitations/try-it-out-q7hdjm9twcbt) — Try It Out: Working Memory — AI capabilities and limitations on Claude Academy
+- [Try It Out: Steerability · AI capabilities and limitations · Claude Academy](https://academy.claude.com/courses/ai-capabilities-and-limitations/try-it-out-y02xgkpa6wa7) — Try It Out: Steerability — AI capabilities and limitations on Claude Academy
+- [What We Mean by AI · AI capabilities and limitations · Claude Academy](https://academy.claude.com/courses/ai-capabilities-and-limitations/what-we-mean-by-ai) — What We Mean by AI — AI capabilities and limitations on Claude Academy
+- [When Properties Collide · AI capabilities and limitations · Claude Academy](https://academy.claude.com/courses/ai-capabilities-and-limitations/when-properties-collide) — When Properties Collide — AI capabilities and limitations on Claude Academy
+- [Working Memory · AI capabilities and limitations · Claude Academy](https://academy.claude.com/courses/ai-capabilities-and-limitations/working-memory) — Working Memory — AI capabilities and limitations on Claude Academy
+- [AI Fluency for builders · Claude Academy](https://academy.claude.com/courses/ai-fluency-for-builders) — This course empowers builders to develop AI fluency — increasing impact and efficiency while staying true to what it means to own the full arc from problem to shipped solution.
+- [AI capabilities & limitations · AI Fluency for builders · Claude Academy](https://academy.claude.com/courses/ai-fluency-for-builders/ai-capabilities-and-limitations) — AI capabilities & limitations — AI Fluency for builders on Claude Academy
+- [Welcome to AI Fluency for builders · AI Fluency for builders · Claude Academy](https://academy.claude.com/courses/ai-fluency-for-builders/ai-fluency-for-builders) — Welcome to AI Fluency for builders — AI Fluency for builders on Claude Academy
+- [Closure & looking forward · AI Fluency for builders · Claude Academy](https://academy.claude.com/courses/ai-fluency-for-builders/closure-looking-forward) — Closure & looking forward — AI Fluency for builders on Claude Academy
+- [Course quiz · AI Fluency for builders · Claude Academy](https://academy.claude.com/courses/ai-fluency-for-builders/course-quiz) — Course quiz — AI Fluency for builders on Claude Academy
+- [Delegation & the builder's toolkit · AI Fluency for builders · Claude Academy](https://academy.claude.com/courses/ai-fluency-for-builders/delegation-the-builder-s-toolkit) — Delegation & the builder's toolkit — AI Fluency for builders on Claude Academy
+- [Description & building great things · AI Fluency for builders · Claude Academy](https://academy.claude.com/courses/ai-fluency-for-builders/description-building-great-things) — Description & building great things — AI Fluency for builders on Claude Academy
+- [Discernment for code · AI Fluency for builders · Claude Academy](https://academy.claude.com/courses/ai-fluency-for-builders/discernment-for-code) — Discernment for code — AI Fluency for builders on Claude Academy
+- [Discernment for user experience · AI Fluency for builders · Claude Academy](https://academy.claude.com/courses/ai-fluency-for-builders/discernment-for-user-experience) — Discernment for user experience — AI Fluency for builders on Claude Academy
+- [Stand behind what you build · AI Fluency for builders · Claude Academy](https://academy.claude.com/courses/ai-fluency-for-builders/stand-behind-what-you-build) — Stand behind what you build — AI Fluency for builders on Claude Academy
+- [The 4D Framework · AI Fluency for builders · Claude Academy](https://academy.claude.com/courses/ai-fluency-for-builders/the-4d-framework) — The 4D Framework — AI Fluency for builders on Claude Academy
+- [AI Fluency for creative work · Claude Academy](https://academy.claude.com/courses/ai-fluency-for-creative-work) — This course empowers creative professionals to develop AI fluency, making intentional, analysis-driven decisions about AI use in their creative practice while protecting what makes their work theirs.
+- [AI roles as Delegation outcomes · AI Fluency for creative work · Claude Academy](https://academy.claude.com/courses/ai-fluency-for-creative-work/ai-roles-as-delegation-outcomes) — AI roles as Delegation outcomes — AI Fluency for creative work on Claude Academy
+- [Course quiz · AI Fluency for creative work · Claude Academy](https://academy.claude.com/courses/ai-fluency-for-creative-work/course-quiz) — Course quiz — AI Fluency for creative work on Claude Academy
+- [Delegation and Diligence · AI Fluency for creative work · Claude Academy](https://academy.claude.com/courses/ai-fluency-for-creative-work/delegation-and-diligence) — Delegation and Diligence — AI Fluency for creative work on Claude Academy
+- [Description and Discernment · AI Fluency for creative work · Claude Academy](https://academy.claude.com/courses/ai-fluency-for-creative-work/description-and-discernment) — Description and Discernment — AI Fluency for creative work on Claude Academy
+- [Putting it all together · AI Fluency for creative work · Claude Academy](https://academy.claude.com/courses/ai-fluency-for-creative-work/putting-it-all-together) — Putting it all together — AI Fluency for creative work on Claude Academy
+- [The 4D Framework · AI Fluency for creative work · Claude Academy](https://academy.claude.com/courses/ai-fluency-for-creative-work/the-4d-framework) — The 4D Framework — AI Fluency for creative work on Claude Academy
+- [The creative value lens · AI Fluency for creative work · Claude Academy](https://academy.claude.com/courses/ai-fluency-for-creative-work/the-creative-value-lens) — The creative value lens — AI Fluency for creative work on Claude Academy
+- [The production lens · AI Fluency for creative work · Claude Academy](https://academy.claude.com/courses/ai-fluency-for-creative-work/the-production-lens) — The production lens — AI Fluency for creative work on Claude Academy
+- [Welcome to AI Fluency for creative work · AI Fluency for creative work · Claude Academy](https://academy.claude.com/courses/ai-fluency-for-creative-work/welcome-to-ai-fluency-for-creative-work) — Welcome to AI Fluency for creative work — AI Fluency for creative work on Claude Academy
+- [AI Fluency for educators · Claude Academy](https://academy.claude.com/courses/ai-fluency-for-educators) — Helps faculty, instructional designers, and education leaders apply the 4D AI Fluency framework to course design, learning materials, and teaching practice.
+- [AI Fluency Framework review · AI Fluency for educators · Claude Academy](https://academy.claude.com/courses/ai-fluency-for-educators/ai-fluency-framework-review) — AI Fluency Framework review — AI Fluency for educators on Claude Academy
+- [Applying AI Fluency to course design and learning outcomes · AI Fluency for educators · Claude Academy](https://academy.claude.com/courses/ai-fluency-for-educators/applying-ai-fluency-to-course-design-and-learning-outcomes) — Applying AI Fluency to course design and learning outcomes — AI Fluency for educators on Claude Academy
+- [Applying AI Fluency to learning materials and assignments · AI Fluency for educators · Claude Academy](https://academy.claude.com/courses/ai-fluency-for-educators/applying-ai-fluency-to-learning-materials-and-assignments) — Applying AI Fluency to learning materials and assignments — AI Fluency for educators on Claude Academy
+- [Course quiz · AI Fluency for educators · Claude Academy](https://academy.claude.com/courses/ai-fluency-for-educators/certificate-of-completion) — Course quiz — AI Fluency for educators on Claude Academy
+- [Introduction to AI Fluency for Educators · AI Fluency for educators · Claude Academy](https://academy.claude.com/courses/ai-fluency-for-educators/introduction-to-ai-fluency-for-educators) — Introduction to AI Fluency for Educators — AI Fluency for educators on Claude Academy
+- [AI Fluency for pK–12 educators · Claude Academy](https://academy.claude.com/courses/ai-fluency-for-k-12-educators) — Helps pK-12 educators build practical AI fluency through the 4D Framework, supporting student learning while staying true to their mission and values. Created in partnership with Teach For America.
+- [AI capabilities and limitations · AI Fluency for pK–12 educators · Claude Academy](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/ai-capabilities-and-limitations) — AI capabilities and limitations — AI Fluency for pK–12 educators on Claude Academy
+- [AI's constitution, pedagogy, and you · AI Fluency for pK–12 educators · Claude Academy](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/ai-s-constitution-pedagogy-and-you) — AI's constitution, pedagogy, and you — AI Fluency for pK–12 educators on Claude Academy
+
+## support.claude.com (415 pages en anglais)
+
+- [Set up single sign-on (SSO)](https://support.claude.com/en/articles/13132885-set-up-single-sign-on-sso)
+- [Use Claude Security](https://support.claude.com/en/articles/14661296-use-claude-security)
+- [Block files and email from Claude by sensitivity label](https://support.claude.com/en/articles/18549037-block-files-and-email-from-claude-by-sensitivity-label)
+- [How do I sign up for Claude Pro on the Claude app for iOS?](https://support.claude.com/en/articles/9266495-how-do-i-sign-up-for-claude-pro-on-the-claude-app-for-ios)
+- [How do I sign up for Claude Pro on Claude for Android?](https://support.claude.com/en/articles/9612892-how-do-i-sign-up-for-claude-pro-on-claude-for-android)
+- [Enable and use web search](https://support.claude.com/en/articles/10684626-enable-and-use-web-search)
+- [Use voice mode](https://support.claude.com/en/articles/11101966-use-voice-mode)
+- [Get started with custom connectors using remote MCP](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp)
+- [How am I billed for my Enterprise plan?](https://support.claude.com/en/articles/11526368-how-am-i-billed-for-my-enterprise-plan)
+- [Use Claude’s chat search and memory to build on previous context](https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context)
+- [Use Claude Code with your Team or Enterprise plan](https://support.claude.com/en/articles/11845131-use-claude-code-with-your-team-or-enterprise-plan)
+- [Request a refund for a paid Claude plan](https://support.claude.com/en/articles/12386328-request-a-refund-for-a-paid-claude-plan)
+- [Enforce network-level access control with Tenant Restrictions](https://support.claude.com/en/articles/13198485-enforce-network-level-access-control-with-tenant-restrictions)
+- [Account management FAQs](https://support.claude.com/en/articles/13325567-account-management-faqs)
+- [Export your organization's data](https://support.claude.com/en/articles/13346720-export-your-organization-s-data)
+- [Manage plugins for your organization](https://support.claude.com/en/articles/13837433-manage-plugins-for-your-organization)
+- [Schedule recurring tasks in Claude Cowork](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork)
+- [Manage custom roles on Enterprise plans](https://support.claude.com/en/articles/13930452-manage-custom-roles-on-enterprise-plans)
+- [Let Claude use your computer in Cowork](https://support.claude.com/en/articles/14128542-let-claude-use-your-computer-in-cowork)
+- [See your monthly recap](https://support.claude.com/en/articles/15672559-see-your-monthly-recap)
+- [Manage model access for your organization](https://support.claude.com/en/articles/15694740-manage-model-access-for-your-organization)
+- [Use Claude in Google Docs, Sheets, and Slides](https://support.claude.com/en/articles/16951679-use-claude-in-google-docs-sheets-and-slides)
+- [Unified Claude Coverage for HIPAA customers](https://support.claude.com/en/articles/17318731-unified-claude-coverage-for-hipaa-customers)
+- [Move from standalone Claude Design to Claude](https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude)
+- [Set up and manage the new unified Claude experience for your Enterprise organization](https://support.claude.com/en/articles/17444462-set-up-and-manage-the-new-unified-claude-experience-for-your-enterprise-organization)
+- [Use Personal Finance in Claude](https://support.claude.com/en/articles/18185620-use-personal-finance-in-claude)
+- [Get started with centralized management](https://support.claude.com/en/articles/18232924-get-started-with-centralized-management)
+- [Set up and manage the new unified Claude experience for your Team organization](https://support.claude.com/en/articles/18342806-set-up-and-manage-the-new-unified-claude-experience-for-your-team-organization)
+- [Set up computer use for Team and Enterprise plans](https://support.claude.com/en/articles/18483812-set-up-computer-use-for-team-and-enterprise-plans)
+- [Install an artifact as an app](https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app)
+- [Business Associate Agreements (BAA) for Commercial Customers](https://support.claude.com/en/articles/8114513-business-associate-agreements-baa-for-commercial-customers)
+- [Delete or rename a conversation](https://support.claude.com/en/articles/8230524-delete-or-rename-a-conversation)
+- [Upload files to Claude](https://support.claude.com/en/articles/8241126-upload-files-to-claude)
+- [Change the model, effort, and thinking settings](https://support.claude.com/en/articles/8664678-change-the-model-effort-and-thinking-settings)
+- [How to get support](https://support.claude.com/en/articles/9015913-how-to-get-support)
+- [Delete your Claude account](https://support.claude.com/en/articles/9028421-delete-your-claude-account)
+- [How do I log out of all active sessions?](https://support.claude.com/en/articles/10310342-how-do-i-log-out-of-all-active-sessions)
+- [Use research on Claude](https://support.claude.com/en/articles/11088861-use-research-on-claude)
+- [Model Safety Bug Bounty Program](https://support.claude.com/en/articles/12119250-model-safety-bug-bounty-program)
+- [Set up the Microsoft 365 connector](https://support.claude.com/en/articles/12542951-set-up-the-microsoft-365-connector)
+- [Microsoft 365 connector security guide](https://support.claude.com/en/articles/12684923-microsoft-365-connector-security-guide)
+- [Use Claude in Chrome safely](https://support.claude.com/en/articles/12902428-use-claude-in-chrome-safely)
+- [How to redeem a Claude gift subscription](https://support.claude.com/en/articles/12938695-how-to-redeem-a-claude-gift-subscription)
+- [Manage groups and group spend limits on Enterprise plans](https://support.claude.com/en/articles/13799932-manage-groups-and-group-spend-limits-on-enterprise-plans)
+- [Connect to Microsoft 365](https://support.claude.com/en/articles/15183774-connect-to-microsoft-365)
+- [Auto-connect your organization’s apps to Claude](https://support.claude.com/en/articles/15537633-auto-connect-your-organization-s-apps-to-claude)
+- [Claude for Teachers: your data and our terms](https://support.claude.com/en/articles/15926041-claude-for-teachers-your-data-and-our-terms)
+- [Get started with Claude Science](https://support.claude.com/en/articles/16563838-get-started-with-claude-science)
+- [Use the built-in browser in Claude Cowork](https://support.claude.com/en/articles/16607400-use-the-built-in-browser-in-claude-cowork)
+- [Claude Team plan for scientists](https://support.claude.com/en/articles/16634237-claude-team-plan-for-scientists)
+- [Set up browser use in Claude Cowork for Team and Enterprise plans](https://support.claude.com/en/articles/16635803-set-up-browser-use-in-claude-cowork-for-team-and-enterprise-plans)
+- [What are artifacts and how do I use them?](https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them)
+- [Send files to connected apps and save files from them](https://support.claude.com/en/articles/18534325-send-files-to-connected-apps-and-save-files-from-them)
+- [Claude Sonnet 4.6 is leaving the model selector and model list](https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector-and-model-list)
+- [Turn on the new version of projects for your Team or Enterprise organization](https://support.claude.com/en/articles/18672918-turn-on-the-new-version-of-projects-for-your-team-or-enterprise-organization)
+- [Cancel your Pro, Max, or Ultra subscription](https://support.claude.com/en/articles/8325617-cancel-your-pro-max-or-ultra-subscription)
+- [Customizing your appearance settings](https://support.claude.com/en/articles/8887527-customizing-your-appearance-settings)
+- [Move your personal Claude account to a Team or Enterprise organization](https://support.claude.com/en/articles/9267400-move-your-personal-claude-account-to-a-team-or-enterprise-organization)
+- [What AWS Regions are Claude models available in Amazon Bedrock?](https://support.claude.com/en/articles/10280791-what-aws-regions-are-claude-models-available-in-amazon-bedrock)
+- [Share and unshare chats](https://support.claude.com/en/articles/10593882-share-and-unshare-chats)
+
+## anthropic.com (4 pages en anglais)
+
+- [Home](https://anthropic.com/) — Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.
+- [U.S. K-12 Terms of Service](https://anthropic.com/legal/k12-dpa) — Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.
+- [U.S. K-12 Terms of Service](https://anthropic.com/legal/k12-terms) — Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.
+- [Transparency](https://anthropic.com/transparency)
+
+## claude.ai (4 pages en anglais)
+
+- [claude.ai](https://claude.ai/)
+- [Download](https://claude.ai/download)
+- [Login](https://claude.ai/login)
+- [Max](https://claude.ai/upgrade/max)
+
+## github.com (1 pages en anglais)
+
+- [PySvelte](https://github.com/anthropics/PySvelte)
+
+## status.anthropic.com (1 pages en anglais)
+
+- [Claude Status](https://status.anthropic.com/) — Welcome to Claude's home for real-time and historical data on system performance.
+
+## trust.anthropic.com (1 pages en anglais)
+
+- [Anthropic Trust Center](https://trust.anthropic.com/) — Anthropic is an AI safety and research company with a mission of ensuring the world safely makes the transition through transformative AI. We believe deeply in transparency and the need for secure practices in this rapidly evolving industry
+
+## www.claude.com (5 pages en anglais)
+
+- [Customers](https://www.claude.com/customers)
+- [Resources](https://www.claude.com/resources)
+- [Articles](https://www.claude.com/resources/articles)
+- [Webinars](https://www.claude.com/resources/webinars)
+- [Skills](https://www.claude.com/skills)
+
+## www.instagram.com (1 pages en anglais)
+
+- [Claudeai](https://www.instagram.com/claudeai)
+
+## www.linkedin.com (2 pages en anglais)
+
+- [Anthropicresearch](https://www.linkedin.com/company/anthropicresearch)
+- [Claude](https://www.linkedin.com/showcase/claude)
+
+## www.youtube.com (1 pages en anglais)
+
+- [@anthropic ai](https://www.youtube.com/@anthropic-ai)
+
+## x.com (2 pages en anglais)
+
+- [AnthropicAI](https://x.com/AnthropicAI)
+- [Claudeai](https://x.com/claudeai)
