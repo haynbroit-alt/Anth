@@ -4,6 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Atlas des IA</title>
+<meta name="description" content="Index non officiel, sans affiliation avec Anthropic : carte des thèmes et signaux publics des organisations d'IA, avec précision mesurée et hypothèses clairement étiquetées.">
+<link rel="canonical" href="https://haynbroit-alt.github.io/Anth/">
+<meta property="og:title" content="Atlas des IA (index non officiel)">
+<meta property="og:description" content="Index non officiel, sans affiliation avec Anthropic : carte des thèmes et signaux publics des organisations d'IA, avec précision mesurée et hypothèses clairement étiquetées.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://haynbroit-alt.github.io/Anth/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232f63d4'/%3E%3Ccircle cx='16' cy='16' r='6' fill='white'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
@@ -106,6 +113,8 @@ details.cav summary{cursor:pointer;color:var(--blue)}
 details.cav li{margin:4px 0 0 16px}
 #err{padding:40px 20px;text-align:center;color:var(--warn)}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+#honnete{margin:0;padding:8px 16px;background:var(--panel2);border-bottom:1px solid var(--line);font-size:12px;color:var(--ink)}
+#honnete b{color:var(--warn)}
 </style>
 </head>
 <body>
@@ -113,6 +122,7 @@ details.cav li{margin:4px 0 0 16px}
   <h1>Atlas <select id="prof" aria-label="Organisation"></select> <small>non officiel</small></h1>
   <div class="stats" id="stats" aria-live="polite">chargement…</div>
 </header>
+<div id="honnete" role="note">Ces signaux ne sont pas prédictifs : chargement de la précision mesurée…</div>
 <main>
   <section class="view on" id="v-carte" aria-label="Carte des liens">
     <canvas id="cv"></canvas>
@@ -430,16 +440,16 @@ async function initSig(){
   let h=`<p class="note">Calcul du ${esc(S.generated)}. Un virage n'est retenu comme réel que si plusieurs canaux indépendants bougent ensemble. Toutes les recommandations sont des <span class="badge">HYPOTHÈSE</span>.</p>
   <h2 class="sec">Fiabilité mesurée</h2>
   <div class="card"><h3>Test sur le passé (site seul)</h3><p style="-webkit-line-clamp:unset;display:block">Règle : « la part d'un thème sur le site fait ×1,8 en 6 mois ». Épreuve : la part gagne-t-elle encore ×1,3 les 6 mois suivants ?<br><b>Thèmes qui montaient : ${pc(B.taux_signal)}</b> réussissent (sur ${B.n_signal}). <b>Thèmes qui ne montaient pas : ${pc(B.taux_controle)}</b> (sur ${B.n_controle}).<br>${B.taux_signal!=null&&B.taux_controle!=null&&B.taux_signal<B.taux_controle?"Lecture : une hausse récente sur le site ne prédit PAS la suite, elle retombe plutôt. C'est pourquoi la vérification par d'autres canaux compte.":"Lecture : la hausse récente se prolonge au moins autant que les autres."} Échantillon petit : indicatif.</p></div>
-  <div class="card"><h3>Registre des prédictions</h3><p style="-webkit-line-clamp:unset;display:block">${R.total} prédictions enregistrées, ${R.ouverts} ouvertes, ${R.réalisés} réalisées, ${R.manqués} manquées. Première échéance dans ${"180"} jours. Chaque signal ci-dessous y est inscrit avec sa date et n'est jamais modifié.</p></div>
+  <div class="card"><h3>Registre d'observations datées</h3><p style="-webkit-line-clamp:unset;display:block">${R.total} observations enregistrées, ${R.ouverts} ouvertes, ${R.réalisés} réalisées, ${R.manqués} manquées. Chaque signal ci-dessous y est inscrit avec sa date et n'est jamais modifié.</p></div>
   <details class="cav"><summary>Canaux et limites (à lire)</summary><ul>${Object.entries(S.canaux).map(([k,v])=>`<li><b>${esc(k)}</b> : ${esc(v)}</li>`).join("")}${S.limites.map(c=>`<li>${esc(c)}</li>`).join("")}<li>Offres d'emploi : on mesure la concentration par rapport aux pairs à un instant donné, pas encore une variation.</li></ul></details>`;
-  try{const r=await fetch("data/signals/tag_audit.json");if(r.ok){const A=await r.json();h=h.replace('<div class="card"><h3>Registre des prédictions</h3>',`<div class="card"><h3>Précision des thèmes (audit manuel)</h3><p style="-webkit-line-clamp:unset;display:block">${A.corrects} étiquettes correctes sur ${A.n} (${Math.round(100*A.precision)} %, intervalle ${Math.round(100*A.ic95[0])}–${Math.round(100*A.ic95[1])} %). Échantillon jamais utilisé pour régler les règles. <span class="badge">LIMITE</span>${esc(A.limite)}.</p></div><div class="card"><h3>Registre des prédictions</h3>`)}}catch(e){}
+  try{const r=await fetch("data/signals/tag_audit.json");if(r.ok){const A=await r.json();h=h.replace('<div class="card"><h3>Registre d'observations datées</h3>',`<div class="card"><h3>Précision des thèmes (audit manuel)</h3><p style="-webkit-line-clamp:unset;display:block">${A.corrects} étiquettes correctes sur ${A.n} (${Math.round(100*A.precision)} %, intervalle ${Math.round(100*A.ic95[0])}–${Math.round(100*A.ic95[1])} %). Échantillon jamais utilisé pour régler les règles. <span class="badge">LIMITE</span>${esc(A.limite)}.</p></div><div class="card"><h3>Registre d'observations datées</h3>`)}}catch(e){}
   let O=null;try{const r=await fetch("data/opportunities.json");if(r.ok)O=await r.json()}catch(e){}
   if(O){
     h=h.replace('<h2 class="sec">Fiabilité mesurée</h2>',`<h2 class="sec">Opportunités à tester <i>${O.opportunités.length}</i></h2>
-    <p class="note"><b>Règle :</b> ${esc(O["règle"])}</p>`+O.opportunités.slice(0,6).map(o=>{const r=o["hypothèse_revenu"],p=o.prouvé;
-      return `<div class="card"><h3>${esc(TG(o.tag))} <span class="meta" style="display:inline">invisibilité ${esc(o["invisibilité"])} · score ${o.score}</span></h3>
+    <p class="note"><b>Règle :</b> ${esc(O["règle"])}</p>`+O.opportunités.map(o=>{const r=o["hypothèse_revenu"],p=o.prouvé;
+      return `<div class="card"><h3><a href="offres/${slug(o.tag)}.html" style="color:inherit">${esc(TG(o.tag))}</a> <span class="meta" style="display:inline">invisibilité ${esc(o["invisibilité"])} · score ${o.score}</span></h3>
       <p style="-webkit-line-clamp:unset;display:block"><b>Prouvé :</b> ${p.précoces.length?"signal précoce chez "+p.précoces.map(esc).join(", ")+". ":""}${p.confirmés.length?"confirmé chez "+p.confirmés.map(esc).join(", ")+". ":""}${p.orgs_qui_en_parlent_au_moins_3_pct}/${p.orgs_comparées} organisations en parlent sur leur site (≥ 3 % des pages).</p>
-      ${r.acheteur?`<p style="-webkit-line-clamp:unset;display:block"><span class="badge">HYPOTHÈSE</span> <b>Qui paie :</b> ${esc(r.acheteur)}.<br><b>Offre :</b> ${esc(r.offre)}, ${r.prix_eur} €/${esc(r["unité"])}.<br><b>Test :</b> ${esc(r.test)}<br><b>Succès :</b> ${esc(r["succès"])}.<br><b>Chance d'au moins 1 prépaiement :</b> ${Math.round(100*r.p_au_moins_1_prépaiement[0])}–${Math.round(100*r.p_au_moins_1_prépaiement[1])} % (hypothèse de départ, à remplacer par ta mesure).</p>`:`<p>${esc(r.test)}</p>`}</div>`}).join("")+
+      ${r.acheteur?`<p style="-webkit-line-clamp:unset;display:block"><span class="badge">HYPOTHÈSE</span> <b>Qui paie :</b> ${esc(r.acheteur)}.<br><b>Offre :</b> ${esc(r.offre)}, ${r.prix_eur} €/${esc(r["unité"])}.<br><b>Test :</b> ${esc(r.test)}<br><b>Succès :</b> ${esc(r["succès"])}.<br><b>Chance d'au moins 1 prépaiement :</b> ${Math.round(100*r.p_au_moins_1_prépaiement[0])}–${Math.round(100*r.p_au_moins_1_prépaiement[1])} % <span class="badge">hypothèse de départ, non mesurée</span>.</p>`:`<p>${esc(r.test)}</p>`}</div>`}).join("")+
     `<div class="card"><h3>Hypothèse « retard volontaire »</h3><p style="-webkit-line-clamp:unset;display:block">${esc(O["hypothèse_retard"]["mesuré"])}<br><b>Verdict : ${esc(O["hypothèse_retard"].verdict)}</b></p></div>
     <details class="cav"><summary>Cimetière des idées écartées</summary><ul>${O["cimetière"].map(c=>`<li><b>${esc(c["idée"])}</b> : ${esc(c.cause)}</li>`).join("")}</ul></details>
     <h2 class="sec">Fiabilité mesurée</h2>`);
@@ -453,6 +463,8 @@ async function initSig(){
   $("#sigBody").innerHTML=h;
 }
 initAna();
+const slug=t=>t.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+(async()=>{const el=document.getElementById("honnete");try{const r=await fetch("data/signals.json");const S=await r.json();let a=0,b=0,c=0,d=0;S.backtest.dates.forEach(x=>{a+=x.hit_signal;b+=x.n_signal;c+=x.hit_controle;d+=x.n_controle});el.innerHTML="Ces signaux ne sont pas prédictifs : précision mesurée <b>"+Math.round(100*a/b)+" %</b> contre <b>"+Math.round(100*c/d)+" %</b> au hasard (n="+b+"). Index non officiel, sans affiliation avec Anthropic."}catch(e){el.textContent="Ces signaux ne sont pas prédictifs. Index non officiel, sans affiliation avec Anthropic."}})();
 initSig();
 load();
 </script>
