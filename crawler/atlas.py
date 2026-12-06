@@ -136,8 +136,8 @@ TAGS = [
     ("agents", r"agent"),
     ("mcp", r"\bmcp\b|model-context-protocol|modelcontextprotocol|connector"),
     ("api", r"/api\b|/api/|sdk|tool-use|tool_use|messages-api|prompt-caching|batch"),
-    ("sécurité-ia", r"safety|responsible-scaling|\brsp\b|alignment|red-team|jailbreak|misuse|\basl|constitution|guard|sabotage|sycophan"),
-    ("interprétabilité", r"interpretab|circuits|attribution|mech-interp|monosemantic|dictionary-learning|introspect"),
+    ("sécurité-ia", r"safety|responsible-scaling|\brsp\b|(?:ai|model|value)[- ]alignment|alignment[- ](?:research|science|faking|team|audit)|red-team|jailbreak|misuse|\basl|constitution|guard|sabotage|sycophan"),
+    ("interprétabilité", r"interpretab|explainab|transformer-circuits|circuits\.|/circuits|attribution[- ]graph|mech-interp|mechanistic|monosemantic|dictionary-learning|sparse[- ]autoencoder|introspect"),
     ("politique", r"polic|regulat|government|national-security|public-sector|election|legislat|export-control"),
     ("économie", r"econom|labor|jobs|workforce|future-of-work|\bwork\b"),
     ("cybersécurité", r"cyber|vulnerab|threat|exploit|malware|security|red\.anthropic"),
@@ -149,15 +149,15 @@ TAGS = [
     ("juridique", r"/legal/|terms|privacy|usage-polic|dpa|cookie"),
     ("carrières", r"/careers|fellows|jobs|hiring|program"),
     ("produit", r"claude-for-|artifacts|projects|computer-use|memory|skills|plugins|extended-thinking|research-feature|claude-app|desktop|mobile"),
-    ("raisonnement", r"reason|think|chain-of-thought|\bo[134]\b|\br1\b|deepthink|test-time"),
-    ("multimodal", r"multimodal|vision|image|video|audio|voice|speech|\bsora\b|\bveo\b|imagen|diffusion|\btts\b|whisper|realtime"),
+    ("raisonnement", r"\breasoning|\breasoner|\bthinking\b|chain-of-thought|\bo[134]\b|\br1\b|deep-?think|test-time"),
+    ("multimodal", r"multimodal|\bvision\b|\bimages?\b|\bvideos?\b|\baudio\b|\bvoice\b|\bspeech\b|\bsora\b|\bveo\b|imagen|diffusion|\btts\b|whisper|realtime"),
     ("open-source", r"open-source|open-weight|opensource|open weights|apache-?2|mit-license|gemma|llama-?[0-9]"),
     ("code", r"\bcode\b|coding|codex|developer|copilot|\bide\b|swe-bench|devin"),
     ("recherche-web", r"\bsearch\b|deep-research|browse|web-search|retrieval|\brag\b|embedding|rerank"),
     ("mémoire-contexte", r"memory|long-context|context-window|caching|\bcontext\b"),
     ("robotique", r"robot|embodied|physical-ai|humanoid|autonomous-driving"),
     ("entraînement", r"fine-?tun|distill|\blora\b|rlhf|reinforcement|post-training|pre-training"),
-    ("infra-calcul", r"\bgpu|\btpu|inference|data-?center|compute|\bchips?\b|latency|throughput|quantiz"),
+    ("infra-calcul", r"\bgpus?\b|\btpus?\b|inference|data-?center|\bcompute\b|supercomput|\bchips?\b|latency|throughput|quantiz"),
     ("prix-quotas", r"pricing|\bprice|rate-limit|billing|\bquota|\btiers?\b"),
     ("évaluation", r"\beval|benchmark|leaderboard|\barena\b"),
 ]
@@ -175,8 +175,11 @@ def slug_title(url):
     return s[:1].upper() + s[1:] if s else seg[-1]
 
 def tags_for(url, title):
-    hay = (up.urlsplit(url).netloc + up.urlsplit(url).path + " " + title)
-    return sorted(n for n, rx in TAGRX if rx.search(hay))
+    # le nom de domaine ne sert que pour claude-code : « developer.nvidia.com » ne dit rien du thème « code »
+    parts = up.urlsplit(url)
+    hay = parts.path + " " + title
+    full = parts.netloc + " " + hay
+    return sorted(n for n, rx in TAGRX if rx.search(full if n == "claude-code" else hay))
 
 # ----------------------------------------------------------------- collecte
 def parse_sitemap(xml, seen=None):
@@ -413,6 +416,31 @@ def write_profiles(datadir):
     json.dump(lst, open(os.path.join(datadir, "profiles.json"), "w", encoding="utf-8"), ensure_ascii=False)
 
 # --------------------------------------------------------------------- main
+def retag(items):
+    """Ré-étiquetage : les règles de thèmes évoluent, la base suit."""
+    from collections import Counter
+    dcount = Counter((it["h"], it.get("x", "")) for it in items.values() if it.get("x"))
+    for u, it in items.items():
+        x = it.get("x", "")
+        if dcount[(it["h"], x)] > 5:  # description répétée sur le site = boilerplate, pas un signal
+            x = ""
+        g = tags_for(u, it.get("t", "") + " " + x)
+        if it.get("k") == "session" and "conférence" not in g:
+            g.append("conférence")
+        it["g"] = sorted(g)
+
+
+def retag_only(args):
+    load_profile(args.profile)
+    out = os.path.abspath(os.path.join(OUT, "data", args.profile))
+    path = os.path.join(out, "atlas.json")
+    meta, items = load_full(path)
+    retag(items)
+    save(path, meta, items)
+    export_llms(meta, items, out)
+    export_view(meta, items, out)
+
+
 def run(args):
     load_profile(args.profile)
     out = os.path.abspath(args.out or os.path.join(OUT, "data", args.profile))
@@ -454,16 +482,7 @@ def run(args):
     # on ne doit jamais perdre une URL déjà connue venant d'une source en échec
     stats = merge(items, found, ok)
     n_enr = enrich(items, args.enrich)
-    from collections import Counter
-    dcount = Counter((it["h"], it.get("x", "")) for it in items.values() if it.get("x"))
-    for u, it in items.items():  # re-étiquetage : les règles de thèmes évoluent, la base suit
-        x = it.get("x", "")
-        if dcount[(it["h"], x)] > 5:  # description répétée sur le site = boilerplate, pas un signal
-            x = ""
-        g = tags_for(u, it.get("t", "") + " " + x)
-        if it.get("k") == "session" and "conférence" not in g:
-            g.append("conférence")
-        it["g"] = sorted(g)
+    retag(items)
 
     meta = {"version": 1, "profile": args.profile, "name": PROFILE["name"], "root": PROFILE["root"], "labels": LABELS, "generated": TODAY, "run": old_meta.get("run", 0) + 1,
             "total": len(items), "live": sum(1 for i in items.values() if not i.get("gone")),
@@ -502,5 +521,8 @@ if __name__ == "__main__":
     r.add_argument("--enrich", type=int, default=400)
     r.add_argument("--sources", default="")
     r.set_defaults(fn=run)
+    t = sub.add_parser("retag")
+    t.add_argument("--profile", default="anthropic")
+    t.set_defaults(fn=retag_only)
     a = ap.parse_args()
     a.fn(a)
