@@ -1,0 +1,55 @@
+{
+ "name": "OpenAI",
+ "root": "OpenAI",
+ "sitemaps": {
+  "openai": "https://openai.com/sitemap.xml",
+  "platform": "https://platform.openai.com/sitemap.xml"
+ },
+ "hubs": {
+  "home": [
+   "https://openai.com/",
+   null
+  ],
+  "developers": [
+   "https://developers.openai.com/",
+   null
+  ],
+  "help": [
+   "https://help.openai.com/",
+   null
+  ],
+  "cookbook": [
+   "https://cookbook.openai.com/",
+   null
+  ],
+  "chatgpt": [
+   "https://chatgpt.com/",
+   null
+  ]
+ },
+ "own": [
+  "openai.com",
+  "chatgpt.com",
+  "sora.com"
+ ],
+ "external_kw": [
+  "openai",
+  "chatgpt"
+ ],
+ "priority": [
+  "openai.com",
+  "developers.openai.com",
+  "platform.openai.com",
+  "cookbook.openai.com",
+  "help.openai.com",
+  "chatgpt.com"
+ ],
+ "labels": {
+  "openai.com": "openai.com",
+  "developers.openai.com": "Développeurs",
+  "platform.openai.com": "API",
+  "cookbook.openai.com": "Cookbook",
+  "help.openai.com": "Aide",
+  "chatgpt.com": "ChatGPT"
+ }
+}

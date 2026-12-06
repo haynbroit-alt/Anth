@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Atlas Anthropic</title>
+<title>Atlas des IA</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
@@ -33,6 +33,7 @@ header{padding:calc(8px + env(safe-area-inset-top)) 16px 8px;border-bottom:1px s
 h1{font:700 18px/1 var(--f-d);letter-spacing:-.01em}
 .stats{font:11px var(--f-m);color:var(--mute);display:flex;gap:10px;flex-wrap:wrap}
 .stats b{color:var(--ink);font-weight:500}
+#prof{font:700 18px var(--f-d);color:var(--amber);background:none;border:0;border-bottom:1px dashed var(--amber);padding:0 2px;width:auto;border-radius:0}
 h1 small{font:400 10px var(--f-m);color:var(--mute);letter-spacing:.04em;text-transform:uppercase;margin-left:6px;vertical-align:2px}
 main{flex:1;min-height:0;position:relative}
 .view{position:absolute;inset:0;display:none;overflow:auto;-webkit-overflow-scrolling:touch}
@@ -92,7 +93,7 @@ details.sess ul{list-style:none;margin-top:10px;display:grid;gap:7px;font-size:1
 </head>
 <body>
 <header>
-  <h1>Atlas Anthropic <small>non officiel</small></h1>
+  <h1>Atlas <select id="prof" aria-label="Organisation"></select> <small>non officiel</small></h1>
   <div class="stats" id="stats" aria-live="polite">chargement…</div>
 </header>
 <main>
@@ -131,21 +132,27 @@ details.sess ul{list-style:none;margin-top:10px;display:grid;gap:7px;font-size:1
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const fold=s=>s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
-const HOSTNAME={"www.anthropic.com":"anthropic.com","platform.claude.com":"Docs & API","support.claude.com":"Aide","academy.claude.com":"Académie","claude.com":"claude.com","code.claude.com":"Claude Code","modelcontextprotocol.io":"MCP","alignment.anthropic.com":"Alignement","red.anthropic.com":"Red team","transformer-circuits.pub":"Circuits","trust.anthropic.com":"Confiance","www.claude.com":"claude.com (www)","claude.ai":"claude.ai","github.com":"GitHub","x.com":"X","www.linkedin.com":"LinkedIn","www.youtube.com":"YouTube","status.anthropic.com":"Statut","www.instagram.com":"Instagram","anthropic.com":"anthropic.com (nu)"};
-const hn=h=>HOSTNAME[h]||h;
+const SOCIAL={"x.com":"X","github.com":"GitHub","www.linkedin.com":"LinkedIn","www.youtube.com":"YouTube","www.instagram.com":"Instagram","www.facebook.com":"Facebook","claude.ai":"claude.ai"};
+const hn=h=>(D&&D.meta.labels&&D.meta.labels[h])||SOCIAL[h]||h;
+const HASH=(location.hash||"").slice(1).match(/^([a-z0-9]+)-(carte|conf|search|new)$/);
+const PID=HASH?HASH[1]:"anthropic";
 const MOIS=["janv.","févr.","mars","avr.","mai","juin","juil.","août","sept.","oct.","nov.","déc."];
 let D=null, R=[], HOSTS=[], CL=[];
 
 /* ---------------------------------------------------------------- données */
 async function load(){
   try{
-    const r=await fetch("atlas.view.json"); if(!r.ok) throw new Error(r.status);
+    const r=await fetch(`data/${PID}/atlas.view.json`); if(!r.ok) throw new Error(r.status);
     D=await r.json();
-  }catch(e){ $("#stats").textContent=""; document.querySelector("main").innerHTML='<div id="err">Impossible de charger atlas.view.json.<br>Lancez d\'abord <code>python3 crawler/atlas.py run</code> ou ouvrez la page via un serveur (pas file://).</div>'; return; }
+  }catch(e){ $("#stats").textContent=""; document.querySelector("main").innerHTML='<div id="err">Impossible de charger data/'+PID+'/atlas.view.json.<br>Lancez d\'abord <code>python3 crawler/atlas.py run --profile '+PID+'</code> ou ouvrez la page via un serveur (pas file://).</div>'; return; }
   HOSTS=D.meta.hosts;
   R=D.rows.map(a=>{const o={};D.cols.forEach((c,i)=>o[c]=a[i]);o.host=HOSTS[o.h];o.url="https://"+o.host+o.p;o.tags=o.g?o.g.split(","):[];
     o.hay=fold(o.t+" "+o.p+" "+o.x+" "+o.g+" "+o.cf);return o;});
-  try{const r=await fetch("changelog.json"); if(r.ok) CL=await r.json();}catch(e){}
+  try{const r=await fetch(`data/${PID}/changelog.json`); if(r.ok) CL=await r.json();}catch(e){}
+  let PL=[{id:"anthropic",name:"Anthropic"}];try{const r=await fetch("data/profiles.json");if(r.ok)PL=await r.json()}catch(e){}
+  $("#prof").innerHTML=PL.map(p=>`<option value="${esc(p.id)}"${p.id===PID?" selected":""}>${esc(p.name)}</option>`).join("");
+  $("#prof").onchange=e=>{location.hash=e.target.value+"-carte";location.reload()};
+  document.title="Atlas "+D.meta.name;
   const m=D.meta;
   $("#stats").innerHTML=`<span><b>${m.live.toLocaleString("fr")}</b> URL</span><span><b>${HOSTS.length}</b> sites</span><span>maj <b>${m.generated}</b></span>`;
   initSearch(); initConf(); initNew(); initGraph();
@@ -156,11 +163,11 @@ async function load(){
 function show(v){
   document.querySelectorAll(".view").forEach(e=>e.classList.toggle("on",e.id==="v-"+v));
   document.querySelectorAll("nav button").forEach(b=>b.setAttribute("aria-selected",b.dataset.v===v));
-  if(location.hash!=="#"+v) history.replaceState(null,"","#"+v);
+  const h="#"+PID+"-"+v; if(location.hash!==h) history.replaceState(null,"",h);
   if(v==="carte") resize();
 }
 document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>show(b.dataset.v));
-function route(){const v=(location.hash||"#carte").slice(1);show(["carte","conf","search","new"].includes(v)?v:"carte");}
+function route(){const m=(location.hash||"").slice(1).match(/^(?:([a-z0-9]+)-)?(carte|conf|search|new)$/);if(m&&m[1]&&m[1]!==PID){location.reload();return}show(m?m[2]:"carte");}
 addEventListener("hashchange",route);
 
 /* ----------------------------------------------------------------- recherche */
@@ -214,6 +221,11 @@ function initConf(){
   const card=(e,soon)=>{
     const [y,m,d]=(e.ev||"").split("-");
     return `<div class="card ev${soon?" soon":""}"><div class="date">${e.ev?`<b>${+d}</b>${MOIS[+m-1]}<br>${y}`:"date<br>non<br>publiée"}</div><div><h3><a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.t)}</a></h3>${e.x?`<p>${esc(e.x)}</p>`:""}</div></div>`;};
+  const rel0=R.filter(r=>r.tags.includes("conférence")).sort((a,b)=>(b.d||"")>(a.d||"")?1:-1);
+  if(!evs.length){
+    $("#confBody").innerHTML=`<h2 class="sec">Pages liées aux conférences <i>${rel0.length}</i></h2><p class="count">Cette organisation n'a pas de page « événements » structurée : voici les pages dont l'adresse ou le titre évoque une conférence.</p>`+rel0.slice(0,40).map(itemHTML).join("")+(rel0.length>40?`<p><button class="btn ghost" id="confRel">Voir les ${rel0.length} pages</button></p>`:"");
+    $("#confBody").onclick=e=>{if(e.target.id==="confRel")goSearch({tag:"conférence"});const t=e.target.closest(".t");if(t)goSearch({tag:t.dataset.t})};
+    return}
   const sess={};R.filter(r=>r.k==="session").forEach(r=>(sess[r.cf]=sess[r.cf]||[]).push(r));
   let h=`<h2 class="sec">À venir <i>${up.length}</i></h2>`+(up.length?up.map(e=>card(e,1)).join(""):'<div class="empty">Aucune conférence future annoncée à la date de la dernière collecte.</div>');
   const byY={};past.forEach(e=>(byY[e.ev.slice(0,4)]=byY[e.ev.slice(0,4)]||[]).push(e));
@@ -248,9 +260,9 @@ function initGraph(){
     r.tags.forEach(t=>{tagCnt[t]=(tagCnt[t]||0)+1;const k=sk+"|"+t;secTag[k]=(secTag[k]||0)+1})});
   N=[];E=[];
   const add=o=>{o.id=N.length;o.x=(Math.random()-.5)*400;o.y=(Math.random()-.5)*400;o.vx=0;o.vy=0;N.push(o);return o.id};
-  const root=add({type:"root",label:"Anthropic",n:R.length,r:20,hue:35});
+  const root=add({type:"root",label:D.meta.root,n:R.length,r:20,hue:35});
   const hid={},sid={},tid={};
-  Object.keys(hostCnt).forEach(h=>{const c=hostCnt[h];hid[h]=add({type:"host",label:hn(HOSTS[h]),host:HOSTS[h],n:c,r:7+Math.sqrt(c)*0.9,hue:HUES[h%HUES.length]});E.push([root,hid[h],.55,"h"])});
+  Object.keys(hostCnt).forEach(h=>{const c=hostCnt[h];hid[h]=add({type:"host",label:hn(HOSTS[h]),host:HOSTS[h],n:c,r:7+Math.min(30,Math.sqrt(c)*0.9),hue:HUES[h%HUES.length]});E.push([root,hid[h],.55,"h"])});
   Object.keys(secCnt).forEach(sk=>{const [h,s]=sk.split("|");const c=secCnt[sk];if(c<6||s==="(accueil)")return;
     const sibs=Object.keys(secCnt).filter(k=>k.split("|")[0]===h).sort((a,b)=>secCnt[b]-secCnt[a]).slice(0,6);
     if(!sibs.includes(sk))return;

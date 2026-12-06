@@ -1,0 +1,54 @@
+{
+ "name": "Meta IA",
+ "root": "Meta IA",
+ "sitemaps": {
+  "newsroom": "https://about.fb.com/sitemap.xml",
+  "engineering": "https://engineering.fb.com/sitemap.xml"
+ },
+ "hubs": {
+  "aimeta-home": [
+   "https://ai.meta.com/",
+   null
+  ],
+  "llama": [
+   "https://www.llama.com/",
+   null
+  ],
+  "newsroom-ai": [
+   "https://about.fb.com/news/",
+   null
+  ],
+  "devs": [
+   "https://developers.meta.com/",
+   null
+  ]
+ },
+ "own": [
+  "ai.meta.com",
+  "llama.com",
+  "about.fb.com",
+  "engineering.fb.com",
+  "developers.meta.com"
+ ],
+ "external_kw": [
+  "meta",
+  "llama"
+ ],
+ "priority": [
+  "ai.meta.com",
+  "www.llama.com",
+  "llama.com",
+  "about.fb.com",
+  "engineering.fb.com",
+  "developers.meta.com"
+ ],
+ "labels": {
+  "ai.meta.com": "Meta AI",
+  "www.llama.com": "Llama",
+  "llama.com": "Llama",
+  "about.fb.com": "Newsroom Meta",
+  "engineering.fb.com": "Ingénierie Meta",
+  "developers.meta.com": "Développeurs"
+ },
+ "note": "ai.meta.com bloque les robots (HTTP 403) : seule sa page d'accueil est référencée, sans contournement."
+}

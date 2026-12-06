@@ -18,43 +18,41 @@ import argparse, concurrent.futures as cf, datetime as dt, gzip, html, json, os,
 import urllib.parse as up
 import urllib.request as ur
 
-UA = "AnthropicAtlas/1.0 (index public, crawler poli)"
+UA = "OrgAtlas/1.0 (index public, crawler poli)"
 TODAY = dt.date.today().isoformat()
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "docs")
 
-# ----------------------------------------------------------------- sources
-SITEMAPS = {
-    "anthropic": "https://www.anthropic.com/sitemap.xml",
-    "platform": "https://platform.claude.com/sitemap.xml",
-    "support": "https://support.claude.com/sitemap.xml",
-    "academy": "https://academy.claude.com/sitemap.xml",
-    "claude": "https://claude.com/sitemap.xml",
-    "code": "https://code.claude.com/sitemap.xml",
-    "mcp": "https://modelcontextprotocol.io/sitemap.xml",
-}
-# pages hub : (id, url, pagination?) — on en extrait les liens
-HUBS = {
-    "events": ("https://www.anthropic.com/events", "?939688b5_page={n}"),
-    "alignment": ("https://alignment.anthropic.com/", None),
-    "red": ("https://red.anthropic.com/", None),
-    "circuits": ("https://transformer-circuits.pub/", None),
-    "trust": ("https://trust.anthropic.com/", None),
-    "home": ("https://www.anthropic.com/", None),
-    "claude-home": ("https://claude.com/", None),
-}
-# sites publics d'Anthropic qu'on garde même hors sitemap (externes)
+# ----------------------------------------------------------------- profil
+# Tout ce qui est propre à une organisation vit dans crawler/profiles/<id>.json
+PROFILE = {}
+SITEMAPS, HUBS, OWN, EXTERNAL_KW, PRIORITY, LABELS = {}, {}, (), (), [], {}
+INCLUDE = {}
 EXTERNAL_HOSTS = {"github.com", "x.com", "twitter.com", "linkedin.com", "www.linkedin.com",
                   "youtube.com", "www.youtube.com", "status.claude.com", "discord.gg",
-                  "bsky.app", "instagram.com", "www.instagram.com"}
-OWN = ("anthropic.com", "claude.com", "claude.ai", "transformer-circuits.pub",
-       "modelcontextprotocol.io")
+                  "bsky.app", "instagram.com", "www.instagram.com", "facebook.com", "www.facebook.com"}
+
+def load_profile(pid):
+    global PROFILE, SITEMAPS, HUBS, OWN, EXTERNAL_KW, PRIORITY, LABELS, INCLUDE, UA
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "profiles", pid + ".json")
+    PROFILE = json.load(open(path, encoding="utf-8"))
+    SITEMAPS, INCLUDE = {}, {}
+    for k, v in PROFILE["sitemaps"].items():
+        if isinstance(v, dict):
+            SITEMAPS[k] = v["url"]
+            INCLUDE[k] = re.compile(v["include"])
+        else:
+            SITEMAPS[k] = v
+    HUBS = {k: tuple(v) for k, v in PROFILE["hubs"].items()}
+    OWN = tuple(PROFILE["own"])
+    EXTERNAL_KW = tuple(PROFILE["external_kw"])
+    PRIORITY = PROFILE["priority"]
+    LABELS = PROFILE["labels"]
+    UA = "OrgAtlas/1.0 (index public, crawler poli)"
+
 ASSET = re.compile(r"\.(css|js|mjs|png|jpe?g|gif|svg|ico|webp|avif|woff2?|ttf|mp4|webm|map|xml|json|txt)$", re.I)
 LANGS = {"de", "fr", "es", "it", "ja", "ko", "pt", "pt-br", "id", "zh-cn", "zh-tw", "ru", "hi",
          "nl", "pl", "tr", "ar", "sv", "th", "vi", "uk", "he", "fr-ca", "es-419", "es-es", "en-gb",
          "en-us", "en-au", "en-in", "pt-pt", "da", "fi", "no", "nb", "cs", "el", "hu", "ro", "bn", "en"}
-PRIORITY = ["www.anthropic.com", "alignment.anthropic.com", "red.anthropic.com", "transformer-circuits.pub",
-            "claude.com", "code.claude.com", "platform.claude.com", "modelcontextprotocol.io",
-            "academy.claude.com", "support.claude.com"]
 
 # ------------------------------------------------------------------- réseau
 def fetch(url, maxbytes=None, timeout=40, retries=2):
@@ -65,7 +63,7 @@ def fetch(url, maxbytes=None, timeout=40, retries=2):
                                            "Accept-Language": "en"})
             with ur.urlopen(req, timeout=timeout) as r:
                 data = r.read(maxbytes) if maxbytes else r.read()
-                if r.headers.get("Content-Encoding") == "gzip":
+                if data[:2] == b"\x1f\x8b":
                     try:
                         data = gzip.decompress(data)
                     except Exception:
@@ -125,6 +123,12 @@ def classify(url):
             sec = segs[0] if segs and re.fullmatch(r"20\d\d", segs[0]) else "(accueil)"
     elif host in EXTERNAL_HOSTS:
         kind, sec = "externe", host
+    if seg0 in ("events", "event", "conferences"):
+        kind = "event"
+    elif re.fullmatch(r"20\d\d|19\d\d", seg0):  # blogs datés /2016/05/titre
+        kind, sec = "post", "archives " + seg0
+    elif seg0 == "index":  # openai.com/index/<article>
+        kind, sec = "post", "index"
     return host, sec, kind, lang
 
 TAGS = [
@@ -140,7 +144,7 @@ TAGS = [
     ("science", r"science|biolog|\bbio\b|drug|health|life-sciences|genom|mars|ebola|climate"),
     ("éducation", r"education|academy|course|student|teach|learn|university|lesson"),
     ("entreprise", r"enterprise|customer|finance|financial|bank|insurance|retail|legal-|healthcare"),
-    ("modèles", r"opus|sonnet|haiku|fable|mythos|claude-[0-9]|system-card|model-card|\bmodels?\b"),
+    ("modèles", r"opus|sonnet|haiku|fable|mythos|claude-[0-9]|gpt|gemini|gemma|llama|chatgpt|sora|codex|veo|imagen|system-card|model-card|\bmodels?\b"),
     ("conférence", r"/events/|summit|conference|keynote|code-with-claude|builder-summit|re-invent|ignite|cloud-next|the-briefing"),
     ("juridique", r"/legal/|terms|privacy|usage-polic|dpa|cookie"),
     ("carrières", r"/careers|fellows|jobs|hiring|program"),
@@ -203,7 +207,7 @@ def hub_links(base, text):
         if any(host == o or host.endswith("." + o) for o in OWN):
             out.add(norm(a))
         elif host in EXTERNAL_HOSTS and (
-            "anthropic" in a.lower() or "claude" in a.lower() or host == "status.claude.com"
+            any(k in a.lower() for k in EXTERNAL_KW)
         ):
             out.add(norm(a))
     return out
@@ -343,9 +347,9 @@ def enrich(items, n):
 def export_llms(meta, items, out):
     live = {u: i for u, i in items.items() if not i.get("gone")}
     en = {u: i for u, i in live.items() if i["l"] == "en"}
-    L = ["# Atlas Anthropic — index machine-lisible de tout ce qui existe chez Anthropic",
+    L = [f"# Atlas {meta['name']} — index machine-lisible de tout ce qui existe publiquement chez {meta['name']}",
          "", f"> Généré le {meta['generated']} — {len(live)} URL (dont {len(en)} en anglais) sur "
-         f"{len({i['h'] for i in live.values()})} sites. Source : sitemaps officiels + pages hub.", ""]
+         f"{len({i['h'] for i in live.values()})} sites. Source : sitemaps officiels + pages hub. Index non officiel.", ""]
     ev = sorted([(i.get("ev", ""), u, i) for u, i in live.items() if i["k"] == "event" and u.count("/") > 3],
                 key=lambda x: x[0], reverse=True)
     L += ["## Conférences et événements", ""]
@@ -379,7 +383,7 @@ def export_view(meta, items, out):
         rows.append([path, hx[i["h"]], i["k"], i["s"], i["t"], i.get("x", ""), i.get("d", ""),
                      i.get("ev", ""), ",".join(i.get("g", [])), i.get("f", ""), i.get("cf", ""), i.get("src", "")])
     view = {"meta": {"generated": meta["generated"], "run": meta["run"], "total": meta["total"],
-                     "live": meta["live"], "hosts": hosts, "per_host_all_langs": per_host, "langs": langs,
+                     "live": meta["live"], "hosts": hosts, "profile": meta["profile"], "name": meta["name"], "root": meta["root"], "labels": meta["labels"], "per_host_all_langs": per_host, "langs": langs,
                      "sources": meta["sources"], "enriched": meta["enriched"]},
             "cols": ["p", "h", "k", "s", "t", "x", "d", "ev", "g", "f", "cf", "src"]}
     with open(os.path.join(out, "atlas.view.json"), "w", encoding="utf-8") as f:
@@ -387,9 +391,20 @@ def export_view(meta, items, out):
         f.write(",\n".join(json.dumps(r, ensure_ascii=False, separators=(",", ":")) for r in rows))
         f.write("\n]}\n")
 
+def write_profiles(datadir):
+    """Liste des organisations disponibles (celles dont la carte existe)."""
+    pdir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "profiles")
+    lst = []
+    for f in sorted(os.listdir(pdir)):
+        pid = f[:-5]
+        if f.endswith(".json") and os.path.exists(os.path.join(datadir, pid, "atlas.view.json")):
+            lst.append({"id": pid, "name": json.load(open(os.path.join(pdir, f), encoding="utf-8"))["name"]})
+    json.dump(lst, open(os.path.join(datadir, "profiles.json"), "w", encoding="utf-8"), ensure_ascii=False)
+
 # --------------------------------------------------------------------- main
 def run(args):
-    out = os.path.abspath(args.out)
+    load_profile(args.profile)
+    out = os.path.abspath(args.out or os.path.join(OUT, "data", args.profile))
     os.makedirs(out, exist_ok=True)
     path = os.path.join(out, "atlas.json")
     old_meta, items = load_full(path)
@@ -410,6 +425,8 @@ def run(args):
                 u = norm(u)
                 if ASSET.search(up.urlsplit(u).path):
                     continue
+                if sid in INCLUDE and not INCLUDE[sid].search(u):
+                    continue
                 found.setdefault(u, {"src": sid, "d": lm})
     for hid, (url, pager) in HUBS.items():
         if only and hid not in only:
@@ -427,7 +444,7 @@ def run(args):
     stats = merge(items, found, ok)
     n_enr = enrich(items, args.enrich)
 
-    meta = {"version": 1, "generated": TODAY, "run": old_meta.get("run", 0) + 1,
+    meta = {"version": 1, "profile": args.profile, "name": PROFILE["name"], "root": PROFILE["root"], "labels": LABELS, "generated": TODAY, "run": old_meta.get("run", 0) + 1,
             "total": len(items), "live": sum(1 for i in items.values() if not i.get("gone")),
             "sources": {**old_meta.get("sources", {}), **report}, "enriched": sum(1 for i in items.values() if i.get("e") == 1)}
     save(path, meta, items)
@@ -448,6 +465,7 @@ def run(args):
     json.dump(cl[:90], open(cl_path, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     export_llms(meta, items, out)
     export_view(meta, items, out)
+    write_profiles(os.path.dirname(out))
     print(json.dumps({"sources": report, "total": len(items), "new": len(stats["new"]),
                       "updated": stats["updated"], "gone": stats["gone"], "enriched_now": n_enr}, ensure_ascii=False))
     # échec complet = code d'erreur (pour que l'automatisation le signale)
@@ -458,7 +476,8 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="cmd", required=True)
     r = sub.add_parser("run")
-    r.add_argument("--out", default=OUT)
+    r.add_argument("--profile", default="anthropic")
+    r.add_argument("--out", default="")
     r.add_argument("--enrich", type=int, default=400)
     r.add_argument("--sources", default="")
     r.set_defaults(fn=run)
