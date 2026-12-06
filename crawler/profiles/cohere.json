@@ -1,0 +1,28 @@
+{
+ "name": "Cohere",
+ "root": "Cohere",
+ "sitemaps": {
+  "main": "https://cohere.com/sitemap.xml",
+  "docs": "https://docs.cohere.com/sitemap.xml"
+ },
+ "hubs": {
+  "home": [
+   "https://cohere.com/",
+   null
+  ]
+ },
+ "own": [
+  "cohere.com"
+ ],
+ "external_kw": [
+  "cohere"
+ ],
+ "priority": [
+  "cohere.com",
+  "docs.cohere.com"
+ ],
+ "labels": {
+  "cohere.com": "cohere.com",
+  "docs.cohere.com": "Docs"
+ }
+}

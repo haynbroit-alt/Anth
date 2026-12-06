@@ -1,6 +1,6 @@
 # Atlas des IA
 
-Un seul moteur qui cartographie **tout ce qui existe publiquement** chez Anthropic, OpenAI, Google IA et Meta IA (une organisation = un fichier dans `crawler/profiles/`). Pour Anthropic : site, recherche, conférences, documentation API, Claude Code, MCP, centre d'aide, académie, blogs d'alignement / red team / circuits, pages légales, carrières, liens externes (GitHub, réseaux).
+Un seul moteur qui cartographie **tout ce qui existe publiquement** chez Anthropic, OpenAI, Google IA, Meta IA, xAI / Grok, DeepSeek, Mistral, Hugging Face, Qwen, Cohere et Perplexity (une organisation = un fichier dans `crawler/profiles/`). Pour Anthropic : site, recherche, conférences, documentation API, Claude Code, MCP, centre d'aide, académie, blogs d'alignement / red team / circuits, pages légales, carrières, liens externes (GitHub, réseaux).
 
 > Index **non officiel**, construit uniquement sur des données publiques (sitemaps + pages hub). Aucune affiliation avec Anthropic.
 
@@ -16,6 +16,10 @@ Un seul moteur qui cartographie **tout ce qui existe publiquement** chez Anthrop
 | `docs/data/<id>/llms.txt` | Index lisible par une IA (conférences + pages par site). |
 | `docs/index.html` | La carte interactive (constellation, conférences, recherche, nouveautés). |
 | `.github/workflows/atlas.yml` | **Mise à jour automatique** chaque jour. |
+
+## Analyse comparée (`crawler/landscape.py`)
+
+Produit `docs/data/landscape.json` à partir des données collectées : technologies communes, thèmes délaissés ou en recul, tendances, différences de stratégie, pistes de marché (**hypothèses**). Garde-fous : une organisation dont les pages n'ont pas de vraie date de publication voit ses tendances déclarées *inconnues* ; les descriptions répétées sur toutes les pages d'un site sont ignorées ; les limites sont affichées dans l'onglet Analyse.
 
 ## Fusion + mise à jour automatique
 
@@ -38,6 +42,8 @@ Sur GitHub : fusionner la branche dans `main`, puis *Settings → Pages → Bran
 
 ## Limites connues
 
+- `x.ai` refuse aussi les robots (403) : seuls `docs.x.ai` et `grok.com` sont couverts. Hugging Face : modèles/datasets/spaces exclus (millions de pages).
+- Thèmes attribués par mots-clés : indicatifs, pas des mesures exactes.
 - `ai.meta.com` refuse les robots (HTTP 403) : seule sa page d'accueil est référencée, sans contournement. `chatgpt.com` ne renvoie aucun lien.
 - Google : `research.google` (publications) pèse ~21 000 pages et domine la carte ; le blog Google est filtré sur les rubriques IA.
 - Les pages rendues côté navigateur (JavaScript) sans sitemap ne sont vues que via les liens des pages hub.

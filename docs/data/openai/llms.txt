@@ -1,12 +1,12 @@
 # Atlas OpenAI — index machine-lisible de tout ce qui existe publiquement chez OpenAI
 
-> Généré le 2026-12-06 — 3583 URL (dont 3577 en anglais) sur 18 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-06 — 3583 URL (dont 3560 en anglais) sur 18 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 - [OpenAI at AWS re:Invent](https://openai.com/events/aws-reinvent) — date inconnue — Meet OpenAI at AWS re:Invent. Explore event details, participating leaders, and request a meeting with our team.
 
-## openai.com (2431 pages en anglais)
+## openai.com (2414 pages en anglais)
 
 - [How GoDaddy brings OpenAI Daybreak into everyday security work](https://openai.com/business/customer-stories/godaddy) — GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.
 - [Intuit and OpenAI build NightFalcon to secure complex workflows](https://openai.com/business/customer-stories/intuit) — NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.

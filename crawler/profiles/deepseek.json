@@ -1,0 +1,33 @@
+{
+ "name": "DeepSeek",
+ "root": "DeepSeek",
+ "sitemaps": {
+  "main": "https://www.deepseek.com/sitemap.xml",
+  "api": "https://api-docs.deepseek.com/sitemap.xml"
+ },
+ "hubs": {
+  "home": [
+   "https://www.deepseek.com/",
+   null
+  ],
+  "api-home": [
+   "https://api-docs.deepseek.com/",
+   null
+  ]
+ },
+ "own": [
+  "deepseek.com"
+ ],
+ "external_kw": [
+  "deepseek"
+ ],
+ "priority": [
+  "www.deepseek.com",
+  "api-docs.deepseek.com"
+ ],
+ "labels": {
+  "www.deepseek.com": "deepseek.com",
+  "api-docs.deepseek.com": "Docs API",
+  "chat.deepseek.com": "Chat"
+ }
+}

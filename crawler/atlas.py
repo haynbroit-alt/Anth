@@ -52,7 +52,7 @@ def load_profile(pid):
 ASSET = re.compile(r"\.(css|js|mjs|png|jpe?g|gif|svg|ico|webp|avif|woff2?|ttf|mp4|webm|map|xml|json|txt)$", re.I)
 LANGS = {"de", "fr", "es", "it", "ja", "ko", "pt", "pt-br", "id", "zh-cn", "zh-tw", "ru", "hi",
          "nl", "pl", "tr", "ar", "sv", "th", "vi", "uk", "he", "fr-ca", "es-419", "es-es", "en-gb",
-         "en-us", "en-au", "en-in", "pt-pt", "da", "fi", "no", "nb", "cs", "el", "hu", "ro", "bn", "en"}
+         "en-us", "en-au", "en-in", "pt-pt", "da", "fi", "no", "nb", "cs", "el", "hu", "ro", "bn", "en", "kn", "ta", "te", "ml", "mr", "gu", "pa", "ur", "fa", "sw", "af", "ca", "hr", "sk", "sl", "bg", "sr", "lt", "lv", "et", "ms", "fil", "tl", "is", "ga", "mt", "sq", "hy", "ka", "kk", "uz", "az", "mk", "bs", "eu", "gl", "cy", "ne", "si", "km", "lo", "my", "mn", "am", "zu", "yue", "zh", "zh-hk", "iw", "ar-sa", "es-mx", "es-ar", "fr-be", "fr-ch", "de-at", "de-ch", "nl-be", "it-ch", "pt-br", "en-ca", "en-nz", "en-ie", "en-sg", "en-za", "sv-se", "da-dk", "nb-no", "fi-fi", "pl-pl", "tr-tr", "ru-ru", "ja-jp", "ko-kr", "th-th", "vi-vn", "id-id", "uk-ua", "cs-cz", "el-gr", "hu-hu", "ro-ro"}
 
 # ------------------------------------------------------------------- réseau
 def fetch(url, maxbytes=None, timeout=40, retries=2):
@@ -141,14 +141,25 @@ TAGS = [
     ("politique", r"polic|regulat|government|national-security|public-sector|election|legislat|export-control"),
     ("économie", r"econom|labor|jobs|workforce|future-of-work|\bwork\b"),
     ("cybersécurité", r"cyber|vulnerab|threat|exploit|malware|security|red\.anthropic"),
-    ("science", r"science|biolog|\bbio\b|drug|health|life-sciences|genom|mars|ebola|climate"),
-    ("éducation", r"education|academy|course|student|teach|learn|university|lesson"),
+    ("science", r"science|biolog|\bbio\b|drug|health|life-sciences|genom|\bmars\b|ebola|climate"),
+    ("éducation", r"education|academy|course|student|teach|university|lesson|tutorial"),
     ("entreprise", r"enterprise|customer|finance|financial|bank|insurance|retail|legal-|healthcare"),
     ("modèles", r"opus|sonnet|haiku|fable|mythos|claude-[0-9]|gpt|gemini|gemma|llama|chatgpt|sora|codex|veo|imagen|system-card|model-card|\bmodels?\b"),
     ("conférence", r"/events/|summit|conference|keynote|code-with-claude|builder-summit|re-invent|ignite|cloud-next|the-briefing"),
     ("juridique", r"/legal/|terms|privacy|usage-polic|dpa|cookie"),
     ("carrières", r"/careers|fellows|jobs|hiring|program"),
     ("produit", r"claude-for-|artifacts|projects|computer-use|memory|skills|plugins|extended-thinking|research-feature|claude-app|desktop|mobile"),
+    ("raisonnement", r"reason|think|chain-of-thought|\bo[134]\b|\br1\b|deepthink|test-time"),
+    ("multimodal", r"multimodal|vision|image|video|audio|voice|speech|\bsora\b|\bveo\b|imagen|diffusion|\btts\b|whisper|realtime"),
+    ("open-source", r"open-source|open-weight|opensource|open weights|apache-?2|mit-license|gemma|llama-?[0-9]"),
+    ("code", r"\bcode\b|coding|codex|developer|copilot|\bide\b|swe-bench|devin"),
+    ("recherche-web", r"\bsearch\b|deep-research|browse|web-search|retrieval|\brag\b|embedding|rerank"),
+    ("mémoire-contexte", r"memory|long-context|context-window|caching|\bcontext\b"),
+    ("robotique", r"robot|embodied|physical-ai|humanoid|autonomous-driving"),
+    ("entraînement", r"fine-?tun|distill|\blora\b|rlhf|reinforcement|post-training|pre-training"),
+    ("infra-calcul", r"\bgpu|\btpu|inference|data-?center|compute|\bchips?\b|latency|throughput|quantiz"),
+    ("prix-quotas", r"pricing|\bprice|rate-limit|billing|\bquota|\btiers?\b"),
+    ("évaluation", r"\beval|benchmark|leaderboard|\barena\b"),
 ]
 TAGRX = [(n, re.compile(r, re.I)) for n, r in TAGS]
 
@@ -443,6 +454,16 @@ def run(args):
     # on ne doit jamais perdre une URL déjà connue venant d'une source en échec
     stats = merge(items, found, ok)
     n_enr = enrich(items, args.enrich)
+    from collections import Counter
+    dcount = Counter((it["h"], it.get("x", "")) for it in items.values() if it.get("x"))
+    for u, it in items.items():  # re-étiquetage : les règles de thèmes évoluent, la base suit
+        x = it.get("x", "")
+        if dcount[(it["h"], x)] > 5:  # description répétée sur le site = boilerplate, pas un signal
+            x = ""
+        g = tags_for(u, it.get("t", "") + " " + x)
+        if it.get("k") == "session" and "conférence" not in g:
+            g.append("conférence")
+        it["g"] = sorted(g)
 
     meta = {"version": 1, "profile": args.profile, "name": PROFILE["name"], "root": PROFILE["root"], "labels": LABELS, "generated": TODAY, "run": old_meta.get("run", 0) + 1,
             "total": len(items), "live": sum(1 for i in items.values() if not i.get("gone")),

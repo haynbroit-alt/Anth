@@ -1,0 +1,36 @@
+{
+ "name": "Mistral AI",
+ "root": "Mistral AI",
+ "sitemaps": {
+  "main": "https://mistral.ai/sitemap.xml",
+  "docs": "https://docs.mistral.ai/sitemap.xml",
+  "help": "https://help.mistral.ai/sitemap.xml"
+ },
+ "hubs": {
+  "home": [
+   "https://mistral.ai/",
+   null
+  ],
+  "news": [
+   "https://mistral.ai/news",
+   null
+  ]
+ },
+ "own": [
+  "mistral.ai"
+ ],
+ "external_kw": [
+  "mistral"
+ ],
+ "priority": [
+  "mistral.ai",
+  "docs.mistral.ai",
+  "help.mistral.ai"
+ ],
+ "labels": {
+  "mistral.ai": "mistral.ai",
+  "docs.mistral.ai": "Docs",
+  "help.mistral.ai": "Aide",
+  "console.mistral.ai": "Console"
+ }
+}

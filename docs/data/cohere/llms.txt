@@ -1,0 +1,165 @@
+# Atlas Cohere — index machine-lisible de tout ce qui existe publiquement chez Cohere
+
+> Généré le 2026-12-06 — 1496 URL (dont 1040 en anglais) sur 10 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+
+## Conférences et événements
+
+- [NeurIPS 2026](https://cohere.com/events/neurips-2026) — date inconnue — Cohere will be at NeurIPS, a major conference where people share the latest research and developments in AI and machine learning.
+
+## cohere.com (717 pages en anglais)
+
+- [Advancing RAG with Command R to Solve Real Business Problems](https://cohere.com/blog/advancing-rag-with-command-r-to-solve-real-business-problems-2) — Explore our latest newsletter on what Enterprise AI really look likes. Hint: it starts with retrieval-augmented generation (RAG).
+- [Ai hallucination](https://cohere.com/blog/ai-hallucination)
+- [Ai is eating the world](https://cohere.com/blog/ai-is-eating-the-world)
+- [Anomaly detection](https://cohere.com/blog/anomaly-detection)
+- [Behind the Scenes of Enterprise AI: Powering AI Assistants](https://cohere.com/blog/behind-the-scenes-of-enterprise-ai-powering-ai-assistants) — Building AI assistants isn't just a technical challenge; it requires dedicated leadership and the collaboration of cross-functional teams.
+- [Learn to build generative AI applications with Cohere on AWS](https://cohere.com/blog/co-aws-llmu) — Explore LLM University’s newest educational module featuring Amazon Bedrock and Amazon SageMaker.
+- [Enterprise Search and Retrieval Demystified | Cohere](https://cohere.com/blog/commonly-asked-questions-about-search-from-coheres-enterprise-customers) — Get answers to top enterprise customer questions about search and retrieval for RAG, covering strategies, embeddings, rerankers, evaluation, and fine-tuning.
+- [Embedding models](https://cohere.com/blog/embedding-models)
+- [Embeddings](https://cohere.com/blog/embeddings)
+- [Explainable ai](https://cohere.com/blog/explainable-ai)
+- [Fine tuning](https://cohere.com/blog/fine-tuning)
+- [Elevate Retail Customer Experience with GenAI | Cohere](https://cohere.com/blog/game-on-retailers-elevate-your-customer-experience-with-genai) — Discover how generative AI transforms retail, offering personalized and engaging customer experiences.
+- [Generative ai future or present](https://cohere.com/blog/generative-ai-future-or-present)
+- [Hello world p2](https://cohere.com/blog/hello-world-p2)
+- [How to Build an AI Agent: A Practical Guide](https://cohere.com/blog/how-enterprises-can-start-building-agentic-ai) — AI agents can help enterprises automate complex workflows. Learn how to build them for reliable performance, security, and controlled real-world use.
+- [Insurance and AI | Cohere](https://cohere.com/blog/how-insurers-can-unlock-their-data-vaults-with-ai) — Early adopters across the insurance industry are racing to gain a share of an expected $70 billion windfall from using generative AI.
+- [How LLMs Can Boost Legal Productivity | Cohere](https://cohere.com/blog/how-llms-can-boost-legal-productivity-with-accuracy-and-privacy) — Discover how LLMs could transform legal practices, enhancing productivity and data privacy.
+- [How to avoid the pitfalls of generative AI](https://cohere.com/blog/how-to-avoid-the-pitfalls-of-generative-ai-projects) — Working with large language models requires a different approach compared with traditional AI strategies of the past.
+- [How to Choose the Right Enterprise AI Model | Cohere](https://cohere.com/blog/how-to-choose-the-right-ai-model-for-your-enterprise) — Choosing the right AI model is not always a straightforward process. Here’s a simple framework to identify the best-fit LLM solution for your enterprise.
+- [LLM University Teaches You How to Deploy Large Language Models](https://cohere.com/blog/llm-university-deployment) — Whether you're deploying an LLM as a user interface, an endpoint, or an extension, Cohere can show you how to deploy your LLM to your favorite platforms.
+- [LLM University Launches Three New Modules](https://cohere.com/blog/llm-university-new-modules) — LLM University Launches Semantic Search, Prompt Engineering, and Deployment
+- [Large Language Models and Where to Use Them: Part 2](https://cohere.com/blog/llm-use-cases-p2) — Discover advanced applications of LLMs for enterprises including search, cluster, and classify.
+- [Language Model Adoption | Cohere](https://cohere.com/blog/mastering-language-model-adoption-five-key-areas-for-enterprise-success) — Discover the key ingredients for successful enterprise LLM adoption, from overcoming skepticism to security, deployment, and future challenges.
+- [Natural language processing](https://cohere.com/blog/natural-language-processing)
+- [Experience GenAI with Cohere Models on Oracle | Cohere](https://cohere.com/blog/oracle-genaiservice) — Cohere's partnership enables Oracle customers to easily add generative AI capabilities to their applications and workflows in a secure environment.
+- [RAG Is Here to Stay | Cohere](https://cohere.com/blog/rag-is-here-to-stay) — Discover why Retrieval-Augmented Generation (RAG) is the future of AI, offering enhanced accuracy and context.
+- [Search cohere langchain](https://cohere.com/blog/search-cohere-langchain)
+- [Struggling to Pick the Right AI Model? Let's Break It Down.](https://cohere.com/blog/struggling-to-pick-the-right-ai-model-lets-break-it-down) — Picking the right AI model can vary from proof-of-concept to scaling. Customers must navigate the variety of choices and find the best-fit model.
+- [The Cohere Platform is now publicly available](https://cohere.com/blog/the-cohere-platform-is-now-publicly-available-2) — Cohere, an enterprise AI company based in Toronto, announces the second phase of its public release, featuring AI tools for developers.
+- [Financial Services and GenAI | Cohere](https://cohere.com/blog/the-perfect-productivity-match-financial-services-and-genai) — Explore how GenAI transforms financial services through improved knowledge work, data analysis, and customer service while managing security risks.
+- [What Is Agentic AI? Definition and Examples | Cohere](https://cohere.com/blog/the-promise-of-secure-ai-agents-2) — Explore what agentic AI means for enterprises, including how it works, where it can add value, and key considerations for implementation.
+- [The state of ai security](https://cohere.com/blog/the-state-of-ai-security)
+- [Top 10 GenAI Use Cases for Business | Cohere](https://cohere.com/blog/top-genai-automations-every-business-needs) — Explore the top 10 generative AI use cases in business. Explore real examples and our starter guides for building with enterprise-ready AI.
+- [Unlock the Super Genius: Fine-tune Cohere Command R](https://cohere.com/blog/unlock-the-super-genius-fine-tune-command-r) — Learn how fine-tuning can unlock the benefits of foundational models like Cohere Command R for enterprise-grade workloads.
+- [How Generative AI and LLMs Unlock Greater Workforce Productivity](https://cohere.com/blog/unlocking-productivity-with-generative-ai) — Discover strategies to boost productivity using generative AI, revolutionizing workflow and efficiency.
+- [How Cohere Works with Google’s Vertex Machine Engine to Power Embeddings](https://cohere.com/blog/vertex-ai) — Discover how Vertex AI streamlines AI model development and deployment, offering a comprehensive platform for machine learning.
+- [Introducing Video Intelligence in Compass | Cohere](https://cohere.com/blog/video-intelligence-preview) — Make recorded meetings, training videos, and media archives searchable with Video Intelligence in Compass, now available in Private Preview.
+- [How GenAI can drive productivity | Cohere](https://cohere.com/blog/how-genai-can-win-over-workers-and-drive-productivity) — GenAI wins over workers and drives productivity through customized, secure solutions. Learn why execution matters and how tailored AI transforms business.
+- [Introducing embed v3](https://cohere.com/blog/introducing-embed-v3)
+- [Introducing North: A secure AI workspace to get more done](https://cohere.com/blog/north-eap) — Cohere announces North, an all-in-one secure AI workspace platform that empowers employees to significantly improve the quality and speed of their work.
+- [Introducing Rerank 3.5: Precise AI Search | Cohere Blog](https://cohere.com/blog/rerank-3pt5) — Rerank 3.5 delivers improved reasoning and multilingual capabilities to search complex enterprise data with greater accuracy.
+- [Word embeddings](https://cohere.com/blog/word-embeddings)
+- [Enterprise AI Agents. Build, Test and Deploy | Cohere](https://cohere.com/north/agents) — Build, test, and deploy secure enterprise AI agents with Cohere North. Connect company knowledge, evaluate performance, and scale with control.
+- [Agentic AI Workflow Orchestration | Cohere](https://cohere.com/north/automations) — Orchestrate complex agentic AI workflows with enterprise-grade governance, model flexibility, integrations, and secure deployment.
+- [Enterprise AI Knowledge Management | Cohere](https://cohere.com/north/libraries) — Give enterprise AI agents a trusted source of knowledge with Cohere North Libraries. Connect, sync, and securely manage company data across teams.
+- [Reusable AI Skills for Enterprise | Cohere](https://cohere.com/north/skills) — Turn team expertise into reusable AI skills with Cohere North. Standardize workflows, automate tasks, and securely share knowledge across teams.
+- [Embed rerank 5 openrouter](https://cohere.com/blog/embed-rerank-5-openrouter)
+- [NeurIPS 2026](https://cohere.com/events/neurips-2026) — Cohere will be at NeurIPS, a major conference where people share the latest research and developments in AI and machine learning.
+- [About Our Company | Cohere](https://cohere.com/about) — Cohere empowers every developer and enterprise to build high-impact applications with secure and scalable AI.
+- [Partners](https://cohere.com/partners)
+- [Agentic rag](https://cohere.com/blog/agentic-rag)
+- [AI agents in finance: Use cases and examples | Cohere](https://cohere.com/blog/ai-agents-for-financial-services) — Discover how AI agents are transforming finance across banking, wealth management, and compliance with real use cases.
+- [Ai automation](https://cohere.com/blog/ai-automation)
+- [Ai benchmarks for business](https://cohere.com/blog/ai-benchmarks-for-business)
+- [The Future of Coding: AI Code Generation Explained](https://cohere.com/blog/ai-code-generation) — AI is reshaping how we build software across industries, from energy and manufacturing to medicine and banking. Learn how to use AI code tools effectively.
+- [AI Customization: Benefits for Business](https://cohere.com/blog/ai-customization) — AI customization helps companies to differentiate themselves, boost compliance, and maximize their ROI from AI deployment. Explore the benefits.
+- [Ai readiness assessment](https://cohere.com/blog/ai-readiness-assessment)
+- [AI Reasoning Models: Benefits for Business](https://cohere.com/blog/ai-reasoning) — AI reasoning models could spark a paradigm shift in model capabilities and open new productivity gains for enterprises. Learn more about the benefits.
+- [Ai scaling](https://cohere.com/blog/ai-scaling)
+- [Improve AI Search and Retrieval](https://cohere.com/blog/ai-search-and-retrieval) — Master AI search and retrieval with trusted, scalable, multimodal, and multilingual intelligence tailored to your business.
+
+## docs.cohere.com (315 pages en anglais)
+
+- [Cohere Documentation](https://docs.cohere.com/changelog) — Cohere's API documentation helps developers easily integrate natural language processing and generation into their products.
+- [Cohere Documentation](https://docs.cohere.com/reference/cancel-batch) — Cancels an in-progress batch
+- [Cohere Documentation](https://docs.cohere.com/reference/cancel-embed-job) — This API allows users to cancel an active embed job.
+- [Chat](https://docs.cohere.com/reference/chat)
+- [Chat stream](https://docs.cohere.com/reference/chat-stream)
+- [Chat stream v1](https://docs.cohere.com/reference/chat-stream-v1)
+- [Chat v1](https://docs.cohere.com/reference/chat-v1)
+- [Cohere Documentation](https://docs.cohere.com/reference/check-api-key) — Checks that the api key in the Authorization header is valid and active
+- [Cohere Documentation](https://docs.cohere.com/reference/classify) — This endpoint makes a prediction about which label fits the specified text inputs best.
+- [Cohere Documentation](https://docs.cohere.com/reference/create-audio-transcription) — Transcribe an audio file.
+- [Cohere Documentation](https://docs.cohere.com/reference/create-batch) — Creates and executes a batch from an uploaded dataset of requests
+- [Cohere Documentation](https://docs.cohere.com/reference/create-connector) — Creates a new connector. The connector is tested during registration and will cancel registration when the test is unsuccessful.
+- [Cohere Documentation](https://docs.cohere.com/reference/create-dataset) — Create a dataset by uploading a file. See 'Dataset Creation'(https://docs.cohere.com/docs/datasetsdataset-creation) for more information.
+- [Cohere Documentation](https://docs.cohere.com/reference/create-embed-job) — This API launches an async Embed job for a Dataset(https://docs.cohere.com/docs/datasets) of type embed-input.
+- [Cohere Documentation](https://docs.cohere.com/reference/createfinetunedmodel) — Creates a new fine-tuned model. The model will be trained on the dataset specified in the request body.
+- [Cohere Documentation](https://docs.cohere.com/reference/delete-connector) — Delete a connector by ID. See 'Connectors'(https://docs.cohere.com/docs/connectors) for more information.
+- [Cohere Documentation](https://docs.cohere.com/reference/delete-dataset) — Delete a dataset by ID. Datasets are automatically deleted after 30 days, but they can also be deleted manually.
+- [Cohere Documentation](https://docs.cohere.com/reference/deletefinetunedmodel) — Deletes a fine-tuned model. The model will be removed from the system and will no longer be available for use. This operation is irreversible.
+- [Cohere Documentation](https://docs.cohere.com/reference/detokenize) — This endpoint takes tokens using byte-pair encoding and returns their text representation.
+- [Embed](https://docs.cohere.com/reference/embed)
+- [Cohere Documentation](https://docs.cohere.com/reference/generate-stream-v1) — <Warning>
+- [Cohere Documentation](https://docs.cohere.com/reference/generate-v1) — <Warning>
+- [Cohere Documentation](https://docs.cohere.com/reference/get-batch) — Retrieves a batch
+- [Cohere Documentation](https://docs.cohere.com/reference/get-connector) — Retrieve a connector by ID. See 'Connectors'(https://docs.cohere.com/docs/connectors) for more information.
+- [Cohere Documentation](https://docs.cohere.com/reference/get-dataset) — Retrieve a dataset by ID. See 'Datasets'(https://docs.cohere.com/docs/datasets) for more information.
+- [Cohere Documentation](https://docs.cohere.com/reference/get-dataset-usage) — View the dataset storage usage for your Organization. Each Organization can have up to 10GB of storage across all their users.
+- [Cohere Documentation](https://docs.cohere.com/reference/get-embed-job) — This API retrieves the details about an embed job started by the same user.
+- [Cohere Documentation](https://docs.cohere.com/reference/get-model) — Returns the details of a model, provided its name.
+- [Cohere Documentation](https://docs.cohere.com/reference/getfinetunedmodel) — Retrieve a fine-tuned model by its ID.
+- [Cohere Documentation](https://docs.cohere.com/reference/list-batches) — List the batches for the current user
+- [Cohere Documentation](https://docs.cohere.com/reference/list-connectors) — Returns a list of connectors ordered by descending creation date (newer first). See 'Managing your Connector'(https://docs.cohere.
+- [Cohere Documentation](https://docs.cohere.com/reference/list-datasets) — List datasets that have been created.
+- [Cohere Documentation](https://docs.cohere.com/reference/list-embed-jobs) — The list embed job endpoint allows users to view all embed jobs history for that specific user.
+- [Cohere Documentation](https://docs.cohere.com/reference/list-models) — Returns a list of models available for use.
+- [Cohere Documentation](https://docs.cohere.com/reference/listevents) — Returns a list of events that occurred during the life-cycle of the fine-tuned model.
+- [Cohere Documentation](https://docs.cohere.com/reference/listfinetunedmodels) — Returns a list of fine-tuned models that the user has access to.
+- [Cohere Documentation](https://docs.cohere.com/reference/listtrainingstepmetrics) — Returns a list of metrics measured during the training of a fine-tuned model. The metrics are ordered by step number, with the most recent step first.
+- [Cohere Documentation](https://docs.cohere.com/reference/oauthauthorize-connector) — Authorize the connector with the given ID for the connector oauth app. See 'Connector Authentication'(https://docs.cohere.
+- [Cohere Documentation](https://docs.cohere.com/reference/parse) — Parse a document image into structured output. Use outputformat to select blocks or markdown (default).
+- [Cohere Documentation](https://docs.cohere.com/reference/rerank) — This endpoint takes in a query and a list of texts and produces an ordered array with each text assigned a relevance score.
+- [Cohere Documentation](https://docs.cohere.com/reference/summarize) — <Warning>
+- [Cohere Documentation](https://docs.cohere.com/reference/tokenize) — This endpoint splits input text into smaller units called tokens using byte-pair encoding (BPE).
+- [Cohere Documentation](https://docs.cohere.com/reference/update-connector) — Update a connector by ID. Omitted fields will not be updated. See 'Managing your Connector'(https://docs.cohere.
+- [Cohere Documentation](https://docs.cohere.com/reference/updatefinetunedmodel) — Updates the fine-tuned model with the given ID. The model will be updated with the new settings and name provided in the request body.
+- [Cohere Documentation](https://docs.cohere.com/docs/rate-limits) — This page describes Cohere API rate limits for trial, production, and evaluation keys.
+- [Cohere Documentation](https://docs.cohere.com/docs/model-vault/text-watermarking) — Vaults hosted in the EU serve watermarked versions of in-scope Cohere models, to support marking of AI-generated text under Article 50(2) of the EU AI Act.
+- [Cohere Documentation](https://docs.cohere.com/docs/model-vault) — Model Vault is a Cohere-managed platform on dedicated infrastructure for serving Cohere models and leading open models, in Standard or Encrypted vaults.
+- [Cohere Documentation](https://docs.cohere.com/docs/model-vault/regions) — Where Model Vault and Model Vault Encrypted run, and which models and GPUs each region supports.
+- [Cohere Documentation](https://docs.cohere.com/docs/model-vault/encrypted) — Encrypted Vaults add confidential computing to Model Vault, so prompts and responses stay protected end to end with verifiable attestation.
+- [Cohere Documentation](https://docs.cohere.com/docs/model-vault/encrypted/compliance) — How Model Vault Encrypted supports compliance requirements such as GDPR and SOC 2 through hardware-enforced confidentiality and verifiable attestation.
+- [Cohere Documentation](https://docs.cohere.com/docs/model-vault/encrypted/faq) — Answers to common questions about Model Vault Encrypted: data privacy, attestation and verification, the trust boundary, keys, compliance, and performance.
+- [Cohere Documentation](https://docs.cohere.com/docs/cohere-on-openrouter) — Use Cohere's Command, Embed, Rerank, and North models through OpenRouter, including the newly added Embed 5 and Rerank 5 models.
+- [Cohere Documentation](https://docs.cohere.com/docs/models) — Cohere has a variety of models that cover many different use cases. If you need more customization, you can train a model to tune it to your specific use case.
+- [Cohere Documentation](https://docs.cohere.com/docs/rerank) — This page describes how Cohere's Rerank models work and how to use them.
+- [Cohere Documentation](https://docs.cohere.com/changelog/embed-rerank-v5-openrouter) — Cohere's Embed 5 and Rerank 5 models, in Pro and Fast variants, are now available on OpenRouter through its Embeddings and Rerank APIs.
+- [Cohere Documentation](https://docs.cohere.com/changelog/embed-v5) — Release announcement for Embed 5 Pro and Embed 5 Fast, Cohere's most powerful family of embeddings models for enterprise search and retrieval.
+- [Cohere Documentation](https://docs.cohere.com/changelog/model-vault-open-models) — Model Vault now runs leading open models alongside Cohere's models, with Zero Data Retention by default and serving in the US, EU, and Canada.
+- [Cohere Documentation](https://docs.cohere.com/changelog/parse) — This announcement covers the release of Cohere Parse, Cohere's document parsing model for visual understanding and document intelligence workflows.
+- [Cohere Documentation](https://docs.cohere.com/changelog/rerank-v5) — Announcement for Rerank 5 Pro and Fast, Cohere's most advanced reranking models for enterprise retrieval, with Context Focus and calibrated relevance scores.
+- [Cohere Documentation](https://docs.cohere.com/docs/cohere-embed) — Explore Embed models for text classification and embedding generation in English and multiple languages, with details on dimensions and endpoints.
+
+## dashboard.cohere.com (1 pages en anglais)
+
+- [Login | Cohere](https://dashboard.cohere.com/welcome/login) — Login for access to advanced Large Language Models and NLP tools through one easy-to-use API.
+
+## events.cohere.com (1 pages en anglais)
+
+- [On-Demand Events](https://events.cohere.com/on-demand) — Visit this page to view recordings of past webinars from Cohere.
+
+## shop.cohere.com (1 pages en anglais)
+
+- [Cohere Studio](https://shop.cohere.com/) — A project from an entity whose material is language. Garments, prints, and objects treated as substrate for ideas. Each drop is a study. Runs are small. The rest is research.
+
+## trustcenter.cohere.com (1 pages en anglais)
+
+- [Cohere Inc | Trust Center](https://trustcenter.cohere.com/) — Cohere prioritizes your data's confidentiality, integrity, and availability. Our Trust Center offers insights into our data management, security measures, and compliance.
+
+## www.instagram.com (1 pages en anglais)
+
+- [Cohere ai](https://www.instagram.com/cohere_ai)
+
+## www.linkedin.com (1 pages en anglais)
+
+- [Cohere ai](https://www.linkedin.com/company/cohere-ai)
+
+## www.youtube.com (1 pages en anglais)
+
+- [@CohereAI](https://www.youtube.com/@CohereAI)
+
+## x.com (1 pages en anglais)
+
+- [Cohere](https://x.com/cohere)

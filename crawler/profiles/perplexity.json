@@ -1,0 +1,34 @@
+{
+ "name": "Perplexity",
+ "root": "Perplexity",
+ "sitemaps": {
+  "main": "https://www.perplexity.ai/sitemap.xml",
+  "docs": "https://docs.perplexity.ai/sitemap.xml"
+ },
+ "hubs": {
+  "home": [
+   "https://www.perplexity.ai/",
+   null
+  ],
+  "research": [
+   "https://research.perplexity.ai/",
+   null
+  ]
+ },
+ "own": [
+  "perplexity.ai"
+ ],
+ "external_kw": [
+  "perplexity"
+ ],
+ "priority": [
+  "www.perplexity.ai",
+  "docs.perplexity.ai",
+  "research.perplexity.ai"
+ ],
+ "labels": {
+  "www.perplexity.ai": "perplexity.ai",
+  "docs.perplexity.ai": "Docs",
+  "research.perplexity.ai": "Recherche"
+ }
+}
