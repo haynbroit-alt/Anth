@@ -1,12 +1,13 @@
 # Atlas Amazon IA — index machine-lisible de tout ce qui existe publiquement chez Amazon IA
 
-> Généré le 2026-12-06 — 7563 URL (dont 7563 en anglais) sur 8 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-07 — 7566 URL (dont 7566 en anglais) sur 8 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## www.amazon.science (7556 pages en anglais)
+## www.amazon.science (7559 pages en anglais)
 
+- [When the gates fire: Machine-screened item construction for a discourse-restoration evaluation](https://www.amazon.science/publications/when-the-gates-fire-machine-screened-item-construction-for-a-discourse-restoration-evaluation) — Definite null instantiation (DNI), a frame-semantic argument that a sentence omits but that prior discourse makes recoverable, is a natural substrate for testing whether foundation models exploit discourse structure. We turned every usable 
 - [Introducing Chronos-3: Steering forecasts with natural language](https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language) — Forecast steering lets time series foundation models use textual context that numerical covariates alone can’t capture.
 - [Mathematical proof, powered by AI. And no hallucinations!](https://www.amazon.science/blog/mathematical-proof-powered-by-ai-and-no-hallucinations) — With new tools that make it easier to check mathematical proofs — even as they’re being constructed — AI is becoming a valuable partner in mathematical discovery.
 - [Benchmarking continual learning in orchestration agents](https://www.amazon.science/publications/benchmarking-continual-learning-in-orchestration-agents) — Enterprise LLM agents complete requests by orchestrating across services that different teams own. Many of those requests repeat a similar workflow with different inputs, so an agent that can continually learn from its past requests can com
@@ -66,7 +67,6 @@
 - [Tool-making and self-evolving LLM agents in low-latency systems](https://www.amazon.science/publications/tool-making-and-self-evolving-llm-agents-in-low-latency-systems) — Production LLM agents often waste latency and reliability by regenerating code for the same procedural steps on every request. We replace this inference-time coding loop with an agentic tool-making pipeline that compiles repeated SOP steps 
 - [Transferring the long tail: Composing geometric and LLM-based stitching for cross-provider map migration](https://www.amazon.science/publications/transferring-the-long-tail-composing-geometric-and-llm-based-stitching-for-cross-provider-map-migration) — Base map migration across different map providers necessitates bringing the migrated map to parity with the pre-migration base map. This becomes critical when map application owners make their own geometric edits to the base map to improve 
 - [Unified scene segmentation, reconstruction, and conflation for road closure mapping](https://www.amazon.science/publications/unified-scene-segmentation-reconstruction-and-conflation-for-road-closure-mapping) — We present a unified scene understanding system for automated road closure mapping at scale. Our approach detects, segments, and geo-localizes road objects and surfaces from fleet camera image sequences, and conflates them with map segments
-- [Validating a high-performance cloud object store with lightweight formal methods](https://www.amazon.science/publications/validating-a-high-performance-cloud-object-store-with-lightweight-formal-methods) — We report on our experience validating S3 Express One Zone, a high-performance Amazon S3 storage class launched in November 2023. We focused on its distributed metadata index, which implements a hierarchical namespace using distributed tran
 
 ## bsky.app (1 pages en anglais)
 

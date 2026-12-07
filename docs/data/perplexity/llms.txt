@@ -1,12 +1,13 @@
 # Atlas Perplexity — index machine-lisible de tout ce qui existe publiquement chez Perplexity
 
-> Généré le 2026-12-06 — 29307 URL (dont 1983 en anglais) sur 13 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-07 — 29346 URL (dont 1984 en anglais) sur 13 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## www.perplexity.ai (1736 pages en anglais)
+## www.perplexity.ai (1737 pages en anglais)
 
+- [Deterministic AI: Definitions, Limits, and LLM Consistency](https://www.perplexity.ai/hub/blog/deterministic-ai) — Learn what deterministic AI is, how it differs from probabilistic AI, its limits, and how close LLMs can get.
 - [Улизивање вјештачке интелигенције: зашто се четботови слажу (и како то спријечити)](https://www.perplexity.ai/sr-Cyrl-ME/hub/blog/ai-sycophancy) — Сазнајте шта је улизивање вјештачке интелигенције, зашто се четботови слажу с вама, како то препознати и којим практичним путевима доћи до искрених AI одговора.
 - [AI менаџер Instagram огласа за Meta Ads | Perplexity](https://www.perplexity.ai/sr-Cyrl-ME/hub/use-cases/create-an-instagram-ads-manager-teammate) — Подесите колегу који прати Meta Ads, означава слабе огласе, израђује замјенски креатив и покреће одобрене огласе.
 - [Ulagivanje veštačke inteligencije: zašto se četbotovi slažu (i kako to sprečiti)](https://www.perplexity.ai/sr-Latn/hub/blog/ai-sycophancy) — Saznajte šta je ulagivanje veštačke inteligencije, zašto se četbotovi slažu sa vama, kako da ga prepoznate i koji su praktični načini da dobijete iskrene AI odgovore.
@@ -66,7 +67,6 @@
 - [Kako Nemetschek štedi 100 min/nedeljno za 2.500+ zaposlenih](https://www.perplexity.ai/sr-Latn/hub/customers/nemetschek-group) — Saznajte kako je inženjerska softverska kompanija pomogla 74% svojih zaposlenih da se osete produktivnije u 13 svojih brendova.
 - [Ramp ubrzava GTM sa Perplexity Enterprise](https://www.perplexity.ai/sr-Latn/hub/customers/ramp) — Saznajte kako Ramp ubrzava međuodeljenske GTM radne procese koristeći Perplexity.
 - [Woven Health Collective širi veštačku inteligenciju uz Perplexity](https://www.perplexity.ai/sr-Latn/hub/customers/woven-health-collective) — Saznajte kako zaposleni u komunikacionoj agenciji unapređuju nauku koristeći Perplexity za pouzdano naučno istraživanje.
-- [MCP vs. Skills: Key Differences & When to Use Each](https://www.perplexity.ai/hub/blog/mcp-vs-skills) — Compare MCP vs. skills: key differences, pros and cons, practical examples, and when to use each or both together.
 
 ## docs.perplexity.ai (212 pages en anglais)
 

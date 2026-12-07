@@ -1,16 +1,15 @@
 # Atlas vLLM — index machine-lisible de tout ce qui existe publiquement chez vLLM
 
-> Généré le 2026-12-06 — 313 URL (dont 313 en anglais) sur 10 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-07 — 314 URL (dont 314 en anglais) sur 10 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 - [First vLLM Conference at Ray Summit](https://vllm.ai/events/vllm-conference/2026) — date inconnue — Meet the speakers for the first vLLM Conference at Ray Summit, hosted by Inferact.
 
-## vllm.ai (280 pages en anglais)
+## vllm.ai (281 pages en anglais)
 
 - [vLLM — Fast, Memory-Efficient LLM Inference & Serving](https://vllm.ai/) — High-throughput and memory-efficient inference and serving engine for Large Language Models. Deploy AI faster with state-of-the-art performance.
 - [Blog](https://vllm.ai/blog)
-- [Qwen4-35B-A3B on vLLM: Day-0 Support](https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b) — vLLM supports Qwen4-35B-A3B from day 0: hybrid Gated DeltaNet and Qwen Sparse Attention, an NVFP4 KV cache, N-gram embeddings in host memory and MTP, at 514 tok
 - [vLLM Blog](https://vllm.ai/blog/archive) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
 - [vLLM Blog](https://vllm.ai/blog/tags) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
 - [vLLM Blog](https://vllm.ai/blog/tags/NVIDIA) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
@@ -68,6 +67,7 @@
 - [vLLM Blog](https://vllm.ai/blog/tags/minimax) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
 - [vLLM Blog](https://vllm.ai/blog/tags/mixture-of-models) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
 - [vLLM Blog](https://vllm.ai/blog/tags/model) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/model-support) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
 
 ## discuss.vllm.ai (1 pages en anglais)
 

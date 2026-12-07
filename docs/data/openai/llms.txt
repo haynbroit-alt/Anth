@@ -1,6 +1,6 @@
 # Atlas OpenAI — index machine-lisible de tout ce qui existe publiquement chez OpenAI
 
-> Généré le 2026-12-06 — 3583 URL (dont 3560 en anglais) sur 18 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-07 — 3583 URL (dont 3560 en anglais) sur 18 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -17,20 +17,21 @@
 - [Dots for Business: AI Agents for Ongoing Work](https://openai.com/business/dots) — Meet your dot. It learns your priorities, takes on ongoing tasks, and keeps making progress between conversations, giving you more time for what matters.
 - [Pricing](https://openai.com/business/pricing)
 - [ChatGPT for Accounting](https://openai.com/business/solutions/accounting) — Use ChatGPT for Accounting to process invoices, reconcile accounts, and prepare monthly reports with less manual work and more time for review.
+- [Amazon Bedrock appeals](https://openai.com/form/aws-appeal) — Appeal a warning or ban affecting access to OpenAI models on Amazon Bedrock. Explain why you believe the action was incorrect, including any suspected unauthorized use of your account.
 - [Bringing dots to more people in chatgpt](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt)
 - [Expanding AI access for California’s public servants](https://openai.com/index/expanding-ai-access-california-government) — Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.
-- [Introducing dots](https://openai.com/index/introducing-dots) — Dots by OpenAI are proactive assistants that can keep working across complex projects and everyday tasks. Learn how dots help you stay in control while work moves forward.
+- [How we measure alignment](https://openai.com/index/how-we-measure-alignment) — We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.
 - [OpenAI and AWS expand partnership at re:Invent](https://openai.com/index/openai-aws-reinvent-2026) — OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.
+- [Release notes](https://openai.com/products/release-notes)
+- [dots Privacy Center](https://openai.com/security-and-privacy/dots-privacy) — Learn how your dot accesses apps and devices, protects your information, and gives you control over permissions, memory, data use, and account security.
+- [Introducing dots](https://openai.com/index/introducing-dots) — Dots by OpenAI are proactive assistants that can keep working across complex projects and everyday tasks. Learn how dots help you stay in control while work moves forward.
 - [Marketplace](https://openai.com/business/marketplace)
 - [Compute campus](https://openai.com/compute-campus)
-- [Amazon Bedrock appeals](https://openai.com/form/aws-appeal) — Appeal a warning or ban affecting access to OpenAI models on Amazon Bedrock. Explain why you believe the action was incorrect, including any suspected unauthorized use of your account.
 - [Accelerating engineering for the physical world](https://openai.com/index/accelerating-engineering-for-the-physical-world) — Discover how ChatGPT and Codex are helping engineers accelerate CAD, PCB design, simulation, and other workflows across the physical world.
 - [Building standards for the next phase of AI](https://openai.com/index/building-standards-next-phase-ai) — OpenAI outlines a path to shared global AI standards, calling for coordinated evaluation, reporting, and governance to improve safety.
-- [How we measure alignment](https://openai.com/index/how-we-measure-alignment) — We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.
 - [Joint statement on transition to post-quantum cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography) — Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.
 - [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography) — OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.
 - [Our framework for reporting model misalignment](https://openai.com/index/model-misalignment-reporting-framework) — OpenAI shares a framework for tracking, investigating, and disclosing model misalignment, alongside six reports of unexpected or concerning model behavior.
-- [dots Privacy Center](https://openai.com/security-and-privacy/dots-privacy) — Learn how your dot accesses apps and devices, protects your information, and gives you control over permissions, memory, data use, and account security.
 - [Customer stories](https://openai.com/business/customer-stories)
 - [How Amplitude ships product improvements in 1–2 days with OpenAI](https://openai.com/business/customer-stories/amplitude) — Built primarily on OpenAI models, Amplitude’s proactive product agent, Wave, identifies what to build, helps teams ship changes with coding agents, and measures the impact.
 - [Blue J’s approach for scaling fast in complex, regulated domains](https://openai.com/business/customer-stories/blue-j) — Blue J scaled to three countries and more than 3,000 firms thanks to focus, domain depth, and the right OpenAI model.
@@ -67,7 +68,6 @@
 - [How Block is building AI-powered security with OpenAI technology](https://openai.com/index/block-ai-powered-security) — Block is building AI-powered security with OpenAI. Its security team investigates threats faster and proposes patches in minutes.
 - [BNY builds “AI for everyone, everywhere” with OpenAI](https://openai.com/index/bny) — BNY uses OpenAI to expand AI adoption enterprise-wide through Eliza, where 20,000+ employees build AI agents that improve efficiency and client outcomes.
 - [Booking.com and OpenAI personalize travel at scale](https://openai.com/index/booking-com) — By integrating its data systems with OpenAI’s LLMs, Booking.com delivers smarter search, faster support, and intent-driven travel experiences.
-- [Boston Children’s uses AI to unlock new diagnoses](https://openai.com/index/boston-childrens-hospital) — Boston Children’s Hospital uses OpenAI technology to improve patient care, reduce operational burden, and help diagnose more than 40 rare disease cases.
 
 ## developers.openai.com (550 pages en anglais)
 

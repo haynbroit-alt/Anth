@@ -1,6 +1,276 @@
 {
- "date": "2026-12-06",
- "changements": [],
+ "date": "2026-12-07",
+ "changements": [
+  {
+   "org": "Allen AI (AI2)",
+   "nouvelles": 337,
+   "disparues": 0,
+   "notables": [
+    "https://allenai.org/dmca-policy",
+    "https://allenai.org/dmca-policy/2024-10-14",
+    "https://allenai.org/olmo/release-notes"
+   ]
+  },
+  {
+   "org": "Amazon IA",
+   "nouvelles": 7563,
+   "disparues": 0,
+   "notables": [
+    "https://www.amazon.science/academic-engagements/alexa-prize-socialbot-grand-challenge-4-finalists-announced",
+    "https://www.amazon.science/academic-engagements/amazon-and-harvard-launch-alliance-to-advance-research-in-quantum-networking",
+    "https://www.amazon.science/academic-engagements/amazon-and-johns-hopkins-announce-new-ai-institute",
+    "https://www.amazon.science/academic-engagements/amazon-and-max-planck-society-launch-science-hub",
+    "https://www.amazon.science/academic-engagements/amazon-and-mit-announce-science-hub-gift-project-awards"
+   ]
+  },
+  {
+   "org": "Anthropic",
+   "nouvelles": 25595,
+   "disparues": 0,
+   "notables": []
+  },
+  {
+   "org": "Apple ML",
+   "nouvelles": 1428,
+   "disparues": 0,
+   "notables": [
+    "https://machinelearning.apple.com/research/annotator-safety-policy-interpretability"
+   ]
+  },
+  {
+   "org": "Cohere",
+   "nouvelles": 1496,
+   "disparues": 0,
+   "notables": [
+    "https://cohere.com/blog/10-ways-c4ai-is-making-an-impact-two-years-after-launching",
+    "https://cohere.com/blog/announcement",
+    "https://cohere.com/blog/cohere-announces-strategic-mous-with-indragroup-and-multiverse-computing",
+    "https://cohere.com/blog/cohere-launch-nvidia",
+    "https://cohere.com/blog/cohere-launches-extremely-large-beta-2"
+   ]
+  },
+  {
+   "org": "Databricks",
+   "nouvelles": 4754,
+   "disparues": 0,
+   "notables": [
+    "https://www.databricks.com/blog/announcing-2026-built-databricks-startup-challenge",
+    "https://www.databricks.com/blog/announcing-2026-databricks-customer-awards-industry-winners",
+    "https://www.databricks.com/blog/announcing-apj-databricks-smart-business-insights-challenge-empowering-data-driven-decision",
+    "https://www.databricks.com/blog/announcing-apps-databricks-marketplace",
+    "https://www.databricks.com/blog/announcing-automatic-identity-management-azure-databricks"
+   ]
+  },
+  {
+   "org": "DeepSeek",
+   "nouvelles": 129,
+   "disparues": 0,
+   "notables": [
+    "https://www.deepseek.com/en/harness/terms-of-use",
+    "https://www.deepseek.com/harness/terms-of-use",
+    "https://api-docs.deepseek.com/quick_start/pricing"
+   ]
+  },
+  {
+   "org": "EleutherAI",
+   "nouvelles": 47,
+   "disparues": 0,
+   "notables": []
+  },
+  {
+   "org": "Google IA",
+   "nouvelles": 22946,
+   "disparues": 0,
+   "notables": [
+    "https://deepmind.google/blog/active-offline-policy-selection",
+    "https://deepmind.google/blog/announcing-deepmind-health-research-partnership-with-moorfields-eye-hospital",
+    "https://deepmind.google/blog/announcing-google-deepmind",
+    "https://deepmind.google/blog/announcing-our-partnership-with-the-republic-of-korea",
+    "https://deepmind.google/blog/announcing-the-partnership-on-ai-to-benefit-people-society"
+   ]
+  },
+  {
+   "org": "Hugging Face",
+   "nouvelles": 1039,
+   "disparues": 0,
+   "notables": [
+    "https://huggingface.co/blog/Hcompany/introducing-holo2-235b-a22b",
+    "https://huggingface.co/blog/JetBrains/mellum2-launch",
+    "https://huggingface.co/blog/Writer/announcing-palmyra-mini",
+    "https://huggingface.co/blog/agentic-resource-discovery-launch",
+    "https://huggingface.co/blog/announcing-project-protostar"
+   ]
+  },
+  {
+   "org": "IBM Research",
+   "nouvelles": 2410,
+   "disparues": 0,
+   "notables": [
+    "https://research.ibm.com/blog/OSSci-open-source-launch",
+    "https://research.ibm.com/blog/building-policy-enforcement-into-the-ai-stack-with-praxis"
+   ]
+  },
+  {
+   "org": "LangChain",
+   "nouvelles": 681,
+   "disparues": 0,
+   "notables": [
+    "https://www.langchain.com/blog/announcing-data-annotation-queue",
+    "https://www.langchain.com/blog/announcing-langchain-v0-3",
+    "https://www.langchain.com/blog/announcing-langsmith",
+    "https://www.langchain.com/blog/announcing-langsmith-is-now-a-transactable-offering-in-the-azure-marketplace",
+    "https://www.langchain.com/blog/announcing-our-10m-seed-round-led-by-benchmark"
+   ]
+  },
+  {
+   "org": "Meta IA",
+   "nouvelles": 4110,
+   "disparues": 0,
+   "notables": [
+    "https://www.llama.com/legal/acceptable-use-policy",
+    "https://about.fb.com/news/2014/11/introducing-the-facebook-groups-app",
+    "https://about.fb.com/news/2016/10/introducing-the-events-from-facebook-app",
+    "https://about.fb.com/news/2019/03/inside-feed-vanity-fair-policy-team",
+    "https://about.fb.com/news/2019/10/introducing-threads"
+   ]
+  },
+  {
+   "org": "Microsoft IA",
+   "nouvelles": 992,
+   "disparues": 0,
+   "notables": [
+    "https://news.microsoft.com/1997/04/08/microsoft-announces-new-win32-driver-model-device-driver-support-for-dvd-cameras-audio-and-game-devices",
+    "https://news.microsoft.com/1997/06/17/microsoft-research-announces-50-million-investment-to-establish-research-lab-in-cambridge-u-k",
+    "https://news.microsoft.com/1997/07/16/microsoft-previews-new-repository-open-information-model-and-announces-widespread-licensing",
+    "https://news.microsoft.com/1998/11/04/microsoft-announces-beijing-as-site-for-its-first-asian-research-lab",
+    "https://news.microsoft.com/1998/11/09/microsoft-and-sonic-foundry-announce-beta-release-of-new-content-creation-tool-for-windows-media-technologies"
+   ]
+  },
+  {
+   "org": "Mistral AI",
+   "nouvelles": 2575,
+   "disparues": 0,
+   "notables": [
+    "https://mistral.ai/news/announcing-mistral-7b",
+    "https://mistral.ai/news/introducing-physics-ai-at-mistral",
+    "https://mistral.ai/pricing",
+    "https://mistral.ai/pricing/api",
+    "https://mistral.ai/pricing/enterprise-deployments"
+   ]
+  },
+  {
+   "org": "NVIDIA",
+   "nouvelles": 9329,
+   "disparues": 0,
+   "notables": [
+    "https://blogs.nvidia.com/blog/ai-policy"
+   ]
+  },
+  {
+   "org": "Ollama",
+   "nouvelles": 356,
+   "disparues": 0,
+   "notables": [
+    "https://ollama.com/blog/launch",
+    "https://ollama.com/blog/transparent-pricing"
+   ]
+  },
+  {
+   "org": "OpenAI",
+   "nouvelles": 3583,
+   "disparues": 0,
+   "notables": []
+  },
+  {
+   "org": "Perplexity",
+   "nouvelles": 29307,
+   "disparues": 0,
+   "notables": [
+    "https://www.perplexity.ai/ar-SA/changelog",
+    "https://www.perplexity.ai/ar-SA/changelog/april-11th-2025-product-update",
+    "https://www.perplexity.ai/ar-SA/changelog/april-2025-product-update",
+    "https://www.perplexity.ai/ar-SA/changelog/automations-inline-visualizations-and-gpt-6-1-sol",
+    "https://www.perplexity.ai/ar-SA/changelog/brain-faster-computer-models-website-publishing"
+   ]
+  },
+  {
+   "org": "PyTorch (Linux Foundation)",
+   "nouvelles": 617,
+   "disparues": 0,
+   "notables": [
+    "https://pytorch.org/announcements",
+    "https://pytorch.org/blog/announcing-cpp",
+    "https://pytorch.org/blog/announcing-docathon",
+    "https://pytorch.org/blog/announcing-docathon-h2-2023",
+    "https://pytorch.org/blog/announcing-pytorch-conference-2022"
+   ]
+  },
+  {
+   "org": "Qwen (Alibaba)",
+   "nouvelles": 105,
+   "disparues": 0,
+   "notables": []
+  },
+  {
+   "org": "Stability AI",
+   "nouvelles": 274,
+   "disparues": 0,
+   "notables": [
+    "https://stability.ai/2025-acceptable-use-policy",
+    "https://stability.ai/2025-privacy-policy",
+    "https://stability.ai/2025-terms-of-service",
+    "https://stability.ai/api-pricing-update-25",
+    "https://stability.ai/cookie-policy"
+   ]
+  },
+  {
+   "org": "TensorFlow",
+   "nouvelles": 411,
+   "disparues": 0,
+   "notables": [
+    "https://blog.tensorflow.org/2018/03/introducing-tensorflow-hub-library.html",
+    "https://blog.tensorflow.org/2018/03/introducing-tensorflow-model-analysis.html",
+    "https://blog.tensorflow.org/2018/03/introducing-tensorflowjs-machine-learning-javascript.html",
+    "https://blog.tensorflow.org/2018/04/introducing-swift-for-tensorflow.html",
+    "https://blog.tensorflow.org/2018/04/introducing-tensorflow-probability.html"
+   ]
+  },
+  {
+   "org": "Together AI",
+   "nouvelles": 713,
+   "disparues": 0,
+   "notables": [
+    "https://www.together.ai/ai-native-conf-terms-and-conditions",
+    "https://www.together.ai/blog/ai-native-conf-research-and-product-announcements",
+    "https://www.together.ai/blog/announcing-our-series-c",
+    "https://www.together.ai/blog/announcing-the-availability-of-openais-open-models-on-together-ai",
+    "https://www.together.ai/blog/announcing-together-ai-and-adaption-partnership"
+   ]
+  },
+  {
+   "org": "vLLM",
+   "nouvelles": 313,
+   "disparues": 0,
+   "notables": [
+    "https://vllm.ai/blog/2026-01-02-introducing-vllm-playground",
+    "https://vllm.ai/blog/2026-06-09-announcing-vime",
+    "https://vllm.ai/blog/2026-11-04-introducing-kinference",
+    "https://vllm.ai/blog/2026-11-24-vllm-gr-announcement"
+   ]
+  },
+  {
+   "org": "xAI / Grok",
+   "nouvelles": 1084,
+   "disparues": 0,
+   "notables": [
+    "https://docs.x.ai/build/agents-window/models-and-pricing",
+    "https://docs.x.ai/developers/migration/may-15-retirement",
+    "https://docs.x.ai/developers/pricing",
+    "https://docs.x.ai/developers/rate-limits",
+    "https://docs.x.ai/developers/release-notes"
+   ]
+  }
+ ],
  "silencieuses": [],
  "signaux_à_suivre": [
   {
@@ -9,7 +279,26 @@
    "type": "CONFIRMÉ",
    "canaux": [
     "site",
-    "articles"
+    "articles",
+    "github"
+   ]
+  },
+  {
+   "org": "Amazon IA",
+   "thème": "infra-calcul",
+   "type": "CONFIRMÉ",
+   "canaux": [
+    "site",
+    "github"
+   ]
+  },
+  {
+   "org": "Amazon IA",
+   "thème": "entraînement",
+   "type": "CONFIRMÉ",
+   "canaux": [
+    "github",
+    "modèles_hf"
    ]
   },
   {
@@ -49,39 +338,21 @@
    ]
   },
   {
-   "org": "NVIDIA",
-   "thème": "agents",
+   "org": "Meta IA",
+   "thème": "multimodal",
    "type": "CONFIRMÉ",
    "canaux": [
-    "site",
-    "articles"
-   ]
-  },
-  {
-   "org": "OpenAI",
-   "thème": "sécurité-ia",
-   "type": "CONFIRMÉ",
-   "canaux": [
-    "site",
-    "emploi"
-   ]
-  },
-  {
-   "org": "Together AI",
-   "thème": "infra-calcul",
-   "type": "CONFIRMÉ",
-   "canaux": [
-    "site",
-    "emploi"
+    "github",
+    "modèles_hf"
    ]
   }
  ],
  "fiabilité": {
   "précision_thèmes": 0.675,
   "test_passé": {
-   "signal": 0.29,
-   "témoin": 0.3,
-   "n": 49
+   "signal": 0.26,
+   "témoin": 0.29,
+   "n": 46
   }
  },
  "décisions_pour_le_fondateur": [

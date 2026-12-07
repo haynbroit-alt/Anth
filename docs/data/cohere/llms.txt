@@ -1,12 +1,12 @@
 # Atlas Cohere — index machine-lisible de tout ce qui existe publiquement chez Cohere
 
-> Généré le 2026-12-06 — 1496 URL (dont 1040 en anglais) sur 10 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-07 — 1498 URL (dont 1042 en anglais) sur 10 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 - [NeurIPS 2026](https://cohere.com/events/neurips-2026) — date inconnue — Cohere will be at NeurIPS, a major conference where people share the latest research and developments in AI and machine learning.
 
-## cohere.com (717 pages en anglais)
+## cohere.com (718 pages en anglais)
 
 - [Advancing RAG with Command R to Solve Real Business Problems](https://cohere.com/blog/advancing-rag-with-command-r-to-solve-real-business-problems-2) — Explore our latest newsletter on what Enterprise AI really look likes. Hint: it starts with retrieval-augmented generation (RAG).
 - [Ai hallucination](https://cohere.com/blog/ai-hallucination)
@@ -69,9 +69,13 @@
 - [Ai scaling](https://cohere.com/blog/ai-scaling)
 - [Improve AI Search and Retrieval](https://cohere.com/blog/ai-search-and-retrieval) — Master AI search and retrieval with trusted, scalable, multimodal, and multilingual intelligence tailored to your business.
 
-## docs.cohere.com (315 pages en anglais)
+## docs.cohere.com (316 pages en anglais)
 
 - [Cohere Documentation](https://docs.cohere.com/changelog) — Cohere's API documentation helps developers easily integrate natural language processing and generation into their products.
+- [Cohere Documentation](https://docs.cohere.com/docs/audio-transcription-quickstart) — A quickstart guide for transcribing audio with Cohere Transcribe 2, including automatic language detection and word-level timestamps.
+- [Cohere Documentation](https://docs.cohere.com/docs/models) — Cohere has a variety of models that cover many different use cases. If you need more customization, you can train a model to tune it to your specific use case.
+- [Cohere Documentation](https://docs.cohere.com/docs/rate-limits) — This page describes Cohere API rate limits for trial, production, and evaluation keys.
+- [Cohere Documentation](https://docs.cohere.com/docs/transcribe) — How Cohere Transcribe speech recognition models work, including Cohere Transcribe 2, Transcribe 2 Nano, and Cohere Transcribe Arabic, and how to use them.
 - [Cohere Documentation](https://docs.cohere.com/reference/cancel-batch) — Cancels an in-progress batch
 - [Cohere Documentation](https://docs.cohere.com/reference/cancel-embed-job) — This API allows users to cancel an active embed job.
 - [Chat](https://docs.cohere.com/reference/chat)
@@ -115,7 +119,10 @@
 - [Cohere Documentation](https://docs.cohere.com/reference/tokenize) — This endpoint splits input text into smaller units called tokens using byte-pair encoding (BPE).
 - [Cohere Documentation](https://docs.cohere.com/reference/update-connector) — Update a connector by ID. Omitted fields will not be updated. See 'Managing your Connector'(https://docs.cohere.
 - [Cohere Documentation](https://docs.cohere.com/reference/updatefinetunedmodel) — Updates the fine-tuned model with the given ID. The model will be updated with the new settings and name provided in the request body.
-- [Cohere Documentation](https://docs.cohere.com/docs/rate-limits) — This page describes Cohere API rate limits for trial, production, and evaluation keys.
+- [Cohere Documentation](https://docs.cohere.com/changelog/transcribe-2) — Announcement for Cohere Transcribe 2 and Transcribe 2 Nano, open-weight speech recognition models with word-level timestamps and automatic language detection.
+- [Cohere Documentation](https://docs.cohere.com/docs/compatibility-api) — The document serves as a guide for Cohere's Compatibility API, which allows developers to seamlessly use Cohere's models using OpenAI's SDK.
+- [Cohere Documentation](https://docs.cohere.com/docs/model-vault/encrypted/supported-models) — Which Cohere models and open models are available in Model Vault Encrypted, the supported confidential-computing GPUs, and the isolating architecture.
+- [Cohere Documentation](https://docs.cohere.com/docs/model-vault/standard/supported-models) — Cohere models and third-party open models available in a Standard Vault.
 - [Cohere Documentation](https://docs.cohere.com/docs/model-vault/text-watermarking) — Vaults hosted in the EU serve watermarked versions of in-scope Cohere models, to support marking of AI-generated text under Article 50(2) of the EU AI Act.
 - [Cohere Documentation](https://docs.cohere.com/docs/model-vault) — Model Vault is a Cohere-managed platform on dedicated infrastructure for serving Cohere models and leading open models, in Standard or Encrypted vaults.
 - [Cohere Documentation](https://docs.cohere.com/docs/model-vault/regions) — Where Model Vault and Model Vault Encrypted run, and which models and GPUs each region supports.
@@ -123,14 +130,7 @@
 - [Cohere Documentation](https://docs.cohere.com/docs/model-vault/encrypted/compliance) — How Model Vault Encrypted supports compliance requirements such as GDPR and SOC 2 through hardware-enforced confidentiality and verifiable attestation.
 - [Cohere Documentation](https://docs.cohere.com/docs/model-vault/encrypted/faq) — Answers to common questions about Model Vault Encrypted: data privacy, attestation and verification, the trust boundary, keys, compliance, and performance.
 - [Cohere Documentation](https://docs.cohere.com/docs/cohere-on-openrouter) — Use Cohere's Command, Embed, Rerank, and North models through OpenRouter, including the newly added Embed 5 and Rerank 5 models.
-- [Cohere Documentation](https://docs.cohere.com/docs/models) — Cohere has a variety of models that cover many different use cases. If you need more customization, you can train a model to tune it to your specific use case.
 - [Cohere Documentation](https://docs.cohere.com/docs/rerank) — This page describes how Cohere's Rerank models work and how to use them.
-- [Cohere Documentation](https://docs.cohere.com/changelog/embed-rerank-v5-openrouter) — Cohere's Embed 5 and Rerank 5 models, in Pro and Fast variants, are now available on OpenRouter through its Embeddings and Rerank APIs.
-- [Cohere Documentation](https://docs.cohere.com/changelog/embed-v5) — Release announcement for Embed 5 Pro and Embed 5 Fast, Cohere's most powerful family of embeddings models for enterprise search and retrieval.
-- [Cohere Documentation](https://docs.cohere.com/changelog/model-vault-open-models) — Model Vault now runs leading open models alongside Cohere's models, with Zero Data Retention by default and serving in the US, EU, and Canada.
-- [Cohere Documentation](https://docs.cohere.com/changelog/parse) — This announcement covers the release of Cohere Parse, Cohere's document parsing model for visual understanding and document intelligence workflows.
-- [Cohere Documentation](https://docs.cohere.com/changelog/rerank-v5) — Announcement for Rerank 5 Pro and Fast, Cohere's most advanced reranking models for enterprise retrieval, with Context Focus and calibrated relevance scores.
-- [Cohere Documentation](https://docs.cohere.com/docs/cohere-embed) — Explore Embed models for text classification and embedding generation in English and multiple languages, with details on dimensions and endpoints.
 
 ## dashboard.cohere.com (1 pages en anglais)
 

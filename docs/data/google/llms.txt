@@ -1,12 +1,13 @@
 # Atlas Google IA — index machine-lisible de tout ce qui existe publiquement chez Google IA
 
-> Généré le 2026-12-06 — 22946 URL (dont 22946 en anglais) sur 17 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-07 — 22951 URL (dont 22951 en anglais) sur 17 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
 ## deepmind.google (764 pages en anglais)
 
+- [Gemini 4 Neon - Model Card — Google DeepMind](https://deepmind.google/models/model-cards/gemini-4-neon)
 - [Gemini Audio — Google DeepMind](https://deepmind.google/models/gemini-audio)
 - [Gemini Audio – Live dialogue — Google DeepMind](https://deepmind.google/models/gemini-audio/live-dialogue)
 - [AutoHoney: Automating, Deploying and Evaluating Scheming Honeypots Across Production Codebases — Google DeepMind](https://deepmind.google/research/publications/249748)
@@ -32,7 +33,6 @@
 - [Gemini 3.1 Flash-Lite Image – Nano Banana 2 Lite — Google DeepMind](https://deepmind.google/models/gemini-image/flash-lite)
 - [Gemini 3 Pro Image – Nano Banana Pro — Google DeepMind](https://deepmind.google/models/gemini-image/pro)
 - [Lyria 3.5 — Google DeepMind](https://deepmind.google/models/lyria)
-- [Gemini 4 Neon - Model Card — Google DeepMind](https://deepmind.google/models/model-cards/gemini-4-neon)
 - [Gemini Omni Flash - Model Card — Google DeepMind](https://deepmind.google/models/model-cards/gemini-omni-1-2-flash)
 - [Veo](https://deepmind.google/models/veo)
 - [WeatherNext 3 — Google DeepMind](https://deepmind.google/science/weathernext)
@@ -97,7 +97,7 @@
 - [Prompts](https://ai.google/prompts)
 - [Our AI journey and milestones — Google AI](https://ai.google/our-ai-journey)
 
-## research.google (21043 pages en anglais)
+## research.google (21048 pages en anglais)
 
 - [Google at neurips 2026 sydney](https://research.google/conferences-and-events/google-at-neurips-2026-sydney)
 - [Commitment tuning training reasoning models without annotated rationales](https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales)
@@ -165,8 +165,8 @@
 - [Fine tuning embeddinggemma with sentence transformers](https://ai.google.dev/gemma/docs/embeddinggemma/fine-tuning-embeddinggemma-with-sentence-transformers)
 - [Inference embeddinggemma with sentence transformers](https://ai.google.dev/gemma/docs/embeddinggemma/inference-embeddinggemma-with-sentence-transformers)
 - [Omni](https://ai.google.dev/gemini-api/docs/eap/omni/omni)
-- [Lyria 3.5 pro preview](https://ai.google.dev/gemini-api/docs/models/lyria-3.5-pro-preview)
 - [Lyria 3.5 clip preview](https://ai.google.dev/gemini-api/docs/models/lyria-3.5-clip-preview)
+- [Lyria 3.5 pro preview](https://ai.google.dev/gemini-api/docs/models/lyria-3.5-pro-preview)
 - [Quickstart](https://ai.google.dev/gemini-api/docs/interactions/quickstart)
 - [Android](https://ai.google.dev/edge/mediapipe/solutions/genai/rag/android)
 - [Deprecation](https://ai.google.dev/palm_docs/deprecation)

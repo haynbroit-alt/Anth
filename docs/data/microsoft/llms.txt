@@ -1,11 +1,11 @@
 # Atlas Microsoft IA — index machine-lisible de tout ce qui existe publiquement chez Microsoft IA
 
-> Généré le 2026-12-06 — 992 URL (dont 958 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-07 — 994 URL (dont 960 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## news.microsoft.com (726 pages en anglais)
+## news.microsoft.com (728 pages en anglais)
 
 - [Microsoft and FFA help students use smart sensors and AI to learn about the future of farming - Source](https://news.microsoft.com/source/2025/05/06/microsoft-and-ffa-help-students-use-smart-sensors-and-ai-to-learn-about-the-future-of-farming) — Partnership expands FarmBeats for Students program to all 50 states to help grow next generation of farmers REDMOND, Wash. — May 6, 2025 — Microsoft Corp. and the National FFA Organization on Tuesday announced the national expansion of Farm
 - [FY25 Q3 - Press Releases - Investor Relations - Microsoft](https://news.microsoft.com/2025/04/30/microsoft-cloud-and-ai-strength-drives-third-quarter-results) — FY25 Q3 - Press Releases - Investor Relations - Microsoft
