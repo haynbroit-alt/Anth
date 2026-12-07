@@ -19,7 +19,7 @@ import landscape as L  # noqa: E402
 
 REV = {  # HYPOTHÈSES éditoriales : qui paie, pour quoi, combien, comment tester
     "robotique": ("intégrateurs et PME industrielles/logistiques", "diagnostic « robot généraliste : que déployer en 12 mois »", 1500, "audit"),
-    "interprétabilité": ("banques, assurances, santé soumises à l'AI Act", "audit d'explicabilité d'un modèle en production", 4000, "audit"),
+    "interprétabilité": ("organisations qui préparent un usage haut risque au sens de l'AI Act (ex. notation de crédit, tarification d'assurance vie ou santé), et non des secteurs entiers ; obligations d'explicabilité de l'annexe III à partir du 2 décembre 2027", "audit d'explicabilité d'un modèle en production", 4000, "audit"),
     "agents": ("PME de services (compta, achats, conformité)", "agent métier supervisé, installé et réglé", 900, "mois"),
     "sécurité-ia": ("éditeurs et DSI qui déploient des agents", "test d'intrusion d'agents (injection, permissions)", 3500, "audit"),
     "évaluation": ("acheteurs réglementés qui choisissent un modèle", "évaluation indépendante sur leurs propres données", 2500, "audit"),

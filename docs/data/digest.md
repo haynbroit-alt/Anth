@@ -14,7 +14,7 @@
 - Together AI / infra-calcul : CONFIRMÉ (site, emploi)
 
 ## Fiabilité
-- Thèmes : 0 % de précision mesurée.
+- Thèmes : 67,5 % de précision mesurée (54/80, audit du 6 déc. 2026, voir tag_audit.json).
 - Test sur le passé (site seul) : signal 29 % contre témoin 30 % (n=49).
 
 Mon erreur la plus probable : lire un changement de pages comme un changement de stratégie.

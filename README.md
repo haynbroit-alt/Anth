@@ -52,9 +52,9 @@ Sur GitHub : fusionner la branche dans `main`, puis *Settings → Pages → Bran
 
 - Microsoft : seules les rubriques IA de news/blogs sont suivies (filtre par mots du lien) ; `microsoft.com/research` et `aws.amazon.com` ne sont pas couverts. IBM : les 82 000 fiches de publications sont exclues ; Amazon Science : pages auteurs/tags exclues.
 
-- `x.ai` refuse aussi les robots (403) : seuls `docs.x.ai` et `grok.com` sont couverts. Hugging Face : modèles/datasets/spaces exclus (millions de pages).
+- `x.ai` : son `robots.txt` autorise `Allow: /`. Un HTTP 403 peut apparaître pour certains agents à cause d'un filtrage anti-bot, ce n'est pas une interdiction robots.txt. Le domaine redirige vers spacexsi.com (rachat de xAI par SpaceX le 2 février 2026). Couverture actuelle : `docs.x.ai` et `grok.com`. Hugging Face : modèles/datasets/spaces exclus (millions de pages).
 - Thèmes attribués par mots-clés : indicatifs, pas des mesures exactes.
-- `ai.meta.com` refuse les robots (HTTP 403) : seule sa page d'accueil est référencée, sans contournement. `chatgpt.com` ne renvoie aucun lien.
+- `ai.meta.com` : son `robots.txt` autorise `User-agent: *` (avec quelques `Disallow` de chemins). L'accueil a répondu HTTP 200 le 7 décembre 2026 ; l'ancienne mention d'un refus robots en 403 était inexacte. `chatgpt.com` ne renvoie aucun lien.
 - Google : `research.google` (publications) pèse ~21 000 pages et domine la carte ; le blog Google est filtré sur les rubriques IA.
 - Les pages rendues côté navigateur (JavaScript) sans sitemap ne sont vues que via les liens des pages hub.
 - Les titres des pages non anglaises viennent du nom d'URL tant qu'elles ne sont pas enrichies (enrichissement limité à l'anglais).
@@ -67,4 +67,4 @@ Sur GitHub : fusionner la branche dans `main`, puis *Settings → Pages → Bran
 - **Résumé quotidien** : `crawler/digest.py` écrit `docs/data/digest.md` et `digest.json` (lecture seule, rien n'est envoyé).
 
 ## Référencement
-URL de base : https://haynbroit-alt.github.io/Anth/ . `docs/robots.txt` et `docs/sitemap.xml` (généré par `crawler/offres.py`) sont fournis, mais les robots ne lisent `robots.txt` qu'à la racine d'un domaine : il ne sera pris en compte qu'avec un domaine propre (plus tard). Pages d'offres : `docs/offres/`, générées par `python3 crawler/offres.py`.
+URL de base : https://haynbroit-alt.github.io/Anth/ . `docs/robots.txt` et `docs/sitemap.xml` (généré par `crawler/offres.py`) restent sous `/Anth/`. Un `robots.txt` et un index de sitemaps à la racine de `haynbroit-alt.github.io` pointent vers ce sitemap, pour que les robots le découvrent. Pages d'offres : `docs/offres/`, générées par `python3 crawler/offres.py`.
