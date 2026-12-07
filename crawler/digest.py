@@ -39,7 +39,7 @@ def main():
     bt = sig["backtest"]
     out = {"date": today, "changements": changes, "silencieuses": quiet,
            "signaux_à_suivre": [{"org": s["name"], "thème": s["tag"], "type": s["kind"], "canaux": s["canaux"]} for s in top],
-           "fiabilité": {"précision_thèmes": audit.get("cumul", {}).get("precision"), "test_passé": {"signal": bt["taux_signal"], "témoin": bt["taux_controle"], "n": bt["n_signal"]}},
+           "fiabilité": {"précision_thèmes": audit.get("precision", audit.get("cumul", {}).get("precision")), "test_passé": {"signal": bt["taux_signal"], "témoin": bt["taux_controle"], "n": bt["n_signal"]}},
            "décisions_pour_le_fondateur": ["Aucune décision automatique n'est prise. Tout envoi à un tiers attend un « oui »."]}
     md = ["# Résumé du %s" % today, ""]
     md.append("## Ce qui a changé")
