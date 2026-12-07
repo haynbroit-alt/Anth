@@ -63,5 +63,8 @@ Sur GitHub : fusionner la branche dans `main`, puis *Settings → Pages → Bran
 ## Mise à jour : canaux, test sur le passé, résumé
 - **Test sur le passé** : 4 dates d'émission décalées de 90 jours (fenêtres recouvrantes). Résultat actuel : le site seul ne prédit rien de mesurable (signal 29 % contre témoin 30 %).
 - **Canal modèles Hugging Face** : modèles publiés sur 90 jours contre 90 jours précédents, pour 19 organisations.
-- **Précision des thèmes** : audit manuel cumulé de 140 étiquettes, voir `docs/data/signals/tag_audit.json`.
+- **Précision des thèmes** : audit manuel de 80 étiquettes (54 correctes, 67,5 %), voir `docs/data/signals/tag_audit.json`.
 - **Résumé quotidien** : `crawler/digest.py` écrit `docs/data/digest.md` et `digest.json` (lecture seule, rien n'est envoyé).
+
+## Référencement
+URL de base : https://haynbroit-alt.github.io/Anth/ . `docs/robots.txt` et `docs/sitemap.xml` (généré par `crawler/offres.py`) sont fournis, mais les robots ne lisent `robots.txt` qu'à la racine d'un domaine : il ne sera pris en compte qu'avec un domaine propre (plus tard). Pages d'offres : `docs/offres/`, générées par `python3 crawler/offres.py`.
