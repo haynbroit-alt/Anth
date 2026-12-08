@@ -1,6 +1,6 @@
 # Atlas PyTorch (Linux Foundation) — index machine-lisible de tout ce qui existe publiquement chez PyTorch (Linux Foundation)
 
-> Généré le 2026-12-07 — 617 URL (dont 617 en anglais) sur 9 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-08 — 617 URL (dont 617 en anglais) sur 9 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -8,10 +8,11 @@
 ## pytorch.org (609 pages en anglais)
 
 - [Blog - PyTorch](https://pytorch.org/blog)
+- [Introducing torchneuron native pytorch backend for aws trainium](https://pytorch.org/blog/introducing-torchneuron-native-pytorch-backend-for-aws-trainium)
+- [PyTorch Archives - PyTorch](https://pytorch.org/blog/project/pytorch)
 - [Building the Open Intelligence Layer: Quarterly Progress Across PyTorch Foundation Projects - PyTorch](https://pytorch.org/blog/building-the-open-intelligence-layer-quarterly-progress-across-pytorch-foundation-projects) — TL;DR Open source artificial intelligence advances most reliably when developers, researchers, and systems architects collaborate openly on shared infrastructure. Over the past year, the PyTorch Foundation has evolved into a...
 - [DeepSpeed Archives - PyTorch](https://pytorch.org/blog/project/deepspeed)
 - [Helion Archives - PyTorch](https://pytorch.org/blog/project/helion)
-- [PyTorch Archives - PyTorch](https://pytorch.org/blog/project/pytorch)
 - [Ray Archives - PyTorch](https://pytorch.org/blog/project/ray)
 - [Safetensors Archives - PyTorch](https://pytorch.org/blog/project/safetensors)
 - [vLLM Archives - PyTorch](https://pytorch.org/blog/project/vllm)
@@ -55,7 +56,6 @@
 - [A Ray-Focused Guide to PyTorch Conference North America - PyTorch](https://pytorch.org/blog/a-ray-focused-guide-to-pytorch-conference-north-america) — TL;DR In only a few weeks, PyTorch Conference North America 2026 will begin in San Jose, bringing together the open source AI community to share ideas and collaborate. If you’ve...
 - [Alibaba Cloud, Ant Group, Cambricon and Huawei Come Together in Shanghai to Advance the Open Source AI Stack at PyTorch Conference China - PyTorch](https://pytorch.org/blog/alibaba-cloud-ant-group-cambricon-and-huawei-come-together-in-shanghai-to-advance-the-open-source-ai-stack-at-pytorch-conference-china) — China’s leading AI technology companies Alibaba Cloud, Cambricon and Ant Group join the PyTorch Foundation as members Summary Alibaba Cloud and Cambricon joined the PyTorch Foundation as Platinum members, and...
 - [From ktir to spyrecode an mlir dataflow backend for ibm spyre](https://pytorch.org/blog/from-ktir-to-spyrecode-an-mlir-dataflow-backend-for-ibm-spyre)
-- [Introducing torchneuron native pytorch backend for aws trainium](https://pytorch.org/blog/introducing-torchneuron-native-pytorch-backend-for-aws-trainium)
 - [Nebius Joins the PyTorch Foundation as a Platinum Member - PyTorch](https://pytorch.org/blog/nebius-joins-the-pytorch-foundation-as-a-platinum-member) — The PyTorch Foundation, the vendor-neutral home for the open source intelligence layer, is announcing today that Nebius has joined as a Platinum member. Nebius, the AI cloud company, is building...
 - [Nscale Joins the PyTorch Foundation as a Platinum Member - PyTorch](https://pytorch.org/blog/nscale-joins-the-pytorch-foundation-as-a-platinum-member) — London, U. K., 20 October 2026 – The PyTorch Foundation, the vendor-neutral home for the open source intelligence layer, is announcing today that Nscale has joined as a Platinum member....
 - [PyTorch Foundation Welcomes Nine New Members As Momentum Builds Around Open Source AI Center of Gravity - PyTorch](https://pytorch.org/blog/pytorch-foundation-welcomes-nine-new-members-as-momentum-builds-around-open-source-ai-center-of-gravity) — New Platinum members include Nebius, Nscale and Shopify, deepening the PyTorch Foundation’s role as the intelligence layer for open source AI development Summary The PyTorch Foundation announced nine new members,...

@@ -1,75 +1,75 @@
 # Atlas OpenAI — index machine-lisible de tout ce qui existe publiquement chez OpenAI
 
-> Généré le 2026-12-07 — 3583 URL (dont 3560 en anglais) sur 18 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-08 — 3587 URL (dont 3564 en anglais) sur 18 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 - [OpenAI at AWS re:Invent](https://openai.com/events/aws-reinvent) — date inconnue — Meet OpenAI at AWS re:Invent. Explore event details, participating leaders, and request a meeting with our team.
 
-## openai.com (2414 pages en anglais)
+## openai.com (2415 pages en anglais)
 
+- [Businesses in ChatGPT: Claim Your Business](https://openai.com/business/businesses-in-chatgpt) — Claim your business in ChatGPT, manage your business information, and explore customer insights. Eligible businesses can create a Business Agent.
 - [How GoDaddy brings OpenAI Daybreak into everyday security work](https://openai.com/business/customer-stories/godaddy) — GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.
+- [Gondola doubles revenue as its team builds more with Codex](https://openai.com/business/customer-stories/gondola) — Gondola helps creatives get credit and get hired, with Codex raising its lead engineer’s output by 50% and ChatGPT simplifying daily work.
 - [Intuit and OpenAI build NightFalcon to secure complex workflows](https://openai.com/business/customer-stories/intuit) — NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.
 - [How Leave a Nest’s CIO caught an outdated slide with his dot](https://openai.com/business/customer-stories/leave-a-nest) — The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.
-- [Momentic builds software tests that adapt as products change](https://openai.com/business/customer-stories/momentic) — Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.
-- [Pillsbury is rethinking access to its collective legal knowledge](https://openai.com/business/customer-stories/pillsbury) — Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.
-- [Sierra completes 3 months of work in 2 days with Codex](https://openai.com/business/customer-stories/sierra-internal-ai-codex) — Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.
 - [Dots for Business: AI Agents for Ongoing Work](https://openai.com/business/dots) — Meet your dot. It learns your priorities, takes on ongoing tasks, and keeps making progress between conversations, giving you more time for what matters.
-- [Pricing](https://openai.com/business/pricing)
-- [ChatGPT for Accounting](https://openai.com/business/solutions/accounting) — Use ChatGPT for Accounting to process invoices, reconcile accounts, and prepare monthly reports with less manual work and more time for review.
-- [Amazon Bedrock appeals](https://openai.com/form/aws-appeal) — Appeal a warning or ban affecting access to OpenAI models on Amazon Bedrock. Explain why you believe the action was incorrect, including any suspected unauthorized use of your account.
-- [Bringing dots to more people in chatgpt](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt)
-- [Expanding AI access for California’s public servants](https://openai.com/index/expanding-ai-access-california-government) — Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.
-- [How we measure alignment](https://openai.com/index/how-we-measure-alignment) — We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.
-- [OpenAI and AWS expand partnership at re:Invent](https://openai.com/index/openai-aws-reinvent-2026) — OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.
-- [Release notes](https://openai.com/products/release-notes)
-- [dots Privacy Center](https://openai.com/security-and-privacy/dots-privacy) — Learn how your dot accesses apps and devices, protects your information, and gives you control over permissions, memory, data use, and account security.
-- [Introducing dots](https://openai.com/index/introducing-dots) — Dots by OpenAI are proactive assistants that can keep working across complex projects and everyday tasks. Learn how dots help you stay in control while work moves forward.
 - [Marketplace](https://openai.com/business/marketplace)
-- [Compute campus](https://openai.com/compute-campus)
-- [Accelerating engineering for the physical world](https://openai.com/index/accelerating-engineering-for-the-physical-world) — Discover how ChatGPT and Codex are helping engineers accelerate CAD, PCB design, simulation, and other workflows across the physical world.
-- [Building standards for the next phase of AI](https://openai.com/index/building-standards-next-phase-ai) — OpenAI outlines a path to shared global AI standards, calling for coordinated evaluation, reporting, and governance to improve safety.
-- [Joint statement on transition to post-quantum cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography) — Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.
-- [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography) — OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.
-- [Our framework for reporting model misalignment](https://openai.com/index/model-misalignment-reporting-framework) — OpenAI shares a framework for tracking, investigating, and disclosing model misalignment, alongside six reports of unexpected or concerning model behavior.
-- [Customer stories](https://openai.com/business/customer-stories)
-- [How Amplitude ships product improvements in 1–2 days with OpenAI](https://openai.com/business/customer-stories/amplitude) — Built primarily on OpenAI models, Amplitude’s proactive product agent, Wave, identifies what to build, helps teams ship changes with coding agents, and measures the impact.
-- [Blue J’s approach for scaling fast in complex, regulated domains](https://openai.com/business/customer-stories/blue-j) — Blue J scaled to three countries and more than 3,000 firms thanks to focus, domain depth, and the right OpenAI model.
-- [Clay helps sales teams win with Codex and ChatGPT](https://openai.com/business/customer-stories/clay-plugins-openai) — ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.
-- [Gondola doubles revenue as its team builds more with Codex](https://openai.com/business/customer-stories/gondola) — Gondola helps creatives get credit and get hired, with Codex raising its lead engineer’s output by 50% and ChatGPT simplifying daily work.
-- [Hebbia sees improvements in financial research with GPT-6 Astra](https://openai.com/business/customer-stories/hebbia) — Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.
-- [At Holiday Extras, dots get to work before anyone asks](https://openai.com/business/customer-stories/holiday-extras-dots) — Dots deliver launch reports unprompted, flag issues people might miss, and talk through upcoming meetings on the commute to work.
-- [Holiday Extras is rethinking what it can build with Codex](https://openai.com/business/customer-stories/holidays-extras-codex) — With Codex, Holiday Extras is turning customer expertise into better apps, higher booking conversion and new possibilities for growth.
-- [How iFood scales coding agents across 15,000 repositories](https://openai.com/business/customer-stories/ifood)
-- [How Intentful uses dots to make more time for growth](https://openai.com/business/customer-stories/intentful-dots) — Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.
-- [Netomi unlocks the agentic web for the enterprise](https://openai.com/business/customer-stories/netomi-2026) — Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.
-- [How Revolut raises ambition without lowering the bar](https://openai.com/business/customer-stories/revolut) — Discover how Revolut uses OpenAI models and Codex to cut coding time by 30–60%, scale financial crime investigations, and innovate without compromising security.
-- [Richpanel helps companies automate 50% of support in 30 days](https://openai.com/business/customer-stories/richpanel-ai-customer-support) — Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.
-- [Shield helps technicians hand off legacy portal work with OpenAI](https://openai.com/business/customer-stories/shield) — Shield uses OpenAI to help IT technicians hand off work in legacy portals. Its Forge agents navigate systems so technicians can focus on issues needing their judgment.
-- [Smart Biz iT builds a cyber coach for small businesses with dots](https://openai.com/business/customer-stories/smart-biz-it-dots) — Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.
-- [How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise](https://openai.com/business/customer-stories/sumitomo-life) — Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.
-- [Download the ChatGPT Work guide for marketing teams](https://openai.com/business/learn/download-the-chatgpt-work-guide-for-marketing-teams) — Read the guide to see how OpenAI’s marketing team uses ChatGPT Work to turn customer insights into sharper messaging and creative assets—and campaign results into smarter next steps.
-- [Codex Originals](https://openai.com/codex-originals) — Meet a diverse group of thinkers, tinkerers, researchers and makers. Using Codex, they see the world through a different lens, asking bigger questions and finding better answers.
-- [The Hugging Face incident and other third-party impact from misaligned models](https://openai.com/hugging-face-incident-and-misalignment) — Read OpenAI’s findings on the Hugging Face incident and AI model misalignment, including investigation updates, safety research, and lessons learned.
-- [Accelerating antibiotic discovery with ChatGPT](https://openai.com/index/accelerating-antibiotic-discovery) — How Dr. César de la Fuente’s lab uses ChatGPT and Codex to accelerate antibiotic discovery and identify new candidates against antimicrobial resistance.
-- [AdventHealth advances whole-person care with OpenAI](https://openai.com/index/adventhealth) — AdventHealth is using ChatGPT for Healthcare to streamline workflows, reduce administrative burden, and return more time to patient care.
-- [Anima helps clinics cut call waits by 75% with GPT-6 and GPT-Live](https://openai.com/index/anima) — Anima expands what care teams can do with OpenAI models, giving them more capacity to respond to patients.
-- [Asana completed a years-long code migration in 2 weeks with Codex](https://openai.com/index/asana) — Asana used OpenAI Codex to replace an outdated testing system in two weeks, with about $12K in model and infrastructure costs.
-- [Asana cuts model costs 76x in browser tests with GPT-6.1 Sol](https://openai.com/index/asana-browser-agent) — Using GPT-6 Astra in Codex, Asana made its browser agent 76x cheaper and 5x faster in tests to offer customers more capable models.
-- [How AT&T is rethinking in-house legal work with OpenAI](https://openai.com/index/att-legal) — AT&T is working with OpenAI to make legal knowledge easier to access. Learn how its LegalEdge team is rethinking intake and scaling legal judgment.
-- [ATV Big Air Tour turned 3 days of work into 3 hours with ChatGPT](https://openai.com/index/atv-big-air-tour) — ATV Big Air Tour uses ChatGPT Work to speed up marketing, merchandising, and more. It even turned merchandise photos into an inventory website in 15 minutes.
-- [Australian Payments Plus moves faster with ChatGPT and Codex](https://openai.com/index/australian-payments-plus) — See how Australian Payments Plus uses ChatGPT Enterprise and Codex to move faster through payments complexity. AP+ saves time, improves quality, and keeps human judgment central.
-- [AutoScout24 scales engineering with AI-powered workflows](https://openai.com/index/autoscout24) — Learn how AutoScout24 Group uses Codex and ChatGPT to speed development cycles, improve code quality, and expand AI adoption.
-- [How avatarin built a 24/7 retail agent with GPT-Realtime](https://openai.com/index/avatarin) — avatarin uses OpenAI’s GPT-Realtime to give Yamada Denki shoppers 24/7 multilingual support. In two weeks, 30,000 people used the agent and 92% of survey responses were positive.
-- [Basis completes a tax workbook 2x faster with GPT-6 Astra](https://openai.com/index/basis-tax-workbook-with-astra) — GPT-6 Astra completed a 50-tab tax workbook twice as fast as GPT-5.6 Sol, and its stronger understanding of user intent gives Basis more confidence in real-world use.
-- [BBVA puts AI at the core of banking with OpenAI](https://openai.com/index/bbva) — Learn how BBVA scaled ChatGPT Enterprise to 100,000 employees and partnered with OpenAI to accelerate AI-powered banking transformation worldwide.
-- [How BBVA is scaling AI from pilot to practice across the org](https://openai.com/index/bbva-2025) — BBVA is embedding ChatGPT Enterprise into daily work, saving employee hours each week, creating 20,000+ custom GPTs, and achieving up to 80% efficiency gains.
-- [Benefit Street Partners answers questions faster with Codex](https://openai.com/index/benefit-street-partners) — Anant Kumar builds tools to compare loan valuations and analyze credit agreements, using Codex for code review and faster follow-ups.
-- [How Block is building AI-powered security with OpenAI technology](https://openai.com/index/block-ai-powered-security) — Block is building AI-powered security with OpenAI. Its security team investigates threats faster and proposes patches in minutes.
-- [BNY builds “AI for everyone, everywhere” with OpenAI](https://openai.com/index/bny) — BNY uses OpenAI to expand AI adoption enterprise-wide through Eliza, where 20,000+ employees build AI agents that improve efficiency and client outcomes.
-- [Booking.com and OpenAI personalize travel at scale](https://openai.com/index/booking-com) — By integrating its data systems with OpenAI’s LLMs, Booking.com delivers smarter search, faster support, and intent-driven travel experiences.
+- [Accounting plugin for ChatGPT](https://openai.com/business/plugins/accounting) — Help with accounting, reporting, and audits.
+- [Adobe plugin for ChatGPT](https://openai.com/business/plugins/adobe) — Design, combine, and edit
+- [Adobe Express plugin for ChatGPT](https://openai.com/business/plugins/adobe-express) — Create flyers, posts, and graphics quickly
+- [Adspirer plugin for ChatGPT](https://openai.com/business/plugins/adspirer) — Create, launch & analyze ads ads, advertising, paid media, ppc, google ads, meta ads, facebook ads, instagram ads, linkedin ads, tiktok ads, amazon ads, chatgpt ads, microsoft adve
+- [Aha! plugin for ChatGPT](https://openai.com/business/plugins/aha) — Connect to sync Aha! product roadmaps and features for use in ChatGPT
+- [Airtable plugin for ChatGPT](https://openai.com/business/plugins/airtable) — Add structured data to ChatGPT
+- [Alpaca Live plugin for ChatGPT](https://openai.com/business/plugins/alpaca) — Monitor positions and markets
+- [Amplitude plugin for ChatGPT](https://openai.com/business/plugins/amplitude) — Search and analyze analytics data
+- [Apollo.io plugin for ChatGPT](https://openai.com/business/plugins/apollo) — Find buyers and close deals
+- [Atlassian plugin for ChatGPT](https://openai.com/business/plugins/atlassian) — Manage Jira and Confluence fast atlassian, rovo, jira, confluence, issue tracking, project management, knowledge base
+- [Attio plugin for ChatGPT](https://openai.com/business/plugins/attio) — Run your sales from ChatGPT attio, crm, sales, pipeline, deals, accounts, meetings, email, revops, customer-success
+- [AWS Core plugin for ChatGPT](https://openai.com/business/plugins/aws-core) — The primary plugin for AWS
+- [Base44 plugin for ChatGPT](https://openai.com/business/plugins/base44) — Build Apps & Websites with AI
+- [Bigdata.com plugin for ChatGPT](https://openai.com/business/plugins/bigdata-com) — Finance research, news & data financial research, stock research, equity research, investment research, company research, market intelligence, financial news, stock news, market ne
+- [BigQuery plugin for ChatGPT](https://openai.com/business/plugins/bigquery) — Explore BigQuery data and generate SQL from natural language bigquery, big query, google, google cloud, gcp, sql, data warehouse, analytics, datasets, tables, queries
+- [Brevo plugin for ChatGPT](https://openai.com/business/plugins/brevo) — Access campaigns and contacts
+- [ChatGPT Ads Manager plugin for ChatGPT](https://openai.com/business/plugins/chatgpt-ads-manager) — Manage ads and performance ads manager, advertising, campaigns, ad groups, creative, performance, conversions, insights, audit history, account setup
+- [Clay plugin for ChatGPT](https://openai.com/business/plugins/clay) — Find your next customers
+- [ClickUp plugin for ChatGPT](https://openai.com/business/plugins/clickup) — Sync ClickUp tasks and docs for use in ChatGPT
+- [Clio plugin for ChatGPT](https://openai.com/business/plugins/clio) — Access Vincent in Clio clio, vlex, legal-advice, legal-questions, legal-research, legal-drafting, document-review, tabular-review, clio-tables, contract-comparison, citations, docu
+- [Close plugin for ChatGPT](https://openai.com/business/plugins/close) — Close CRM for ChatGPT
+- [Codex Security plugin for ChatGPT](https://openai.com/business/plugins/codex-security) — Security scanning for your codebase security, code-review, diff-review, appsec, threat-modeling
+- [CoinGecko plugin for ChatGPT](https://openai.com/business/plugins/coingecko) — Cryptocurrency prices & charts
+- [CoinMarketCap plugin for ChatGPT](https://openai.com/business/plugins/coinmarketcap) — Real-time crypto market data
+- [Common Room plugin for ChatGPT](https://openai.com/business/plugins/common-room) — Act on contacts & accounts
+- [Conductor plugin for ChatGPT](https://openai.com/business/plugins/conductor) — Analyze AI search data
+- [Consensus plugin for ChatGPT](https://openai.com/business/plugins/consensus) — Search peer-reviewed research research, science, academic papers, peer review, literature review, citations
+- [Creative Claw plugin for ChatGPT](https://openai.com/business/plugins/creative-claw) — Create videos & voiceovers ai video generator, video generation, text to video, image to video, animate photo, ai image generator, image editing, product photography, ugc ads, vide
+- [Data plugin for ChatGPT](https://openai.com/business/plugins/data) — Answer questions with data data-analytics, analytics, business intelligence, sql, business-context, dashboards, funnel-analysis, kpi-reporting, market-sizing, metric-diagnostics, p
+- [Databricks Genie plugin for ChatGPT](https://openai.com/business/plugins/databricks) — Analyze lakehouse data and dashboards with natural language databricks, genie, lakehouse, sql, unity catalog, jobs, lakeflow, pipelines, data warehouse, data engineering, machine l
+- [Datadog plugin for ChatGPT](https://openai.com/business/plugins/datadog) — Query and visualize data
+- [Deepnote plugin for ChatGPT](https://openai.com/business/plugins/deepnote) — Analyze data with Deepnote deepnote, mcp, codex, notebooks, data, analytics
+- [Descript plugin for ChatGPT](https://openai.com/business/plugins/descript) — Edit video by chatting
+- [DigitalOcean plugin for ChatGPT](https://openai.com/business/plugins/digitalocean) — Provision a DigitalOcean VM digitalocean, droplet, virtual-machine, remote-session
+- [Egnyte plugin for ChatGPT](https://openai.com/business/plugins/egnyte) — Explore and analyyze your content egnyte, content, search, mcp
+- [Explain Video Generator plugin for ChatGPT](https://openai.com/business/plugins/explain-video-generator) — Create AI explainer videos maker, math, maths, homework, exam, lecture, pdf to video, notes to video, anatomy, teacher, teachers, programming, python, javascript, marketing video,
+- [fal plugin for ChatGPT](https://openai.com/business/plugins/fal) — AI image and video generation fal, mcp, generative-media, image-generation, video-generation, audio, 3d
+- [Fathom AI Notetaker plugin for ChatGPT](https://openai.com/business/plugins/fathom) — Meeting notes & transcripts
+- [Figma plugin for ChatGPT](https://openai.com/business/plugins/figma) — Create designs, ship to code figma, design, prototyping, collaboration, developer handoff, design systems, design-to-code, ui-implementation, code-connect, design-system
+- [Firebase plugin for ChatGPT](https://openai.com/business/plugins/firebase) — Build and deploy apps faster firebase, codex, skills, mcp, firestore, hosting, auth, storage, ailogic, backend, cloud-services
+- [Firecrawl plugin for ChatGPT](https://openai.com/business/plugins/firecrawl) — Search and extract web data web search, web scraping, web data, data extraction, web crawling, browser automation, research, Firecrawl, Alexandria
+- [FreshBooks plugin for ChatGPT](https://openai.com/business/plugins/freshbooks) — See how your business is doing
+- [Gamma plugin for ChatGPT](https://openai.com/business/plugins/gamma) — Create presentations and docs
+- [GitHub plugin for ChatGPT](https://openai.com/business/plugins/github) — Access repositories, issues, and pull requests github, microsoft, git, repositories, source control, pull requests, github actions, ci/cd, pull-request, code-review, issues, ci, ac
+- [GitLab (Beta) plugin for ChatGPT](https://openai.com/business/plugins/gitlab) — Triage GitLab MRs and CI/CD gitlab, git, source control, devops, ci/cd, self-managed, merge-requests, issues, code-review, repositories, ci, pipelines
+- [Gmail plugin for ChatGPT](https://openai.com/business/plugins/gmail) — Find and reference emails from your inbox gmail, email, google, google workspace, mail, inbox, threads, drafts
+- [GoDaddy plugin for ChatGPT](https://openai.com/business/plugins/godaddy) — Find your dream domain
+- [Google Calendar plugin for ChatGPT](https://openai.com/business/plugins/google-calendar) — Look up events and availability google-calendar, google, google workspace, calendar, events, meetings, availability, agenda, daily-brief, scheduling, productivity
+- [Google Drive plugin for ChatGPT](https://openai.com/business/plugins/google-drive) — Search and reference files from your Drive google-drive, google, google workspace, drive, docs, sheets, slides, files, google-docs, google-sheets, google-slides, productivity
+- [Grain plugin for ChatGPT](https://openai.com/business/plugins/grain) — Your AI Meeting Data Layer
+- [GSC Wizard - SEO analysis plugin for ChatGPT](https://openai.com/business/plugins/gsc-wizard) — Search Console, Bing and GA4 seo, google search console, gsc, search console, bing webmaster tools, google analytics, ga4, merchant center, yandex webmaster, site audit, technical
+- [HappyScribe plugin for ChatGPT](https://openai.com/business/plugins/happyscribe) — Transcribe and search meetings
+- [Hex plugin for ChatGPT](https://openai.com/business/plugins/hex) — Ask questions, run analyses hex, data-analysis, analytics, threads, dashboards, notebooks
 
-## developers.openai.com (550 pages en anglais)
+## developers.openai.com (551 pages en anglais)
 
 - [OpenAI Developers](https://developers.openai.com/) — Docs and resources to help you build with, for, and on OpenAI.
 - [Ads | OpenAI Developers](https://developers.openai.com/ads) — Programmatically create and track performance of ChatGPT Ads
@@ -138,7 +138,7 @@
 - [OpenAI Platform](https://platform.openai.com/login)
 - [OpenAI Platform](https://platform.openai.com/tokenizer)
 
-## cookbook.openai.com (558 pages en anglais)
+## cookbook.openai.com (560 pages en anglais)
 
 - [Cookbook](https://cookbook.openai.com/) — Cookbooks to help you build with OpenAI models.
 - [Ads](https://cookbook.openai.com/ads)

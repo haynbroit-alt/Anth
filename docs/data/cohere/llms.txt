@@ -1,6 +1,6 @@
 # Atlas Cohere — index machine-lisible de tout ce qui existe publiquement chez Cohere
 
-> Généré le 2026-12-07 — 1498 URL (dont 1042 en anglais) sur 10 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-08 — 1498 URL (dont 1042 en anglais) sur 10 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -72,6 +72,7 @@
 ## docs.cohere.com (316 pages en anglais)
 
 - [Cohere Documentation](https://docs.cohere.com/changelog) — Cohere's API documentation helps developers easily integrate natural language processing and generation into their products.
+- [Cohere Documentation](https://docs.cohere.com/changelog/transcribe-2) — Announcement for Cohere Transcribe 2 and Transcribe 2 Nano, open-weight speech recognition models with word-level timestamps and automatic language detection.
 - [Cohere Documentation](https://docs.cohere.com/docs/audio-transcription-quickstart) — A quickstart guide for transcribing audio with Cohere Transcribe 2, including automatic language detection and word-level timestamps.
 - [Cohere Documentation](https://docs.cohere.com/docs/models) — Cohere has a variety of models that cover many different use cases. If you need more customization, you can train a model to tune it to your specific use case.
 - [Cohere Documentation](https://docs.cohere.com/docs/rate-limits) — This page describes Cohere API rate limits for trial, production, and evaluation keys.
@@ -119,7 +120,6 @@
 - [Cohere Documentation](https://docs.cohere.com/reference/tokenize) — This endpoint splits input text into smaller units called tokens using byte-pair encoding (BPE).
 - [Cohere Documentation](https://docs.cohere.com/reference/update-connector) — Update a connector by ID. Omitted fields will not be updated. See 'Managing your Connector'(https://docs.cohere.
 - [Cohere Documentation](https://docs.cohere.com/reference/updatefinetunedmodel) — Updates the fine-tuned model with the given ID. The model will be updated with the new settings and name provided in the request body.
-- [Cohere Documentation](https://docs.cohere.com/changelog/transcribe-2) — Announcement for Cohere Transcribe 2 and Transcribe 2 Nano, open-weight speech recognition models with word-level timestamps and automatic language detection.
 - [Cohere Documentation](https://docs.cohere.com/docs/compatibility-api) — The document serves as a guide for Cohere's Compatibility API, which allows developers to seamlessly use Cohere's models using OpenAI's SDK.
 - [Cohere Documentation](https://docs.cohere.com/docs/model-vault/encrypted/supported-models) — Which Cohere models and open models are available in Model Vault Encrypted, the supported confidential-computing GPUs, and the isolating architecture.
 - [Cohere Documentation](https://docs.cohere.com/docs/model-vault/standard/supported-models) — Cohere models and third-party open models available in a Standard Vault.

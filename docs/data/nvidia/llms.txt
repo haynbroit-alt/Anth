@@ -1,20 +1,20 @@
 # Atlas NVIDIA — index machine-lisible de tout ce qui existe publiquement chez NVIDIA
 
-> Généré le 2026-12-07 — 9329 URL (dont 9329 en anglais) sur 2 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-08 — 9332 URL (dont 9332 en anglais) sur 2 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## blogs.nvidia.com (2366 pages en anglais)
+## blogs.nvidia.com (2369 pages en anglais)
 
 - [NVIDIA Blog](https://blogs.nvidia.com/) — Keep up to date with the latest news from the world leader in accelerated computing.
+- [NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’](https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer) — When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing.
 - [World’s Greatest Upskill: Consulting Giants Team With NVIDIA to Transform India Into Front Office for AI Era](https://blogs.nvidia.com/blog/accelerating-india-ai-adoption) — Information technology giants including Infosys, TCS, Tech Mahindra and Wipro are teaming with NVIDIA to accelerate AI adoption.
 - [SLMming Down Latency: How NVIDIA’s First On-Device Small Language Model Makes Digital Humans More Lifelike](https://blogs.nvidia.com/blog/ai-decoded-gamescom-ace-nemotron-instruct) — Announced at Gamescom, ‘Mecha BREAK’ is the first game to showcase ACE technology, including NVIDIA Nemotron-4 4B, for quicker, more relevant responses.
 - [Latest NVIDIA AI, Robotics and Quantum Computing Software Comes to AWS](https://blogs.nvidia.com/blog/aws-reinvent-ai-robotics-quantum-software) — At AWS re:Invent, NVIDIA and Amazon Web Services are expanding what’s possible for developers and enterprises in the cloud.
 - [NVIDIA Showcases New AI Capabilities With ACE, RTX Games and More at Gamescom 2024](https://blogs.nvidia.com/blog/gamescom-2024) — At Gamescom, NVIDIA has once again pushed the boundaries of gaming technology to ensure that gamers have incredibly immersive experiences and can enjoy enhanced performance and visual fidelity.
 - [Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid](https://blogs.nvidia.com/blog/grid-data-centers) — The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing deman
 - [NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench](https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare) — Super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare session at NVIDIA GTC Washington, D.C.
-- [NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’](https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer) — When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing.
 - [Healthcare Leaders Across India Bring NVIDIA NIM for Hindi Language to LLM Applications](https://blogs.nvidia.com/blog/india-healthcare-hindi-llm) — The new Nemotron-4 Hindi NIM microservice boosts generative AI applications for life sciences research, medical imaging and drug discovery.
 - [Japan Tech Leaders Supercharge Sovereign AI With NVIDIA AI Enterprise and Omniverse](https://blogs.nvidia.com/blog/japan-tech-leaders-sovereign-ai-omniverse) — From call centers to factories to hospitals, AI is sweeping Japan.
 - [India Enterprises Serve Over a Billion Local Language Speakers Using LLMs Built With NVIDIA AI](https://blogs.nvidia.com/blog/llms-indian-languages) — India's enterprises and local startups are developing LLMs that enable more Indians to interact with technology in their primary language.
@@ -70,6 +70,8 @@
 
 ## developer.nvidia.com (6963 pages en anglais)
 
+- [Build tool calling parsers in rust with ai agents](https://developer.nvidia.com/blog/build-tool-calling-parsers-in-rust-with-ai-agents)
+- [How to optimize nvfp4 attention on nvidia rtx blackwell through register recycling](https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling)
 - [Blog](https://developer.nvidia.com/blog)
 - [How nvidia nim tuning delivers 2x throughput for open models](https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models)
 - [Measure gpu compute efficiency at scale with nvidia tensor flop utilization](https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization)
@@ -90,7 +92,6 @@
 - [Whats new for game developers ai animation and rtx tools 2](https://developer.nvidia.com/blog/whats-new-for-game-developers-ai-animation-and-rtx-tools-2)
 - [Achieve cutlass c performance with python apis using cute dsl](https://developer.nvidia.com/blog/achieve-cutlass-c-performance-with-python-apis-using-cute-dsl)
 - [Build world models for interactive simulation with nvidia cosmos](https://developer.nvidia.com/blog/build-world-models-for-interactive-simulation-with-nvidia-cosmos)
-- [How to optimize nvfp4 attention on nvidia rtx blackwell through register recycling](https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling)
 - [Manage liquid cooled ai factories with nvidia mission control](https://developer.nvidia.com/blog/manage-liquid-cooled-ai-factories-with-nvidia-mission-control)
 - [How to run nvidia cosmos 3 on local ai devices using hugging face diffusers](https://developer.nvidia.com/blog/how-to-run-nvidia-cosmos-3-on-local-ai-devices-using-hugging-face-diffusers)
 - [Prepare market data for forecasting with nvidia megatron core](https://developer.nvidia.com/blog/prepare-market-data-for-forecasting-with-nvidia-megatron-core)
@@ -98,7 +99,6 @@
 - [Accelerating direct sparse solvers for computational engineering with nvidia cudss 1 0](https://developer.nvidia.com/blog/accelerating-direct-sparse-solvers-for-computational-engineering-with-nvidia-cudss-1-0)
 - [Connecting energy use to scientific output with science per joule](https://developer.nvidia.com/blog/connecting-energy-use-to-scientific-output-with-science-per-joule)
 - [Get started with gpu accelerated duckdb analytics using the sirius core extension](https://developer.nvidia.com/blog/get-started-with-gpu-accelerated-duckdb-analytics-using-the-sirius-core-extension)
-- [Build tool calling parsers in rust with ai agents](https://developer.nvidia.com/blog/build-tool-calling-parsers-in-rust-with-ai-agents)
 - [Reducing rollout bottlenecks in reinforcement learning with nvidia dynamo](https://developer.nvidia.com/blog/reducing-rollout-bottlenecks-in-reinforcement-learning-with-nvidia-dynamo)
 - [Build training ready physical ai datasets with two prompts in nvidia cosmos](https://developer.nvidia.com/blog/build-training-ready-physical-ai-datasets-with-two-prompts-in-nvidia-cosmos)
 - [Nvidia vera rubin nvl72 achieves up to 2x blackwell ultra performance in mlperf training v6 1](https://developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-achieves-up-to-2x-blackwell-ultra-performance-in-mlperf-training-v6-1)

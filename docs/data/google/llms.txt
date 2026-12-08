@@ -1,6 +1,6 @@
 # Atlas Google IA — index machine-lisible de tout ce qui existe publiquement chez Google IA
 
-> Généré le 2026-12-07 — 22951 URL (dont 22951 en anglais) sur 17 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-08 — 22957 URL (dont 22957 en anglais) sur 17 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -71,10 +71,10 @@
 ## ai.google (26 pages en anglais)
 
 - [Google AI - How we're making AI helpful for everyone](https://ai.google/)
-- [Products](https://ai.google/products)
-- [Gemini for Science — Google AI](https://ai.google/gemini-for-science)
 - [AI and Economy Research Program — Google AI](https://ai.google/economy)
 - [Breakthrough AI research — Google AI](https://ai.google/research)
+- [Products](https://ai.google/products)
+- [Gemini for Science — Google AI](https://ai.google/gemini-for-science)
 - [Advancing AI safely and responsibly — Google AI](https://ai.google/safety)
 - [Understanding AI: AI tools, training, and skills — Google AI](https://ai.google/learn-ai-skills)
 - [Unlock AI capabilities for your organization — Google AI](https://ai.google/for-organizations)
@@ -97,12 +97,12 @@
 - [Prompts](https://ai.google/prompts)
 - [Our AI journey and milestones — Google AI](https://ai.google/our-ai-journey)
 
-## research.google (21048 pages en anglais)
+## research.google (21052 pages en anglais)
 
 - [Google at neurips 2026 sydney](https://research.google/conferences-and-events/google-at-neurips-2026-sydney)
+- [Google at neurips 2026 paris](https://research.google/conferences-and-events/google-at-neurips-2026-paris)
 - [Commitment tuning training reasoning models without annotated rationales](https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales)
 - [Google at neurips 2026 atlanta](https://research.google/conferences-and-events/google-at-neurips-2026-atlanta)
-- [Google at neurips 2026 paris](https://research.google/conferences-and-events/google-at-neurips-2026-paris)
 - [Introducing medgemma 2 our most capable open model for health ai developers](https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers)
 - [research.google](https://research.google/)
 - [Bringing climate risk into focus with genfocal](https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal)
@@ -252,7 +252,7 @@
 - [Personal intelligence](https://gemini.google/overview/personal-intelligence)
 - [Subscriptions](https://gemini.google/subscriptions)
 
-## developers.googleblog.com (26 pages en anglais)
+## developers.googleblog.com (28 pages en anglais)
 
 - [developers.googleblog.com](https://developers.googleblog.com/)
 - [A2ui 10 build delightful fast reliable agentic experiences](https://developers.googleblog.com/a2ui-10-build-delightful-fast-reliable-agentic-experiences)
@@ -280,6 +280,8 @@
 - [Search](https://developers.googleblog.com/search)
 - [Smaller apps and faster gpu inference with litert in google play services](https://developers.googleblog.com/smaller-apps-and-faster-gpu-inference-with-litert-in-google-play-services)
 - [What is pathways single controller training for large models](https://developers.googleblog.com/what-is-pathways-single-controller-training-for-large-models)
+- [Evaluating personal ai agents with longitudinal simulation](https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation)
+- [Optimizing splash attention with jax and xla on ironwood tpu v7x](https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x)
 
 ## aistudio.google.com (3 pages en anglais)
 
