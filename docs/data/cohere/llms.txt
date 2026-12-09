@@ -1,75 +1,79 @@
 # Atlas Cohere — index machine-lisible de tout ce qui existe publiquement chez Cohere
 
-> Généré le 2026-12-08 — 1498 URL (dont 1042 en anglais) sur 10 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-09 — 2135 URL (dont 1048 en anglais) sur 10 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 - [NeurIPS 2026](https://cohere.com/events/neurips-2026) — date inconnue — Cohere will be at NeurIPS, a major conference where people share the latest research and developments in AI and machine learning.
+- [Neurips 2026](https://cohere.com/de/events/neurips-2026) — date inconnue
+- [Neurips 2026](https://cohere.com/fr/events/neurips-2026) — date inconnue
+- [Neurips 2026](https://cohere.com/ko/events/neurips-2026) — date inconnue
+- [Neurips 2026](https://cohere.com/ja/events/neurips-2026) — date inconnue
 
-## cohere.com (718 pages en anglais)
+## cohere.com (725 pages en anglais)
 
-- [Advancing RAG with Command R to Solve Real Business Problems](https://cohere.com/blog/advancing-rag-with-command-r-to-solve-real-business-problems-2) — Explore our latest newsletter on what Enterprise AI really look likes. Hint: it starts with retrieval-augmented generation (RAG).
-- [Ai hallucination](https://cohere.com/blog/ai-hallucination)
-- [Ai is eating the world](https://cohere.com/blog/ai-is-eating-the-world)
-- [Anomaly detection](https://cohere.com/blog/anomaly-detection)
-- [Behind the Scenes of Enterprise AI: Powering AI Assistants](https://cohere.com/blog/behind-the-scenes-of-enterprise-ai-powering-ai-assistants) — Building AI assistants isn't just a technical challenge; it requires dedicated leadership and the collaboration of cross-functional teams.
-- [Learn to build generative AI applications with Cohere on AWS](https://cohere.com/blog/co-aws-llmu) — Explore LLM University’s newest educational module featuring Amazon Bedrock and Amazon SageMaker.
-- [Enterprise Search and Retrieval Demystified | Cohere](https://cohere.com/blog/commonly-asked-questions-about-search-from-coheres-enterprise-customers) — Get answers to top enterprise customer questions about search and retrieval for RAG, covering strategies, embeddings, rerankers, evaluation, and fine-tuning.
-- [Embedding models](https://cohere.com/blog/embedding-models)
-- [Embeddings](https://cohere.com/blog/embeddings)
-- [Explainable ai](https://cohere.com/blog/explainable-ai)
-- [Fine tuning](https://cohere.com/blog/fine-tuning)
-- [Elevate Retail Customer Experience with GenAI | Cohere](https://cohere.com/blog/game-on-retailers-elevate-your-customer-experience-with-genai) — Discover how generative AI transforms retail, offering personalized and engaging customer experiences.
-- [Generative ai future or present](https://cohere.com/blog/generative-ai-future-or-present)
-- [Hello world p2](https://cohere.com/blog/hello-world-p2)
-- [How to Build an AI Agent: A Practical Guide](https://cohere.com/blog/how-enterprises-can-start-building-agentic-ai) — AI agents can help enterprises automate complex workflows. Learn how to build them for reliable performance, security, and controlled real-world use.
-- [Insurance and AI | Cohere](https://cohere.com/blog/how-insurers-can-unlock-their-data-vaults-with-ai) — Early adopters across the insurance industry are racing to gain a share of an expected $70 billion windfall from using generative AI.
-- [How LLMs Can Boost Legal Productivity | Cohere](https://cohere.com/blog/how-llms-can-boost-legal-productivity-with-accuracy-and-privacy) — Discover how LLMs could transform legal practices, enhancing productivity and data privacy.
-- [How to avoid the pitfalls of generative AI](https://cohere.com/blog/how-to-avoid-the-pitfalls-of-generative-ai-projects) — Working with large language models requires a different approach compared with traditional AI strategies of the past.
-- [How to Choose the Right Enterprise AI Model | Cohere](https://cohere.com/blog/how-to-choose-the-right-ai-model-for-your-enterprise) — Choosing the right AI model is not always a straightforward process. Here’s a simple framework to identify the best-fit LLM solution for your enterprise.
-- [LLM University Teaches You How to Deploy Large Language Models](https://cohere.com/blog/llm-university-deployment) — Whether you're deploying an LLM as a user interface, an endpoint, or an extension, Cohere can show you how to deploy your LLM to your favorite platforms.
-- [LLM University Launches Three New Modules](https://cohere.com/blog/llm-university-new-modules) — LLM University Launches Semantic Search, Prompt Engineering, and Deployment
-- [Large Language Models and Where to Use Them: Part 2](https://cohere.com/blog/llm-use-cases-p2) — Discover advanced applications of LLMs for enterprises including search, cluster, and classify.
-- [Language Model Adoption | Cohere](https://cohere.com/blog/mastering-language-model-adoption-five-key-areas-for-enterprise-success) — Discover the key ingredients for successful enterprise LLM adoption, from overcoming skepticism to security, deployment, and future challenges.
-- [Natural language processing](https://cohere.com/blog/natural-language-processing)
-- [Experience GenAI with Cohere Models on Oracle | Cohere](https://cohere.com/blog/oracle-genaiservice) — Cohere's partnership enables Oracle customers to easily add generative AI capabilities to their applications and workflows in a secure environment.
-- [RAG Is Here to Stay | Cohere](https://cohere.com/blog/rag-is-here-to-stay) — Discover why Retrieval-Augmented Generation (RAG) is the future of AI, offering enhanced accuracy and context.
-- [Search cohere langchain](https://cohere.com/blog/search-cohere-langchain)
-- [Struggling to Pick the Right AI Model? Let's Break It Down.](https://cohere.com/blog/struggling-to-pick-the-right-ai-model-lets-break-it-down) — Picking the right AI model can vary from proof-of-concept to scaling. Customers must navigate the variety of choices and find the best-fit model.
-- [The Cohere Platform is now publicly available](https://cohere.com/blog/the-cohere-platform-is-now-publicly-available-2) — Cohere, an enterprise AI company based in Toronto, announces the second phase of its public release, featuring AI tools for developers.
-- [Financial Services and GenAI | Cohere](https://cohere.com/blog/the-perfect-productivity-match-financial-services-and-genai) — Explore how GenAI transforms financial services through improved knowledge work, data analysis, and customer service while managing security risks.
-- [What Is Agentic AI? Definition and Examples | Cohere](https://cohere.com/blog/the-promise-of-secure-ai-agents-2) — Explore what agentic AI means for enterprises, including how it works, where it can add value, and key considerations for implementation.
-- [The state of ai security](https://cohere.com/blog/the-state-of-ai-security)
-- [Top 10 GenAI Use Cases for Business | Cohere](https://cohere.com/blog/top-genai-automations-every-business-needs) — Explore the top 10 generative AI use cases in business. Explore real examples and our starter guides for building with enterprise-ready AI.
-- [Unlock the Super Genius: Fine-tune Cohere Command R](https://cohere.com/blog/unlock-the-super-genius-fine-tune-command-r) — Learn how fine-tuning can unlock the benefits of foundational models like Cohere Command R for enterprise-grade workloads.
-- [How Generative AI and LLMs Unlock Greater Workforce Productivity](https://cohere.com/blog/unlocking-productivity-with-generative-ai) — Discover strategies to boost productivity using generative AI, revolutionizing workflow and efficiency.
-- [How Cohere Works with Google’s Vertex Machine Engine to Power Embeddings](https://cohere.com/blog/vertex-ai) — Discover how Vertex AI streamlines AI model development and deployment, offering a comprehensive platform for machine learning.
-- [Introducing Video Intelligence in Compass | Cohere](https://cohere.com/blog/video-intelligence-preview) — Make recorded meetings, training videos, and media archives searchable with Video Intelligence in Compass, now available in Private Preview.
-- [How GenAI can drive productivity | Cohere](https://cohere.com/blog/how-genai-can-win-over-workers-and-drive-productivity) — GenAI wins over workers and drives productivity through customized, secure solutions. Learn why execution matters and how tailored AI transforms business.
-- [Introducing embed v3](https://cohere.com/blog/introducing-embed-v3)
-- [Introducing North: A secure AI workspace to get more done](https://cohere.com/blog/north-eap) — Cohere announces North, an all-in-one secure AI workspace platform that empowers employees to significantly improve the quality and speed of their work.
-- [Introducing Rerank 3.5: Precise AI Search | Cohere Blog](https://cohere.com/blog/rerank-3pt5) — Rerank 3.5 delivers improved reasoning and multilingual capabilities to search complex enterprise data with greater accuracy.
-- [Word embeddings](https://cohere.com/blog/word-embeddings)
-- [Enterprise AI Agents. Build, Test and Deploy | Cohere](https://cohere.com/north/agents) — Build, test, and deploy secure enterprise AI agents with Cohere North. Connect company knowledge, evaluate performance, and scale with control.
-- [Agentic AI Workflow Orchestration | Cohere](https://cohere.com/north/automations) — Orchestrate complex agentic AI workflows with enterprise-grade governance, model flexibility, integrations, and secure deployment.
-- [Enterprise AI Knowledge Management | Cohere](https://cohere.com/north/libraries) — Give enterprise AI agents a trusted source of knowledge with Cohere North Libraries. Connect, sync, and securely manage company data across teams.
-- [Reusable AI Skills for Enterprise | Cohere](https://cohere.com/north/skills) — Turn team expertise into reusable AI skills with Cohere North. Standardize workflows, automate tasks, and securely share knowledge across teams.
-- [Embed rerank 5 openrouter](https://cohere.com/blog/embed-rerank-5-openrouter)
+- [Transcribe 2](https://cohere.com/blog/transcribe-2)
 - [NeurIPS 2026](https://cohere.com/events/neurips-2026) — Cohere will be at NeurIPS, a major conference where people share the latest research and developments in AI and machine learning.
-- [About Our Company | Cohere](https://cohere.com/about) — Cohere empowers every developer and enterprise to build high-impact applications with secure and scalable AI.
-- [Partners](https://cohere.com/partners)
-- [Agentic rag](https://cohere.com/blog/agentic-rag)
-- [AI agents in finance: Use cases and examples | Cohere](https://cohere.com/blog/ai-agents-for-financial-services) — Discover how AI agents are transforming finance across banking, wealth management, and compliance with real use cases.
-- [Ai automation](https://cohere.com/blog/ai-automation)
-- [Ai benchmarks for business](https://cohere.com/blog/ai-benchmarks-for-business)
-- [The Future of Coding: AI Code Generation Explained](https://cohere.com/blog/ai-code-generation) — AI is reshaping how we build software across industries, from energy and manufacturing to medicine and banking. Learn how to use AI code tools effectively.
-- [AI Customization: Benefits for Business](https://cohere.com/blog/ai-customization) — AI customization helps companies to differentiate themselves, boost compliance, and maximize their ROI from AI deployment. Explore the benefits.
-- [Ai readiness assessment](https://cohere.com/blog/ai-readiness-assessment)
-- [AI Reasoning Models: Benefits for Business](https://cohere.com/blog/ai-reasoning) — AI reasoning models could spark a paradigm shift in model capabilities and open new productivity gains for enterprises. Learn more about the benefits.
-- [Ai scaling](https://cohere.com/blog/ai-scaling)
-- [Improve AI Search and Retrieval](https://cohere.com/blog/ai-search-and-retrieval) — Master AI search and retrieval with trusted, scalable, multimodal, and multilingual intelligence tailored to your business.
+- [Cohere Transcribe 2.0: robust speech recognition with timestamps](https://cohere.com/research/papers/cohere-transcribe-2-0-robust-speech-recognition-with-timestamps-2026-12-07) — We introduce cohere-transcribe-2.0, a family of two open automatic speech recognition (ASR) models with 2B and 0.5B parameters, supporting 14 languages and
+- [Enterprise Open Source AI Models | Cohere](https://cohere.com/models-overview) — Explore Cohere’s enterprise AI models, from frontier generative models to multilingual and search solutions built for scalable AI applications.
+- [Transcribe | Cohere](https://cohere.com/transcribe) — Transcribe converts your business audio data into precise text for search, analytics, and automation.
+- [CREF: Forecasting Benchmarks for the Age of Agents](https://cohere.com/research/papers//research/papers/cref-forecasting-benchmarks-for-the-age-of-agents-2026-12-04) — Traditional forecasting evaluations relying on static historical data are fundamentally incompatible with modern AI advances. Even for standard time series
+- [How coheres ai helps lemy support frontline workers](https://cohere.com/blog/how-coheres-ai-helps-lemy-support-frontline-workers)
+- [10 Ways C4AI Is Making an Impact, Two Years After Launching](https://cohere.com/blog/10-ways-c4ai-is-making-an-impact-two-years-after-launching) — Enterprise AI company Cohere celebrates the two-year anniversary of Cohere For AI, its non-profit research lab, and highlights its many accomplishments.
+- [Advantage of AI in Business: How Enterprises Win | Cohere](https://cohere.com/blog/advantage-of-ai-in-business) — Discover the key advantages of AI in business for enterprise leaders—from boosting productivity to driving competitive growth. A guide for the C-suite.
+- [Agentic Workflows | Cohere](https://cohere.com/blog/agentic-workflows) — Learn what agentic workflows are, how they move work from request to outcome, and how enterprises can use them to automate complex processes with control, oversight, and security.
+- [What Are AI Agents? How They Work and Examples | Cohere](https://cohere.com/blog/ai-agents) — Learn what AI agents are, how they work, how enterprises use them, and the main benefits, challenges, and controls involved in deployment.
+- [AI and Cybersecurity: Building True Cyber Resilience | Cohere](https://cohere.com/blog/ai-and-cybersecurity) — Explore how AI is reshaping cybersecurity threats, defensive workflows, security tools, and enterprise cyber resilience.
+- [Ai application](https://cohere.com/blog/ai-application)
+- [AI Customer Experience: Shaping Engagement With Businesses](https://cohere.com/blog/ai-customer-experience) — Discover how different AI solutions help enhance customer interactions by improving personalization, automation, and proactive services.
+- [Ai customer service](https://cohere.com/blog/ai-customer-service)
+- [The AI Efficiency Paradigm](https://cohere.com/blog/ai-efficiency) — Smarter, more efficient models will shape the future of AI, easing the path for adoption and broadening access to the technology globally.
+- [AI for Financial Institutions: Watch the webinar](https://cohere.com/blog/ai-for-financial-institutions-webinar) — Discover how AI can drive innovation, efficiency, and value creation in your financial institution.
+- [AI Adoption for National Security | Cohere](https://cohere.com/blog/ai-for-national-security) — Second Front’s chief data scientist sees data security and AI explainability as fundamental to overcoming government caution over AI adoption.
+- [What is AI Governance? A Guide for Enterprises | Cohere](https://cohere.com/blog/ai-governance) — Master AI governance for your business. Learn how to implement monitoring, define key responsibilities, and build a program that balances innovation with risk.
+- [Ai in banking](https://cohere.com/blog/ai-in-banking)
+- [The future of smart operations: Manufacturing and supply chain](https://cohere.com/blog/ai-in-manufacturing) — Explore how AI is being used in manufacturing to deliver productivity gains.
+- [How AI Is Used in Manufacturing | Cohere](https://cohere.com/blog/ai-in-manufacturing-and-supply-chain) — Learn what AI in manufacturing means, explore common use cases, and understand the key considerations for implementation.
+- [Ai infrastructure](https://cohere.com/blog/ai-infrastructure)
+- [From GraphRAG to agentic search: Boost AI retrieval](https://cohere.com/blog/ai-retrieval-graphrag-and-agentic-search) — GraphRAG and agentic search can improve both the performance and reliability of RAG solutions and AI retrieval.
+- [Ai scheduling assistant](https://cohere.com/blog/ai-scheduling-assistant)
+- [Ai security](https://cohere.com/blog/ai-security)
+- [Ai strategy](https://cohere.com/blog/ai-strategy)
+- [Cohere Secures $270M Series C to Scale Enterprise Generative AI](https://cohere.com/blog/announcement) — Cohere announces a $270M Series C funding round from Inovia Capital, NVIDIA, Oracle, Salesforce Ventures and others to bring generative AI to enterprises.
+- [C4AI Launches Aya, an LLM Covering More Than 100 Languages](https://cohere.com/blog/aya) — Explore Aya, an open-source multilingual LLM. Discover its impact on cross-cultural understanding and its potential to bridge language barriers.
+- [Aya Vision: a Multilingual Multimodal AI Model | Cohere](https://cohere.com/blog/aya-vision) — Introducing a state-of-the-art open-weights vision model, Aya Vision from Cohere Labs.
+- [Bell and Cohere Deliver Sovereign AI in Canada | Cohere](https://cohere.com/blog/bell-partnership) — Bell and Cohere partner to deliver full-stack sovereign AI solutions for government and enterprise customers across Canada.
+- [Building Enterprise AI: LLM Safety & Performance | Cohere Blog](https://cohere.com/blog/building-robust-enterprise-ai-solutions-insights-on-llm-performance-safety-and-future-trends) — Enterprise AI requires a strategic approach to harness the power of LLMs while addressing economic and safety concerns.
+- [Cohere Partners with Canada and UK Governments on Secure AI](https://cohere.com/blog/canada-uk-government-partnerships) — Canada and the UK will leverage Cohere's secure AI technology to enhance government services and national sovereignty.
+- [Cohere and Accenture Partner to Accelerate Enterprise AI Adoption](https://cohere.com/blog/cohere-accenture-collaborate) — Accenture's collaboration with Cohere will help to scale the use of generative AI across its entire organization.
+- [Cohere Joins Enterprise-Focused Cohort on White House AI Commitments](https://cohere.com/blog/cohere-ai-white-house-commitments) — Explore Cohere's commitment to AI ethics and responsible innovation, as outlined in its White House commitments.
+- [Cohere and McKinsey Announce Strategic Partnership on Generative AI](https://cohere.com/blog/cohere-and-mckinsey) — Cohere's strategic partnership with McKinsey will help organizations integrate generative AI into their enterprise operations.
+- [Cohere Recognized as AWS Generative AI Competency Partner](https://cohere.com/blog/cohere-aws-genai) — Cohere achieved the AWS Generative AI Competency in several categories, including Generative AI applications, Foundational Models and App Development.
+- [Cohere Expands Canadian Footprint with New Ottawa Office](https://cohere.com/blog/cohere-expands-canadian-footprint-with-new-ottawa-office) — New space deepens Cohere’s commitment to Canada’s capital and growing AI ecosystem Today, we’re announcing Cohere’s first office in Ottawa, expanding our…
+- [Cohere Expands SAP Partnership for Sovereign AI | Cohere](https://cohere.com/blog/cohere-expands-partnership-with-sap) — SAP brings North to its Sovereign Cloud, bringing European enterprises and governments efficient, secure and powerful agentic AI.
+- [Cohere Outlines Enhanced Intellectual Property Protections for Customers](https://cohere.com/blog/cohere-intellectual-property) — Learn about Cohere's commitment to protecting intellectual property rights and protecting their customers against infringement claims.
+- [Cohere Now Available on Google Cloud Marketplace](https://cohere.com/blog/cohere-is-available-on-the-google-cloud-marketplace) — Cohere's partnership with Google gives developers and businesses who are building applications on Google Cloud easy access to NLP-driven generative AI.
+- [Cohere Joins New U.S. AI Safety Institute Consortium](https://cohere.com/blog/cohere-joins-us-ai-safety-consortium) — Explore the commitment Cohere makes to AI safety and responsible innovation by joining the US AI Safety Consortium.
+- [Cohere Opens New York Office](https://cohere.com/blog/cohere-new-york-office) — Enterprise AI company Cohere opens an office in New York City to serve as a hub where the team can connect with its many partners on the US east coast.
+- [Cohere Signs Chess Champion Magnus Carlsen | Cohere](https://cohere.com/blog/cohere-signs-world-chess-champion-magnus-carlsen) — World chess champion Magnus Carlsen joins Cohere as brand ambassador, lending his strategic thinking to the company's brand and mission.
+- [Cohere Advances Sovereign AI with NVIDIA | Cohere](https://cohere.com/blog/cohere-sovereign-ai-nvidia) — NVIDIA ecosystem-native model and local North instance will meet growing market demand for secure, privately run AI systems
+- [Introducing Command R+: A Scalable LLM Built for Business | Cohere Blog](https://cohere.com/blog/command-r-plus-microsoft-azure) — Command R+ is a state-of-the-art RAG-optimized model designed to tackle enterprise-grade workloads, and is available first on Microsoft Azure.
+- [Connect 2025: Why Collaboration Powers Research | Cohere](https://cohere.com/blog/connect-2025) — At Cohere Labs' Connect 2025, the open science community showed how collaboration turns ambitious AI ideas into real breakthroughs.
+- [Conversational ai](https://cohere.com/blog/conversational-ai)
+- [Data provenance](https://cohere.com/blog/data-provenance)
+- [Data Provenance Explorer Launches to Tackle Data Transparency Crisis](https://cohere.com/blog/data-provenance-explorer-launches-tackle-data-transparency-crisis) — Researchers launched the free Data Provenance Explorer platform to track and filter audited datasets for ethical, legal, and transparency considerations.
+- [De-Risking AI in Financial Services | Cohere](https://cohere.com/blog/de-risking-ai-in-financial-services) — Learn how financial services firms can de-risk AI adoption by choosing lower-risk use cases, strengthening governance, and planning for scalable deployment.
+- [Cohere and Dell Partner on Agentic AI](https://cohere.com/blog/dell-partnership) — Dell will be the first provider to advance enterprise adoption of Agentic AI with Cohere North, the secure AI workspace privately deployed.
+- [Elo ratings beyond arena style evaluations](https://cohere.com/blog/elo-ratings-beyond-arena-style-evaluations)
+- [The Embedding Archives: Multilingual Wiki Embeddings | Cohere](https://cohere.com/blog/embedding-archives-wikipedia) — Cohere's massive archive of embedding vectors from Wikipedia can be freely downloaded and used to power applications.
+- [Enterprise ai](https://cohere.com/blog/enterprise-ai)
+- [AI Agents and Workplace Productivity](https://cohere.com/blog/enterprise-ai-agents-infographic) — This infographic explores the impact of AI agents to boost workplace productivity by automating tasks, improving decision-making, and empowering teams.
+- [AI Security: Deploying Enterprise AI Securely | Cohere](https://cohere.com/blog/enterprise-ai-security-deploying-llm-applications-safely) — Learn what enterprise AI security means, why it matters, what secure deployment requires, and the vulnerabilities enterprises should understand.
+- [Enterprise generative ai tools](https://cohere.com/blog/enterprise-generative-ai-tools)
+- [Exploring AI in Education with Cohere Grants | Cohere](https://cohere.com/blog/exploring-ai-in-education) — See how Cohere's Catalyst Grants are helping students become AI builders and explore the future of AI in education.
+- [Modernizing FOI Systems with AI Agents | Cohere](https://cohere.com/blog/foi-systems-with-ai-agents) — Modernize FOI request systems with AI. Learn how AI agents can help public-sector teams reduce manual work, improve responsiveness, and preserve oversight.
 
-## docs.cohere.com (316 pages en anglais)
+## docs.cohere.com (315 pages en anglais)
 
 - [Cohere Documentation](https://docs.cohere.com/changelog) — Cohere's API documentation helps developers easily integrate natural language processing and generation into their products.
 - [Cohere Documentation](https://docs.cohere.com/changelog/transcribe-2) — Announcement for Cohere Transcribe 2 and Transcribe 2 Nano, open-weight speech recognition models with word-level timestamps and automatic language detection.

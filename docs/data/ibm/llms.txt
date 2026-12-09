@@ -1,6 +1,6 @@
 # Atlas IBM Research — index machine-lisible de tout ce qui existe publiquement chez IBM Research
 
-> Généré le 2026-12-08 — 2428 URL (dont 2428 en anglais) sur 2 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-09 — 2429 URL (dont 2429 en anglais) sur 2 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -221,18 +221,34 @@
 - [IBM at 2025 Symposium on VLSI Technology and Circuits - Kyoto, Japan](https://research.ibm.com/events/vlsi-tc-2025) — date inconnue — The VLSI Symposium is a premier international conference on semiconductor technology and circuits, held from June 8th to 12th, 2025 in Kyoto, Japan. It brings…
 - [IBM TechXchange 2025 Pre-conference watsonx Hackathon - Virtual](https://research.ibm.com/events/watsonx-hackathon-2025) — date inconnue — Hack your way to the IBM TechXchange 2025 conference! Join us for an exciting virtual event where innovators like YOU will dive into the power of AI agents to…
 
-## research.ibm.com (2427 pages en anglais)
+## research.ibm.com (2428 pages en anglais)
 
+- [Algorithms](https://research.ibm.com/algorithms) — The bridge to applications
 - [Artificial Intelligence](https://research.ibm.com/artificial-intelligence) — We’re inventing what’s next in AI research. Explore our recent work, access unique toolkits, and discover the breadth of topics that matter to us.
+- [Dynamic short convolutions: a new primitive for transformers](https://research.ibm.com/blog/dynamic-short-convolutions-a-new-primitive-for-transformers) — This new lightweight primitive for Transformers can yield a 1.33x to 1.60x compute advantage over standard models with relatively little training overhead.
+- [How MEMS inertial sensors can rival GPS](https://research.ibm.com/blog/how-mems-inertial-sensors-can-rival-gps) — A breakthrough in self-calibration technology is revitalizing an old form of navigation.
+- [How icephobic surface coatings keep machines running](https://research.ibm.com/blog/how-next-gen-icephobic-surface-coatings-keep-machines-running) — Materials that protect against ice are more effective and durable than ever, opening up new use cases.
+- [IBM is open sourcing CoFrNets](https://research.ibm.com/blog/ibm-is-open-sourcing-cofrnets) — Researchers can now explore continued fraction networks, with applications in generative modeling and beyond.
+- [Making 3D nanostack transistors the future of chip scaling](https://research.ibm.com/blog/making-3-d-nanostack-transistors-the-future-of-chip-scaling) — IBM’s nanostack transistor architecture builds chips up, not out. We and our strategic partners are circumventing Moore’s law for next-gen silicon.
+- [Terramind: the new generative AI model for Earth observation](https://research.ibm.com/blog/terramind-esa-earth-observation-model) — The new foundation model from IBM and the ESA combines insights from nine types of Earth observation data to provide an intuitive understanding of our planet.
+- [Africa](https://research.ibm.com/labs/africa) — IBM Research – Africa, in Kenya and South Africa, develops technology for water, agriculture, health care, financial inclusion, energy, and more.
+- [Albany](https://research.ibm.com/labs/albany) — IBM Research – Albany in New York’s Tech Valley leads advanced semiconductor research, from chips beyond 2 nm to High NA EUV lithography.
+- [Cambridge](https://research.ibm.com/labs/cambridge) — IBM Research – Cambridge in Kendall Square invents next-generation AI behind IBM products like watsonx, alongside the MIT-IBM Computing Research Lab.
+- [India](https://research.ibm.com/labs/india) — IBM Research – India, in Bengaluru and Gurgaon since 1998, advances hybrid cloud, AI, climate and sustainability, and quantum computing applications.
+- [Ireland](https://research.ibm.com/labs/ireland) — IBM Research – Ireland in Dublin, founded in 2011, delivers innovations in AI, security, hybrid cloud, and quantum computing with European partners.
+- [Israel](https://research.ibm.com/labs/israel) — For over 50 years, IBM Research – Israel has driven breakthroughs in AI, agentic AI, computer vision, quantum computing, security, and automation.
+- [Japan](https://research.ibm.com/labs/japan) — IBM Research – Japan advances foundation models, digital health, accessibility, quantum, and semiconductors.
+- [Malibu](https://research.ibm.com/labs/malibu) — IBM Research – Malibu, on a historic campus overlooking the Pacific Ocean, pushes the frontier of sensors, materials, and quantum technology.
+- [Silicon Valley](https://research.ibm.com/labs/silicon-valley) — IBM Research – Silicon Valley pioneers breakthroughs in AI and machine learning, hybrid cloud, quantum computing, security, and storage.
+- [United Kingdom](https://research.ibm.com/labs/uk) — IBM Research – UK at Hursley advances AI and quantum computing applications, working with strategic partners on UK and global challenges.
+- [Yorktown Heights](https://research.ibm.com/labs/yorktown-heights) — The Thomas J. Watson Research Center in Yorktown Heights, NY, is the global headquarters of IBM Research.
+- [Zurich](https://research.ibm.com/labs/zurich) — IBM Research – Zurich advances algorithms, data, quantum, AI, and security research.
 - [Quantum](https://research.ibm.com/quantum-computing) — The operating system of the universe. IBM Research is driving breakthroughs in quantum.
 - [Semiconductors](https://research.ibm.com/semiconductors) — We’re inventing what’s next in semiconductor research. Explore our recent work, access unique toolkits, and discover the breadth of topics that matter to us.
-- [How icephobic surface coatings keep machines running](https://research.ibm.com/blog/how-next-gen-icephobic-surface-coatings-keep-machines-running) — Materials that protect against ice are more effective and durable than ever, opening up new use cases.
-- [Algorithms](https://research.ibm.com/algorithms) — The bridge to applications
 - [Sensing](https://research.ibm.com/sensing) — The world perceived with computing
-- [Malibu](https://research.ibm.com/labs/malibu) — IBM Research – Malibu, on a historic campus overlooking the Pacific Ocean, pushes the frontier of sensors, materials, and quantum technology.
+- [Remembering Paul Horn, who helped shape modern computing](https://research.ibm.com/blog/remembering-paul-horn-who-helped-shape-the-future-of-computing) — The former IBM Research Director championed breakthroughs in semiconductors, supercomputing and AI, and changed how lab discoveries became products. He was 80.
 - [How we get to 1 nanometer chips and beyond](https://research.ibm.com/blog/1nm-chips-vtfet-ruthenium) — At this year’s IEDM conference, we lay the groundwork for a near future where semiconductors with nodes at 1nm and smaller are possible.
 - [Albany is where tomorrow’s computer chips are being designed](https://research.ibm.com/blog/albany-semiconductor-research-ibm) — To meet semiconductor shortage, researchers in Albany, NY, are coming up with new ways to design and test the computer chips of tomorrow.
-- [Dynamic short convolutions: a new primitive for transformers](https://research.ibm.com/blog/dynamic-short-convolutions-a-new-primitive-for-transformers) — This new lightweight primitive for Transformers can yield a 1.33x to 1.60x compute advantage over standard models with relatively little training overhead.
 - [How atomic clocks keep time](https://research.ibm.com/blog/how-atomic-clocks-keep-time) — And here’s how researchers are making them small enough to go anywhere.
 - [Ponder This Challenge - December 2026 - Big Fish](https://research.ibm.com/blog/ponder-this-december-2026)
 - [10 Year Anniversary IBM Research UK - London, United Kingdom](https://research.ibm.com/events/10y-anniversary-uk) — Please note that this is an invitation only event. For any further details please contact drmbradley@uk.ibm.com IBM Research UK Celebrates 10 Years of…
@@ -254,7 +270,6 @@
 - [What Anthropic’s new research means for PQC](https://research.ibm.com/blog/anthropic-pqc-security) — New research from Anthropic has identified a novel approach to attacking ML-KEM and ML-DSA.
 - [Building policy enforcement into the AI stack with Praxis](https://research.ibm.com/blog/building-policy-enforcement-into-the-ai-stack-with-praxis) — From inference through gateways, agents, and policy controls, the Praxis Policy Engine is a programmable security guard for AI agents.
 - [How Zurich is shaping the future of algorithms, 70 years in](https://research.ibm.com/blog/celebrating-70-years-ibm-research-europe) — As IBM’s Zurich Lab turns 70, director Alessandro Curioni speaks about the celebrations, his work on Algorithms & Applications, and his vision for the future.
-- [IBM is open sourcing CoFrNets](https://research.ibm.com/blog/ibm-is-open-sourcing-cofrnets) — Researchers can now explore continued fraction networks, with applications in generative modeling and beyond.
 - [Rethinking quantum machine learning](https://research.ibm.com/blog/kunal-sharma-qml) — IBM researcher Kunal Sharma explains where quantum machine learning could deliver value, what skeptics get right, and how researchers can search for advantage.
 - [llm-d 1.0 hardens open-source AI inference for production](https://research.ibm.com/blog/llmd-1-0-is-ready-for-production-inference-serving) — The distributed inference framework makes serving large models on your own infrastructure reliable and affordable for the agentic era.
 - [Tracking progress on the path to IBM Quantum Starling](https://research.ibm.com/blog/path-to-starling) — Advances across parallel technology areas are laying the groundwork for fault-tolerant quantum computing by the end of the decade.
@@ -268,21 +283,6 @@
 - [Using quantum to understand the OS of the universe](https://research.ibm.com/blog/ibm-think-2026-modeling-the-universe-with-quantum-computing) — At Think 2026, IBM Research leadership emphasized that useful quantum computing is already here.
 - [Renowned mathematician Subhash Khot joins IBM Research](https://research.ibm.com/blog/subhash-khot-ibm) — At IBM Research, we’re inventing what’s next in AI, quantum computing, and hybrid cloud to shape the world ahead.
 - [TerraStackAI: Bringing Earth and space AI to Red Hat and the world](https://research.ibm.com/blog/terrastackai) — This is a companion piece to [the Red Hat blog announcing](https://www.redhat.com/en/blog/scaling-earth-and-space-ai-models-red-hat-ai-inference-server-and-red-hat-openshift-ai) enterprises can now serve Earth and space AI models on Red Hat
-- [New Granite models help agents put documents to work](https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work) — Granite Docling V2 500M & 2B, Granite Vision 5.0 4B, and Granite Embedding 748M Vision R2 convert, read, and retrieve documents directly from the page.
-- [Ponder This Challenge - November 2026 - The SumSum](https://research.ibm.com/blog/ponder-this-november-2026)
-- [Zurich](https://research.ibm.com/labs/zurich) — Discover the latest research from our lab, meet the team members inventing what’s next, and explore our open positions
-- [Ponder This Challenge - September 2026 - Loeschian Arithmetic Progressions](https://research.ibm.com/blog/ponder-this-september-2026)
-- [IBM at CCS 2026 - The Hague, Netherlands](https://research.ibm.com/events/ccs-2026) — IBM is proud to sponsor the ACM Conference on Computer and Communications Security 2026 (CCS). CCS is the flagship annual conference of the Special Interest…
-- [What is a spin qubit?](https://research.ibm.com/blog/spin-qubits-explained) — A possible path toward building larger quantum computers involves encoding quantum information in the spins of electrons.
-- [IBM Project Debater Datasets](https://research.ibm.com/labs/israel/project-debater-datasets) — Annotated datasets from IBM Project Debater for argument mining, stance classification, debate speech analysis, key point analysis and NLP.
-- [Ponder This](https://research.ibm.com/labs/israel/ponder-this) — Welcome to the new home of Ponder This, the monthly IBM Research puzzles hosted by IBM Research - Israel. You are cordially invited to match wits with some of the best minds in IBM Research. Some of us can’t see a problem without wanting to
-- [How MEMS inertial sensors can rival GPS](https://research.ibm.com/blog/how-mems-inertial-sensors-can-rival-gps) — A breakthrough in self-calibration technology is revitalizing an old form of navigation.
-- [Goldstine](https://research.ibm.com/labs/yorktown-heights/goldstine) — Details of the 27-28 Goldstine Fellowship at Yorktown Heights
-- [IBM IEEE CAS/EDS – AI Compute Symposium - Yorktown Heights, NY, USA](https://research.ibm.com/events/ai-compute-symposium-2026) — Together with the IEEE Circuits and Systems Society and the IEEE Electron Devices Society, IBM Research is hosting the 2026 AI Compute Symposium at the IBM…
-- [IBM and Kaggle launch Java framework migration leaderboard](https://research.ibm.com/blog/ibm-and-kaggle-launch-leaderboard-for-java-framework-migration) — ScarfBench evaluates model-and-agent-harness combinations for enterprise Java migration, pairing migration validation with reproduced runs and a leaderboard.
-- [Accelerating AI inference with IBM Storage Scale](https://research.ibm.com/blog/accelerating-ai-inference-with-ibm-storage-scale) — IBM Storage Scale is ideal for providing persistent space for KV data, storing it for a virtually unlimited number of active users and agent sessions.
-- [A glimpse at computing’s quantum-centric future](https://research.ibm.com/blog/accelerating-qpus-with-gpus) — Researchers are already combining CPUs, GPUs, and QPUs into demonstrations of quantum-centric supercomputing
-- [Improving AI agent reliability with BeeAI](https://research.ibm.com/blog/ai-agent-reliability-beeai) — The RequirementAgent from the BeeAI Framework is an innovative approach that provides the reliability needed for production scenarios made simple.
 
 ## www.youtube.com (1 pages en anglais)
 

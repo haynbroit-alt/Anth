@@ -1,16 +1,19 @@
 # Atlas Mistral AI — index machine-lisible de tout ce qui existe publiquement chez Mistral AI
 
-> Généré le 2026-12-08 — 2613 URL (dont 1190 en anglais) sur 11 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-09 — 2623 URL (dont 1195 en anglais) sur 11 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
 ## mistral.ai (196 pages en anglais)
 
+- [Mistral | #1 in Sovereign AI: Frontier Open Models You Own](https://mistral.ai/) — Mistral AI builds frontier open-weight models you own. Customize with Forge, deploy agents with Studio, run on-prem, your VPC, or our European sovereign cloud.
+- [Mistral Pricing | Vibe Plans, API Rates and Enterprise](https://mistral.ai/pricing) — Free, Pro ($14.99/mo), Team ($24.99/user/mo) and Enterprise Vibe plans with custom models and SSO, plus pay-as-you-go API pricing for every Mistral model.
+- [News](https://mistral.ai/news)
+- [Remote agents in Vibe. Powered by Mistral Medium 3.5. | Mistral AI](https://mistral.ai/news/vibe-remote-agents-mistral-medium-3-5) — Introducing Mistral Medium 3.5, remote coding agents in Vibe, plus new Work mode in Le Chat for complex tasks.
 - [AI Cloud for training and inference at scale | Mistral](https://mistral.ai/cloud/compute) — Dedicated GPU compute on EU soil for sovereign AI: managed Slurm and Kubernetes, enterprise SLAs, BYOK encryption, for enterprises, labs and researchers.
 - [Inference API: Frontier & Open Models by Region | Mistral](https://mistral.ai/cloud/inference) — Run Mistral and leading open models on one API, tuned for production and served in the region you choose. 99.5% uptime SLA, EU or US data residency.
 - [AI for Cybersecurity: Open-Weight Models You Own | Mistral](https://mistral.ai/industry/cybersecurity) — Find and fix vulnerabilities with sovereign open-weight AI you adapt to your security practice and run on your own infrastructure, on-prem or air-gapped.
-- [News](https://mistral.ai/news)
 - [Mistral Multimodal Embed, aka Clipstral | Mistral](https://mistral.ai/news/mistral-multimodal-embed) — Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.
 - [Enterprise AI Coding Agents: Codestral & Vibe | Mistral](https://mistral.ai/solutions/coding) — Agentic coding with Codestral and Vibe: cross-file refactors, code review and migrations on your codebase, deployable on-prem, in your VPC, or on Mistral Cloud.
 - [Custom LLM Training & Fine-Tuning for Enterprises | Mistral](https://mistral.ai/solutions/custom-model-training) — Custom model training and fine-tuning on your proprietary data: domain-specialized frontier models you deploy on-prem, in your VPC, or on Mistral Cloud.
@@ -21,13 +24,11 @@
 - [Content authenticity and detection tools for generative AI transparency | Mistral](https://mistral.ai/news/content-authenticity) — The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
 - [Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding | Mistral](https://mistral.ai/news/keyrings-textorca-watermark) — The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
 - [Voxtral transcribe 3 tech deep dive](https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive)
-- [Mistral Pricing | Vibe Plans, API Rates and Enterprise](https://mistral.ai/pricing) — Free, Pro ($14.99/mo), Team ($24.99/user/mo) and Enterprise Vibe plans with custom models and SSO, plus pay-as-you-go API pricing for every Mistral model.
 - [Api](https://mistral.ai/pricing/api)
 - [Pricing | Mistral](https://mistral.ai/pricing/enterprise-deployments) — Explore pricing for Mistral Vibe and APIs.
 - [Solutions](https://mistral.ai/solutions)
 - [Mistral OCR 4: Document AI & Enterprise OCR | Mistral](https://mistral.ai/solutions/document-ai) — Mistral OCR 4 turns documents into structured data: 170-language document AI with bounding boxes, confidence scores, and API or self-hosted deployment.
 - [Speech intelligence for enterprises | Mistral](https://mistral.ai/solutions/speech) — Frontier transcription, voice synthesis, and voice agents for natural, expressive, nuanced interactions with voice AI.
-- [Mistral | #1 in Sovereign AI: Frontier Open Models You Own](https://mistral.ai/) — Mistral AI builds frontier open-weight models you own. Customize with Forge, deploy agents with Studio, run on-prem, your VPC, or our European sovereign cloud.
 - [Mistral Studio | Enterprise AI Agent Platform and Console](https://mistral.ai/products/studio) — Build, deploy, and govern agentic AI systems with observability, an AI Registry, and enterprise privacy, security, and full ownership of your data.
 - [Timestral: Mistral's time-series foundation models | Mistral](https://mistral.ai/news/timestral) — State-of-the-art probabilistic forecasting in four sizes (5M–209M params), CPU-efficient, zero-shot ready.
 - [Vibe](https://mistral.ai/products/vibe)
@@ -66,9 +67,8 @@
 - [My Tailor is Mistral | Mistral AI](https://mistral.ai/news/customization) — The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
 - [Devstral | Mistral AI](https://mistral.ai/news/devstral) — The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
 - [Introducing: Devstral 2 and Mistral Vibe CLI. | Mistral AI](https://mistral.ai/news/devstral-2-vibe-cli) — The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
-- [Upgrading agentic coding capabilities with the new Devstral models | Mistral AI](https://mistral.ai/news/devstral-2507) — The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
 
-## docs.mistral.ai (933 pages en anglais)
+## docs.mistral.ai (938 pages en anglais)
 
 - [docs.mistral.ai](https://docs.mistral.ai/)
 - [Admin overview | Mistral documentation](https://docs.mistral.ai/admin) — Understand how the Admin Panel organizes your Organization, Workspaces, and members, and where to manage access, usage, and policies.

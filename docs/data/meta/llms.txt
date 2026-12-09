@@ -1,6 +1,6 @@
 # Atlas Meta IA — index machine-lisible de tout ce qui existe publiquement chez Meta IA
 
-> Généré le 2026-12-08 — 4124 URL (dont 4119 en anglais) sur 20 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-09 — 4124 URL (dont 4119 en anglais) sur 20 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -14,7 +14,7 @@
 - [Reimagining Independence: How Meta’s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics](https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino)
 - [Meta ai](https://ai.meta.com/meta-ai)
 
-## www.llama.com (45 pages en anglais)
+## www.llama.com (48 pages en anglais)
 
 - [www.llama.com](https://www.llama.com/)
 - [Login](https://www.llama.com/api/auth/login)
@@ -34,6 +34,7 @@
 - [Acceptable use policy](https://www.llama.com/legal/acceptable-use-policy)
 - [Llama](https://www.llama.com/llama)
 - [Muse ember](https://www.llama.com/models/muse-ember)
+- [Muse ember 1 0](https://www.llama.com/models/muse-ember-1-0)
 - [Muse glimmer](https://www.llama.com/models/muse-glimmer)
 - [Muse image](https://www.llama.com/models/muse-image)
 - [Muse spark](https://www.llama.com/models/muse-spark)
@@ -48,33 +49,37 @@
 - [Meta model api](https://www.llama.com/products/meta-model-api)
 - [Muse code](https://www.llama.com/products/muse-code)
 - [Blog](https://www.llama.com/resources/blog)
+- [Build 3d models with muse code](https://www.llama.com/resources/blog/build-3d-models-with-muse-code)
 - [Build with muse ember](https://www.llama.com/resources/blog/build-with-muse-ember)
+- [Build with muse ember 1 1](https://www.llama.com/resources/blog/build-with-muse-ember-1-1)
 - [Build with muse spark open](https://www.llama.com/resources/blog/build-with-muse-spark-open)
 - [Build with muse wonder](https://www.llama.com/resources/blog/build-with-muse-wonder)
+- [Meet the winners of the meta global ai developer hackathon](https://www.llama.com/resources/blog/meet-the-winners-of-the-meta-global-ai-developer-hackathon)
 - [Case studies](https://www.llama.com/resources/case-studies)
 - [Cookbook](https://www.llama.com/resources/cookbook)
 - [Videos](https://www.llama.com/resources/videos)
 - [Status](https://www.llama.com/status)
 - [Subscribe](https://www.llama.com/subscribe)
 - [Support](https://www.llama.com/support)
-- [Muse ember 1 0](https://www.llama.com/models/muse-ember-1-0)
-- [Build 3d models with muse code](https://www.llama.com/resources/blog/build-3d-models-with-muse-code)
-- [Build with muse ember 1 1](https://www.llama.com/resources/blog/build-with-muse-ember-1-1)
-- [Meet the winners of the meta global ai developer hackathon](https://www.llama.com/resources/blog/meet-the-winners-of-the-meta-global-ai-developer-hackathon)
+- [6](https://www.llama.com/media/6)
+- [63](https://www.llama.com/media/63)
+- [80](https://www.llama.com/media/80)
 
-## about.fb.com (1030 pages en anglais)
+## about.fb.com (1027 pages en anglais)
 
-- [Newsroom | Meta Newsroom](https://about.fb.com/news) — View the latest news, announcements and media resources from Meta.
 - [Aneet padda and ahaan panday are the first international guests on instagrams original series close friends only](https://about.fb.com/news/2026/12/aneet-padda-and-ahaan-panday-are-the-first-international-guests-on-instagrams-original-series-close-friends-only)
-- [Whatsapp launches scam alert strengthens collaboration with sebi to drive awareness on investment scams in india](https://about.fb.com/news/2026/12/whatsapp-launches-scam-alert-strengthens-collaboration-with-sebi-to-drive-awareness-on-investment-scams-in-india)
+- [Helping older adults stay safe from scams](https://about.fb.com/news/2026/12/helping-older-adults-stay-safe-from-scams)
+- [Newsroom | Meta Newsroom](https://about.fb.com/news) — View the latest news, announcements and media resources from Meta.
+- [Meta partners with five us universities to accelerate medical and scientific breakthroughs](https://about.fb.com/news/2026/10/meta-partners-with-five-us-universities-to-accelerate-medical-and-scientific-breakthroughs)
 - [Meta continues fight against sextortion educating teens and empowering parents](https://about.fb.com/news/2026/12/meta-continues-fight-against-sextortion-educating-teens-and-empowering-parents)
+- [Whatsapp launches scam alert strengthens collaboration with sebi to drive awareness on investment scams in india](https://about.fb.com/news/2026/12/whatsapp-launches-scam-alert-strengthens-collaboration-with-sebi-to-drive-awareness-on-investment-scams-in-india)
 - [Powering ai strengthening the grid space solar energy and long duration storage](https://about.fb.com/news/2026/04/powering-ai-strengthening-the-grid-space-solar-energy-and-long-duration-storage)
 - [Muse is rolling out to more people around the world muse does the work you stay in control](https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control)
 - [How to make your posts go further on threads](https://about.fb.com/news/2026/12/how-to-make-your-posts-go-further-on-threads)
+- [Introducing scam alert on whatsapp](https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp)
 - [Meet muse your personal ai agent now in the eu](https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu)
 - [Meta continues sextortion crackdown with enhanced detection and law enforcement collaboration](https://about.fb.com/news/2026/12/meta-continues-sextortion-crackdown-with-enhanced-detection-and-law-enforcement-collaboration)
 - [One year update on metas compliance with australias social media ban](https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban)
-- [Introducing scam alert on whatsapp](https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp)
 - [Messaging interoperability whatsapp brings group messaging to third party chats in europe](https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe)
 - [Metas approach to labeling ai generated content and manipulated media](https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media)
 - [Build your facebook dating profile with instagram](https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram)
@@ -84,7 +89,6 @@
 - [New ways to find start and join communities on threads](https://about.fb.com/news/2026/12/new-ways-to-find-start-and-join-communities-on-threads)
 - [Instagram for tv comes to india introducing new ways to watch reels together](https://about.fb.com/news/2026/11/instagram-for-tv-comes-to-india-introducing-new-ways-to-watch-reels-together)
 - [Introducing muse in the uk a personal ai agent you control](https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control)
-- [Muse now available in the uk muse does the work you stay in control](https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control)
 - [Advancing science together highlights from the open source ai for science summit](https://about.fb.com/news/2026/11/advancing-science-together-highlights-from-the-open-source-ai-for-science-summit)
 - [Researchers using meta open weight ai models medical breakthroughs](https://about.fb.com/news/2026/11/researchers-using-meta-open-weight-ai-models-medical-breakthroughs)
 - [Announcing petal meta petabit transoceanic cable](https://about.fb.com/news/2026/09/announcing-petal-meta-petabit-transoceanic-cable)
@@ -102,7 +106,6 @@
 - [Introducing muse personal ai agent](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent)
 - [Metas compliance with australias social media ban](https://about.fb.com/news/2026/08/metas-compliance-with-australias-social-media-ban)
 - [Expanding teen account protections to teens around the world](https://about.fb.com/news/2026/11/expanding-teen-account-protections-to-teens-around-the-world)
-- [Meta partners with five us universities to accelerate medical and scientific breakthroughs](https://about.fb.com/news/2026/10/meta-partners-with-five-us-universities-to-accelerate-medical-and-scientific-breakthroughs)
 - [Introducing muse ai voice expressive avatars](https://about.fb.com/news/2026/11/introducing-muse-ai-voice-expressive-avatars)
 - [Introducing spaces customize muse app](https://about.fb.com/news/2026/11/introducing-spaces-customize-muse-app)
 - [Whatsapp events brings people together beyond the group chat](https://about.fb.com/news/2026/11/whatsapp-events-brings-people-together-beyond-the-group-chat)
@@ -127,9 +130,9 @@
 
 ## engineering.fb.com (2967 pages en anglais)
 
+- [Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling](https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search) — Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertis…
 - [From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta](https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta) — We’re introducing the Ads Serving Efficiency Agent (ASEA), a top-level orchestration agent that coordinates capacity optimization in Meta’s ads inference fleet. ASEA empowers engineers to scale inf…
 - [Meta Is Contributing Velox to the Linux Foundation](https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation) — Today, we’re announcing that Velox, Meta’s open-source unified execution engine, is being released to the Linux Foundation. Under the Linux Foundation, Velox will have the resources and neutrality …
-- [Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling](https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search) — Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertis…
 - [Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L](https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l) — We used AI to take a sharper measure of the safety margin of AEGIS-128L, a fast industry-standard cipher. We beat the best published cryptanalysis results on two distinct fronts: Our attacks went f…
 - [Enabling static analysis of SQL queries at Meta](https://engineering.fb.com/2022/11/30/data-infrastructure/static-analysis-sql-queries) — UPM is our internal standalone library to perform static analysis of SQL code and enhance SQL authoring.  UPM takes SQL code as input and represents it as a data structure called a semantic tree. I…
 - [How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models](https://engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models) — Our previous post in this series introduced the Ranking Engineer Agent (REA), an autonomous system that generates hypotheses, designs experiments, and proves new machine learning (ML) techniques on…

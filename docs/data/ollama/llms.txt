@@ -1,6 +1,6 @@
 # Atlas Ollama — index machine-lisible de tout ce qui existe publiquement chez Ollama
 
-> Généré le 2026-12-08 — 356 URL (dont 356 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-09 — 356 URL (dont 356 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 

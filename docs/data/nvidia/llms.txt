@@ -1,6 +1,6 @@
 # Atlas NVIDIA — index machine-lisible de tout ce qui existe publiquement chez NVIDIA
 
-> Généré le 2026-12-08 — 9332 URL (dont 9332 en anglais) sur 2 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-09 — 9340 URL (dont 9340 en anglais) sur 2 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -68,14 +68,20 @@
 - [Google Cloud and NVIDIA Announce General Availability of NVIDIA Vera Rubin Infrastructure](https://blogs.nvidia.com/blog/google-cloud-vera-rubin-infrastructure) — Google Cloud A5X instances, accelerated by NVIDIA Vera Rubin NVL72 systems, support European innovators with next-generation agentic and reinforcement learning infrastructure.
 - [Korea Advances Physical AI Across Industries With NVIDIA](https://blogs.nvidia.com/blog/korea-physical-ai-ecosystem) — NVIDIA is helping Korea’s physical AI ecosystem apply accelerated computing, AI and simulation to everything from semiconductor manufacturing to robotics and autonomous vehicles.
 
-## developer.nvidia.com (6963 pages en anglais)
+## developer.nvidia.com (6971 pages en anglais)
 
+- [Blog](https://developer.nvidia.com/blog)
+- [Solve nccl communication issues faster with runtime diagnostics](https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics)
+- [Nvidia space computing platform expands computing in orbit and accelerates geospatial agents](https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents)
+- [Nvidia vera rubin nvl72 achieves up to 2x blackwell ultra performance in mlperf training v6 1](https://developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-achieves-up-to-2x-blackwell-ultra-performance-in-mlperf-training-v6-1)
+- [Reduce reference bias and improve splice junction detection with nvidia parabricks and deepsap](https://developer.nvidia.com/blog/reduce-reference-bias-and-improve-splice-junction-detection-with-nvidia-parabricks-and-deepsap)
+- [Evaluating gpu node health in ai factories with nvidia health validation](https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation)
+- [Scale coding agents with amazon ergo on nvidia vera rubin and nvidia blackwell](https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell)
 - [Build tool calling parsers in rust with ai agents](https://developer.nvidia.com/blog/build-tool-calling-parsers-in-rust-with-ai-agents)
 - [How to optimize nvfp4 attention on nvidia rtx blackwell through register recycling](https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling)
-- [Blog](https://developer.nvidia.com/blog)
+- [Run global kilometer scale weather simulations with 50x more energy efficiency](https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency)
 - [How nvidia nim tuning delivers 2x throughput for open models](https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models)
 - [Measure gpu compute efficiency at scale with nvidia tensor flop utilization](https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization)
-- [Nvidia space computing platform expands computing in orbit and accelerates geospatial agents](https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents)
 - [Scaling data processing for agentic workloads with nvidia reference architecture](https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture)
 - [Boost protein expression and predict variant effects with codonfm 5b](https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b)
 - [Combine tile code and simt library calls in one kernel with nvidia cuda tile](https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile)
@@ -101,7 +107,6 @@
 - [Get started with gpu accelerated duckdb analytics using the sirius core extension](https://developer.nvidia.com/blog/get-started-with-gpu-accelerated-duckdb-analytics-using-the-sirius-core-extension)
 - [Reducing rollout bottlenecks in reinforcement learning with nvidia dynamo](https://developer.nvidia.com/blog/reducing-rollout-bottlenecks-in-reinforcement-learning-with-nvidia-dynamo)
 - [Build training ready physical ai datasets with two prompts in nvidia cosmos](https://developer.nvidia.com/blog/build-training-ready-physical-ai-datasets-with-two-prompts-in-nvidia-cosmos)
-- [Nvidia vera rubin nvl72 achieves up to 2x blackwell ultra performance in mlperf training v6 1](https://developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-achieves-up-to-2x-blackwell-ultra-performance-in-mlperf-training-v6-1)
 - [Co designing sparse attention for efficient long context inference](https://developer.nvidia.com/blog/co-designing-sparse-attention-for-efficient-long-context-inference)
 - [Tackling gpu bottlenecks in plane wave dft with k point batching and mixed precision](https://developer.nvidia.com/blog/tackling-gpu-bottlenecks-in-plane-wave-dft-with-k-point-batching-and-mixed-precision)
 - [Integrating qpus into supercomputing centers using slurm hres plugins](https://developer.nvidia.com/blog/integrating-qpus-into-supercomputing-centers-using-slurm-hres-plugins)
@@ -125,8 +130,3 @@
 - [Gpu accelerated clustering for financial instruments at scale](https://developer.nvidia.com/blog/gpu-accelerated-clustering-for-financial-instruments-at-scale)
 - [How nvidia dsx maxlps maximizes ai factory throughput and efficiency](https://developer.nvidia.com/blog/how-nvidia-dsx-maxlps-maximizes-ai-factory-throughput-and-efficiency)
 - [Maximizing ai factory performance per watt with nvidia dsx maxlps](https://developer.nvidia.com/blog/maximizing-ai-factory-performance-per-watt-with-nvidia-dsx-maxlps)
-- [Nvidia dynamo snapshot fast startup for inference workloads on kubernetes](https://developer.nvidia.com/blog/nvidia-dynamo-snapshot-fast-startup-for-inference-workloads-on-kubernetes)
-- [Run ai models for edge application development with just a few commands](https://developer.nvidia.com/blog/run-ai-models-for-edge-application-development-with-just-a-few-commands)
-- [Speed up image generation with flux 3 image klein on nvidia blackwell gpus](https://developer.nvidia.com/blog/speed-up-image-generation-with-flux-3-image-klein-on-nvidia-blackwell-gpus)
-- [Five ways nvidia co design maximizes the value of every byte in the ai factory](https://developer.nvidia.com/blog/five-ways-nvidia-co-design-maximizes-the-value-of-every-byte-in-the-ai-factory)
-- [How nvidia openshell reference architecture secures and governs ai agent workloads at scale](https://developer.nvidia.com/blog/how-nvidia-openshell-reference-architecture-secures-and-governs-ai-agent-workloads-at-scale)

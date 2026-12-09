@@ -1,5 +1,5 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "changements": [
   {
    "org": "Allen AI (AI2)",
@@ -351,7 +351,7 @@
   "précision_thèmes": 0.675,
   "test_passé": {
    "signal": 0.29,
-   "témoin": 0.25,
+   "témoin": 0.27,
    "n": 45
   }
  },

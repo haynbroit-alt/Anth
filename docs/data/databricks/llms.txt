@@ -1,11 +1,11 @@
 # Atlas Databricks — index machine-lisible de tout ce qui existe publiquement chez Databricks
 
-> Généré le 2026-12-08 — 4763 URL (dont 4759 en anglais) sur 5 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-09 — 4770 URL (dont 4766 en anglais) sur 5 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## www.databricks.com (4755 pages en anglais)
+## www.databricks.com (4762 pages en anglais)
 
 - [www.databricks.com](https://www.databricks.com/)
 - [500](https://www.databricks.com/500)
@@ -47,6 +47,7 @@
 - [Accelerating provider mdm healthcare databricks and ai](https://www.databricks.com/blog/accelerating-provider-mdm-healthcare-databricks-and-ai)
 - [Accelerating secure interoperable identity collaboration trade desk and databricks partnership](https://www.databricks.com/blog/accelerating-secure-interoperable-identity-collaboration-trade-desk-and-databricks-partnership)
 - [Accelerating success databricks deep dive antuitais decision and customer impact](https://www.databricks.com/blog/accelerating-success-databricks-deep-dive-antuitais-decision-and-customer-impact)
+- [Accelerating vector search lakehouse vector optimization](https://www.databricks.com/blog/accelerating-vector-search-lakehouse-vector-optimization)
 - [Access genie everywhere](https://www.databricks.com/blog/access-genie-everywhere)
 - [Accurate safe and governed GenAI](https://www.databricks.com/blog/accurate-safe-and-governed-GenAI)
 - [Achieving extreme efficiency through specialized gpu kernel generation](https://www.databricks.com/blog/achieving-extreme-efficiency-through-specialized-gpu-kernel-generation)
@@ -66,7 +67,6 @@
 - [Agent bricks knowledge assistant now generally available turning enterprise knowledge answers](https://www.databricks.com/blog/agent-bricks-knowledge-assistant-now-generally-available-turning-enterprise-knowledge-answers)
 - [Agent bricks supervisor agent now ga orchestrate enterprise agents](https://www.databricks.com/blog/agent-bricks-supervisor-agent-now-ga-orchestrate-enterprise-agents)
 - [Agent learning human feedback alhf databricks knowledge assistant case study](https://www.databricks.com/blog/agent-learning-human-feedback-alhf-databricks-knowledge-assistant-case-study)
-- [Agentic ai and future advertising why next frontier runs unified data](https://www.databricks.com/blog/agentic-ai-and-future-advertising-why-next-frontier-runs-unified-data)
 
 ## twitter.com (1 pages en anglais)
 

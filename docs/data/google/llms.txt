@@ -1,12 +1,18 @@
 # Atlas Google IA — index machine-lisible de tout ce qui existe publiquement chez Google IA
 
-> Généré le 2026-12-08 — 22957 URL (dont 22957 en anglais) sur 17 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-09 — 22998 URL (dont 22998 en anglais) sur 17 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## deepmind.google (764 pages en anglais)
+## deepmind.google (770 pages en anglais)
 
+- [Google DeepMind](https://deepmind.google/)
+- [Nano banana 3](https://deepmind.google/models/nano-banana/nano-banana-3)
+- [Models — Google DeepMind](https://deepmind.google/models)
+- [Model cards — Google DeepMind](https://deepmind.google/models/model-cards)
+- [Nano Banana 3 - Model Card — Google DeepMind](https://deepmind.google/models/model-cards/nano-banana-3)
+- [Nano Banana — Google DeepMind](https://deepmind.google/models/nano-banana)
 - [Gemini 4 Neon - Model Card — Google DeepMind](https://deepmind.google/models/model-cards/gemini-4-neon)
 - [Gemini Audio — Google DeepMind](https://deepmind.google/models/gemini-audio)
 - [Gemini Audio – Live dialogue — Google DeepMind](https://deepmind.google/models/gemini-audio/live-dialogue)
@@ -14,9 +20,6 @@
 - [Gemma — Google DeepMind](https://deepmind.google/models/gemma)
 - [WeatherNext 3: Increasing resolution and performance of global weather models with raw observations — Google DeepMind](https://deepmind.google/research/publications/270151)
 - [PARDIG: Global Precipitation Estimates Learned from1 Sparse Satellite Observations — Google DeepMind](https://deepmind.google/research/publications/279138)
-- [Google DeepMind](https://deepmind.google/)
-- [Models — Google DeepMind](https://deepmind.google/models)
-- [Model cards — Google DeepMind](https://deepmind.google/models/model-cards)
 - [Gemini 4 Audio - Model Card — Google DeepMind](https://deepmind.google/models/model-cards/gemini-4-audio)
 - [Google Antigravity: Agentic Scientific Literature Workflows — Google DeepMind](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity)
 - [CellGemma — Google DeepMind](https://deepmind.google/models/gemma/cellgemma)
@@ -36,6 +39,8 @@
 - [Gemini Omni Flash - Model Card — Google DeepMind](https://deepmind.google/models/model-cards/gemini-omni-1-2-flash)
 - [Veo](https://deepmind.google/models/veo)
 - [WeatherNext 3 — Google DeepMind](https://deepmind.google/science/weathernext)
+- [Nano Banana 2.1 — Google DeepMind](https://deepmind.google/models/nano-banana/flash)
+- [Gemini 3.1 Flash-Lite Image – Nano Banana 2 Lite — Google DeepMind](https://deepmind.google/models/nano-banana/flash-lite)
 - [Finding faster quantum algorithms with agents and formal verification — Google DeepMind](https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification)
 - [Gemini Omni — Google DeepMind](https://deepmind.google/models/gemini-omni)
 - [Gemini Robotics ER 2 — Google DeepMind](https://deepmind.google/models/gemini-robotics/embodied-reasoning)
@@ -62,22 +67,17 @@
 - [Agentic Cheminformatics with Google Antigravity — Google DeepMind](https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity)
 - [Speeding up planning decisions with AI — Google DeepMind](https://deepmind.google/blog/speeding-up-planning-decisions-with-ai)
 - [Google DeepMind’s National Partnerships for AI — Google DeepMind](https://deepmind.google/national-partnerships-for-ai)
-- [Reenvisioning quality control for manufacturing operations — Google DeepMind](https://deepmind.google/models/gemma/gemmaverse/forgis)
-- [EmbeddingGemma 2: Unified and Efficient Multimodal Representations — Google DeepMind](https://deepmind.google/research/publications/279443)
-- [Gemmaverse — Google DeepMind](https://deepmind.google/models/gemma/gemmaverse)
-- [Architectural Backdoors for Within-Batch Data Stealing and Model Inference Manipulation — Google DeepMind](https://deepmind.google/research/publications/149959)
-- [How we're supporting better tropical cyclone prediction with AI — Google DeepMind](https://deepmind.google/blog/how-were-supporting-better-tropical-cyclone-prediction-with-ai)
 
 ## ai.google (26 pages en anglais)
 
 - [Google AI - How we're making AI helpful for everyone](https://ai.google/)
 - [AI and Economy Research Program — Google AI](https://ai.google/economy)
+- [Unlock AI capabilities for your organization — Google AI](https://ai.google/for-organizations)
+- [Understanding AI: AI tools, training, and skills — Google AI](https://ai.google/learn-ai-skills)
+- [Experience AI in our products and experimental tools — Google AI](https://ai.google/products)
 - [Breakthrough AI research — Google AI](https://ai.google/research)
-- [Products](https://ai.google/products)
 - [Gemini for Science — Google AI](https://ai.google/gemini-for-science)
 - [Advancing AI safely and responsibly — Google AI](https://ai.google/safety)
-- [Understanding AI: AI tools, training, and skills — Google AI](https://ai.google/learn-ai-skills)
-- [Unlock AI capabilities for your organization — Google AI](https://ai.google/for-organizations)
 - [AI Principles — Google AI](https://ai.google/principles)
 - [Google Earth AI — Google AI](https://ai.google/earth-ai)
 - [Science AI — Google AI](https://ai.google/science)
@@ -97,12 +97,13 @@
 - [Prompts](https://ai.google/prompts)
 - [Our AI journey and milestones — Google AI](https://ai.google/our-ai-journey)
 
-## research.google (21052 pages en anglais)
+## research.google (21059 pages en anglais)
 
-- [Google at neurips 2026 sydney](https://research.google/conferences-and-events/google-at-neurips-2026-sydney)
-- [Google at neurips 2026 paris](https://research.google/conferences-and-events/google-at-neurips-2026-paris)
 - [Commitment tuning training reasoning models without annotated rationales](https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales)
 - [Google at neurips 2026 atlanta](https://research.google/conferences-and-events/google-at-neurips-2026-atlanta)
+- [Google at neurips 2026 paris](https://research.google/conferences-and-events/google-at-neurips-2026-paris)
+- [Google at neurips 2026 sydney](https://research.google/conferences-and-events/google-at-neurips-2026-sydney)
+- [Global models local rivers our flood forecasting pilot with the wmo](https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo)
 - [Introducing medgemma 2 our most capable open model for health ai developers](https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers)
 - [research.google](https://research.google/)
 - [Bringing climate risk into focus with genfocal](https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal)
@@ -158,15 +159,14 @@
 - [Google at icml 2026](https://research.google/conferences-and-events/google-at-icml-2026)
 - [Consistent hashing with bounded loads](https://research.google/blog/consistent-hashing-with-bounded-loads)
 - [Putting earth ai to work geospatial agents for our planets biggest challenges](https://research.google/blog/putting-earth-ai-to-work-geospatial-agents-for-our-planets-biggest-challenges)
-- [Analyzing technical documents with deep review](https://research.google/blog/analyzing-technical-documents-with-deep-review)
 
 ## ai.google.dev (19 pages en anglais)
 
 - [Fine tuning embeddinggemma with sentence transformers](https://ai.google.dev/gemma/docs/embeddinggemma/fine-tuning-embeddinggemma-with-sentence-transformers)
 - [Inference embeddinggemma with sentence transformers](https://ai.google.dev/gemma/docs/embeddinggemma/inference-embeddinggemma-with-sentence-transformers)
 - [Omni](https://ai.google.dev/gemini-api/docs/eap/omni/omni)
-- [Lyria 3.5 clip preview](https://ai.google.dev/gemini-api/docs/models/lyria-3.5-clip-preview)
 - [Lyria 3.5 pro preview](https://ai.google.dev/gemini-api/docs/models/lyria-3.5-pro-preview)
+- [Lyria 3.5 clip preview](https://ai.google.dev/gemini-api/docs/models/lyria-3.5-clip-preview)
 - [Quickstart](https://ai.google.dev/gemini-api/docs/interactions/quickstart)
 - [Android](https://ai.google.dev/edge/mediapipe/solutions/genai/rag/android)
 - [Deprecation](https://ai.google.dev/palm_docs/deprecation)
@@ -182,8 +182,12 @@
 - [Docs](https://ai.google.dev/gemma/docs)
 - [Run](https://ai.google.dev/gemma/docs/run)
 
-## blog.google (970 pages en anglais)
+## blog.google (975 pages en anglais)
 
+- [Year in search 2026](https://blog.google/products-and-platforms/products/search/year-in-search-2026)
+- [Search ai transformation 2026](https://blog.google/products-and-platforms/products/search/search-ai-transformation-2026)
+- [Wedding planning gemini](https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini)
+- [Nano banana 3 search](https://blog.google/products-and-platforms/products/search/nano-banana-3-search)
 - [Google ai updates november 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026)
 - [Discovery updates insights](https://blog.google/products-and-platforms/products/search/discovery-updates-insights)
 - [Search services history controls](https://blog.google/products-and-platforms/products/search/search-services-history-controls)
@@ -240,10 +244,6 @@
 - [Google gemini pixel football club partnerships](https://blog.google/products-and-platforms/products/gemini/google-gemini-pixel-football-club-partnerships)
 - [State fair tips](https://blog.google/products-and-platforms/products/gemini/state-fair-tips)
 - [Coffee shop gemini features](https://blog.google/products-and-platforms/products/gemini/coffee-shop-gemini-features)
-- [How gemini plans trips](https://blog.google/products-and-platforms/products/gemini/how-gemini-plans-trips)
-- [Google ai updates july 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-july-2026)
-- [Gemini drop july 2026](https://blog.google/products-and-platforms/products/gemini/gemini-drop-july-2026)
-- [Touch grass trends](https://blog.google/products-and-platforms/products/search/touch-grass-trends)
 
 ## gemini.google (4 pages en anglais)
 
@@ -252,7 +252,7 @@
 - [Personal intelligence](https://gemini.google/overview/personal-intelligence)
 - [Subscriptions](https://gemini.google/subscriptions)
 
-## developers.googleblog.com (28 pages en anglais)
+## developers.googleblog.com (33 pages en anglais)
 
 - [developers.googleblog.com](https://developers.googleblog.com/)
 - [A2ui 10 build delightful fast reliable agentic experiences](https://developers.googleblog.com/a2ui-10-build-delightful-fast-reliable-agentic-experiences)
@@ -268,6 +268,7 @@
 - [Check what your ai agents do before they do it with semantic governance policies](https://developers.googleblog.com/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies)
 - [Did the user ask for this securing ai agents against intent hijacking with semantic governance policies](https://developers.googleblog.com/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies)
 - [Distributed llm training across metros streaming diloco in maxtext](https://developers.googleblog.com/distributed-llm-training-across-metros-streaming-diloco-in-maxtext)
+- [Evaluating personal ai agents with longitudinal simulation](https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation)
 - [Fast reliable a2ui](https://developers.googleblog.com/fast-reliable-a2ui)
 - [From files to cited answers in one api call managed ingestion and searchdocuments in agent retrieval](https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval)
 - [From prompt to app build with google maps in ai studio](https://developers.googleblog.com/from-prompt-to-app-build-with-google-maps-in-ai-studio)
@@ -276,12 +277,16 @@
 - [How to handle user connector and agent auth in gemini enterprise with a custom ui](https://developers.googleblog.com/how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise-with-a-custom-ui)
 - [How to securely connect internal cloud run mcp servers to gemini enterprise](https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise)
 - [On device speech recognition and text to speech in google ai edge gallery](https://developers.googleblog.com/on-device-speech-recognition-and-text-to-speech-in-google-ai-edge-gallery)
+- [Optimizing splash attention with jax and xla on ironwood tpu v7x](https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x)
 - [Preview edit and collaborate on markdown md files natively in google docs and drive](https://developers.googleblog.com/preview-edit-and-collaborate-on-markdown-md-files-natively-in-google-docs-and-drive)
 - [Search](https://developers.googleblog.com/search)
 - [Smaller apps and faster gpu inference with litert in google play services](https://developers.googleblog.com/smaller-apps-and-faster-gpu-inference-with-litert-in-google-play-services)
 - [What is pathways single controller training for large models](https://developers.googleblog.com/what-is-pathways-single-controller-training-for-large-models)
-- [Evaluating personal ai agents with longitudinal simulation](https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation)
-- [Optimizing splash attention with jax and xla on ironwood tpu v7x](https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x)
+- [Announcing adk for kotlin 20 graph based workflows and production ready agents for the jvm](https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm)
+- [Bringing health ai to the edge with medgemma 2](https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2)
+- [On device structured decisions in google ai edge gallery](https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery)
+- [Securing machine to machine access to gemini enterprise agents](https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents)
+- [Whats new in tensorflow 222](https://developers.googleblog.com/whats-new-in-tensorflow-222)
 
 ## aistudio.google.com (3 pages en anglais)
 
@@ -289,7 +294,7 @@
 - [Live](https://aistudio.google.com/live)
 - [New chat](https://aistudio.google.com/prompts/new_chat)
 
-## cloud.google.com (41 pages en anglais)
+## cloud.google.com (43 pages en anglais)
 
 - [cloud.google.com](https://cloud.google.com/)
 - [Ai infrastructure](https://cloud.google.com/ai-infrastructure)
@@ -332,20 +337,31 @@
 - [Introduction prompt design](https://cloud.google.com/vertex-ai/generative-ai/docs/learn/prompts/introduction-prompt-design)
 - [Prompt design strategies](https://cloud.google.com/vertex-ai/generative-ai/docs/learn/prompts/prompt-design-strategies)
 - [Use gemma](https://cloud.google.com/vertex-ai/generative-ai/docs/open-models/use-gemma)
+- [Antigravity](https://cloud.google.com/gemini/antigravity)
+- [Pricing](https://cloud.google.com/gemini/pricing)
 
-## console.cloud.google.com (5 pages en anglais)
+## console.cloud.google.com (14 pages en anglais)
 
 - [console.cloud.google.com](https://console.cloud.google.com/)
 - [Model garden](https://console.cloud.google.com/agent-platform/model-garden)
 - [Overview](https://console.cloud.google.com/agent-platform/overview)
 - [Freetrial](https://console.cloud.google.com/freetrial)
 - [Model garden](https://console.cloud.google.com/vertex-ai/model-garden)
+- [Claude fable 5 2](https://console.cloud.google.com/agent-platform/publishers/anthropic/model-garden/claude-fable-5-2)
+- [Claude opus 5 5](https://console.cloud.google.com/agent-platform/publishers/anthropic/model-garden/claude-opus-5-5)
+- [Gemini 4 carbon](https://console.cloud.google.com/agent-platform/publishers/google/model-garden/gemini-4-carbon)
+- [Gemini 4 hydrogen](https://console.cloud.google.com/agent-platform/publishers/google/model-garden/gemini-4-hydrogen)
+- [Gemini 4 neon](https://console.cloud.google.com/agent-platform/publishers/google/model-garden/gemini-4-neon)
+- [Gemini nano banana 3](https://console.cloud.google.com/agent-platform/publishers/google/model-garden/gemini-nano-banana-3)
+- [Gemma4](https://console.cloud.google.com/agent-platform/publishers/google/model-garden/gemma4)
+- [Veo 3.1 generate 001](https://console.cloud.google.com/agent-platform/publishers/google/model-garden/veo-3.1-generate-001)
+- [Grok 4.7](https://console.cloud.google.com/agent-platform/publishers/xai/model-garden/grok-4.7)
 
 ## discord.gg (1 pages en anglais)
 
 - [Googlelabs](https://discord.gg/googlelabs)
 
-## docs.cloud.google.com (26 pages en anglais)
+## docs.cloud.google.com (33 pages en anglais)
 
 - [Gemini enterprise agent platform](https://docs.cloud.google.com/gemini-enterprise-agent-platform)
 - [Agent studio](https://docs.cloud.google.com/gemini-enterprise-agent-platform/agent-studio)
@@ -373,6 +389,13 @@
 - [Release notes](https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes)
 - [Samples](https://docs.cloud.google.com/vertex-ai/generative-ai/docs/samples)
 - [Api keys](https://docs.cloud.google.com/vertex-ai/generative-ai/docs/start/api-keys)
+- [Quickstart adk](https://docs.cloud.google.com/gemini-enterprise-agent-platform/agents/quickstart-adk)
+- [Managed agents](https://docs.cloud.google.com/gemini-enterprise-agent-platform/build/managed-agents)
+- [Govern](https://docs.cloud.google.com/gemini-enterprise-agent-platform/govern)
+- [Optimize](https://docs.cloud.google.com/gemini-enterprise-agent-platform/optimize)
+- [Scale](https://docs.cloud.google.com/gemini-enterprise-agent-platform/scale)
+- [Platform](https://docs.cloud.google.com/gemini/platform)
+- [Api keys](https://docs.cloud.google.com/gemini/platform/models/start/api-keys)
 
 ## github.com (2 pages en anglais)
 

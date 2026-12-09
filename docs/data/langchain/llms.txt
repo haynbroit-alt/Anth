@@ -1,18 +1,26 @@
 # Atlas LangChain — index machine-lisible de tout ce qui existe publiquement chez LangChain
 
-> Généré le 2026-12-08 — 682 URL (dont 682 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-09 — 687 URL (dont 687 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## www.langchain.com (679 pages en anglais)
+## www.langchain.com (684 pages en anglais)
 
 - [www.langchain.com](https://www.langchain.com/)
-- [LangSmith: Agent & LLM Observability Platform](https://www.langchain.com/langsmith/observability) — Complete AI agent and LLM observability platform with tracing and real-time monitoring. Debug agents, find failures fast, and track costs and latency.
-- [LangChain Presents: Engineering Persistent Agents](https://www.langchain.com/own-your-intelligence-exploratorium) — Join Harrison Chase and AI leaders at the Exploratorium on Dec 8 for talks, drinks, and networking. Free, but space is limited. Request your spot.
-- [The unreasonable effectiveness of ticketing systems for agents](https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents) — Harrison Chase on why ticketing systems work so well for agents, depending on whether humans or agents create the tickets and who does them.
-- [LangSmith Plans and Pricing](https://www.langchain.com/pricing) — Pricing for LangChain products for teams of any size. Choose the plan that suits your needs, whether you're an individual developer or enterprise.
 - [Toward goal-oriented agent improvement with LangSmith Engine](https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine) — LangChain introduces Goals in LangSmith Engine. Users describe what they want to achieve in natural language, and Engine uses that objective to decide where to investigate and which improvements to pursue. Learn more.
+- [LangSmith Tool Gateway: Secure, governed tool use for agents](https://www.langchain.com/blog/langsmith-tool-gateway) — LangSmith Tool Gateway, now in Public Beta, handles credentials, identity, and access for every agent tool call, with policies, approvals, and traces.
+- [LangSmith Plans and Pricing](https://www.langchain.com/pricing) — Pricing for LangChain products for teams of any size. Choose the plan that suits your needs, whether you're an individual developer or enterprise.
+- [LangSmith Managed Agents | LangChain](https://www.langchain.com/langsmith/managed-agents) — Build, deploy, and improve persistent agents on a single platform.
+- [[WIP] Pricing - First month free preview](https://www.langchain.com/draft-pages/pricing-first-month-free-preview)
+- [Building Persistent Agents](https://www.langchain.com/blog/building-persistent-agents) — Persistent agents work toward goals, stay always on, improve over time, and span teams and tools. Learn how to design, observe, and govern their behavior.
+- [The Citizen Evaluator: the missing half of the Citizen Developer](https://www.langchain.com/blog/citizen-evaluator-developer) — To get agents into production successfully, SMEs also need to evaluate and improve agent behavior over time. We call this role the Citizen Evaluator. Learn more.
+- [How cogent security is building the first ai native cyber defense factory with langsmith](https://www.langchain.com/blog/how-cogent-security-is-building-the-first-ai-native-cyber-defense-factory-with-langsmith)
+- [LangChain Events: Join us online or in a city near you](https://www.langchain.com/events) — Find upcoming LangChain events, community meetups, and live webinars. Connect with AI engineers and stay current on the latest in LLM and agent development.
+- [LangSmith: Runtime for Production AI Agents](https://www.langchain.com/langsmith/agent-server) — LangSmith Agent Server provides purpose-built infrastructure for deploying and managing long-running agent workloads.
+- [LangSmith: Agent & LLM Observability Platform](https://www.langchain.com/langsmith/observability) — Complete AI agent and LLM observability platform with tracing and real-time monitoring. Debug agents, find failures fast, and track costs and latency.
+- [The unreasonable effectiveness of ticketing systems for agents](https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents) — Harrison Chase on why ticketing systems work so well for agents, depending on whether humans or agents create the tickets and who does them.
+- [LangChain Presents: Engineering Persistent Agents](https://www.langchain.com/own-your-intelligence-exploratorium) — Join Harrison Chase and AI leaders at the Exploratorium on Dec 8 for talks, drinks, and networking. Free, but space is limited. Request your spot.
 - [LangChain Partner Network](https://www.langchain.com/langchain-partner-network) — Solve your biggest AI challenges with LangChain’s network of cloud and services partners.
 - [LangSmith on AWS: Run, Improve, and Govern Agents | LangChain](https://www.langchain.com/langsmith-on-aws) — Run LangSmith on AWS as SaaS, BYOC, or self-hosted. Use your AWS commit via Marketplace and build on Bedrock, AgentCore, EKS, and S3.
 - [Fleet](https://www.langchain.com/langsmith/fleet) — LangSmith Fleet enables anyone to build powerful agents using natural language.
@@ -54,19 +62,11 @@
 - [LangChain Professional Services](https://www.langchain.com/professional-services) — Build reliable agents faster with LangChain engineers. From self-hosted setup to full agent development -proven patterns for evals, scale, and production.
 - [How We Achieved ISO 42001 with LangSmith](https://www.langchain.com/blog/ai-governance-iso-iec-42001-langsmith) — LangChain earned ISO/IEC 42001 certification, the international standard for AI management systems, using LangSmith. Learn how.
 - [dcode: Open-Source Terminal Coding Agent | Deep Agents Code](https://www.langchain.com/dcode) — dcode is an open-source terminal coding agent built on Deep Agents SDK. Customize your agent harness, control code execution, and bring your own model.
-- [LangChain Events: Join us online or in a city near you](https://www.langchain.com/events) — Find upcoming LangChain events, community meetups, and live webinars. Connect with AI engineers and stay current on the latest in LLM and agent development.
 - [How to build a knowledge factory for AI agents](https://www.langchain.com/blog/knowledge-factory) — The knowledge factory is how LangChain keeps its agents' company knowledge current: agents flag what's missing, and a curator agent fixes it in the background.
 - [LangChain Raises $300M Series C at $3B Valuation](https://www.langchain.com/blog/series-c) — LangChain raises $300M Series C at a $3B valuation, led by CapitalG, to help every company own its intelligence with LangSmith, the agent engineering platform.
 - [Why agent governance starts with observability](https://www.langchain.com/blog/agent-governance-observability) — A strong AI agent governance strategy
-- [LangSmith Tool Gateway: Secure, governed tool use for agents](https://www.langchain.com/blog/langsmith-tool-gateway) — LangSmith Tool Gateway, now in Public Beta, handles credentials, identity, and access for every agent tool call, with policies, approvals, and traces.
 - [State of Agent Engineering](https://www.langchain.com/resources/state-of-agent-engineering)
 - [Announcing Data Annotation Queues](https://www.langchain.com/blog/announcing-data-annotation-queue) — Review logs, annotate data, and build datasets with LangSmith's Data Annotation Queues. Improve LLM app performance from prototype to production.
-- [Your coding agent bill doubled. Here’s how to fix it.](https://www.langchain.com/blog/fix-your-coding-agent-bill) — Learn why coding agent bills spiral out of control — and how to trace, compare, and govern spend across Claude Code, Cursor, Copilot, and more in one place.
-- [Catch production failures early with LangSmith Alerts](https://www.langchain.com/blog/langsmith-alerts) — Set up real‑time notifications on error rates, run latency & feedback scores to spot failures before your customers do.
-- [Enterprise Data Processing Addendum | LangChain](https://www.langchain.com/enterprise-data-processing-addendum) — Read how LangChain processes customer personal data for enterprise services, including security measures, subprocessors, and international transfers.
-- [State of AI Agents](https://www.langchain.com/state-of-agent-engineering) — LangChain provides the engineering platform and open source frameworks developers use to build, test, and deploy reliable AI agents.
-- [Enterprise Terms of Service | LangChain](https://www.langchain.com/terms-of-service) — Read the terms for enterprise access to and use of the LangSmith Platform, including order forms, fees, and intellectual property.
-- [How to Choose the Right Sandbox for AI Agents](https://www.langchain.com/blog/how-to-choose-the-right-sandbox-for-your-agent) — Learn how to choose a secure sandbox for AI agents, with guidance on filesystem isolation, network access, resource limits, and microVMs.
 
 ## twitter.com (1 pages en anglais)
 

@@ -1,6 +1,6 @@
 # Atlas Together AI — index machine-lisible de tout ce qui existe publiquement chez Together AI
 
-> Généré le 2026-12-08 — 714 URL (dont 714 en anglais) sur 3 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-09 — 714 URL (dont 714 en anglais) sur 3 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -29,6 +29,8 @@
 
 ## www.together.ai (712 pages en anglais)
 
+- [Careers | Together AI](https://www.together.ai/careers) — Shape the forefront of AI at Together AI. Open roles in research, engineering, and go-to-market — join us in building the next generation of AI infrastructure.
+- [Preemptible](https://www.together.ai/gpu-clusters/preemptible)
 - [www.together.ai](https://www.together.ai/)
 - [20 exaflops gpu clusters](https://www.together.ai/blog/20-exaflops-gpu-clusters)
 - [99 9 uptime for inference](https://www.together.ai/blog/99-9-uptime-for-inference)
@@ -87,8 +89,6 @@
 - [How we do agent evals at together ai](https://www.together.ai/blog/how-we-do-agent-evals-at-together-ai)
 - [How zomato built an ai customer support bot that doubled customer satisfaction](https://www.together.ai/blog/how-zomato-built-an-ai-customer-support-bot-that-doubled-customer-satisfaction)
 - [Icml 2026](https://www.together.ai/blog/icml-2026)
-- [Inside the together ai kernels team](https://www.together.ai/blog/inside-the-together-ai-kernels-team)
-- [Introducing autojudge streamlined inference acceleration via automated dataset curation](https://www.together.ai/blog/introducing-autojudge-streamlined-inference-acceleration-via-automated-dataset-curation)
 
 ## www.linkedin.com (1 pages en anglais)
 
