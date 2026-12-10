@@ -1,11 +1,11 @@
 # Atlas Microsoft IA — index machine-lisible de tout ce qui existe publiquement chez Microsoft IA
 
-> Généré le 2026-12-09 — 995 URL (dont 961 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-10 — 992 URL (dont 958 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## news.microsoft.com (728 pages en anglais)
+## news.microsoft.com (727 pages en anglais)
 
 - [Microsoft and FFA help students use smart sensors and AI to learn about the future of farming - Source](https://news.microsoft.com/source/2025/05/06/microsoft-and-ffa-help-students-use-smart-sensors-and-ai-to-learn-about-the-future-of-farming) — Partnership expands FarmBeats for Students program to all 50 states to help grow next generation of farmers REDMOND, Wash. — May 6, 2025 — Microsoft Corp. and the National FFA Organization on Tuesday announced the national expansion of Farm
 - [FY25 Q3 - Press Releases - Investor Relations - Microsoft](https://news.microsoft.com/2025/04/30/microsoft-cloud-and-ai-strength-drives-third-quarter-results) — FY25 Q3 - Press Releases - Investor Relations - Microsoft
@@ -68,7 +68,7 @@
 - [Azure our ai platform](https://news.microsoft.com/2023/04/04/azure-our-ai-platform)
 - [With Security Copilot, Microsoft brings the power of AI to cyberdefense - Source](https://news.microsoft.com/2023/03/28/with-security-copilot-microsoft-brings-the-power-of-ai-to-cyberdefense) — Trained across security and networking disciplines and armed with trillions of data signals, Security Copilot dramatically increases the reach, speed and effectiveness of any security team REDMOND, Wash. — March 28, 2023 — Microsoft Corp. o
 
-## blogs.microsoft.com (230 pages en anglais)
+## blogs.microsoft.com (228 pages en anglais)
 
 - [AI safety can't wait—We need bold action now to protect the public - The Official Microsoft Blog](https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait) — AI must remain under human control. Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services and experts warn that frontier model capabilities may soon outpace effective human oversig
 - [Scaling AI value without losing control: Lessons from Frontier Firms - The Official Microsoft Blog](https://blogs.microsoft.com/blog/2026/11/12/scaling-ai-value-without-losing-control-lessons-from-frontier-firms) — Results are widespread. Value at scale is not, and that gap is what this year’s research from IDC, commissioned by Microsoft, set out to explain. In our fourth year commissioning IDC, more than 5,200 senior IT and business leaders across 28

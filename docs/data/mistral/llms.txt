@@ -1,19 +1,27 @@
 # Atlas Mistral AI — index machine-lisible de tout ce qui existe publiquement chez Mistral AI
 
-> Généré le 2026-12-09 — 2623 URL (dont 1195 en anglais) sur 11 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-10 — 2640 URL (dont 1203 en anglais) sur 11 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
 ## mistral.ai (196 pages en anglais)
 
-- [Mistral | #1 in Sovereign AI: Frontier Open Models You Own](https://mistral.ai/) — Mistral AI builds frontier open-weight models you own. Customize with Forge, deploy agents with Studio, run on-prem, your VPC, or our European sovereign cloud.
-- [Mistral Pricing | Vibe Plans, API Rates and Enterprise](https://mistral.ai/pricing) — Free, Pro ($14.99/mo), Team ($24.99/user/mo) and Enterprise Vibe plans with custom models and SSO, plus pay-as-you-go API pricing for every Mistral model.
+- [Customers](https://mistral.ai/customers)
+- [DSO National Laboratories and Mistral | Mistral AI](https://mistral.ai/customers/dso) — DSO National Laboratories partnered with Mistral to build a custom large language model (LLM) using Forge, Mistral’s end-to-end training system.
+- [Ericsson & Mistral: Custom AI for Telecom and 6G Networks](https://mistral.ai/customers/ericsson) — Ericsson applies Mistral custom models to telecom: automating legacy code translation and enabling AI-assisted 6G research for smarter, more efficient networks.
+- [Orange and Mistral: Personalized AI Campaigns at 298M Scale](https://mistral.ai/customers/orange) — Orange, France telecom with 298 million customers, uses Mistral models to generate personalized promotions that significantly raise campaign conversion rates.
+- [SNCF and Mistral AI: Sovereign AI for Rail Operations](https://mistral.ai/customers/sncf) — Groupe SNCF GPT, a secure AI engine on Mistral models, is deployed to 100,000+ employees, and SNCF developers use Mistral Vibe to accelerate software delivery.
+- [Stellantis & Mistral: Sovereign AI for Automotive Innovation](https://mistral.ai/customers/stellantis) — Stellantis uses Mistral for an in-car AI assistant, BOM intelligence and manufacturing anomaly detection, and validates Crashtral physics AI on its crash data.
+- [TotalEnergies and Mistral: AI for Energy & Lower Emissions](https://mistral.ai/customers/totalenergies) — Via a joint innovation lab, TotalEnergies and Mistral apply AI to optimize energy production, cut emissions and run predictive maintenance and earth sciences.
 - [News](https://mistral.ai/news)
+- [Le Chat | Mistral AI](https://mistral.ai/news/le-chat-mistral) — The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
+- [Mistral | #1 in Sovereign AI: Frontier Open Models You Own](https://mistral.ai/) — Mistral AI builds frontier open-weight models you own. Customize with Forge, deploy agents with Studio, run on-prem, your VPC, or our European sovereign cloud.
+- [AI for Cybersecurity: Open-Weight Models You Own | Mistral](https://mistral.ai/industry/cybersecurity) — Find and fix vulnerabilities with sovereign open-weight AI you adapt to your security practice and run on your own infrastructure, on-prem or air-gapped.
+- [Mistral Pricing | Vibe Plans, API Rates and Enterprise](https://mistral.ai/pricing) — Free, Pro ($14.99/mo), Team ($24.99/user/mo) and Enterprise Vibe plans with custom models and SSO, plus pay-as-you-go API pricing for every Mistral model.
 - [Remote agents in Vibe. Powered by Mistral Medium 3.5. | Mistral AI](https://mistral.ai/news/vibe-remote-agents-mistral-medium-3-5) — Introducing Mistral Medium 3.5, remote coding agents in Vibe, plus new Work mode in Le Chat for complex tasks.
 - [AI Cloud for training and inference at scale | Mistral](https://mistral.ai/cloud/compute) — Dedicated GPU compute on EU soil for sovereign AI: managed Slurm and Kubernetes, enterprise SLAs, BYOK encryption, for enterprises, labs and researchers.
 - [Inference API: Frontier & Open Models by Region | Mistral](https://mistral.ai/cloud/inference) — Run Mistral and leading open models on one API, tuned for production and served in the region you choose. 99.5% uptime SLA, EU or US data residency.
-- [AI for Cybersecurity: Open-Weight Models You Own | Mistral](https://mistral.ai/industry/cybersecurity) — Find and fix vulnerabilities with sovereign open-weight AI you adapt to your security practice and run on your own infrastructure, on-prem or air-gapped.
 - [Mistral Multimodal Embed, aka Clipstral | Mistral](https://mistral.ai/news/mistral-multimodal-embed) — Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.
 - [Enterprise AI Coding Agents: Codestral & Vibe | Mistral](https://mistral.ai/solutions/coding) — Agentic coding with Codestral and Vibe: cross-file refactors, code review and migrations on your codebase, deployable on-prem, in your VPC, or on Mistral Cloud.
 - [Custom LLM Training & Fine-Tuning for Enterprises | Mistral](https://mistral.ai/solutions/custom-model-training) — Custom model training and fine-tuning on your proprietary data: domain-specialized frontier models you deploy on-prem, in your VPC, or on Mistral Cloud.
@@ -47,7 +55,6 @@
 - [About](https://mistral.ai/about)
 - [Financial Services | Mistral](https://mistral.ai/industry/financial-services) — The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
 - [Manufacturing | Mistral](https://mistral.ai/industry/manufacturing) — The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
-- [Customers](https://mistral.ai/customers)
 - [France Travail | Mistral AI](https://mistral.ai/customers/france-travail) — Empowering job seekers with AI.
 - [Legal notice | Mistral](https://mistral.ai/legal) — The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
 - [Bringing open AI models to the frontier](https://mistral.ai/news/about-mistral-ai) — Why we're building Mistral AI.
@@ -60,15 +67,8 @@
 - [Build, tweak, repeat | Mistral AI](https://mistral.ai/news/build-tweak-repeat) — The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
 - [Codestral | Mistral AI](https://mistral.ai/news/codestral) — The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
 - [Announcing Codestral 25.08 and the Complete Mistral Coding Stack for Enterprise | Mistral AI](https://mistral.ai/news/codestral-25-08) — The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
-- [Codestral 25.01 | Mistral AI](https://mistral.ai/news/codestral-2501) — The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
-- [Codestral Embed | Mistral AI](https://mistral.ai/news/codestral-embed) — The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
-- [Codestral Mamba | Mistral AI](https://mistral.ai/news/codestral-mamba) — The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
-- [Connect the dots: Build with built-in and custom MCPs in Studio | Mistral AI](https://mistral.ai/news/connectors) — Connect enterprise data to your AI applications with reusable connectors, direct tool calling, and human-in-the-loop approval controls.
-- [My Tailor is Mistral | Mistral AI](https://mistral.ai/news/customization) — The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
-- [Devstral | Mistral AI](https://mistral.ai/news/devstral) — The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
-- [Introducing: Devstral 2 and Mistral Vibe CLI. | Mistral AI](https://mistral.ai/news/devstral-2-vibe-cli) — The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
 
-## docs.mistral.ai (938 pages en anglais)
+## docs.mistral.ai (945 pages en anglais)
 
 - [docs.mistral.ai](https://docs.mistral.ai/)
 - [Admin overview | Mistral documentation](https://docs.mistral.ai/admin) — Understand how the Admin Panel organizes your Organization, Workspaces, and members, and where to manage access, usage, and policies.
@@ -131,55 +131,56 @@
 - [User groups](https://docs.mistral.ai/api/endpoint/beta/admin/user-groups)
 - [Users](https://docs.mistral.ai/api/endpoint/beta/admin/users)
 
-## help.mistral.ai (51 pages en anglais)
+## help.mistral.ai (52 pages en anglais)
 
-- [Can I trust the models' output? | Mistral Help Center](https://help.mistral.ai/en/articles/704907-can-i-trust-the-models-output) — Vibe can occasionally produce incorrect answers. Tips to get more accurate responses and how to give feedback.
+- [How can I quickly test your AI models? | Mistral Help Center](https://help.mistral.ai/en/articles/347391-how-can-i-quickly-test-your-ai-models)
+- [How do I contact support? | Mistral Help Center](https://help.mistral.ai/en/articles/347458-how-do-i-contact-support)
+- [Can I activate Zero Data Retention (ZDR)? | Mistral Help Center](https://help.mistral.ai/en/articles/347612-can-i-activate-zero-data-retention-zdr)
+- [Can I delete a chat conversation? | Mistral Help Center](https://help.mistral.ai/en/articles/347613-can-i-delete-a-chat-conversation)
+- [Do you sell or share my data for marketing? | Mistral Help Center](https://help.mistral.ai/en/articles/347615-do-you-sell-or-share-my-data-for-marketing)
+- [Do you use cookies at Mistral and why? | Mistral Help Center](https://help.mistral.ai/en/articles/347616-do-you-use-cookies-at-mistral-and-why)
+- [Do you use my user data to train your Artificial Intelligence models? | Mistral Help Center](https://help.mistral.ai/en/articles/347617-do-you-use-my-user-data-to-train-your-artificial-intelligence-models)
+- [How can I delete my account? | Mistral Help Center](https://help.mistral.ai/en/articles/347619-how-can-i-delete-my-account)
+- [How can I manage my cookie settings? | Mistral Help Center](https://help.mistral.ai/en/articles/347621-how-can-i-manage-my-cookie-settings)
+- [How do I export my data from Vibe? | Mistral Help Center](https://help.mistral.ai/en/articles/347623-how-do-i-export-my-data-from-vibe)
+- [Where do you store my data or my Organization's data? | Mistral Help Center](https://help.mistral.ai/en/articles/347629-where-do-you-store-my-data-or-my-organization-s-data)
+- [Can other people view my conversations? | Mistral Help Center](https://help.mistral.ai/en/articles/347632-can-other-people-view-my-conversations)
+- [How can I report harmful or illegal content? | Mistral Help Center](https://help.mistral.ai/en/articles/347635-how-can-i-report-harmful-or-illegal-content)
+- [How can I exercise my GDPR rights? | Mistral Help Center](https://help.mistral.ai/en/articles/347639-how-can-i-exercise-my-gdpr-rights)
+- [Where can I find your DPA (Data Processing Agreement)? | Mistral Help Center](https://help.mistral.ai/en/articles/347641-where-can-i-find-your-dpa-data-processing-agreement)
+- [Where can I find your Terms of Service? | Mistral Help Center](https://help.mistral.ai/en/articles/347642-where-can-i-find-your-terms-of-service)
+- [How can I manage my subscription on mobile (iOS and Android)? | Mistral Help Center](https://help.mistral.ai/en/articles/392902-how-can-i-manage-my-subscription-on-mobile-ios-and-android)
+- [How can I subscribe to Pro on mobile? | Mistral Help Center](https://help.mistral.ai/en/articles/392903-how-can-i-subscribe-to-pro-on-mobile)
+- [How do I update my account information (email, password, and 2FA)? | Mistral Help Center](https://help.mistral.ai/en/articles/448331-how-do-i-update-my-account-information-email-password-and-2fa)
+- [How can I upgrade or cancel my subscription? | Mistral Help Center](https://help.mistral.ai/en/articles/455205-how-can-i-upgrade-or-cancel-my-subscription)
+- [Can I opt out of my input or output data being used for training? | Mistral Help Center](https://help.mistral.ai/en/articles/455207-can-i-opt-out-of-my-input-or-output-data-being-used-for-training)
+- [Who are your subprocessors, and how can I stay updated on changes? | Mistral Help Center](https://help.mistral.ai/en/articles/455208-who-are-your-subprocessors-and-how-can-i-stay-updated-on-changes)
+- [As an admin on Team plan or Enterprise, do I have company-wide controls? | Mistral Help Center](https://help.mistral.ai/en/articles/455796-as-an-admin-on-team-plan-or-enterprise-do-i-have-company-wide-controls)
+- [How does Mistral comply with the EU’s Digital Services Act (DSA)? | Mistral Help Center](https://help.mistral.ai/en/articles/567956-how-does-mistral-comply-with-the-eu-s-digital-services-act-dsa)
+- [Refund policy: eligibility, timing, and how it works | Mistral Help Center](https://help.mistral.ai/en/articles/568728-refund-policy-eligibility-timing-and-how-it-works) — Learn when refunds are available for subscriptions and API credits, and how to request one.
+- [How can I control or delete data connected to third-party tools? | Mistral Help Center](https://help.mistral.ai/en/articles/661571-how-can-i-control-or-delete-data-connected-to-third-party-tools)
+- [Le Chat is now Vibe | Mistral Help Center](https://help.mistral.ai/en/articles/682992-le-chat-is-now-vibe) — Le Chat has become Vibe, Mistral's unified agent for productivity and coding. Your account, plan, and conversations move with you.
+- [Why am I hitting API rate limits, and how do I increase them? | Mistral Help Center](https://help.mistral.ai/en/articles/698531-why-am-i-hitting-api-rate-limits-and-how-do-i-increase-them)
 - [Can I turn off output marking? | Mistral Help Center](https://help.mistral.ai/en/articles/935456-can-i-turn-off-output-marking) — In Vibe, output marking is always on. In Studio and the API, marking is off by default, and you choose whether to turn it on.
 - [How does Mistral mark AI-generated content? | Mistral Help Center](https://help.mistral.ai/en/articles/935457-how-does-mistral-mark-ai-generated-content) — Mistral marks content that its AI systems generate, to meet AI regulations including the EU AI Act. Learn about the two layers of marking and what each product marks.
 - [How can I check whether content was generated by Mistral? | Mistral Help Center](https://help.mistral.ai/en/articles/935458-how-can-i-check-whether-content-was-generated-by-mistral) — Check a file's Content Credentials with a C2PA tool, or use Mistral's detection API to find a watermark. Learn what the results mean and their limits.
 - [Why couldn't I download my file or export my Canvas? | Mistral Help Center](https://help.mistral.ai/en/articles/935459-why-couldn-t-i-download-my-file-or-export-my-canvas) — Vibe adds Content Credentials to supported files when you download them. If it can't, the download stops. Learn what each message means and what to do.
-- [Can I activate Zero Data Retention (ZDR)? | Mistral Help Center](https://help.mistral.ai/en/articles/347612-can-i-activate-zero-data-retention-zdr)
-- [Do you sell or share my data for marketing? | Mistral Help Center](https://help.mistral.ai/en/articles/347615-do-you-sell-or-share-my-data-for-marketing)
-- [Do you use cookies at Mistral and why? | Mistral Help Center](https://help.mistral.ai/en/articles/347616-do-you-use-cookies-at-mistral-and-why)
-- [Do you use my user data to train your Artificial Intelligence models? | Mistral Help Center](https://help.mistral.ai/en/articles/347617-do-you-use-my-user-data-to-train-your-artificial-intelligence-models)
-- [Where do you store my data or my Organization's data? | Mistral Help Center](https://help.mistral.ai/en/articles/347629-where-do-you-store-my-data-or-my-organization-s-data)
-- [How can I exercise my GDPR rights? | Mistral Help Center](https://help.mistral.ai/en/articles/347639-how-can-i-exercise-my-gdpr-rights)
-- [Where can I find your DPA (Data Processing Agreement)? | Mistral Help Center](https://help.mistral.ai/en/articles/347641-where-can-i-find-your-dpa-data-processing-agreement)
-- [Where can I find your Terms of Service? | Mistral Help Center](https://help.mistral.ai/en/articles/347642-where-can-i-find-your-terms-of-service)
+- [How do you handle my data when using the Memories feature? | Mistral Help Center](https://help.mistral.ai/en/articles/396497-how-do-you-handle-my-data-when-using-the-memories-feature)
+- [Can I trust the models' output? | Mistral Help Center](https://help.mistral.ai/en/articles/704907-can-i-trust-the-models-output) — Vibe can occasionally produce incorrect answers. Tips to get more accurate responses and how to give feedback.
 - [How do you handle my data when using the Knowledge feature? | Mistral Help Center](https://help.mistral.ai/en/articles/396497-how-do-you-handle-my-data-when-using-the-knowledge-feature)
-- [Can I opt out of my input or output data being used for training? | Mistral Help Center](https://help.mistral.ai/en/articles/455207-can-i-opt-out-of-my-input-or-output-data-being-used-for-training)
-- [Who are your subprocessors, and how can I stay updated on changes? | Mistral Help Center](https://help.mistral.ai/en/articles/455208-who-are-your-subprocessors-and-how-can-i-stay-updated-on-changes)
-- [As an admin on Team plan or Enterprise, do I have company-wide controls? | Mistral Help Center](https://help.mistral.ai/en/articles/455796-as-an-admin-on-team-plan-or-enterprise-do-i-have-company-wide-controls)
-- [How can I control or delete data connected to third-party tools? | Mistral Help Center](https://help.mistral.ai/en/articles/661571-how-can-i-control-or-delete-data-connected-to-third-party-tools)
-- [How do I contact support? | Mistral Help Center](https://help.mistral.ai/en/articles/347458-how-do-i-contact-support)
 - [Does Mistral disclose its training datasets? | Mistral Help Center](https://help.mistral.ai/en/articles/347390-does-mistral-disclose-its-training-datasets)
-- [How can I quickly test your AI models? | Mistral Help Center](https://help.mistral.ai/en/articles/347391-how-can-i-quickly-test-your-ai-models)
 - [Under which license are Mistral’s open models available? | Mistral Help Center](https://help.mistral.ai/en/articles/347393-under-which-license-are-mistral-s-open-models-available)
-- [Can I delete a chat conversation? | Mistral Help Center](https://help.mistral.ai/en/articles/347613-can-i-delete-a-chat-conversation)
-- [How can I delete my account? | Mistral Help Center](https://help.mistral.ai/en/articles/347619-how-can-i-delete-my-account)
-- [How can I manage my cookie settings? | Mistral Help Center](https://help.mistral.ai/en/articles/347621-how-can-i-manage-my-cookie-settings)
-- [How do I export my data from Vibe? | Mistral Help Center](https://help.mistral.ai/en/articles/347623-how-do-i-export-my-data-from-vibe)
 - [How do you ensure the security of user data? | Mistral Help Center](https://help.mistral.ai/en/articles/347624-how-do-you-ensure-the-security-of-user-data)
 - [How do you use submitted feedback? | Mistral Help Center](https://help.mistral.ai/en/articles/347625-how-do-you-use-submitted-feedback)
 - [How does Mistral ensure that my data remains encrypted and secure in transit and at rest? | Mistral Help Center](https://help.mistral.ai/en/articles/347626-how-does-mistral-ensure-that-my-data-remains-encrypted-and-secure-in-transit-and-at-rest)
 - [How long do you store my data? | Mistral Help Center](https://help.mistral.ai/en/articles/347628-how-long-do-you-store-my-data)
 - [Who owns input and output in Vibe and Mistral’s APIs? | Mistral Help Center](https://help.mistral.ai/en/articles/347630-who-owns-input-and-output-in-vibe-and-mistral-s-apis)
 - [Can children use Mistral products and services? | Mistral Help Center](https://help.mistral.ai/en/articles/347631-can-children-use-mistral-products-and-services)
-- [Can other people view my conversations? | Mistral Help Center](https://help.mistral.ai/en/articles/347632-can-other-people-view-my-conversations)
 - [Do you use my conversations with Vibe to show me ads? | Mistral Help Center](https://help.mistral.ai/en/articles/347633-do-you-use-my-conversations-with-vibe-to-show-me-ads)
-- [How can I report harmful or illegal content? | Mistral Help Center](https://help.mistral.ai/en/articles/347635-how-can-i-report-harmful-or-illegal-content)
 - [Do you have a Code of Conduct? | Mistral Help Center](https://help.mistral.ai/en/articles/347637-do-you-have-a-code-of-conduct)
 - [Do you have SOC 2 or ISO 27001 certification? | Mistral Help Center](https://help.mistral.ai/en/articles/347638-do-you-have-soc-2-or-iso-27001-certification)
 - [Can I see your list of technical and organizational security measures? | Mistral Help Center](https://help.mistral.ai/en/articles/347640-can-i-see-your-list-of-technical-and-organizational-security-measures)
-- [How can I manage my subscription on mobile (iOS and Android)? | Mistral Help Center](https://help.mistral.ai/en/articles/392902-how-can-i-manage-my-subscription-on-mobile-ios-and-android)
-- [How can I subscribe to Pro on mobile? | Mistral Help Center](https://help.mistral.ai/en/articles/392903-how-can-i-subscribe-to-pro-on-mobile)
-- [How do I update my account information (email, password, and 2FA)? | Mistral Help Center](https://help.mistral.ai/en/articles/448331-how-do-i-update-my-account-information-email-password-and-2fa)
-- [How can I upgrade or cancel my subscription? | Mistral Help Center](https://help.mistral.ai/en/articles/455205-how-can-i-upgrade-or-cancel-my-subscription)
-- [How does Mistral comply with the EU’s Digital Services Act (DSA)? | Mistral Help Center](https://help.mistral.ai/en/articles/567956-how-does-mistral-comply-with-the-eu-s-digital-services-act-dsa)
-- [Refund policy: eligibility, timing, and how it works | Mistral Help Center](https://help.mistral.ai/en/articles/568728-refund-policy-eligibility-timing-and-how-it-works) — Learn when refunds are available for subscriptions and API credits, and how to request one.
-- [Le Chat is now Vibe | Mistral Help Center](https://help.mistral.ai/en/articles/682992-le-chat-is-now-vibe) — Le Chat has become Vibe, Mistral's unified agent for productivity and coding. Your account, plan, and conversations move with you.
 - [I’m a student or a teacher. Am I eligible for a discount? | Mistral Help Center](https://help.mistral.ai/en/articles/698530-i-m-a-student-or-a-teacher-am-i-eligible-for-a-discount)
-- [Why am I hitting API rate limits, and how do I increase them? | Mistral Help Center](https://help.mistral.ai/en/articles/698531-why-am-i-hitting-api-rate-limits-and-how-do-i-increase-them)
 - [Help and Troubleshooting | Mistral Help Center](https://help.mistral.ai/en/collections/789619-help-and-troubleshooting) — Find information about your subscription, common issues, and how to contact support.
 - [Vibe | Mistral Help Center](https://help.mistral.ai/en/collections/789629-vibe) — Le Chat is now Vibe. Find out what changed and where to go for product documentation.
 - [About our Models | Mistral Help Center](https://help.mistral.ai/en/collections/789601-about-our-models) — Discover general information about the AI models powering Vibe and Studio.

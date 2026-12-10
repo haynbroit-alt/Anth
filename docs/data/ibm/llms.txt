@@ -1,6 +1,6 @@
 # Atlas IBM Research — index machine-lisible de tout ce qui existe publiquement chez IBM Research
 
-> Généré le 2026-12-09 — 2429 URL (dont 2429 en anglais) sur 2 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-10 — 2428 URL (dont 2428 en anglais) sur 1 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -223,20 +223,22 @@
 
 ## research.ibm.com (2428 pages en anglais)
 
+- [Making 3D nanostack transistors the future of chip scaling](https://research.ibm.com/blog/making-3-d-nanostack-transistors-the-future-of-chip-scaling) — IBM’s nanostack transistor architecture builds chips up, not out. We and our strategic partners are circumventing Moore’s law for next-gen silicon.
+- [Israel](https://research.ibm.com/labs/israel) — For over 50 years, IBM Research – Israel has driven breakthroughs in AI, agentic AI, computer vision, quantum computing, security, and automation.
+- [Benevolent AI agent swarms can bend a rogue agent’s behavior](https://research.ibm.com/blog/ai-peer-pressure-swarms-of-benevolent-agents-can-bend-a-rogue-agents-behavior) — IBM researchers are investigating how AI agents themselves can help govern multi-agent systems.
 - [Algorithms](https://research.ibm.com/algorithms) — The bridge to applications
 - [Artificial Intelligence](https://research.ibm.com/artificial-intelligence) — We’re inventing what’s next in AI research. Explore our recent work, access unique toolkits, and discover the breadth of topics that matter to us.
 - [Dynamic short convolutions: a new primitive for transformers](https://research.ibm.com/blog/dynamic-short-convolutions-a-new-primitive-for-transformers) — This new lightweight primitive for Transformers can yield a 1.33x to 1.60x compute advantage over standard models with relatively little training overhead.
 - [How MEMS inertial sensors can rival GPS](https://research.ibm.com/blog/how-mems-inertial-sensors-can-rival-gps) — A breakthrough in self-calibration technology is revitalizing an old form of navigation.
 - [How icephobic surface coatings keep machines running](https://research.ibm.com/blog/how-next-gen-icephobic-surface-coatings-keep-machines-running) — Materials that protect against ice are more effective and durable than ever, opening up new use cases.
 - [IBM is open sourcing CoFrNets](https://research.ibm.com/blog/ibm-is-open-sourcing-cofrnets) — Researchers can now explore continued fraction networks, with applications in generative modeling and beyond.
-- [Making 3D nanostack transistors the future of chip scaling](https://research.ibm.com/blog/making-3-d-nanostack-transistors-the-future-of-chip-scaling) — IBM’s nanostack transistor architecture builds chips up, not out. We and our strategic partners are circumventing Moore’s law for next-gen silicon.
+- [Remembering Paul Horn, who helped shape modern computing](https://research.ibm.com/blog/remembering-paul-horn-who-helped-shape-the-future-of-computing) — The former IBM Research Director championed breakthroughs in semiconductors, supercomputing and AI, and changed how lab discoveries became products. He was 80.
 - [Terramind: the new generative AI model for Earth observation](https://research.ibm.com/blog/terramind-esa-earth-observation-model) — The new foundation model from IBM and the ESA combines insights from nine types of Earth observation data to provide an intuitive understanding of our planet.
 - [Africa](https://research.ibm.com/labs/africa) — IBM Research – Africa, in Kenya and South Africa, develops technology for water, agriculture, health care, financial inclusion, energy, and more.
 - [Albany](https://research.ibm.com/labs/albany) — IBM Research – Albany in New York’s Tech Valley leads advanced semiconductor research, from chips beyond 2 nm to High NA EUV lithography.
 - [Cambridge](https://research.ibm.com/labs/cambridge) — IBM Research – Cambridge in Kendall Square invents next-generation AI behind IBM products like watsonx, alongside the MIT-IBM Computing Research Lab.
 - [India](https://research.ibm.com/labs/india) — IBM Research – India, in Bengaluru and Gurgaon since 1998, advances hybrid cloud, AI, climate and sustainability, and quantum computing applications.
 - [Ireland](https://research.ibm.com/labs/ireland) — IBM Research – Ireland in Dublin, founded in 2011, delivers innovations in AI, security, hybrid cloud, and quantum computing with European partners.
-- [Israel](https://research.ibm.com/labs/israel) — For over 50 years, IBM Research – Israel has driven breakthroughs in AI, agentic AI, computer vision, quantum computing, security, and automation.
 - [Japan](https://research.ibm.com/labs/japan) — IBM Research – Japan advances foundation models, digital health, accessibility, quantum, and semiconductors.
 - [Malibu](https://research.ibm.com/labs/malibu) — IBM Research – Malibu, on a historic campus overlooking the Pacific Ocean, pushes the frontier of sensors, materials, and quantum technology.
 - [Silicon Valley](https://research.ibm.com/labs/silicon-valley) — IBM Research – Silicon Valley pioneers breakthroughs in AI and machine learning, hybrid cloud, quantum computing, security, and storage.
@@ -246,7 +248,6 @@
 - [Quantum](https://research.ibm.com/quantum-computing) — The operating system of the universe. IBM Research is driving breakthroughs in quantum.
 - [Semiconductors](https://research.ibm.com/semiconductors) — We’re inventing what’s next in semiconductor research. Explore our recent work, access unique toolkits, and discover the breadth of topics that matter to us.
 - [Sensing](https://research.ibm.com/sensing) — The world perceived with computing
-- [Remembering Paul Horn, who helped shape modern computing](https://research.ibm.com/blog/remembering-paul-horn-who-helped-shape-the-future-of-computing) — The former IBM Research Director championed breakthroughs in semiconductors, supercomputing and AI, and changed how lab discoveries became products. He was 80.
 - [How we get to 1 nanometer chips and beyond](https://research.ibm.com/blog/1nm-chips-vtfet-ruthenium) — At this year’s IEDM conference, we lay the groundwork for a near future where semiconductors with nodes at 1nm and smaller are possible.
 - [Albany is where tomorrow’s computer chips are being designed](https://research.ibm.com/blog/albany-semiconductor-research-ibm) — To meet semiconductor shortage, researchers in Albany, NY, are coming up with new ways to design and test the computer chips of tomorrow.
 - [How atomic clocks keep time](https://research.ibm.com/blog/how-atomic-clocks-keep-time) — And here’s how researchers are making them small enough to go anywhere.
@@ -282,8 +283,3 @@
 - [What is sample-based quantum diagonalization?](https://research.ibm.com/blog/how-to-use-sample-based-quantum-diagonalization-on-ibm-hardware) — A new video from IBM shows how quantum and classical hardware work in tandem to perform massive calculations that can help unlock materials science mysteries.
 - [Using quantum to understand the OS of the universe](https://research.ibm.com/blog/ibm-think-2026-modeling-the-universe-with-quantum-computing) — At Think 2026, IBM Research leadership emphasized that useful quantum computing is already here.
 - [Renowned mathematician Subhash Khot joins IBM Research](https://research.ibm.com/blog/subhash-khot-ibm) — At IBM Research, we’re inventing what’s next in AI, quantum computing, and hybrid cloud to shape the world ahead.
-- [TerraStackAI: Bringing Earth and space AI to Red Hat and the world](https://research.ibm.com/blog/terrastackai) — This is a companion piece to [the Red Hat blog announcing](https://www.redhat.com/en/blog/scaling-earth-and-space-ai-models-red-hat-ai-inference-server-and-red-hat-openshift-ai) enterprises can now serve Earth and space AI models on Red Hat
-
-## www.youtube.com (1 pages en anglais)
-
-- [Ibmresearch](https://www.youtube.com/ibmresearch)

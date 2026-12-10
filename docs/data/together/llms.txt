@@ -1,6 +1,6 @@
 # Atlas Together AI — index machine-lisible de tout ce qui existe publiquement chez Together AI
 
-> Généré le 2026-12-09 — 714 URL (dont 714 en anglais) sur 3 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-10 — 713 URL (dont 713 en anglais) sur 3 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -27,8 +27,12 @@
 - [Together Table: AI Leaders | Together AI](https://www.together.ai/events/together-table-ai-natives) — date inconnue — Join an invite-only dinner for engineering leaders on Sep 1, 2026 at Sorrel, San Francisco. Connect with AI Leaders and Together AI’s leadership team.
 - [Together Table: Digital natives | Together AI](https://www.together.ai/events/together-table-digital-natives) — date inconnue — An invite-only dinner for engineering leaders at digital-native companies moving to open-weight models. Aug 25, San Francisco. No panels, no pitches.
 
-## www.together.ai (712 pages en anglais)
+## www.together.ai (711 pages en anglais)
 
+- [About Us | Together AI](https://www.together.ai/about-us) — Meet the team building the AI Native Cloud. Together AI is the full-stack platform for production AI, powered by cutting-edge systems research.
+- [Compare Models: Pricing, Benchmarks & Specs | Together AI](https://www.together.ai/compare) — Compare any two models side by side: pricing, context length, benchmarks and features.
+- [Models](https://www.together.ai/models)
+- [Pricing](https://www.together.ai/pricing)
 - [Careers | Together AI](https://www.together.ai/careers) — Shape the forefront of AI at Together AI. Open roles in research, engineering, and go-to-market — join us in building the next generation of AI infrastructure.
 - [Preemptible](https://www.together.ai/gpu-clusters/preemptible)
 - [www.together.ai](https://www.together.ai/)
@@ -85,10 +89,6 @@
 - [How speech models fail](https://www.together.ai/blog/how-speech-models-fail)
 - [How to fine tune llms](https://www.together.ai/blog/how-to-fine-tune-llms)
 - [How to train your own jev](https://www.together.ai/blog/how-to-train-your-own-jev)
-- [How together ai built the worlds fastest speech to text stack](https://www.together.ai/blog/how-together-ai-built-the-worlds-fastest-speech-to-text-stack)
-- [How we do agent evals at together ai](https://www.together.ai/blog/how-we-do-agent-evals-at-together-ai)
-- [How zomato built an ai customer support bot that doubled customer satisfaction](https://www.together.ai/blog/how-zomato-built-an-ai-customer-support-bot-that-doubled-customer-satisfaction)
-- [Icml 2026](https://www.together.ai/blog/icml-2026)
 
 ## www.linkedin.com (1 pages en anglais)
 

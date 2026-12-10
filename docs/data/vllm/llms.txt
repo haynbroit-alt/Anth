@@ -1,22 +1,15 @@
 # Atlas vLLM — index machine-lisible de tout ce qui existe publiquement chez vLLM
 
-> Généré le 2026-12-09 — 317 URL (dont 317 en anglais) sur 10 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-10 — 318 URL (dont 318 en anglais) sur 10 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 - [First vLLM Conference at Ray Summit](https://vllm.ai/events/vllm-conference/2026) — date inconnue — Meet the speakers for the first vLLM Conference at Ray Summit, hosted by Inferact.
 
-## vllm.ai (283 pages en anglais)
+## vllm.ai (285 pages en anglais)
 
 - [vLLM — Fast, Memory-Efficient LLM Inference & Serving](https://vllm.ai/) — High-throughput and memory-efficient inference and serving engine for Large Language Models. Deploy AI faster with state-of-the-art performance.
-- [Contact vLLM - Get in Touch](https://vllm.ai/contact) — Contact the vLLM team for collaborations, talent pool opportunities, social media partnerships, or website feedback.
-- [vLLM Events - Meetups & Conferences](https://vllm.ai/events) — Join vLLM community events. Connect with developers, learn about the latest features, and stay engaged with the LLM inference community.
-- [First vLLM Conference at Ray Summit](https://vllm.ai/events/vllm-conference/2026) — Meet the speakers for the first vLLM Conference at Ray Summit, hosted by Inferact.
-- [vLLM Office Hours](https://vllm.ai/office-hours) — A bi-weekly livestream with vLLM committers: project updates, guest talks, and open Q&A. Includes recordings and slides from past sessions.
-- [vLLM Releases - All Versions](https://vllm.ai/releases) — Browse all vLLM releases with installation commands and release notes.
 - [Blog](https://vllm.ai/blog)
-- [12 07 mixfusion](https://vllm.ai/blog/2026-12-07-mixfusion)
-- [vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB](https://vllm.ai/blog/2026-12-07-sleep-whole-gpu) — A sleeping vLLM engine now leaves 3 MiB per GPU, down from 16,730 MiB, with sleep in 3–6 s and wake in 4–7 s after the first cycle and accuracy unchanged. Built
 - [vLLM Blog](https://vllm.ai/blog/archive) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
 - [vLLM Blog](https://vllm.ai/blog/tags) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
 - [vLLM Blog](https://vllm.ai/blog/tags/NVIDIA) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
@@ -68,6 +61,13 @@
 - [vLLM Blog](https://vllm.ai/blog/tags/kv-cache) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
 - [vLLM Blog](https://vllm.ai/blog/tags/kv_cache) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
 - [vLLM Blog](https://vllm.ai/blog/tags/large-scale-serving) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/learning) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/llm-compressor) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/long-context) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/mamba) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/minimax) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/mixture-of-models) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/model) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
 
 ## discuss.vllm.ai (1 pages en anglais)
 
@@ -80,7 +80,7 @@
 - [Supported Models - vLLM](https://docs.vllm.ai/en/latest/models/supported_models.html)
 - [Overview - vLLM Hardware Plugin for Intel® Gaudi®](https://docs.vllm.ai/projects/gaudi)
 
-## github.com (23 pages en anglais)
+## github.com (22 pages en anglais)
 
 - [Vllm mlu](https://github.com/Cambricon/vllm-mlu)
 - [VLLM Kunlun](https://github.com/baidu/vLLM-Kunlun)
@@ -102,7 +102,6 @@
 - [Contributors](https://github.com/vllm-project/vllm/graphs/contributors)
 - [Issues](https://github.com/vllm-project/vllm/issues)
 - [Releases](https://github.com/vllm-project/vllm/releases)
-- [V0.34.0](https://github.com/vllm-project/vllm/releases/tag/v0.34.0)
 - [V0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0)
 - [Stargazers](https://github.com/vllm-project/vllm/stargazers)
 

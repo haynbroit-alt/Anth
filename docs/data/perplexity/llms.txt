@@ -1,36 +1,52 @@
 # Atlas Perplexity — index machine-lisible de tout ce qui existe publiquement chez Perplexity
 
-> Généré le 2026-12-09 — 29992 URL (dont 2002 en anglais) sur 13 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-10 — 30250 URL (dont 2015 en anglais) sur 13 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## www.perplexity.ai (1755 pages en anglais)
+## www.perplexity.ai (1767 pages en anglais)
 
+- [AI recruiting teammate for Ashby or Greenhouse | Perplexity](https://www.perplexity.ai/hub/use-cases/create-a-recruiting-and-sourcing-teammate) — Set up a teammate to read Ashby or Greenhouse applications, shortlist candidates and draft interview notes for approval.
+- [Introducing the browser in the agent api](https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api)
+- [What Are MCP Resources? Components, Types & Methods](https://www.perplexity.ai/hub/blog/mcp-resources) — Learn what MCP resources are, how they differ from tools and prompts, their protocol methods, and when to use them.
 - [Search API: Real-Time Web Search for AI | Perplexity](https://www.perplexity.ai/api-platform/search-api) — Perplexity’s Search APIs find, read, and monitor the live web, and look back to past dates. Ranked results, full page content, and change alerts for AI agents.
 - [Always-on defense with Perplexity Teammates](https://www.perplexity.ai/hub/blog/always-on-defense-with-perplexity-teammates) — Security Teammates investigate alerts, draft containment plans, and prepare tested fixes across a team's existing tools.
 - [Teammates now work together, and with your whole team](https://www.perplexity.ai/hub/blog/multiplayer-teammates) — Bring colleagues and multiple Perplexity Teammates into one shared Project to edit deliverables and move work forward.
 - [What Is a Non-Human Identity (NHI)? How to Govern It](https://www.perplexity.ai/hub/blog/non-human-identity) — Learn what a non-human identity (NHI) is, why NHIs are the #1 identity threat, and how to govern them in four steps.
+- [How NVIDIA keeps its competitive edge with Perplexity](https://www.perplexity.ai/hub/customers/nvidia) — NVIDIA uses Perplexity Enterprise to raise product-mapping accuracy to 99% and cut leadership report prep to minutes.
+- [Perplexity Enterprise for Education](https://www.perplexity.ai/hub/solutions/education) — Give students and faculty campuswide access to Perplexity. Students build research skills they'll use well beyond graduation, and faculty can trace every answer back to where it came from.
+- [AI in Healthcare: Use Cases, Examples, and Tools | Perplexity Enterprise](https://www.perplexity.ai/hub/solutions/healthcare) — How AI is used in healthcare: from literature review and clinical research to regulatory monitoring and real-world evidence. See how healthcare and life sciences teams use Perplexity's cited answer engine.
+- [Legal AI tools | Perplexity Enterprise](https://www.perplexity.ai/hub/solutions/legal) — Legal AI tools for research, contract review, regulatory monitoring, and client briefings. Every answer cited to the ruling, regulation, or filing it came from.
+- [AI Marketing: Tools, Use Cases, and How Teams Actually Use It | Perplexity](https://www.perplexity.ai/hub/solutions/marketing) — How marketing teams use AI for market research, competitor analysis, campaign briefs, and customer sentiment. With cited sources you can check. See the workflows and tools inside Perplexity Enterprise.
+- [AI for Sales: Tools, Use Cases, and Workflows | Perplexity Enterprise](https://www.perplexity.ai/hub/solutions/sales) — How sales teams use AI for prospect research, account intelligence, call prep, and proposals. With cited answers reps can verify before the meeting. Connects to Salesforce, HubSpot, Gong, and Outreach.
+- [Perplexity for tech](https://www.perplexity.ai/hub/solutions/tech) — A team of agents for every team
 - [Vet bug bounty reports with a Teammate | Perplexity](https://www.perplexity.ai/hub/use-cases/create-a-bug-bounty-triage-engineer-teammate) — Set up a Bug Bounty Triage Engineer Teammate to check scope and duplicates, map code, and draft replies for review.
 - [Rank reachable cloud exposures with a Teammate | Perplexity](https://www.perplexity.ai/hub/use-cases/create-a-cloud-security-engineer-teammate) — Set up a Cloud Security Engineer Teammate to pinpoint reachable cloud exposures and draft exact fixes for approval.
 - [Track compliance controls with a Teammate | Perplexity](https://www.perplexity.ai/hub/use-cases/create-a-compliance-engineer-teammate) — Set up a Compliance Engineer Teammate to trace failing controls, organize audit evidence, and draft fixes for review.
 - [Check CVEs against shipped code with a Teammate | Perplexity](https://www.perplexity.ai/hub/use-cases/create-a-dependency-security-engineer-teammate) — Set up a Dependency Security Engineer Teammate to assess reachable CVEs and recommend minimal safe upgrades for review.
 - [Answer security questionnaires with a Teammate | Perplexity](https://www.perplexity.ai/hub/use-cases/create-a-grc-analyst-teammate) — Set up a GRC Analyst Teammate to draft cited security questionnaire answers and review vendor security evidence.
 - [Triage security alerts with a Teammate | Perplexity](https://www.perplexity.ai/hub/use-cases/create-a-security-triage-analyst-teammate) — Set up a Security Triage Analyst Teammate to investigate alerts, cite source evidence, and draft containment plans.
+- [Водени жигови у садржају генерисаном вјештачком интелигенцијом: како функционишу и шта доказују](https://www.perplexity.ai/sr-Cyrl-ME/hub/blog/ai-watermarking) — Сазнајте како функционишу водени жигови у тексту, сликама и видео записима генерисаним вјештачком интелигенцијом, који их алати додају и како да провјерите да ли су присутни.
+- [Непрекидна одбрана уз колеге платформе Perplexity](https://www.perplexity.ai/sr-Cyrl-ME/hub/blog/always-on-defense-with-perplexity-teammates) — Колеге за безбједност користе постојеће алате тима да истраже упозорења, израде нацрте планова за ограничавање инцидената и припреме тестиране исправке.
+- [Праћење контрола усклађености уз колегу | Perplexity](https://www.perplexity.ai/sr-Cyrl-ME/hub/use-cases/create-a-compliance-engineer-teammate) — Подесите колегу у улози инжењера за усклађеност да утврђује зашто контроле не пролазе провјеру, сређује доказе за ревизију и припрема нацрте исправки за преглед.
+- [Тријажа безбједносних упозорења уз колегу | Perplexity](https://www.perplexity.ai/sr-Cyrl-ME/hub/use-cases/create-a-security-triage-analyst-teammate) — Подесите колегу у улози аналитичара за тријажу безбједносних упозорења да испитује упозорења, наводи изворне доказе и припрема нацрте планова обуздавања инцидената.
+- [Vodeni žigovi u sadržaju generisanom veštačkom inteligencijom: kako funkcionišu i šta dokazuju](https://www.perplexity.ai/sr-Latn/hub/blog/ai-watermarking) — Saznajte kako funkcionišu vodeni žigovi u tekstu, slikama i video zapisima koje generiše veštačka inteligencija, koje ih alatke dodaju i kako da proverite da li ih sadržaj ima.
+- [Neprekidna odbrana uz kolege na platformi Perplexity](https://www.perplexity.ai/sr-Latn/hub/blog/always-on-defense-with-perplexity-teammates) — Kolege za bezbednost istražuju upozorenja, sastavljaju nacrte planova za ograničavanje širenja incidenata i pripremaju testirane ispravke u alatima koje tim već koristi.
+- [Praćenje kontrola usklađenosti uz kolegu | Perplexity](https://www.perplexity.ai/sr-Latn/hub/use-cases/create-a-compliance-engineer-teammate) — Podesite kolegu u ulozi inženjera za usklađenost da istražuje zašto kontrole ne prolaze provere, organizuje dokaze za reviziju i priprema nacrte ispravki za pregled.
+- [Trijaža bezbednosnih upozorenja uz kolegu | Perplexity](https://www.perplexity.ai/sr-Latn/hub/use-cases/create-a-security-triage-analyst-teammate) — Podesite kolegu u ulozi analitičara za trijažu bezbednosnih upozorenja da istražuje upozorenja, navodi izvorne dokaze i priprema nacrte planova za obuzdavanje incidenata.
+- [AI watermarking: how it works and what it proves](https://www.perplexity.ai/hub/blog/ai-watermarking) — Learn how AI watermarking works for text, images, and video, which AI tools add watermarks, and how to check for them.
 - [Context API extracts full context from any web page](https://www.perplexity.ai/hub/blog/context-api-extracts-full-context-from-any-web-page) — Use Perplexity Context API to give AI agents clean Markdown, links, and relevant passages from cached or live web pages.
 - [How Perplexity defends at machine speed](https://www.perplexity.ai/hub/blog/how-perplexity-defends-at-machine-speed) — Perplexity uses agents to triage alerts, patch vulnerabilities, and contain threats with human approval.
-- [How NVIDIA keeps its competitive edge with Perplexity](https://www.perplexity.ai/hub/customers/nvidia) — NVIDIA uses Perplexity Enterprise to raise product-mapping accuracy to 99% and cut leadership report prep to minutes.
+- [Pre-built teammates get work started faster](https://www.perplexity.ai/hub/blog/pre-built-teammates-get-work-started-faster) — Perplexity's pre-built Teammates include workflows, schedules, and approval rules, so teams can hand off recurring work.
 - [Perplexity for IT](https://www.perplexity.ai/hub/solutions/information-technology) — Resolve faster. Document better.
 - [Perplexity for Product](https://www.perplexity.ai/hub/solutions/product) — From PRD to production, with cited research at every step
-- [Perplexity for tech](https://www.perplexity.ai/hub/solutions/tech) — A team of agents for every team
 - [Context API извлачи потпун контекст са било које веб-странице](https://www.perplexity.ai/sr-Cyrl-ME/hub/blog/context-api-extracts-full-context-from-any-web-page) — Користите Perplexity Context API да агентима вјештачке интелигенције обезбиједите чист Markdown, линкове и релевантне дијелове кешираних веб-страница или страница уживо.
 - [Замрзните веб уз Perplexity Time Machine](https://www.perplexity.ai/sr-Cyrl-ME/hub/blog/freeze-the-web-with-perplexity-time-machine) — Time Machine додаје гранични датум у Search API и Context API, тако да агенти виде веб онакав какав је био, до 365 дана уназад.
 - [Како се Perplexity брани брзином машине](https://www.perplexity.ai/sr-Cyrl-ME/hub/blog/how-perplexity-defends-at-machine-speed) — Perplexity користи агенте да разврставају упозорења по приоритету, отклањају рањивости и сузбијају пријетње, уз одобрење човјека.
 - [Context API izvlači potpun kontekst sa bilo koje veb-stranice](https://www.perplexity.ai/sr-Latn/hub/blog/context-api-extracts-full-context-from-any-web-page) — Koristite Perplexity Context API da biste AI agentima pružili čist Markdown, linkove i relevantne odlomke sa keširanih veb-stranica ili stranica uživo.
 - [Zamrznite veb uz Perplexity Time Machine](https://www.perplexity.ai/sr-Latn/hub/blog/freeze-the-web-with-perplexity-time-machine) — Time Machine dodaje datumsku granicu u Search API i Context API, tako da agenti vide veb kakav je bio, do 365 dana unazad.
 - [Kako se Perplexity brani brzinom mašine](https://www.perplexity.ai/sr-Latn/hub/blog/how-perplexity-defends-at-machine-speed) — Perplexity koristi agente za trijažu upozorenja, otklanjanje ranjivosti i obuzdavanje pretnji uz ljudsko odobrenje.
-- [AI watermarking: how it works and what it proves](https://www.perplexity.ai/hub/blog/ai-watermarking) — Learn how AI watermarking works for text, images, and video, which AI tools add watermarks, and how to check for them.
-- [Pre-built teammates get work started faster](https://www.perplexity.ai/hub/blog/pre-built-teammates-get-work-started-faster) — Perplexity's pre-built Teammates include workflows, schedules, and approval rules, so teams can hand off recurring work.
 - [Deterministic AI: Definitions, Limits, and LLM Consistency](https://www.perplexity.ai/hub/blog/deterministic-ai) — Learn what deterministic AI is, how it differs from probabilistic AI, its limits, and how close LLMs can get.
 - [Apollo drives 46% more booked meetings with Perplexity](https://www.perplexity.ai/hub/customers/apollo) — Book more meetings
 - [How Blood Run Fishing cut $100K in ad waste with Perplexity](https://www.perplexity.ai/hub/customers/blood-run-fishing) — Blood Run Fishing unified its Shopify, ad, and analytics data with Perplexity Computer and cut $100K in wasted ad spend.
@@ -51,51 +67,40 @@
 - [Gunderson Dettmer проширује обим правних истраживања уз Perplexity](https://www.perplexity.ai/sr-Cyrl-ME/hub/customers/gunderson) — Откријте како истраживања вођена вјештачком интелигенцијом помажу адвокатима Gunderson-а да пруже брже и информисаније савјете клијентима.
 - [Inteleos постиже 95% брже токове рада уз Perplexity](https://www.perplexity.ai/sr-Cyrl-ME/hub/customers/inteleos) — Откријте како је Inteleos убрзао писање медицинских испита и побољшао токове рада у истраживању за више од 115 чланова тима.
 - [Како IVP удвостручује продуктивност уз Perplexity Enterprise](https://www.perplexity.ai/sr-Cyrl-ME/hub/customers/ivp) — Откријте како је венчр компанија убрзала инвестиционо истраживање 2 пута уз 100% усвајање Perplexity-ја у 5 тимова.
-- [Како је Ламбда удвостручила продуктивност са Perplexity Enterprise-ом](https://www.perplexity.ai/sr-Cyrl-ME/hub/customers/lambda) — Откријте како је платформа за рачунање са вештачком интелигенцијом за програмере уштедела 475+ сати и удвостручила брзину садржаја у 15+ тимова.
-- [Latham & Watkins користи Perplexity Enterprise да остане испред](https://www.perplexity.ai/sr-Cyrl-ME/hub/customers/latham-watkins) — Откријте како истраживачки тим Tactical Opportunities фирме Latham производи висококвалитетне тржишне увиде брже користећи Perplexity
-- [Како су PayPal тимови постали ефикаснији уз Perplexity AI](https://www.perplexity.ai/sr-Cyrl-ME/hub/customers/paypal) — Откријте како је PayPal убрзао усвајање вјештачке интелигенције од повјерења са Perplexity Enterprise
-- [Ramp убрзава GTM са Perplexity Enterprise](https://www.perplexity.ai/sr-Cyrl-ME/hub/customers/ramp) — Сазнајте како Ramp убрзава међуфункционалне GTM токове рада користећи Perplexity.
-- [Perplexity Computer ослобађа тим компаније Rho састанака](https://www.perplexity.ai/sr-Cyrl-ME/hub/customers/rho) — Тим за производ компаније Rho смањио је вријеме састанака за 90% и уштедио 120 сати уз Perplexity Computer
-- [Како је RUANI уз Perplexity Computer повећао имејл конверзије пет пута](https://www.perplexity.ai/sr-Cyrl-ME/hub/customers/ruani) — Оснивач компаније RUANI повећао је конверзије директне продаје потрошачима пет пута путем имејла и уз Perplexity Computer штеди 10.000 долара мјесечно.
-- [Америчка антидопинг агенција шири примјену вјештачке интелигенције уз Perplexity Enterprise](https://www.perplexity.ai/sr-Cyrl-ME/hub/customers/usada) — Сазнајте како је USADA постигла усвајање вјештачке интелигенције од 93% у више од 8 тимова и уштедјела преко 150 сати користећи безбедну платформу Perplexity.
-- [Woven Health Collective прилагођава вјештачку интелигенцију уз Perplexity](https://www.perplexity.ai/sr-Cyrl-ME/hub/customers/woven-health-collective) — Сазнајте како запослени у агенцији за комуникације унапређују науку користећи Perplexity за поуздано научно истраживање.
-- [Deterministička veštačka inteligencija: definicije, ograničenja i doslednost velikih jezičkih modela](https://www.perplexity.ai/sr-Latn/hub/blog/deterministic-ai) — Saznajte šta je deterministička veštačka inteligencija, po čemu se razlikuje od probabilističke, koja su joj ograničenja i koliko joj se veliki jezički modeli mogu približiti.
-- [Apollo ostvaruje 46% više zakazanih sastanaka uz Perplexity](https://www.perplexity.ai/sr-Latn/hub/customers/apollo) — Zakažite više sastanaka
-- [Kako je Blood Run Fishing uz Perplexity smanjio uzaludne troškove oglašavanja za 100.000 dolara](https://www.perplexity.ai/sr-Latn/hub/customers/blood-run-fishing) — Blood Run Fishing je uz Perplexity Computer objedinio podatke iz Shopify-ja, oglasa i analitike i smanjio uzaludno potrošen budžet za oglase za 100.000 dolara.
-- [Gunderson Dettmer širi pravno istraživanje uz Perplexity](https://www.perplexity.ai/sr-Latn/hub/customers/gunderson) — Otkrijte kako istraživanje potpomognuto veštačkom inteligencijom pomaže advokatima kancelarije Gunderson da pruže brže i informisanije savete klijentima.
-- [Inteleos ostvaruje 95% brže radne procese uz Perplexity](https://www.perplexity.ai/sr-Latn/hub/customers/inteleos) — Otkrijte kako je Inteleos ubrzao pisanje medicinskih ispite i unapredio radne procese istraživanja za 115+ članova tima.
-- [Kako IVP udvostručuje produktivnost uz Perplexity Enterprise](https://www.perplexity.ai/sr-Latn/hub/customers/ivp) — Otkrijte kako je firma rizičnog kapitala ubrzala istraživanje investicija 2 puta uz 100% usvajanje Perplexity-ja u 5 timova.
-- [Kako je Lambda udvostručila produktivnost uz Perplexity Enterprise](https://www.perplexity.ai/sr-Latn/hub/customers/lambda) — Otkrijte kako je platforma za računarstvo veštačke inteligencije za programere uštedela 475+ sati i udvostručila brzinu sadržaja u 15+ timova.
-- [Latham & Watkins koristi Perplexity Enterprise da ostane ispred](https://www.perplexity.ai/sr-Latn/hub/customers/latham-watkins) — Otkrijte kako istraživački tim za taktičke prilike firme Latham proizvodi visokokvalitetne tržišne uvide brže koristeći Perplexity
 
-## docs.perplexity.ai (212 pages en anglais)
+## docs.perplexity.ai (213 pages en anglais)
 
+- [Effort](https://docs.perplexity.ai/docs/agent-api/effort)
+- [Prompt Caching - Perplexity](https://docs.perplexity.ai/docs/agent-api/prompt-caching) — Reuse long prompt prefixes across Agent API requests, understand cache read and cache write billing, and control which prefixes are cached.
+- [Quickstart](https://docs.perplexity.ai/docs/agent-api/quickstart)
+- [Code Mode - Perplexity](https://docs.perplexity.ai/docs/agent-api/tools/code-mode) — Let the model write JavaScript programs that call your Agent API tools.
+- [Tools overview - Perplexity](https://docs.perplexity.ai/docs/agent-api/tools/overview) — The tools an Agent API run can call - Perplexity-hosted built-in tools, remote MCP servers, and your own custom functions - and where to go for each.
+- [People Search - Perplexity](https://docs.perplexity.ai/docs/agent-api/tools/people-search) — Search for professionals, employees, and people using People Search in the Agent API
+- [Decisions - Perplexity](https://docs.perplexity.ai/docs/decisions/decisions) — Decision models that answer questions about text and images with probabilities, and rerank search results.
+- [Models](https://docs.perplexity.ai/docs/orchestrator/models)
+- [Changelog](https://docs.perplexity.ai/docs/resources/changelog)
+- [Perplexity Search API - Perplexity](https://docs.perplexity.ai/docs/search/quickstart) — Send a query to POST /search and get ranked web results as JSON: title, URL, extracted page text, and dates for each result.
+- [Browser - Perplexity](https://docs.perplexity.ai/docs/agent-api/tools/browser) — Let the model operate a web browser to open pages, read them, click, type, and download files.
+- [Models](https://docs.perplexity.ai/docs/agent-api/models)
 - [Search the web - Perplexity](https://docs.perplexity.ai/api-reference/search-post) — POST /search returns ranked web results for one query or up to five queries, with title, URL, extracted text, and dates for each result.
 - [How to migrate from Sonar - Perplexity](https://docs.perplexity.ai/docs/agent-api/migrate-from-sonar/how-to) — Move a Sonar chat completions integration to the Agent API, including requests, responses, search, effort levels, async runs, and parameter mappings.
 - [Migrate from Sonar to the Agent API - Perplexity](https://docs.perplexity.ai/docs/agent-api/migrate-from-sonar/overview) — The Agent API represents a major upgrade of Sonar Chat Completions, bringing added configuration and powerful agentic primitives to your AI applications.
 - [Formats and freshness](https://docs.perplexity.ai/docs/context/formats-and-freshness)
 - [AWS Marketplace - Perplexity](https://docs.perplexity.ai/docs/resources/aws-marketplace) — Subscribe to the Perplexity API Platform through AWS Marketplace for consolidated billing and enterprise procurement.
-- [Changelog](https://docs.perplexity.ai/docs/resources/changelog)
 - [How Search Works - Perplexity](https://docs.perplexity.ai/docs/search/overview) — What a Search API request does: how results and snippets are built, how several queries share one result list, the search types, request limits, errors, and when to use the Agent API instead.
-- [Perplexity Search API - Perplexity](https://docs.perplexity.ai/docs/search/quickstart) — Send a query to POST /search and get ranked web results as JSON: title, URL, extracted page text, and dates for each result.
 - [Create Chat Completion - Perplexity](https://docs.perplexity.ai/api-reference/gateway-chat-completions-post) — Send a conversation to any Orchestrator API model using the OpenAI Chat Completions schema. Set stream: true to receive server-sent events; add stream_options: {"include_usage": true} to get token usage in the final chunk.
 - [Create Message - Perplexity](https://docs.perplexity.ai/api-reference/gateway-messages-post) — Send a conversation to any Orchestrator API model using the Anthropic Messages schema. Set stream: true to receive server-sent events. Authenticate with your Perplexity API key in Authorization: Bearer or in the Anthropic SDK's default x-ap
 - [Gateway responses post](https://docs.perplexity.ai/api-reference/gateway-responses-post)
 - [Analytics API - Perplexity](https://docs.perplexity.ai/docs/admin/computer-analytics-api) — Query your organization's Perplexity usage analytics programmatically with a free, org-scoped API key
 - [Model Fallback - Perplexity](https://docs.perplexity.ai/docs/agent-api/model-fallback) — Specify multiple models in a fallback chain for higher availability and automatic failover.
-- [Models](https://docs.perplexity.ai/docs/agent-api/models)
 - [Output control](https://docs.perplexity.ai/docs/agent-api/output-control)
 - [Pricing](https://docs.perplexity.ai/docs/getting-started/pricing)
 - [Orchestrator API FAQ - Perplexity](https://docs.perplexity.ai/docs/orchestrator/faq) — Answers to common questions about Orchestrator API keys, model access, reasoning output, and request errors.
-- [Models](https://docs.perplexity.ai/docs/orchestrator/models)
 - [Routing & Reliability - Perplexity](https://docs.perplexity.ai/docs/orchestrator/routing-and-reliability) — How the Orchestrator API picks a model for each request with perplexity/auto, how it picks a deployment for that model, and what happens when a deployment fails.
 - [Define the run - Perplexity](https://docs.perplexity.ai/docs/agent-api/building-agents/define-the-run) — Configure the agent run: start from an effort level, then customize the system prompt, the loop bound, and the model.
-- [Effort](https://docs.perplexity.ai/docs/agent-api/effort)
-- [Quickstart](https://docs.perplexity.ai/docs/agent-api/quickstart)
 - [Skills - Perplexity](https://docs.perplexity.ai/docs/agent-api/skills) — Give the agent on-demand domain expertise with built-in, inline, and custom skills.
 - [Working with Files - Perplexity](https://docs.perplexity.ai/docs/agent-api/working-with-files) — Send documents to the Agent API, continue a conversation about them, and download files produced by the agent.
 - [Score pages with criteria - Perplexity](https://docs.perplexity.ai/docs/context/criteria) — Add yes or no questions to a Context API request. A decision model answers them for each fetched page, so you can filter pages before your model reads them.
-- [Decisions - Perplexity](https://docs.perplexity.ai/docs/decisions/decisions) — Decision models that answer questions about text and images with probabilities, and rerank search results.
 - [Reasoning & Caching - Perplexity](https://docs.perplexity.ai/docs/orchestrator/reasoning-and-caching) — Set reasoning effort, carry reasoning across turns, cache prompts, and read reasoning and cached tokens in each Orchestrator API request format.
 - [Time Machine - Perplexity](https://docs.perplexity.ai/docs/search/time-machine) — Search the web as of a past time with snapshot_as_of on the Search API, then read the same pages at that time with the Context API.
 - [Background Mode - Perplexity](https://docs.perplexity.ai/docs/agent-api/background-mode) — Run long agentic tasks asynchronously — submit with background, poll by response id, stream, reconnect, and cancel.
@@ -107,14 +112,12 @@
 - [Conversation state - Perplexity](https://docs.perplexity.ai/docs/agent-api/conversation-state) — Continue an Agent API conversation across turns, either by replaying input yourself or by pointing at a completed prior response.
 - [Image Attachments - Perplexity](https://docs.perplexity.ai/docs/agent-api/image-attachments) — Learn how to upload and analyze images using base64 encoding or HTTPS URLs
 - [Openai compatibility](https://docs.perplexity.ai/docs/agent-api/openai-compatibility)
-- [Prompt Caching - Perplexity](https://docs.perplexity.ai/docs/agent-api/prompt-caching) — Reuse long prompt prefixes across Agent API requests, understand cache read and cache write billing, and control which prefixes are cached.
 - [Prompt guide](https://docs.perplexity.ai/docs/agent-api/prompt-guide)
 - [Connectors - Perplexity](https://docs.perplexity.ai/docs/agent-api/tools/connectors) — Connect services or bring your own MCP server to your Project, then use them by connector ID in Agent API requests.
 - [Custom Functions - Perplexity](https://docs.perplexity.ai/docs/agent-api/tools/custom-functions) — Define a custom function, execute model-requested calls in your code, and return each result to the Agent API.
 - [Fetch URL Content - Perplexity](https://docs.perplexity.ai/docs/agent-api/tools/fetch-url-content) — Fetch and extract content from specific URLs in the Agent API.
 - [Finance Search - Perplexity](https://docs.perplexity.ai/docs/agent-api/tools/finance-search) — Retrieve structured financial and market data in the Agent API.
 - [Mcp](https://docs.perplexity.ai/docs/agent-api/tools/mcp)
-- [People Search - Perplexity](https://docs.perplexity.ai/docs/agent-api/tools/people-search) — Search for professionals, employees, and people using People Search in the Agent API
 - [Sandbox - Perplexity](https://docs.perplexity.ai/docs/agent-api/tools/sandbox) — Execute code in isolated containers from inside an Agent API request.
 - [Web Search - Perplexity](https://docs.perplexity.ai/docs/agent-api/tools/web-search) — Search the web from the Agent API with filters, search configurations, pricing, parameters, and response fields.
 - [Academic and Scholarly Search - Perplexity](https://docs.perplexity.ai/docs/cookbook/articles/academic-search/README) — Use the Agent API's domain filtering to restrict search to academic sources, extract DOIs and paper metadata, build citation chains, and create research summaries with proper attribution
@@ -127,9 +130,6 @@
 - [README](https://docs.perplexity.ai/docs/cookbook/examples/agent-api-regression-testing/README)
 - [Agent Research Assistant - Perplexity](https://docs.perplexity.ai/docs/cookbook/examples/agent-research-assistant/README) — A CLI tool that uses Perplexity's Agent API with the medium effort level to conduct multi-step web research and produce structured reports
 - [README](https://docs.perplexity.ai/docs/cookbook/examples/batch-api-company-enrichment/README)
-- [Competitor Buzz Tracker - Perplexity](https://docs.perplexity.ai/docs/cookbook/examples/competitor-buzz-tracker/README) — Turn a basket of searches and keyword rules into a one-page share-of-voice chart (PDF) with two chained Agent API requests. The first searches and counts inside the sandbox and returns a structured-output JSON contract. The second renders t
-- [Screen fetched pages for prompt injection - Perplexity](https://docs.perplexity.ai/docs/cookbook/examples/context-api-prompt-injection/README) — Request prompt injection scores with Context API criteria, then use your own cutoff to route fetched pages.
-- [README](https://docs.perplexity.ai/docs/cookbook/examples/decisions-api-action-gate/README)
 
 ## research.perplexity.ai (9 pages en anglais)
 

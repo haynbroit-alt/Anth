@@ -1,24 +1,25 @@
 # Atlas Cohere — index machine-lisible de tout ce qui existe publiquement chez Cohere
 
-> Généré le 2026-12-09 — 2135 URL (dont 1048 en anglais) sur 10 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-10 — 2136 URL (dont 1049 en anglais) sur 10 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
-- [NeurIPS 2026](https://cohere.com/events/neurips-2026) — date inconnue — Cohere will be at NeurIPS, a major conference where people share the latest research and developments in AI and machine learning.
 - [Neurips 2026](https://cohere.com/de/events/neurips-2026) — date inconnue
+- [NeurIPS 2026](https://cohere.com/events/neurips-2026) — date inconnue — Cohere will be at NeurIPS, a major conference where people share the latest research and developments in AI and machine learning.
 - [Neurips 2026](https://cohere.com/fr/events/neurips-2026) — date inconnue
-- [Neurips 2026](https://cohere.com/ko/events/neurips-2026) — date inconnue
 - [Neurips 2026](https://cohere.com/ja/events/neurips-2026) — date inconnue
+- [Neurips 2026](https://cohere.com/ko/events/neurips-2026) — date inconnue
 
-## cohere.com (725 pages en anglais)
+## cohere.com (726 pages en anglais)
 
+- [How coheres ai helps lemy support frontline workers](https://cohere.com/blog/how-coheres-ai-helps-lemy-support-frontline-workers)
+- [Transcribe | Cohere](https://cohere.com/transcribe) — Transcribe converts your business audio data into precise text for search, analytics, and automation.
+- [Recovery, Transfer and Forgetting with On-Policy Distillation](https://cohere.com/research/papers/recovery-transfer-and-forgetting-with-on-policy-distillation-2026-12-08) — On-policy distillation (OPD) is a crucial part of modern language model post-training, allowing practitioners to combine multiple experts into a single mod
 - [Transcribe 2](https://cohere.com/blog/transcribe-2)
 - [NeurIPS 2026](https://cohere.com/events/neurips-2026) — Cohere will be at NeurIPS, a major conference where people share the latest research and developments in AI and machine learning.
 - [Cohere Transcribe 2.0: robust speech recognition with timestamps](https://cohere.com/research/papers/cohere-transcribe-2-0-robust-speech-recognition-with-timestamps-2026-12-07) — We introduce cohere-transcribe-2.0, a family of two open automatic speech recognition (ASR) models with 2B and 0.5B parameters, supporting 14 languages and
 - [Enterprise Open Source AI Models | Cohere](https://cohere.com/models-overview) — Explore Cohere’s enterprise AI models, from frontier generative models to multilingual and search solutions built for scalable AI applications.
-- [Transcribe | Cohere](https://cohere.com/transcribe) — Transcribe converts your business audio data into precise text for search, analytics, and automation.
 - [CREF: Forecasting Benchmarks for the Age of Agents](https://cohere.com/research/papers//research/papers/cref-forecasting-benchmarks-for-the-age-of-agents-2026-12-04) — Traditional forecasting evaluations relying on static historical data are fundamentally incompatible with modern AI advances. Even for standard time series
-- [How coheres ai helps lemy support frontline workers](https://cohere.com/blog/how-coheres-ai-helps-lemy-support-frontline-workers)
 - [10 Ways C4AI Is Making an Impact, Two Years After Launching](https://cohere.com/blog/10-ways-c4ai-is-making-an-impact-two-years-after-launching) — Enterprise AI company Cohere celebrates the two-year anniversary of Cohere For AI, its non-profit research lab, and highlights its many accomplishments.
 - [Advantage of AI in Business: How Enterprises Win | Cohere](https://cohere.com/blog/advantage-of-ai-in-business) — Discover the key advantages of AI in business for enterprise leaders—from boosting productivity to driving competitive growth. A guide for the C-suite.
 - [Agentic Workflows | Cohere](https://cohere.com/blog/agentic-workflows) — Learn what agentic workflows are, how they move work from request to outcome, and how enterprises can use them to automate complex processes with control, oversight, and security.
@@ -71,7 +72,6 @@
 - [AI Security: Deploying Enterprise AI Securely | Cohere](https://cohere.com/blog/enterprise-ai-security-deploying-llm-applications-safely) — Learn what enterprise AI security means, why it matters, what secure deployment requires, and the vulnerabilities enterprises should understand.
 - [Enterprise generative ai tools](https://cohere.com/blog/enterprise-generative-ai-tools)
 - [Exploring AI in Education with Cohere Grants | Cohere](https://cohere.com/blog/exploring-ai-in-education) — See how Cohere's Catalyst Grants are helping students become AI builders and explore the future of AI in education.
-- [Modernizing FOI Systems with AI Agents | Cohere](https://cohere.com/blog/foi-systems-with-ai-agents) — Modernize FOI request systems with AI. Learn how AI agents can help public-sector teams reduce manual work, improve responsiveness, and preserve oversight.
 
 ## docs.cohere.com (315 pages en anglais)
 

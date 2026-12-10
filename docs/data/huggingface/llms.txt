@@ -1,34 +1,41 @@
 # Atlas Hugging Face — index machine-lisible de tout ce qui existe publiquement chez Hugging Face
 
-> Généré le 2026-12-09 — 1048 URL (dont 1048 en anglais) sur 7 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-10 — 1053 URL (dont 1053 en anglais) sur 7 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## huggingface.co (1042 pages en anglais)
+## huggingface.co (1047 pages en anglais)
 
 - [Chat UI · Hugging Face](https://huggingface.co/docs/chat-ui) — We’re on a journey to advance and democratize artificial intelligence through open source and open science.
 - [Datasets · Hugging Face](https://huggingface.co/docs/datasets) — We’re on a journey to advance and democratize artificial intelligence through open source and open science.
-- [Diffusers · Hugging Face](https://huggingface.co/docs/diffusers) — We’re on a journey to advance and democratize artificial intelligence through open source and open science.
 - [Hugging Face Hub documentation · Hugging Face](https://huggingface.co/docs/hub) — We’re on a journey to advance and democratize artificial intelligence through open source and open science.
 - [🤗 Hub client library · Hugging Face](https://huggingface.co/docs/huggingface_hub) — We’re on a journey to advance and democratize artificial intelligence through open source and open science.
+- [Inference Providers · Hugging Face](https://huggingface.co/docs/inference-providers) — We’re on a journey to advance and democratize artificial intelligence through open source and open science.
 - [Kernels · Hugging Face](https://huggingface.co/docs/kernels) — We’re on a journey to advance and democratize artificial intelligence through open source and open science.
 - [LeRobot · Hugging Face](https://huggingface.co/docs/lerobot) — We’re on a journey to advance and democratize artificial intelligence through open source and open science.
 - [🤗 Optimum Intel · Hugging Face](https://huggingface.co/docs/optimum-intel) — We’re on a journey to advance and democratize artificial intelligence through open source and open science.
 - [PEFT · Hugging Face](https://huggingface.co/docs/peft) — We’re on a journey to advance and democratize artificial intelligence through open source and open science.
+- [Safetensors · Hugging Face](https://huggingface.co/docs/safetensors) — We’re on a journey to advance and democratize artificial intelligence through open source and open science.
+- [timm · Hugging Face](https://huggingface.co/docs/timm) — We’re on a journey to advance and democratize artificial intelligence through open source and open science.
 - [Tokenizers · Hugging Face](https://huggingface.co/docs/tokenizers) — We’re on a journey to advance and democratize artificial intelligence through open source and open science.
 - [Transformers · Hugging Face](https://huggingface.co/docs/transformers) — We’re on a journey to advance and democratize artificial intelligence through open source and open science.
 - [TRL - Transformers Reinforcement Learning · Hugging Face](https://huggingface.co/docs/trl) — We’re on a journey to advance and democratize artificial intelligence through open source and open science.
+- [Training the next Olmo with Google Cloud TPUs](https://huggingface.co/blog/allenai/google-cloud-neurips) — A Blog post by Ai2 on Hugging Face
+- [Transcribepsy2](https://huggingface.co/blog/qvac/transcribepsy2)
+- [Phonon TTS now speaks 15 languages](https://huggingface.co/blog/phonon-15-languages) — We’re on a journey to advance and democratize artificial intelligence through open source and open science.
+- [Accelerating Color’s beta development with open models](https://huggingface.co/blog/color-speech) — We’re on a journey to advance and democratize artificial intelligence through open source and open science.
+- [Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations](https://huggingface.co/blog/evaleval-eu-ai-office) — We’re on a journey to advance and democratize artificial intelligence through open source and open science.
 - [Agents That Wake Up: How CUGA Listens, Acts and Reports Back](https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up) — A Blog post by IBM Research on Hugging Face
 - [Can Your Agent's Memory Find the Answer? Introducing recall-eval](https://huggingface.co/blog/recall-eval) — We’re on a journey to advance and democratize artificial intelligence through open source and open science.
+- [Diffusers · Hugging Face](https://huggingface.co/docs/diffusers) — We’re on a journey to advance and democratize artificial intelligence through open source and open science.
+- [Trackio · Hugging Face](https://huggingface.co/docs/trackio) — We’re on a journey to advance and democratize artificial intelligence through open source and open science.
+- [Lenovo nvidia hackathon thinkstation pgx](https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx)
+- [SPECTER3: Embeddings for scientific search and patent retrieval](https://huggingface.co/blog/allenai/specter3) — A Blog post by Ai2 on Hugging Face
 - [Post-quantum SSH on the Hub](https://huggingface.co/blog/ssh-post-quantum) — We’re on a journey to advance and democratize artificial intelligence through open source and open science.
 - [bitsandbytes · Hugging Face](https://huggingface.co/docs/bitsandbytes) — We’re on a journey to advance and democratize artificial intelligence through open source and open science.
-- [Inference Providers · Hugging Face](https://huggingface.co/docs/inference-providers) — We’re on a journey to advance and democratize artificial intelligence through open source and open science.
 - [Reachy Mini 🤖 · Hugging Face](https://huggingface.co/docs/reachy_mini) — We’re on a journey to advance and democratize artificial intelligence through open source and open science.
-- [Safetensors · Hugging Face](https://huggingface.co/docs/safetensors) — We’re on a journey to advance and democratize artificial intelligence through open source and open science.
-- [timm · Hugging Face](https://huggingface.co/docs/timm) — We’re on a journey to advance and democratize artificial intelligence through open source and open science.
 - [Welcome to the Training Agents course · Hugging Face](https://huggingface.co/learn/training-agents-course) — We’re on a journey to advance and democratize artificial intelligence through open source and open science.
-- [SPECTER3: Embeddings for scientific search and patent retrieval](https://huggingface.co/blog/allenai/specter3) — A Blog post by Ai2 on Hugging Face
 - [Harness adapters for all](https://huggingface.co/blog/harness-adapters-for-all)
 - [Ash a compact robot model](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model)
 - [Qwen4](https://huggingface.co/blog/qwen4)
@@ -40,7 +47,6 @@
 - [Voice Code Bench joins the Open ASR Leaderboard](https://huggingface.co/blog/voice-code-bench) — We’re on a journey to advance and democratize artificial intelligence through open source and open science.
 - [🤗 Optimum · Hugging Face](https://huggingface.co/docs/optimum) — We’re on a journey to advance and democratize artificial intelligence through open source and open science.
 - [Harness Engineering Through Configuration: What VAKRA Taught CUGA](https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra) — A Blog post by IBM Research on Hugging Face
-- [Trackio · Hugging Face](https://huggingface.co/docs/trackio) — We’re on a journey to advance and democratize artificial intelligence through open source and open science.
 - [Edge ai in wonderland](https://huggingface.co/blog/Arm/edge-ai-in-wonderland)
 - [State of os hf fall 2026](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026)
 - [Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion](https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models) — A Blog post by IBM Granite on Hugging Face
@@ -61,12 +67,6 @@
 - [DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency](https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin) — A Blog post by RadixArk on Hugging Face
 - [180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers](https://huggingface.co/blog/moe-expert-streaming) — We’re on a journey to advance and democratize artificial intelligence through open source and open science.
 - [Rumble-2-Flash: an open 0.5B speech model for 40+ languages](https://huggingface.co/blog/rumble-2-flash) — We’re on a journey to advance and democratize artificial intelligence through open source and open science.
-- [Hugging Face and OpenRouter join forces to make open-weight models easy to run](https://huggingface.co/blog/openrouter) — We’re on a journey to advance and democratize artificial intelligence through open source and open science.
-- [Hugging Face on Microsoft Azure · Hugging Face](https://huggingface.co/docs/microsoft-azure) — We’re on a journey to advance and democratize artificial intelligence through open source and open science.
-- [3d lora finetuning](https://huggingface.co/blog/3d-lora-finetuning)
-- [LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B](https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite) — A Blog post by IBM Granite on Hugging Face
-- [BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model](https://huggingface.co/blog/qvac/botpsy) — A Blog post by QVAC on Hugging Face
-- [Token Pooling-Aware Training for Multi-Vector Embedding Models](https://huggingface.co/blog/token-pooling) — We’re on a journey to advance and democratize artificial intelligence through open source and open science.
 
 ## discuss.huggingface.co (1 pages en anglais)
 

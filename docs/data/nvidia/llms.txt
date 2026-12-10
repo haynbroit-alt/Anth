@@ -1,6 +1,6 @@
 # Atlas NVIDIA — index machine-lisible de tout ce qui existe publiquement chez NVIDIA
 
-> Généré le 2026-12-09 — 9340 URL (dont 9340 en anglais) sur 2 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-10 — 9343 URL (dont 9343 en anglais) sur 2 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -68,14 +68,16 @@
 - [Google Cloud and NVIDIA Announce General Availability of NVIDIA Vera Rubin Infrastructure](https://blogs.nvidia.com/blog/google-cloud-vera-rubin-infrastructure) — Google Cloud A5X instances, accelerated by NVIDIA Vera Rubin NVL72 systems, support European innovators with next-generation agentic and reinforcement learning infrastructure.
 - [Korea Advances Physical AI Across Industries With NVIDIA](https://blogs.nvidia.com/blog/korea-physical-ai-ecosystem) — NVIDIA is helping Korea’s physical AI ecosystem apply accelerated computing, AI and simulation to everything from semiconductor manufacturing to robotics and autonomous vehicles.
 
-## developer.nvidia.com (6971 pages en anglais)
+## developer.nvidia.com (6974 pages en anglais)
 
 - [Blog](https://developer.nvidia.com/blog)
 - [Solve nccl communication issues faster with runtime diagnostics](https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics)
+- [Develop nvidia optix applications faster with mockoptix](https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix)
+- [How to evaluate autonomous vehicle behavior and safety performance with nvidia halos safe](https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe)
+- [Evaluating gpu node health in ai factories with nvidia health validation](https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation)
 - [Nvidia space computing platform expands computing in orbit and accelerates geospatial agents](https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents)
 - [Nvidia vera rubin nvl72 achieves up to 2x blackwell ultra performance in mlperf training v6 1](https://developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-achieves-up-to-2x-blackwell-ultra-performance-in-mlperf-training-v6-1)
 - [Reduce reference bias and improve splice junction detection with nvidia parabricks and deepsap](https://developer.nvidia.com/blog/reduce-reference-bias-and-improve-splice-junction-detection-with-nvidia-parabricks-and-deepsap)
-- [Evaluating gpu node health in ai factories with nvidia health validation](https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation)
 - [Scale coding agents with amazon ergo on nvidia vera rubin and nvidia blackwell](https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell)
 - [Build tool calling parsers in rust with ai agents](https://developer.nvidia.com/blog/build-tool-calling-parsers-in-rust-with-ai-agents)
 - [How to optimize nvfp4 attention on nvidia rtx blackwell through register recycling](https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling)
@@ -128,5 +130,3 @@
 - [Nvidia nemotron 3 5 super vl powers specialized agents with multimodal reasoning](https://developer.nvidia.com/blog/nvidia-nemotron-3-5-super-vl-powers-specialized-agents-with-multimodal-reasoning)
 - [Accelerated x ray analysis for nanoscale imaging xani of novel materials](https://developer.nvidia.com/blog/accelerated-x-ray-analysis-for-nanoscale-imaging-xani-of-novel-materials)
 - [Gpu accelerated clustering for financial instruments at scale](https://developer.nvidia.com/blog/gpu-accelerated-clustering-for-financial-instruments-at-scale)
-- [How nvidia dsx maxlps maximizes ai factory throughput and efficiency](https://developer.nvidia.com/blog/how-nvidia-dsx-maxlps-maximizes-ai-factory-throughput-and-efficiency)
-- [Maximizing ai factory performance per watt with nvidia dsx maxlps](https://developer.nvidia.com/blog/maximizing-ai-factory-performance-per-watt-with-nvidia-dsx-maxlps)

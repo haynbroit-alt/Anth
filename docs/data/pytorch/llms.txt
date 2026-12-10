@@ -1,15 +1,17 @@
 # Atlas PyTorch (Linux Foundation) — index machine-lisible de tout ce qui existe publiquement chez PyTorch (Linux Foundation)
 
-> Généré le 2026-12-09 — 617 URL (dont 617 en anglais) sur 9 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-10 — 619 URL (dont 619 en anglais) sur 9 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## pytorch.org (609 pages en anglais)
+## pytorch.org (611 pages en anglais)
 
 - [Blog - PyTorch](https://pytorch.org/blog)
-- [Introducing torchneuron native pytorch backend for aws trainium](https://pytorch.org/blog/introducing-torchneuron-native-pytorch-backend-for-aws-trainium)
 - [PyTorch Archives - PyTorch](https://pytorch.org/blog/project/pytorch)
+- [PyTorch Profiler Integration with Spyre - PyTorch](https://pytorch.org/blog/pytorch-profiler-integration-with-spyre) — TL;DR Earlier PyTorch Profiler supported accelerator profiling by requiring accelerator backends to check in backend specific profiling code into PyTorch Kineto. With the new REGISTER_PRIVATEUSE1_PROFILER macro, any out-of-tree backend can.
+- [Meta and NVIDIA Accelerate a Muse Spark Open Pretraining Workload 4× on Vera Rubin NVL72 with TorchTitan - PyTorch](https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan) — Meta’s PyTorch team and NVIDIA sped up a workload modeled on Muse Spark Open pretraining by 4x on NVIDIA Vera Rubin NVL72 versus an initial NVIDIA GB300 NVL72 baseline, with...
+- [Introducing torchneuron native pytorch backend for aws trainium](https://pytorch.org/blog/introducing-torchneuron-native-pytorch-backend-for-aws-trainium)
 - [Building the Open Intelligence Layer: Quarterly Progress Across PyTorch Foundation Projects - PyTorch](https://pytorch.org/blog/building-the-open-intelligence-layer-quarterly-progress-across-pytorch-foundation-projects) — TL;DR Open source artificial intelligence advances most reliably when developers, researchers, and systems architects collaborate openly on shared infrastructure. Over the past year, the PyTorch Foundation has evolved into a...
 - [DeepSpeed Archives - PyTorch](https://pytorch.org/blog/project/deepspeed)
 - [Helion Archives - PyTorch](https://pytorch.org/blog/project/helion)
@@ -65,8 +67,6 @@
 - [PyTorch Foundation Ambassador Program Standards of Excellence - PyTorch](https://pytorch.org/pytorch-foundation-ambassador-program-standards-of-excellence) — Why Are We Establishing Standards of Excellence? The PyTorch Foundation Ambassador Program recognizes outstanding contributors who actively support and grow the PyTorch Foundation projects and community. As an ambassador, you...
 - [Bringing Elastically Deterministic Data Loading to TorchTitan with Zephon - PyTorch](https://pytorch.org/blog/bringing-elastically-deterministic-data-loading-to-torchtitan-with-zephon) — Zephon integrates with TorchTitan to preprocess training data on the fly and preserve identical global batches across GPU counts when the data recipe stays fixed.
 - [Bringing ExecuTorch to Arm Cortex-M CPUs - PyTorch](https://pytorch.org/blog/bringing-executorch-to-arm-cortex-m-cpus) — TL;DR Deploying PyTorch models on microcontrollers has historically required converting to other framework formats, maintaining separate toolchains, and debugging cross-framework numerical mismatches. ExecuTorch eliminates this conversion s
-- [Muse Spark Is Now an Open-Weights Model - PyTorch](https://pytorch.org/blog/muse-spark-open) — Meta releases Muse Spark Open with Helion kernels for inference and TorchTitan support for supervised fine-tuning and reinforcement learning.
-- [Members - PyTorch](https://pytorch.org/members)
 
 ## discuss.pytorch.org (1 pages en anglais)
 
