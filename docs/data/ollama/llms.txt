@@ -1,18 +1,19 @@
 # Atlas Ollama — index machine-lisible de tout ce qui existe publiquement chez Ollama
 
-> Généré le 2026-12-10 — 356 URL (dont 356 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-11 — 356 URL (dont 356 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
 ## ollama.com (353 pages en anglais)
 
+- [deepseek-v4.1-flash](https://ollama.com/library/deepseek-v4.1-flash) — Designed for greater capability, faster inference, higher throughput, and scaling to larger models.
+- [qwen4](https://ollama.com/library/qwen4) — Qwen 4 is Alibaba's newest open model, is fast and efficient, built for long, multi-step work like coding, agents and everyday knowledge tasks.
 - [ergo](https://ollama.com/library/ergo) — Amazon's frontier open-weights model for software engineering and agentic workflows.
 - [flint-1.1](https://ollama.com/library/flint-1.1) — Recursive's mixture-of-experts model for coding agents, with 39.8B total parameters, about 2.5B active per token, and a 256K context window.
 - [glm-5.4](https://ollama.com/library/glm-5.4) — GLM-5.4 is Z.ai’s new flagship model built on a Loop Transformer architecture.
 - [inkling-2-mini](https://ollama.com/library/inkling-2-mini) — Thinking Machines' small open-weights model: 26B parameters, 5.4B active, with looped layers for more computation per token.
 - [medgemma2](https://ollama.com/library/medgemma2) — Google's most advanced open model for health AI, built for real-world clinical workflows.
-- [qwen4](https://ollama.com/library/qwen4) — Qwen 4 is Alibaba's newest open model, is fast and efficient, built for long, multi-step work like coding, agents and everyday knowledge tasks.
 - [molmo3](https://ollama.com/library/molmo3) — Ai2's fully open vision-language model, with stronger multi-image, 3D and spatial understanding.
 - [qwen3.8](https://ollama.com/library/qwen3.8) — Qwen3.8 delivers substantial gains across coding, professional work, research, and long-horizon agentic tasks.
 - [hy4](https://ollama.com/library/hy4) — Tencent's flagship 770B open-weight model for coding, office work and research, with a 1M-token context and image and video understanding.
@@ -45,7 +46,6 @@
 - [qwen3-vl](https://ollama.com/library/qwen3-vl) — The most powerful vision-language model in the Qwen model family to date.
 - [Clef is available on Ollama's cloud · Ollama Blog](https://ollama.com/blog/clef) — Clef, a 27B multimodal decision model from Cloudflare, is now available on Ollama. Run it locally or on Ollama's cloud.
 - [clef](https://ollama.com/library/clef) — Clef is a 27B multimodal model created by Cloudflare that turns a state and a schema of typed questions into decisions.
-- [deepseek-v4.1-flash](https://ollama.com/library/deepseek-v4.1-flash) — Designed for greater capability, faster inference, higher throughput, and scaling to larger models.
 - [minimax-m3.1-flash](https://ollama.com/library/minimax-m3.1-flash) — As a next-generation Flash model, M3.1 Flash delivers a generational leap in agentic tasks, coding, Computer Use and cybersecurity, while making online inference nearly three times faster and reducing usage costs by 70%.
 - [nemotron-cascade-2](https://ollama.com/library/nemotron-cascade-2) — An open 30B MoE model from NVIDIA with 3B activated parameters that delivers strong reasoning and agentic capabilities.
 - [nemotron3](https://ollama.com/library/nemotron3) — NVIDIA Nemotron 3 Nano Omni is a multimodal large language model that unifies video, audio, image, and text understanding to support enterprise-grade Q&A, summarization, transcription, and document intelligence workflows.

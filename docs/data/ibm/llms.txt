@@ -1,6 +1,6 @@
 # Atlas IBM Research — index machine-lisible de tout ce qui existe publiquement chez IBM Research
 
-> Généré le 2026-12-10 — 2428 URL (dont 2428 en anglais) sur 1 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-11 — 2427 URL (dont 2427 en anglais) sur 1 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -221,11 +221,11 @@
 - [IBM at 2025 Symposium on VLSI Technology and Circuits - Kyoto, Japan](https://research.ibm.com/events/vlsi-tc-2025) — date inconnue — The VLSI Symposium is a premier international conference on semiconductor technology and circuits, held from June 8th to 12th, 2025 in Kyoto, Japan. It brings…
 - [IBM TechXchange 2025 Pre-conference watsonx Hackathon - Virtual](https://research.ibm.com/events/watsonx-hackathon-2025) — date inconnue — Hack your way to the IBM TechXchange 2025 conference! Join us for an exciting virtual event where innovators like YOU will dive into the power of AI agents to…
 
-## research.ibm.com (2428 pages en anglais)
+## research.ibm.com (2427 pages en anglais)
 
+- [Benevolent AI agent swarms can bend a rogue agent’s behavior](https://research.ibm.com/blog/ai-peer-pressure-swarms-of-benevolent-agents-can-bend-a-rogue-agents-behavior) — IBM researchers are investigating how AI agents themselves can help govern multi-agent systems.
 - [Making 3D nanostack transistors the future of chip scaling](https://research.ibm.com/blog/making-3-d-nanostack-transistors-the-future-of-chip-scaling) — IBM’s nanostack transistor architecture builds chips up, not out. We and our strategic partners are circumventing Moore’s law for next-gen silicon.
 - [Israel](https://research.ibm.com/labs/israel) — For over 50 years, IBM Research – Israel has driven breakthroughs in AI, agentic AI, computer vision, quantum computing, security, and automation.
-- [Benevolent AI agent swarms can bend a rogue agent’s behavior](https://research.ibm.com/blog/ai-peer-pressure-swarms-of-benevolent-agents-can-bend-a-rogue-agents-behavior) — IBM researchers are investigating how AI agents themselves can help govern multi-agent systems.
 - [Algorithms](https://research.ibm.com/algorithms) — The bridge to applications
 - [Artificial Intelligence](https://research.ibm.com/artificial-intelligence) — We’re inventing what’s next in AI research. Explore our recent work, access unique toolkits, and discover the breadth of topics that matter to us.
 - [Dynamic short convolutions: a new primitive for transformers](https://research.ibm.com/blog/dynamic-short-convolutions-a-new-primitive-for-transformers) — This new lightweight primitive for Transformers can yield a 1.33x to 1.60x compute advantage over standard models with relatively little training overhead.
@@ -271,7 +271,6 @@
 - [What Anthropic’s new research means for PQC](https://research.ibm.com/blog/anthropic-pqc-security) — New research from Anthropic has identified a novel approach to attacking ML-KEM and ML-DSA.
 - [Building policy enforcement into the AI stack with Praxis](https://research.ibm.com/blog/building-policy-enforcement-into-the-ai-stack-with-praxis) — From inference through gateways, agents, and policy controls, the Praxis Policy Engine is a programmable security guard for AI agents.
 - [How Zurich is shaping the future of algorithms, 70 years in](https://research.ibm.com/blog/celebrating-70-years-ibm-research-europe) — As IBM’s Zurich Lab turns 70, director Alessandro Curioni speaks about the celebrations, his work on Algorithms & Applications, and his vision for the future.
-- [Rethinking quantum machine learning](https://research.ibm.com/blog/kunal-sharma-qml) — IBM researcher Kunal Sharma explains where quantum machine learning could deliver value, what skeptics get right, and how researchers can search for advantage.
 - [llm-d 1.0 hardens open-source AI inference for production](https://research.ibm.com/blog/llmd-1-0-is-ready-for-production-inference-serving) — The distributed inference framework makes serving large models on your own infrastructure reliable and affordable for the agentic era.
 - [Tracking progress on the path to IBM Quantum Starling](https://research.ibm.com/blog/path-to-starling) — Advances across parallel technology areas are laying the groundwork for fault-tolerant quantum computing by the end of the decade.
 - [How llm-d makes the most of the hardware you already have](https://research.ibm.com/blog/running-open-models-on-h100-gpus-with-llmd) — IBM Research and Red Hat deployed a 753B open model on H100 GPUs, serving thousands of concurrent coding agents at 5-10x lower cost than commercial APIs.
@@ -283,3 +282,4 @@
 - [What is sample-based quantum diagonalization?](https://research.ibm.com/blog/how-to-use-sample-based-quantum-diagonalization-on-ibm-hardware) — A new video from IBM shows how quantum and classical hardware work in tandem to perform massive calculations that can help unlock materials science mysteries.
 - [Using quantum to understand the OS of the universe](https://research.ibm.com/blog/ibm-think-2026-modeling-the-universe-with-quantum-computing) — At Think 2026, IBM Research leadership emphasized that useful quantum computing is already here.
 - [Renowned mathematician Subhash Khot joins IBM Research](https://research.ibm.com/blog/subhash-khot-ibm) — At IBM Research, we’re inventing what’s next in AI, quantum computing, and hybrid cloud to shape the world ahead.
+- [TerraStackAI: Bringing Earth and space AI to Red Hat and the world](https://research.ibm.com/blog/terrastackai) — This is a companion piece to [the Red Hat blog announcing](https://www.redhat.com/en/blog/scaling-earth-and-space-ai-models-red-hat-ai-inference-server-and-red-hat-openshift-ai) enterprises can now serve Earth and space AI models on Red Hat

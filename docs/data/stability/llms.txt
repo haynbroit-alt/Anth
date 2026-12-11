@@ -1,16 +1,19 @@
 # Atlas Stability AI — index machine-lisible de tout ce qui existe publiquement chez Stability AI
 
-> Généré le 2026-12-10 — 275 URL (dont 275 en anglais) sur 7 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-11 — 277 URL (dont 277 en anglais) sur 7 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 - [ADE Lab Hackathon 2026: Stable Audio projects and winners — Stability AI](https://stability.ai/events/ade-lab-hackathon-2026-stable-audio-projects-winners) — date inconnue — See what teams built with Stable Audio 3.0 at the Music Hackspace ADE Lab Hackathon in Amsterdam, from an AI-scored art gallery to a sample-sculpting app.
+- [Montreal hackathon 2026: Stable Audio projects and winners — Stability AI](https://stability.ai/events/montreal-hackathon-stable-audio-projects-winners) — date inconnue — See what teams built with Stable Audio 3.0 at the Music Hackspace Montreal hackathon, from a real-time AI drum machine to a hum-to-song DAW and a jam partner.
 
-## stability.ai (268 pages en anglais)
+## stability.ai (270 pages en anglais)
 
 - [Explainers, FAQs & Industry Answers — Stability AI](https://stability.ai/explainers) — Get clear explainers on Stability AI's models, answers to frequently asked questions, and insights into industry queries, from Stable Audio 3.0 and beyond.
-- [Best AI song maker apps: vocals, export rights, and offline use — Stability AI](https://stability.ai/explainers/best-ai-song-maker-apps-vocals-export-rights-offline-use) — Compare the best AI song maker apps, from Stable Audio for instrumentals you own to apps that generate vocals, with download limits and pricing.
+- [How to write songs with AI: a step-by-step guide — Stability AI](https://stability.ai/explainers/how-to-write-songs-with-ai) — AI can write the music, not the words. See how to use Stable Audio to sketch song ideas, build arrangements, and export stems, plus where lyrics come from.
 - [Events — Stability AI](https://stability.ai/events)
+- [Montreal hackathon 2026: Stable Audio projects and winners — Stability AI](https://stability.ai/events/montreal-hackathon-stable-audio-projects-winners) — See what teams built with Stable Audio 3.0 at the Music Hackspace Montreal hackathon, from a real-time AI drum machine to a hum-to-song DAW and a jam partner.
+- [Best AI song maker apps: vocals, export rights, and offline use — Stability AI](https://stability.ai/explainers/best-ai-song-maker-apps-vocals-export-rights-offline-use) — Compare the best AI song maker apps, from Stable Audio for instrumentals you own to apps that generate vocals, with download limits and pricing.
 - [ADE Lab Hackathon 2026: Stable Audio projects and winners — Stability AI](https://stability.ai/events/ade-lab-hackathon-2026-stable-audio-projects-winners) — See what teams built with Stable Audio 3.0 at the Music Hackspace ADE Lab Hackathon in Amsterdam, from an AI-scored art gallery to a sample-sculpting app.
 - [Research Blog — Stability AI](https://stability.ai/research)
 - [Generating loops, stems, and samples with Stable Audio — Stability AI](https://stability.ai/explainers/generate-loops-stems-samples-stable-audio) — Generate loops, stems, and one-shot samples with Stable Audio 3.0, then build them into a track. Covers prompt tags, tempo, bar-length loops, and licensing.
@@ -66,8 +69,6 @@
 - [OCTOPUS: Optimized KV Cache for Transformers via Octahedral Parametrization Under Optimal Squared Error Quantization — Stability AI](https://stability.ai/research/octopus-optimized-kv-cache-for-transformers-via-octahedral-parametrization-under-optimal-squared-error-quantization) — Across text, video, and audio, OCTOPUS matches or beats every prior rotation codec at every reported bit width and metric, with a lead that grows as bits drop for extreme compression. Learn more.
 - [Stable-Layers: Fine-Tuning Image Layer Decomposition Models with VLM-Scored Reinforcement Learning — Stability AI](https://stability.ai/research/stable-layers-fine-tuning-image-layer-decomposition-models-with-vlm-scored-reinforcement-learning) — We present Stable-Layers, a reinforcement learning framework that eliminates the need for paired supervision by fine-tuning a pretrained layer decomposition model using only feedback from a vision-language model (VLM).
 - [Clipdrop Launches Stable Doodle — Stability AI](https://stability.ai/news-updates/clipdrop-launches-stable-doodle) — Stability AI launches Stable Doodle, a sketch-to-image tool that converts a simple drawing into a dynamic image, providing limitless imaging possibilities to a range of professionals and hobbyists.
-- [Stable Audio Open — Stability AI](https://stability.ai/news-updates/introducing-stable-audio-open) — Stable Audio Open is an open source model optimised for generating short audio samples, sound effects and production elements using text prompts.
-- [Lenovo Features Stability AI Text-To-Image Model in Its New Lenovo Creator Zone — Stability AI](https://stability.ai/news-updates/lenovo-features-stability-ai-text-to-image-model-in-its-new-lenovo-creator-zone) — Today, Lenovo is unveiling the Lenovo Creator Zone, an image generation and editing software suite that features an exclusive, fine-tuned version of our text-to-image model Stable Diffusion, marking a significant milestone in the integratio
 
 ## kb.stability.ai (2 pages en anglais)
 

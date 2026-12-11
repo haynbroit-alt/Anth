@@ -1,11 +1,11 @@
 # Atlas Mistral AI — index machine-lisible de tout ce qui existe publiquement chez Mistral AI
 
-> Généré le 2026-12-10 — 2640 URL (dont 1203 en anglais) sur 11 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-11 — 2637 URL (dont 1203 en anglais) sur 11 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## mistral.ai (196 pages en anglais)
+## mistral.ai (193 pages en anglais)
 
 - [Customers](https://mistral.ai/customers)
 - [DSO National Laboratories and Mistral | Mistral AI](https://mistral.ai/customers/dso) — DSO National Laboratories partnered with Mistral to build a custom large language model (LLM) using Forge, Mistral’s end-to-end training system.
@@ -32,8 +32,6 @@
 - [Content authenticity and detection tools for generative AI transparency | Mistral](https://mistral.ai/news/content-authenticity) — The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
 - [Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding | Mistral](https://mistral.ai/news/keyrings-textorca-watermark) — The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
 - [Voxtral transcribe 3 tech deep dive](https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive)
-- [Api](https://mistral.ai/pricing/api)
-- [Pricing | Mistral](https://mistral.ai/pricing/enterprise-deployments) — Explore pricing for Mistral Vibe and APIs.
 - [Solutions](https://mistral.ai/solutions)
 - [Mistral OCR 4: Document AI & Enterprise OCR | Mistral](https://mistral.ai/solutions/document-ai) — Mistral OCR 4 turns documents into structured data: 170-language document AI with bounding boxes, confidence scores, and API or self-hosted deployment.
 - [Speech intelligence for enterprises | Mistral](https://mistral.ai/solutions/speech) — Frontier transcription, voice synthesis, and voice agents for natural, expressive, nuanced interactions with voice AI.
@@ -67,8 +65,10 @@
 - [Build, tweak, repeat | Mistral AI](https://mistral.ai/news/build-tweak-repeat) — The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
 - [Codestral | Mistral AI](https://mistral.ai/news/codestral) — The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
 - [Announcing Codestral 25.08 and the Complete Mistral Coding Stack for Enterprise | Mistral AI](https://mistral.ai/news/codestral-25-08) — The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
+- [Codestral 25.01 | Mistral AI](https://mistral.ai/news/codestral-2501) — The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
+- [Codestral Embed | Mistral AI](https://mistral.ai/news/codestral-embed) — The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
 
-## docs.mistral.ai (945 pages en anglais)
+## docs.mistral.ai (948 pages en anglais)
 
 - [docs.mistral.ai](https://docs.mistral.ai/)
 - [Admin overview | Mistral documentation](https://docs.mistral.ai/admin) — Understand how the Admin Panel organizes your Organization, Workspaces, and members, and where to manage access, usage, and policies.
@@ -151,6 +151,7 @@
 - [Where can I find your Terms of Service? | Mistral Help Center](https://help.mistral.ai/en/articles/347642-where-can-i-find-your-terms-of-service)
 - [How can I manage my subscription on mobile (iOS and Android)? | Mistral Help Center](https://help.mistral.ai/en/articles/392902-how-can-i-manage-my-subscription-on-mobile-ios-and-android)
 - [How can I subscribe to Pro on mobile? | Mistral Help Center](https://help.mistral.ai/en/articles/392903-how-can-i-subscribe-to-pro-on-mobile)
+- [How do you handle my data when using the Memories feature? | Mistral Help Center](https://help.mistral.ai/en/articles/396497-how-do-you-handle-my-data-when-using-the-memories-feature)
 - [How do I update my account information (email, password, and 2FA)? | Mistral Help Center](https://help.mistral.ai/en/articles/448331-how-do-i-update-my-account-information-email-password-and-2fa)
 - [How can I upgrade or cancel my subscription? | Mistral Help Center](https://help.mistral.ai/en/articles/455205-how-can-i-upgrade-or-cancel-my-subscription)
 - [Can I opt out of my input or output data being used for training? | Mistral Help Center](https://help.mistral.ai/en/articles/455207-can-i-opt-out-of-my-input-or-output-data-being-used-for-training)
@@ -165,7 +166,6 @@
 - [How does Mistral mark AI-generated content? | Mistral Help Center](https://help.mistral.ai/en/articles/935457-how-does-mistral-mark-ai-generated-content) — Mistral marks content that its AI systems generate, to meet AI regulations including the EU AI Act. Learn about the two layers of marking and what each product marks.
 - [How can I check whether content was generated by Mistral? | Mistral Help Center](https://help.mistral.ai/en/articles/935458-how-can-i-check-whether-content-was-generated-by-mistral) — Check a file's Content Credentials with a C2PA tool, or use Mistral's detection API to find a watermark. Learn what the results mean and their limits.
 - [Why couldn't I download my file or export my Canvas? | Mistral Help Center](https://help.mistral.ai/en/articles/935459-why-couldn-t-i-download-my-file-or-export-my-canvas) — Vibe adds Content Credentials to supported files when you download them. If it can't, the download stops. Learn what each message means and what to do.
-- [How do you handle my data when using the Memories feature? | Mistral Help Center](https://help.mistral.ai/en/articles/396497-how-do-you-handle-my-data-when-using-the-memories-feature)
 - [Can I trust the models' output? | Mistral Help Center](https://help.mistral.ai/en/articles/704907-can-i-trust-the-models-output) — Vibe can occasionally produce incorrect answers. Tips to get more accurate responses and how to give feedback.
 - [How do you handle my data when using the Knowledge feature? | Mistral Help Center](https://help.mistral.ai/en/articles/396497-how-do-you-handle-my-data-when-using-the-knowledge-feature)
 - [Does Mistral disclose its training datasets? | Mistral Help Center](https://help.mistral.ai/en/articles/347390-does-mistral-disclose-its-training-datasets)

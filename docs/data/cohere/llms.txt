@@ -1,6 +1,6 @@
 # Atlas Cohere — index machine-lisible de tout ce qui existe publiquement chez Cohere
 
-> Généré le 2026-12-10 — 2136 URL (dont 1049 en anglais) sur 10 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-11 — 2135 URL (dont 1048 en anglais) sur 10 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -10,11 +10,11 @@
 - [Neurips 2026](https://cohere.com/ja/events/neurips-2026) — date inconnue
 - [Neurips 2026](https://cohere.com/ko/events/neurips-2026) — date inconnue
 
-## cohere.com (726 pages en anglais)
+## cohere.com (725 pages en anglais)
 
 - [How coheres ai helps lemy support frontline workers](https://cohere.com/blog/how-coheres-ai-helps-lemy-support-frontline-workers)
-- [Transcribe | Cohere](https://cohere.com/transcribe) — Transcribe converts your business audio data into precise text for search, analytics, and automation.
 - [Recovery, Transfer and Forgetting with On-Policy Distillation](https://cohere.com/research/papers/recovery-transfer-and-forgetting-with-on-policy-distillation-2026-12-08) — On-policy distillation (OPD) is a crucial part of modern language model post-training, allowing practitioners to combine multiple experts into a single mod
+- [Transcribe | Cohere](https://cohere.com/transcribe) — Transcribe converts your business audio data into precise text for search, analytics, and automation.
 - [Transcribe 2](https://cohere.com/blog/transcribe-2)
 - [NeurIPS 2026](https://cohere.com/events/neurips-2026) — Cohere will be at NeurIPS, a major conference where people share the latest research and developments in AI and machine learning.
 - [Cohere Transcribe 2.0: robust speech recognition with timestamps](https://cohere.com/research/papers/cohere-transcribe-2-0-robust-speech-recognition-with-timestamps-2026-12-07) — We introduce cohere-transcribe-2.0, a family of two open automatic speech recognition (ASR) models with 2B and 0.5B parameters, supporting 14 languages and
