@@ -1,6 +1,6 @@
 # Atlas Allen AI (AI2) — index machine-lisible de tout ce qui existe publiquement chez Allen AI (AI2)
 
-> Généré le 2026-12-11 — 342 URL (dont 342 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-12 — 342 URL (dont 342 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -16,6 +16,7 @@
 - [Dr tulu](https://allenai.org/blog/dr-tulu)
 - [Dr tulu2](https://allenai.org/blog/dr-tulu2)
 - [Emo](https://allenai.org/blog/emo)
+- [Google cloud neurips](https://allenai.org/blog/google-cloud-neurips)
 - [Molmo2](https://allenai.org/blog/molmo2)
 - [Molmo3](https://allenai.org/blog/molmo3)
 - [Molmopoint](https://allenai.org/blog/molmopoint)
@@ -31,7 +32,6 @@
 - [Theorizer](https://allenai.org/blog/theorizer)
 - [Where scientists draw the line on ai agents](https://allenai.org/blog/where-scientists-draw-the-line-on-ai-agents)
 - [Omai](https://allenai.org/omai)
-- [Google cloud neurips](https://allenai.org/blog/google-cloud-neurips)
 - [Specter3](https://allenai.org/blog/specter3)
 - [Olmo](https://allenai.org/olmo)
 - [Weather downscaling](https://allenai.org/blog/weather-downscaling)

@@ -1,11 +1,11 @@
 # Atlas Ollama — index machine-lisible de tout ce qui existe publiquement chez Ollama
 
-> Généré le 2026-12-11 — 356 URL (dont 356 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-12 — 357 URL (dont 357 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## ollama.com (353 pages en anglais)
+## ollama.com (354 pages en anglais)
 
 - [deepseek-v4.1-flash](https://ollama.com/library/deepseek-v4.1-flash) — Designed for greater capability, faster inference, higher throughput, and scaling to larger models.
 - [qwen4](https://ollama.com/library/qwen4) — Qwen 4 is Alibaba's newest open model, is fast and efficient, built for long, multi-step work like coding, agents and everyday knowledge tasks.

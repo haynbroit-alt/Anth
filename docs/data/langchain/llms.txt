@@ -1,6 +1,6 @@
 # Atlas LangChain — index machine-lisible de tout ce qui existe publiquement chez LangChain
 
-> Généré le 2026-12-11 — 685 URL (dont 685 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-12 — 685 URL (dont 685 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 

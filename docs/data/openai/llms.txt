@@ -1,33 +1,54 @@
 # Atlas OpenAI — index machine-lisible de tout ce qui existe publiquement chez OpenAI
 
-> Généré le 2026-12-11 — 3638 URL (dont 3615 en anglais) sur 18 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-12 — 3638 URL (dont 3615 en anglais) sur 18 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 - [OpenAI at AWS re:Invent](https://openai.com/events/aws-reinvent) — date inconnue — Meet OpenAI at AWS re:Invent. Explore event details, participating leaders, and request a meeting with our team.
 
-## openai.com (2450 pages en anglais)
+## openai.com (2449 pages en anglais)
 
 - [OpenAI | Research & Deployment](https://openai.com/) — We believe our research will eventually lead to artificial general intelligence, a system that can solve human-level problems.
+- [Business](https://openai.com/business)
+- [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](https://openai.com/business/customer-stories/mozilla-firefox-security) — Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.
+- [Dots for Business: AI Agents for Ongoing Work](https://openai.com/business/dots) — Meet your dot. It learns your priorities, takes on ongoing tasks, and keeps making progress between conversations, giving you more time for what matters.
+- [Lessons from Nubank and what’s next in banking](https://openai.com/business/learn/ai-in-banking-nubank-webinar) — Hear how Nubank applies AI to everyday work, and see a demo of ChatGPT for Financial Services. Watch the webinar on demand.
+- [The CIO’s new mandate: Turning AI into business value](https://openai.com/business/learn/cio-ai-business-value) — Watch OpenAI’s CIO webinar to learn how AI can resolve IT service requests, turn access policies into controls, and guide software investment decisions.
+- [Getting started with OpenAI for cybersecurity](https://openai.com/business/learn/getting-started-with-openai-for-cybersecurity) — See how security teams can choose where to start with OpenAI, pilot a defensive workflow, and put safeguards in place before expanding to more teams.
+- [Sia](https://openai.com/business/partners/sia) — Sia is an AI-first consulting firm operating across 20 countries, blending strategy, AI, and consulting.
+- [Pricing](https://openai.com/business/pricing)
+- [ChatGPT Work for every team](https://openai.com/chatgpt-work) — ChatGPT Work, powered by GPT-6 helps teams take on ambitious work and turn goals into finished outputs. Connect tools, automate tasks, and keep projects moving.
+- [OpenAI models for cybersecurity](https://openai.com/daybreak/access) — Compare OpenAI models for cybersecurity, see what you can do without approval, and learn how to apply for Daybreak Blue or Red.
+- [OpenAI Education for Countries](https://openai.com/education/countries) — Education for Countries partners with governments to support educators and learners through access to frontier AI tools, literacy initiatives, and rigorous outcomes research.
+- [Bringing dots to more people in chatgpt](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt)
+- [Honoring human rights defenders](https://openai.com/index/honoring-human-rights-defenders) — On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.
+- [Investing in San Francisco](https://openai.com/index/investing-in-san-francisco-housing) — OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.
+- [How Mazda and OpenAI are rethinking automotive design with Astra](https://openai.com/index/mazda-openai-automotive-design-astra) — Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.
+- [Sharing AI progress in mathematics](https://openai.com/index/sharing-ai-progress-in-mathematics) — OpenAI publishes new results on open problems in mathematics from an internal frontier model and shares Lean proof formalizations and research details on GitHub.
+- [Breaking world records with ChatGPT](https://openai.com/index/transforming-athlete-training) — Joshua Iyalla used ChatGPT to rethink his training and went on to break three speed-punching world records. Now he and his brother Joel are working to make martial arts more accessible.
+- [OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm](https://openai.com/index/violence-interventions-in-chatgpt) — Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.
+- [OpenAI Newsroom | Recent news](https://openai.com/news/company-announcements) — Stay up to speed on the rapid advancement of AI technology and the benefits it offers to humanity.
+- [Privacy policy](https://openai.com/policies/services-communications-privacy-policy) — Privacy Policy at OpenAI
+- [Release notes](https://openai.com/products/release-notes)
+- [dots Privacy Center](https://openai.com/security-and-privacy/dots-privacy) — Learn how your dot accesses apps and devices, protects your information, and gives you control over permissions, memory, data use, and account security.
 - [Api](https://openai.com/api)
 - [Fast mode for API Customers](https://openai.com/api-fast-mode) — Unlock fast, consistent API performance with Fast mode. Enjoy low latency, flexible pay-as-you-go access, and predictable throughput—even during peak demand.
-- [Business](https://openai.com/business)
 - [Contact Sales for Financial Services](https://openai.com/business/contact-sales-financial-services) — Contact OpenAI sales to explore how your financial institution can use AI for research, modeling, client service, operations, and product development.
 - [Perplexity builds and secures AI search with Codex and Daybreak](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex) — See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.
-- [Dots for Business: AI Agents for Ongoing Work](https://openai.com/business/dots) — Meet your dot. It learns your priorities, takes on ongoing tasks, and keeps making progress between conversations, giving you more time for what matters.
 - [Forward deployed engineering](https://openai.com/business/forward-deployed-engineering)
 - [GPT-6 Astra: AI for Complex Business Work](https://openai.com/business/model) — Meet GPT-6 Astra, OpenAI’s most intelligent model for business. Use advanced reasoning and computer use to complete complex workflows and polished work.
-- [Pricing](https://openai.com/business/pricing)
+- [Frontier AI for Cybersecurity Teams](https://openai.com/business/solutions/cybersecurity) — Find and fix software vulnerabilities at scale with OpenAI’s frontier AI. Explore Daybreak, cybersecurity partners, and programs for frontline defenders.
 - [It](https://openai.com/business/solutions/it)
 - [ChatGPT for in-house legal teams](https://openai.com/business/solutions/legal) — Put legal intelligence to work with ChatGPT Work. Connect business context, work through complex questions, and give your legal team capacity to take on more.
 - [AI for Marketing Teams: Customer Insights and Campaigns](https://openai.com/business/solutions/marketing) — Use ChatGPT Work to understand customers, create stronger campaigns, and carry ideas further—then reach people as decisions take shape with ChatGPT Ads.
 - [ChatGPT for real estate](https://openai.com/business/solutions/real-estate) — Use ChatGPT for real estate to write and market property listings, create market reports, draft client follow-ups, and track deals from first call to closing.
 - [ChatGPT for small business](https://openai.com/business/why-openai/small-business) — OpenAI helps small businesses automate workflows, boost productivity, and scale faster with secure AI tools for teams, content, data, and code.
-- [ChatGPT Work for every team](https://openai.com/chatgpt-work) — ChatGPT Work, powered by GPT-6 helps teams take on ambitious work and turn goals into finished outputs. Connect tools, automate tasks, and keep projects moving.
+- [Codex](https://openai.com/codex)
 - [Project primrose](https://openai.com/compute-campus/project-primrose)
 - [Daybreak](https://openai.com/daybreak)
 - [Partners](https://openai.com/daybreak/partners)
-- [OpenAI Education for Countries](https://openai.com/education/countries) — Education for Countries partners with governments to support educators and learners through access to frontier AI tools, literacy initiatives, and rigorous outcomes research.
+- [Creator Community interest form](https://openai.com/form/creator-community) — Interested in the OpenAI Creator Community? Share your work and tell us what you’d like to try with ChatGPT and Dots.
+- [OpenAI CSAM classifier application](https://openai.com/form/csam-classifier-intake) — Apply for access to the OpenAI CSAM classifier by sharing your organization’s child-safety safeguards, intended use case, and legal attestations.
 - [Become a Daybreak partner](https://openai.com/form/daybreak-cyber-partner-program) — Register interest in partnering with OpenAI on governed cyber products, integrations, or services.
 - [A thousand fewer paths to root](https://openai.com/index/a-thousand-fewer-paths-to-root)
 - [Advancing chip design with OpenAI models](https://openai.com/index/advancing-chip-design-with-our-models) — OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.
@@ -40,34 +61,13 @@
 - [Astra for Law leads in legal intelligence](https://openai.com/index/astra-law-6-2) — Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.
 - [Australian universities are creating AI-native graduates](https://openai.com/index/australian-universities-ai-native-graduates) — Australian universities are expanding access to ChatGPT and bringing AI into teaching and learning to prepare students for an AI-enabled workforce.
 - [Our response to the Axios developer tool compromise](https://openai.com/index/axios-developer-tool-compromise) — OpenAI responds to the Axios supply chain attack by rotating macOS code signing certificates, updating apps, and confirming no user data was compromised.
-- [Bringing dots to more people in chatgpt](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt)
 - [ChatGPT Enterprise now available in AWS Marketplace](https://openai.com/index/chatgpt-enterprise-aws-marketplace) — ChatGPT Enterprise is now available through AWS Marketplace, helping organizations simplify procurement through existing AWS purchasing and billing relationships.
 - [Accelerating scientific discovery with ChatGPT for Academic Researchers](https://openai.com/index/chatgpt-for-academic-researchers) — OpenAI is giving 100,000 academic researchers free access to ChatGPT's most advanced AI models to accelerate scientific research, collaboration, and discovery.
 - [Supporting research on AI and children’s safety](https://openai.com/index/children-first-declaration) — OpenAI commits $2 million to research on AI and children’s safety. The work supports shared tools to measure risks and opportunities for young people.
 - [CodeRabbit scales agentic software development and ships 20x more](https://openai.com/index/coderabbit-codex-daybreak) — CodeRabbit uses OpenAI models to govern and trust AI-generated code and Codex to ship 20 times more software with the same engineering team.
 - [Combatting adversarial distillation](https://openai.com/index/combatting-adversarial-distillation)
+- [Deep research System Card](https://openai.com/index/deep-research-system-card) — This report outlines the safety work carried out prior to releasing deep research including external red teaming, frontier risk evaluations according to our Preparedness Framework, and an overview of the mitigations we built in to address k
 - [Disrupting a coordinated model-distillation campaign](https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign) — Learn how OpenAI disrupted a campaign to extract protected model reasoning and is strengthening defenses against adversarial distillation.
-- [Our approach to EU text provenance rules](https://openai.com/index/eu-text-provenance) — How OpenAI is approaching text watermarking under EU rules. Learn where watermarks apply, how detection works, and why access starts with researchers.
-- [Expanding AI access for California’s public servants](https://openai.com/index/expanding-ai-access-california-government) — Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.
-- [Broadening access to AI for scientists](https://openai.com/index/expanding-chatgpt-for-academic-researchers) — We’re expanding our ChatGPT for Academic Researchers program to offer 200,000 researchers worldwide free access to our frontier models.
-- [Fair use benefits everyone](https://openai.com/index/fair-use-benefits-everyone) — OpenAI shares excerpts from court briefs by creators, academics, accessibility advocates, and legal experts, among others, on how fair use supports AI training and innovation.
-- [GPT-4](https://openai.com/index/gpt-4) — It can generate, edit, and iterate with users on creative and technical writing tasks, such as composing songs, writing screenplays, or learning a user’s writing style.
-- [Gpt 5 6](https://openai.com/index/gpt-5-6)
-- [Creative writing with GPT-5](https://openai.com/index/gpt-5-creative-writing) — Learn how GPT-5 assists with creative writing.
-- [First look at GPT-5](https://openai.com/index/gpt-5-first-look) — See how a group of leading developers use GPT-5 for the first time.
-- [Medical research with GPT-5](https://openai.com/index/gpt-5-medical-research) — Learn how GPT-5 is used for medical research.
-- [Gpt 6 astra](https://openai.com/index/gpt-6-astra)
-- [Gpt 6 astra next generation work](https://openai.com/index/gpt-6-astra-next-generation-work)
-- [Gpt 6 for everyone](https://openai.com/index/gpt-6-for-everyone)
-- [Gpt 6 models demonstrate intrinsic protein design capabilities](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities)
-- [Parenting and artificial intelligence: a guide from ChatGPT and Internet Sans Crainte](https://openai.com/index/guide-parentalite-ia-chatgpt-internet-sans-crainte) — Explore ChatGPT and Internet Sans Crainte’s guide to helping teenagers use artificial intelligence responsibly, with practical advice for families.
-- [Hello GPT-4o](https://openai.com/index/hello-gpt-4o) — We’re announcing GPT-4 Omni, our new flagship model which can reason across audio, vision, and text in real time.
-- [Helping caregivers use AI in everyday life](https://openai.com/index/helping-caregivers-use-ai-in-everyday-life) — OpenAI Academy is bringing free, hands-on ChatGPT workshops to caregivers in five U.S. cities, helping them build practical AI skills for everyday life.
-- [Honoring human rights defenders](https://openai.com/index/honoring-human-rights-defenders) — On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.
-- [How agents are transforming work](https://openai.com/index/how-agents-are-transforming-work)
-- [How AI is expanding what people do at work](https://openai.com/index/how-ai-is-expanding-what-people-do-at-work) — New OpenAI research shows how AI is expanding what workers do, with ChatGPT users taking on tasks across roles and reshaping job boundaries.
-- [How countries can end the capability overhang](https://openai.com/index/how-countries-can-end-the-capability-overhang) — Our latest report reveals stark differences in advanced AI adoption across countries and outlines new initiatives to help nations capture productivity gains from AI.
-- [How enterprises put ai to work](https://openai.com/index/how-enterprises-put-ai-to-work)
 
 ## developers.openai.com (559 pages en anglais)
 
@@ -138,7 +138,7 @@
 - [OpenAI Platform](https://platform.openai.com/login)
 - [OpenAI Platform](https://platform.openai.com/tokenizer)
 
-## cookbook.openai.com (568 pages en anglais)
+## cookbook.openai.com (569 pages en anglais)
 
 - [Cookbook](https://cookbook.openai.com/) — Cookbooks to help you build with OpenAI models.
 - [Ads](https://cookbook.openai.com/ads)

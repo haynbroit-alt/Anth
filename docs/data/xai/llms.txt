@@ -1,95 +1,63 @@
 # Atlas xAI / Grok — index machine-lisible de tout ce qui existe publiquement chez xAI / Grok
 
-> Généré le 2026-12-11 — 1123 URL (dont 1123 en anglais) sur 6 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-12 — 1059 URL (dont 1059 en anglais) sur 5 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## docs.x.ai (87 pages en anglais)
+## docs.x.ai (22 pages en anglais)
 
 - [Grok API documentation | SpaceXSI Docs](https://docs.x.ai/) — Official Grok API documentation from SpaceXSI. Build with Grok: chat, image and video generation, voice, tool calling, and structured outputs. Quickstarts, guides, and API reference.
 - [Agents Window overview | SpaceXSI Docs](https://docs.x.ai/build) — The Agents Window is the Grok Build desktop app: run agents across repos and the cloud, then plan, build, fix, and review changes alongside an editor.
-- [Get started with Teams | SpaceXSI Docs](https://docs.x.ai/build/agents-window/account/teams/setup) — Create and configure a Grok Build team with SSO, member management, and billing setup. Learn about proxy support and MDM deployment options.
-- [Bugbot | SpaceXSI Docs](https://docs.x.ai/build/agents-window/bugbot) — Bugbot reviews pull requests and identifies bugs, security issues, and code quality problems. Configure repository rules, team rules, BUGBOT.md, and autofix with Cloud Agent.
-- [Cloud Agents | SpaceXSI Docs](https://docs.x.ai/build/agents-window/cloud-agent) — Run Agent in the cloud for continuous coding assistance.
-- [Agents Window help | SpaceXSI Docs](https://docs.x.ai/build/agents-window/help) — Answers to common questions about installing, using, and paying for the Grok Build Agents Window, grouped by topic.
-- [Learn Grok Build | SpaceXSI Docs](https://docs.x.ai/build/agents-window/learn) — A free course on building software with AI: how models work, context and tools, and how to plan, debug, review, and ship code with coding agents.
-- [Models & pricing | SpaceXSI Docs](https://docs.x.ai/build/agents-window/models-and-pricing) — Compare plans on The X Subscription, see what the weekly usage pool covers, and check per-model rates for third-party models.
-- [Origin | SpaceXSI Docs](https://docs.x.ai/build/agents-window/origin) — Store and share code on Origin, Grok Build's git forge. Create repos, mirror from GitHub, and browse at cursor.com/codebase.
-- [Typescript](https://docs.x.ai/build/agents-window/sdk/typescript)
-- [Terminal UI overview | SpaceXSI Docs](https://docs.x.ai/build/overview) — The Grok Build TUI runs Grok Build in your terminal as the `grok` command. Install it on macOS, Linux, or Windows, run interactive or headless sessions, and connect editors through ACP.
 - [Usage explorer | SpaceXSI Docs](https://docs.x.ai/console/usage) — Learn how to use Usage Explorer to track consumption
-- [Cookbook | SpaceXSI Docs](https://docs.x.ai/cookbook) — Recipes and examples for building with SpaceXSI
-- [Asynchronous requests | SpaceXSI Docs](https://docs.x.ai/developers/advanced-api-usage/async) — Guide on sending asynchronous inference requests
 - [Batch api](https://docs.x.ai/developers/advanced-api-usage/batch-api)
-- [Context compaction | SpaceXSI Docs](https://docs.x.ai/developers/advanced-api-usage/context-compaction) — Shrink long conversations into an opaque compaction that can be reused in follow-up calls.
-- [Custom moderation controls | SpaceXSI Docs](https://docs.x.ai/developers/advanced-api-usage/custom-moderation-controls) — Use the guidelines field to set how Grok handles NSFW, violent, or profane content on each request
-- [Deferred Chat Completions | SpaceXSI Docs](https://docs.x.ai/developers/advanced-api-usage/deferred-chat-completions) — Using deferred chat completions for long-running inference requests.
-- [mTLS authentication | SpaceXSI Docs](https://docs.x.ai/developers/advanced-api-usage/mtls) — Secure your Grok API integration with mutual TLS (mTLS) client certificate authentication
-- [Priority processing | SpaceXSI Docs](https://docs.x.ai/developers/advanced-api-usage/priority-processing) — Request higher scheduling priority for lower latency on the Grok API with per-request service_tier
-- [Regional endpoints | SpaceXSI Docs](https://docs.x.ai/developers/advanced-api-usage/regions) — Keep SpaceX Super Intelligence API inference in the United States with the US regional endpoint, https://us.api.x.ai/v1: supported models, pricing, and what the region guarantee covers.
-- [Troubleshooting reasoning | SpaceXSI Docs](https://docs.x.ai/developers/advanced-api-usage/troubleshooting-reasoning) — Common mistakes that lose a Grok model’s reasoning in multi-turn and tool-calling conversations, how to spot each one, and how to fix it.
-- [Troubleshooting tool call IDs | SpaceXSI Docs](https://docs.x.ai/developers/advanced-api-usage/troubleshooting-tool-call-ids) — Common mistakes with tool call IDs in tool-calling conversations on the Grok API, how to spot each one, and how to fix it.
-- [Output watermarking | SpaceXSI Docs](https://docs.x.ai/developers/advanced-api-usage/watermarking) — How the SpaceX Super Intelligence API marks text and voice audio generated by Grok models with invisible watermarks, which outputs they cover, and how to turn them on or off.
-- [WebSocket mode | SpaceXSI Docs](https://docs.x.ai/developers/advanced-api-usage/websocket-mode) — Use the Responses API over a persistent WebSocket connection for lower-latency, tool-call-heavy workflows.
 - [Community integrations | SpaceXSI Docs](https://docs.x.ai/developers/community) — Integrations provided by the developer community that supports Grok API
-- [Google Cloud Vertex AI | SpaceXSI Docs](https://docs.x.ai/developers/community/google-cloud-vertex-ai) — Use Grok models on Google Cloud Vertex AI through the OpenAI-compatible API.
-- [Microsoft Foundry | SpaceXSI Docs](https://docs.x.ai/developers/community/microsoft-foundry) — Use Grok models through Azure AI Foundry with the OpenAI-compatible API.
-- [Cost tracking | SpaceXSI Docs](https://docs.x.ai/developers/cost-tracking) — Every Grok API response includes the exact cost of the request. Learn how to read and use it.
-- [Debugging errors | SpaceXSI Docs](https://docs.x.ai/developers/debugging) — Description of likely causes of API errors and debugging process.
-- [Docs MCP | SpaceXSI Docs](https://docs.x.ai/developers/docs-mcp) — Connect AI assistants to the SpaceX Super Intelligence documentation via the Model Context Protocol (MCP) server
-- [FAQ - general | SpaceXSI Docs](https://docs.x.ai/developers/faq/general) — General frequently asked questions about Grok API
-- [FAQ - API security (developer docs) | SpaceXSI Docs](https://docs.x.ai/developers/faq/security) — Frequently asked questions on API security, including Zero Data Retention (ZDR)
 - [Files overview | SpaceXSI Docs](https://docs.x.ai/developers/files) — Learn how to upload files or leverage their public URLs for chat conversations with AI models.
-- [Collections | SpaceXSI Docs](https://docs.x.ai/developers/files/collections) — Upload and search through your documents by adding them to collections.
-- [Using collections via API | SpaceXSI Docs](https://docs.x.ai/developers/files/collections/api) — Manage collections programmatically using the xAI SDK and REST API.
-- [Collection metadata | SpaceXSI Docs](https://docs.x.ai/developers/files/collections/metadata) — Attach structured attributes to documents for filtered retrieval, contextual embeddings, and data integrity constraints.
-- [Managing files | SpaceXSI Docs](https://docs.x.ai/developers/files/managing-files) — Learn how to upload, list, retrieve, and delete files using the Files API.
-- [Public URLs | SpaceXSI Docs](https://docs.x.ai/developers/files/public-urls) — Turn a stored file into a permanent, shareable, unauthenticated URL.
 - [Grok 4.7 developer guide | SpaceXSI Docs](https://docs.x.ai/developers/grok-4-7) — Technical overview of Grok 4.7, SpaceX Super Intelligence's frontier model for coding, agentic tasks, and knowledge work: 500k context, pricing, reasoning effort, and API usage.
-- [grok-imagine-image-quality retirement on November 2, 2026 | SpaceXSI Docs](https://docs.x.ai/developers/migration/imagine-image-quality-nov-2) — Migration guide for grok-imagine-image-quality, which switches to grok-imagine-image-2.0 at low quality on November 2, 2026
-- [May 15, 2026 model retirement | SpaceXSI Docs](https://docs.x.ai/developers/migration/may-15-retirement) — Migration guide for models being retired on May 15, 2026
-- [Custom voices | SpaceXSI Docs](https://docs.x.ai/developers/model-capabilities/audio/custom-voices) — Clone a voice from a short audio clip and use it across the Text to Speech and Speech to Speech APIs.
-- [Ephemeral tokens | SpaceXSI Docs](https://docs.x.ai/developers/model-capabilities/audio/ephemeral-tokens) — Generate short-lived tokens for secure client-side authentication with the Speech to Speech API.
-- [Speech to Text | SpaceXSI Docs](https://docs.x.ai/developers/model-capabilities/audio/speech-to-text) — Transcribe audio to text with the Speech to Text API — batch file upload and real-time WebSocket streaming.
-- [Text to speech](https://docs.x.ai/developers/model-capabilities/audio/text-to-speech)
 - [Voice overview | SpaceXSI Docs](https://docs.x.ai/developers/model-capabilities/audio/voice) — Build voice agents that speak, think, and act. Real-time conversations and text-to-speech powered by Grok.
-- [Chat with files | SpaceXSI Docs](https://docs.x.ai/developers/model-capabilities/files/chat-with-files) — Learn how to attach files to chat messages and query your documents using intelligent document search.
-- [Image editing | SpaceXSI Docs](https://docs.x.ai/developers/model-capabilities/images/editing) — Edit images from prompts using the Grok image models
-- [Image generation | SpaceXSI Docs](https://docs.x.ai/developers/model-capabilities/images/generation) — Generate images from text prompts using the Grok image models
-- [Multi-image editing | SpaceXSI Docs](https://docs.x.ai/developers/model-capabilities/images/multi-image-editing) — Edit images with multiple source images using the Grok image models
-- [Image prompting guide | SpaceXSI Docs](https://docs.x.ai/developers/model-capabilities/images/prompting-guide) — Write grok-imagine-image-2.0 prompts that keep the subject recognizable, and decide when to generate a new image or edit an existing one.
-- [Image understanding | SpaceXSI Docs](https://docs.x.ai/developers/model-capabilities/images/understanding) — Send images as input and interpret visual context in responses.
 - [Image & Video Overview | SpaceXSI Docs](https://docs.x.ai/developers/model-capabilities/imagine) — Generate and edit images and videos with the image & video API.
-- [Chat Completions | SpaceXSI Docs](https://docs.x.ai/developers/model-capabilities/legacy/chat-completions) — Learn how to get chat completions with the Grok API. This legacy endpoint is deprecated; new capabilities are delivered via the Responses API.
-- [Best practices guide | SpaceXSI Docs](https://docs.x.ai/developers/model-capabilities/text/best-practices) — Best practices for Grok text and reasoning models on the Grok API: the Responses API, encrypted reasoning, prompt caching, request settings, agent loops, and evaluations.
-- [Migrating to the Responses API | SpaceXSI Docs](https://docs.x.ai/developers/model-capabilities/text/comparison) — Compare the Responses API with the legacy Chat Completions API and migrate your code.
-- [Generate text | SpaceXSI Docs](https://docs.x.ai/developers/model-capabilities/text/generate-text) — Generate text with the Responses API.
-- [Multi agent | SpaceXSI Docs](https://docs.x.ai/developers/model-capabilities/text/multi-agent) — Learn how to use multi-agent to orchestrate multiple AI agents that collaborate to perform deep research tasks.
-- [Reasoning | SpaceXSI Docs](https://docs.x.ai/developers/model-capabilities/text/reasoning) — Guide on using models with reasoning capability.
+- [Structured outputs](https://docs.x.ai/developers/model-capabilities/text/structured-outputs)
+- [Grok models & pricing | SpaceXSI Docs](https://docs.x.ai/developers/models) — Compare all current Grok models: capabilities, context windows, and per-token API pricing for text, image, video, and voice.
+- [Grok 4.7 | SpaceXSI Docs](https://docs.x.ai/developers/models/grok-4.7) — SpaceXSI's frontier model for coding, agentic tasks, and knowledge work.
+- [API Pricing | SpaceXSI Docs](https://docs.x.ai/developers/pricing) — Pricing for tools, batch API, files and collections, and other SpaceXSI platform charges. Per-token Grok model pricing is on the Models page.
+- [Grok API quickstart: Get your API key | SpaceXSI Docs](https://docs.x.ai/developers/quickstart) — Official Grok API quickstart: create an account, generate your Grok API key, and make your first request in minutes with Python, JavaScript, or curl.
+- [Release notes | SpaceXSI Docs](https://docs.x.ai/developers/release-notes) — The changelog on SpaceX Super Intelligence product updates.
+- [API reference - REST API Reference | SpaceXSI Docs](https://docs.x.ai/developers/rest-api-reference/inference) — Reference for the Grok API: base URLs, authentication, and every REST endpoint organised by resource.
+- [Function calling | SpaceXSI Docs](https://docs.x.ai/developers/tools/function-calling) — Define custom tools that the model can call to interact with external systems.
+- [Tools overview | SpaceXSI Docs](https://docs.x.ai/developers/tools/overview) — Learn how to use tools with the Grok API.
+- [Web search | SpaceXSI Docs](https://docs.x.ai/developers/tools/web-search) — Learn how to use the Web Search tool for real-time internet search.
+- [Overview](https://docs.x.ai/grok-bot/overview)
+- [Welcome to Grok | SpaceXSI Docs](https://docs.x.ai/grok/overview) — A quick overview of Grok on grok.com and the iOS and Android apps — what you can do and where to go next.
+- [Grok API documentation | SpaceXSI Docs](https://docs.x.ai/overview) — Official Grok API documentation from SpaceXSI. Build with Grok: chat, image and video generation, voice, tool calling, and structured outputs. Quickstarts, guides, and API reference.
 
-## grok.com (391 pages en anglais)
+## grok.com (397 pages en anglais)
 
-- [SpaceXSI named a Leader in the IDC MarketScape for Agentic Coding and Software Engineering](https://grok.com/news/idc-marketscape-leader-agentic-coding-software-engineering-technologies) — IDC MarketScape evaluates 12 vendors comparing product offerings, capabilities and strategies, and current and future market success.
+- [Video editing team bots](https://grok.com/guides/bot/video-editing-team-bots)
+- [Ai sales coaching bot](https://grok.com/guides/bot/ai-sales-coaching-bot)
+- [Ai marketing bot ads outbound](https://grok.com/guides/bot/ai-marketing-bot-ads-outbound)
+- [Ai sales pipeline management](https://grok.com/guides/bot/ai-sales-pipeline-management)
+- [Ai competitive intelligence battlecards](https://grok.com/guides/bot/ai-competitive-intelligence-battlecards)
+- [Ai inbound lead scoring](https://grok.com/guides/bot/ai-inbound-lead-scoring)
 - [Every Sales Rep Deserves Their Own Research Team · Grok Bot](https://grok.com/guides/bot/account-research-team-for-sales-reps) — Bots that join your team, find the accounts worth calling, and wait for your yes.
+- [SpaceXSI named a Leader in the IDC MarketScape for Agentic Coding and Software Engineering](https://grok.com/news/idc-marketscape-leader-agentic-coding-software-engineering-technologies) — IDC MarketScape evaluates 12 vendors comparing product offerings, capabilities and strategies, and current and future market success.
 - [AI buying signals: How to prioritize accounts for outbound sales · Grok Bot](https://grok.com/guides/bot/ai-buying-signals-outbound) — Turn fresh buying signals and hiring changes into ranked SDR outreach with Grok Bot. Signal Prospector explains every signal and waits for your yes.
 - [AI lead enrichment with a source behind every field · Grok Bot](https://grok.com/guides/bot/ai-lead-enrichment) — Enrich outbound lists and inbound lead rows with Grok Bot AI teammates. Every fact carries a source link, missing data stays blank, and CRM writes wait for you.
 - [AI sales email automation that drafts every sequence step in your voice · Grok Bot](https://grok.com/guides/bot/ai-sales-email-automation) — Automate cold emails and follow-ups with Grok Bot. Sequencer learns your voice, tracks each sequence on a sheet, and stages every touch as a draft.
 - [AI SDR agent templates you can install, evaluate, and share · Grok Bot](https://grok.com/guides/bot/ai-sdr-agent-templates) — Install pre-built AI SDR agent templates from the Grok Bot Marketplace, or share your own with your team. Templates leave out your secrets.
 - [Scale outbound prospecting: Find more right-fit buyers per rep · Grok Bot](https://grok.com/guides/bot/scale-outbound-prospecting) — Help each SDR reach more right-fit buyers across email, LinkedIn, and warm intros with Grok Bot, with no new headcount. Every send waits for a rep.
+- [Merchants · Grok Bot | Grok](https://grok.com/bot-shopping-partner) — Let Grok Bot browse your site. People send Grok Bot to browse, compare and buy for them. Help Grok Bot use your site like any other customer.
 - [Grok Data | Grok](https://grok.com/data) — Data and reports from Grok on how AI is changing software development.
 - [Fall 2026](https://grok.com/data/developer-habits/fall-2026)
 - [The Total Economic Impact™ of Grok Build](https://grok.com/news/the-total-economic-impact-of-grok-build) — Cost Savings and business benefits enabled by Grok Build coding agents.
-- [Merchants · Grok Bot | Grok](https://grok.com/bot-shopping-partner) — Let Grok Bot browse your site. People send Grok Bot to browse, compare and buy for them. Help Grok Bot use your site like any other customer.
-- [Migrate to Post-Quantum Cryptography with Grok Build](https://grok.com/news/post-quantum-migration-with-grok-build) — A new Post-Quantum Upgrade Project template, updated security agents, and forward-deployed engineers help teams move to post-quantum cryptography faster.
 - [Grok Bot vs Claude Cowork](https://grok.com/compare/grok-bot-vs-claude-cowork) — Grok Bot is an AI teammate that owns and improves recurring work over time. Claude Cowork works on the task in front of you.
+- [Migrate to Post-Quantum Cryptography with Grok Build](https://grok.com/news/post-quantum-migration-with-grok-build) — A new Post-Quantum Upgrade Project template, updated security agents, and forward-deployed engineers help teams move to post-quantum cryptography faster.
+- [SpaceXSI Community | Grok](https://grok.com/community) — Meetups, cafes, hackathons and workshops. Builders and Grok Bot users gathering in cities around the world to build, connect, and share.
+- [SpaceXSI Community Ambassadors | Grok](https://grok.com/community/ambassadors) — Represent Grok Build and Grok Bot in your city. Organize workshops, hackathons, cafes, and build nights.
 - [Best practices for building team Bots · Grok Bot](https://grok.com/guides/bot/best-practices-for-building-team-bots) — What I learned building what became the most popular team Bot at SpaceXSI, in five steps: MCP, onboarding, skills, dogfooding and a support channel.
 - [Grok Bot for Granola · Grok Bot](https://grok.com/guides/bot/grok-bot-for-granola) — Connect Granola and Grok Bot to prep for your day, follow up on every meeting, and turn what was said into docs, updates and code.
 - [Grok Bot for Managing a Medical Editing Portal · Grok Bot](https://grok.com/guides/bot/grok-bot-for-managing-a-medical-editing-portal) — How we use Grok Bots to manage a team of MDs that write medical YMYL content.
 - [Hiring Team Bots for Marketing · Grok Bot](https://grok.com/guides/bot/hiring-team-bots-for-marketing) — Marketing Leaders aren’t asking for more people. They’re asking for better decisions. Team Bots take the recurring work, and your team keeps the calls.
 - [How to Use AI for Sales Prospecting to Scale GTM Outbound · Grok Bot](https://grok.com/guides/bot/how-to-use-ai-for-sales-prospecting-to-scale-gtm-outbound) — An AI prospecting workflow turns your ICP, CRM, and live research into a prioritized account list and first-touch drafts.
-- [SpaceXSI Community | Grok](https://grok.com/community) — Meetups, cafes, hackathons and workshops. Builders and Grok Bot users gathering in cities around the world to build, connect, and share.
-- [SpaceXSI Community Ambassadors | Grok](https://grok.com/community/ambassadors) — Represent Grok Build and Grok Bot in your city. Organize workshops, hackathons, cafes, and build nights.
 - [Represent Grok on Campus | Grok](https://grok.com/campus-leads) — An exclusive ambassador program for top community leaders and builders.
 - [Introducing Grok Bot connectors for small businesses](https://grok.com/news/grok-bot-small-business-connectors) — New connectors let Grok Bot work directly in the tools small businesses use for accounting, sales, their store, and growth.
 - [Giving Grok Bot a Voice · Grok Bot](https://grok.com/guides/bot/giving-grok-bot-a-voice) — How to use voice with Grok Bot, from a quick dictated message to a Bot that makes calls and sits in on meetings for you.
@@ -124,18 +92,9 @@
 - [Contact Sales · Grok for business | Grok](https://grok.com/contact-sales) — Talk to the Grok sales team about bringing Grok to your organization — Enterprise plans, the API at volume, security review and rollout.
 - [Customers | Grok](https://grok.com/customers) — The engineering teams that run on Grok Build, in their own words.
 - [Enterprise](https://grok.com/enterprise)
-- [Explore | Grok](https://grok.com/explore)
-- [Apps | Explore | Grok](https://grok.com/explore/apps)
-- [Bots](https://grok.com/explore/bots)
-- [Docs | Explore | Grok](https://grok.com/explore/docs)
-- [Image & Video | Explore | Grok](https://grok.com/explore/imagine)
-- [PDF | Explore | Grok](https://grok.com/explore/pdf)
 
-## x.ai (5 pages en anglais)
+## x.ai (2 pages en anglais)
 
-- [Bot](https://x.ai/bot)
-- [Build](https://x.ai/build)
-- [Legal](https://x.ai/legal)
 - [Privacy policy](https://x.ai/legal/privacy-policy)
 - [Terms of service](https://x.ai/legal/terms-of-service)
 
@@ -148,15 +107,15 @@
 - [Chat](https://console.x.ai/team/default/chat)
 - [Image](https://console.x.ai/team/default/image)
 
-## docs.grok.com (633 pages en anglais)
+## docs.grok.com (632 pages en anglais)
 
 - [Endpoints](https://docs.grok.com/build/agents-window/cloud-agent/api/endpoints)
 - [Jira | SpaceXSI Docs](https://docs.grok.com/build/agents-window/integrations/jira) — Integrate Grok Build with Jira to start and manage Cloud Agents from Jira work items.
 - [GPT-6.2 Astra | SpaceXSI Docs](https://docs.grok.com/build/agents-window/models/gpt-6-2-astra) — Previous OpenAI GPT-6 flagship, built for the hardest end-to-end engineering work
-- [Security review | SpaceXSI Docs](https://docs.grok.com/build/agents-window/security-review) — Check pull requests for security bugs, risky patterns, and vulnerabilities before they merge, in Automations or from your own agent.
-- [Vulnerability remediation | SpaceXSI Docs](https://docs.grok.com/build/agents-window/vulnerability-remediation) — Scan your codebase on a schedule for vulnerabilities, verify each finding with exploit tests, and open fix PRs for confirmed issues.
 - [GPT-6.3 Astra | SpaceXSI Docs](https://docs.grok.com/build/agents-window/models/gpt-6-3-astra) — OpenAI's flagship GPT-6 model for the hardest coding and professional work
 - [Use gt with Origin | SpaceXSI Docs](https://docs.grok.com/build/agents-window/origin/gt-cli) — Stack branches and pull requests with gt on GitHub repositories mirrored to Origin, and learn when to use the Origin CLI instead.
+- [Security review | SpaceXSI Docs](https://docs.grok.com/build/agents-window/security-review) — Check pull requests for security bugs, risky patterns, and vulnerabilities before they merge, in Automations or from your own agent.
+- [Vulnerability remediation | SpaceXSI Docs](https://docs.grok.com/build/agents-window/vulnerability-remediation) — Scan your codebase on a schedule for vulnerabilities, verify each finding with exploit tests, and open fix PRs for confirmed issues.
 - [Organization admin api](https://docs.grok.com/build/agents-window/account/organizations/organization-admin-api)
 - [Analytics | SpaceXSI Docs](https://docs.grok.com/build/agents-window/account/teams/analytics) — Track team productivity, AI usage, and conversation insights with detailed analytics.
 - [Cloud Agent builds | SpaceXSI Docs](https://docs.grok.com/build/agents-window/cloud-agent/builds) — Start Cloud Agents from pre-built, verified development environments.
@@ -210,7 +169,3 @@
 - [Organizations | SpaceXSI Docs](https://docs.grok.com/build/agents-window/enterprise/organizations) — Understand how Organizations, Teams, and Groups work together in Grok Build Enterprise.
 - [Teams vs Enterprise | SpaceXSI Docs](https://docs.grok.com/build/agents-window/enterprise/teams-vs-enterprise) — Compare the Grok Build Teams and Enterprise plans: price, usage, billing, support, and every admin control, with a link to each.
 - [Tenancy restriction | SpaceXSI Docs](https://docs.grok.com/build/agents-window/enterprise/tenancy-restriction) — Limit which Grok Build organizations and teams your network can use with the x-cursor-allowed-tenants header.
-
-## status.x.ai (1 pages en anglais)
-
-- [status.x.ai](https://status.x.ai/)

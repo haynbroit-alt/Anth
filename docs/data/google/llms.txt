@@ -1,16 +1,16 @@
 # Atlas Google IA — index machine-lisible de tout ce qui existe publiquement chez Google IA
 
-> Généré le 2026-12-11 — 22835 URL (dont 22835 en anglais) sur 16 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-12 — 22833 URL (dont 22833 en anglais) sur 16 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
 ## deepmind.google (769 pages en anglais)
 
+- [Easing Power Grid Congestion with CANOS-PST & CANOS-Switch — Google DeepMind](https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion)
 - [Gemini Audio – AI transcription — Google DeepMind](https://deepmind.google/models/gemini-audio/ai-transcription)
 - [Nano banana 3](https://deepmind.google/models/nano-banana/nano-banana-3)
 - [AlphaFold — Google DeepMind](https://deepmind.google/science/alphafold)
-- [Easing Power Grid Congestion with CANOS-PST & CANOS-Switch — Google DeepMind](https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion)
 - [AlphaFold Kinome: Mapping the internal wiring of the cell — Google DeepMind](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell)
 - [Gemini Audio — Google DeepMind](https://deepmind.google/models/gemini-audio)
 - [CellGemma — Google DeepMind](https://deepmind.google/models/gemma/cellgemma)
@@ -70,8 +70,8 @@
 
 ## ai.google (26 pages en anglais)
 
-- [Google AI - How we're making AI helpful for everyone](https://ai.google/)
 - [AI and Economy Research Program — Google AI](https://ai.google/economy)
+- [Google AI - How we're making AI helpful for everyone](https://ai.google/)
 - [Unlock AI capabilities for your organization — Google AI](https://ai.google/for-organizations)
 - [Understanding AI: AI tools, training, and skills — Google AI](https://ai.google/learn-ai-skills)
 - [Experience AI in our products and experimental tools — Google AI](https://ai.google/products)
@@ -99,8 +99,9 @@
 
 ## research.google (20962 pages en anglais)
 
-- [Google at neurips 2026 sydney](https://research.google/conferences-and-events/google-at-neurips-2026-sydney)
 - [10 years from a landmark paper to one million ai eye screenings](https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings)
+- [Grounding ai in reality with a little help from data commons](https://research.google/blog/grounding-ai-in-reality-with-a-little-help-from-data-commons)
+- [Google at neurips 2026 sydney](https://research.google/conferences-and-events/google-at-neurips-2026-sydney)
 - [Introducing medgemma 2 our most capable open model for health ai developers](https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers)
 - [Google at neurips 2026 atlanta](https://research.google/conferences-and-events/google-at-neurips-2026-atlanta)
 - [Commitment tuning training reasoning models without annotated rationales](https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales)
@@ -158,7 +159,6 @@
 - [Google at eccv 2026](https://research.google/conferences-and-events/google-at-eccv-2026)
 - [Google at iclr 2026](https://research.google/conferences-and-events/google-at-iclr-2026)
 - [Google at icml 2026](https://research.google/conferences-and-events/google-at-icml-2026)
-- [Consistent hashing with bounded loads](https://research.google/blog/consistent-hashing-with-bounded-loads)
 
 ## ai.google.dev (19 pages en anglais)
 
@@ -252,12 +252,11 @@
 - [Personal intelligence](https://gemini.google/overview/personal-intelligence)
 - [Subscriptions](https://gemini.google/subscriptions)
 
-## developers.googleblog.com (27 pages en anglais)
+## developers.googleblog.com (26 pages en anglais)
 
 - [developers.googleblog.com](https://developers.googleblog.com/)
 - [A2ui 10 build delightful fast reliable agentic experiences](https://developers.googleblog.com/a2ui-10-build-delightful-fast-reliable-agentic-experiences)
 - [Accelerating development for massive git repositories](https://developers.googleblog.com/accelerating-development-for-massive-git-repositories)
-- [Agent anomaly detection safeguarding agents across other clouds](https://developers.googleblog.com/agent-anomaly-detection-safeguarding-agents-across-other-clouds)
 - [Announcing adk for kotlin 20 graph based workflows and production ready agents for the jvm](https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm)
 - [Benchmarking moe training on ironwood part 1 scaling to 8k chips](https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips)
 - [Benchmarking moe training on ironwood part 2 pursuing peak performance](https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance)
@@ -322,10 +321,9 @@
 
 - [Googlelabs](https://discord.gg/googlelabs)
 
-## docs.cloud.google.com (7 pages en anglais)
+## docs.cloud.google.com (6 pages en anglais)
 
 - [Quickstart adk](https://docs.cloud.google.com/gemini-enterprise-agent-platform/agents/quickstart-adk)
-- [Managed agents](https://docs.cloud.google.com/gemini-enterprise-agent-platform/build/managed-agents)
 - [Govern](https://docs.cloud.google.com/gemini-enterprise-agent-platform/govern)
 - [Optimize](https://docs.cloud.google.com/gemini-enterprise-agent-platform/optimize)
 - [Scale](https://docs.cloud.google.com/gemini-enterprise-agent-platform/scale)

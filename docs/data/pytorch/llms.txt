@@ -1,6 +1,6 @@
 # Atlas PyTorch (Linux Foundation) — index machine-lisible de tout ce qui existe publiquement chez PyTorch (Linux Foundation)
 
-> Généré le 2026-12-11 — 621 URL (dont 621 en anglais) sur 9 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-12 — 621 URL (dont 621 en anglais) sur 9 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -12,9 +12,9 @@
 - [Join the PyTorch Foundation Ambassador Program: A Global Network of Community Leaders - PyTorch](https://pytorch.org/blog/join-the-pytorch-foundation-ambassador-program-a-global-network-of-community-leaders) — A little over a year ago, the PyTorch Foundation launched the Ambassador Program, an initiative that recognizes and supports independent, trusted voices in the PyTorch community who are passionate about...
 - [Meet the 2026 PyTorch Foundation Ambassadors - PyTorch](https://pytorch.org/blog/meet-the-2026-pytorch-foundation-ambassadors)
 - [PyTorch Archives - PyTorch](https://pytorch.org/blog/project/pytorch)
+- [Save the Dates for PyTorch Conferences in 2027 - PyTorch](https://pytorch.org/blog/save-the-dates-for-pytorch-conferences-in-2027) — Expanding our footprint, PyTorch Conference will bring the global open source AI community together across Europe, China, India, and North America in 2027 to accelerate open intelligence and explore the...
 - [Events - PyTorch](https://pytorch.org/events) — Find a complete list of PyTorch events, webinars, and podcasts to stay connected with the community
 - [Ambassadors](https://pytorch.org/programs/ambassadors)
-- [Save the Dates for PyTorch Conferences in 2027 - PyTorch](https://pytorch.org/blog/save-the-dates-for-pytorch-conferences-in-2027) — Expanding our footprint, PyTorch Conference will bring the global open source AI community together across Europe, China, India, and North America in 2027 to accelerate open intelligence and explore the...
 - [Meta and NVIDIA Accelerate a Muse Spark Open Pretraining Workload 4× on Vera Rubin NVL72 with TorchTitan - PyTorch](https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan) — Meta’s PyTorch team and NVIDIA sped up a workload modeled on Muse Spark Open pretraining by 4x on NVIDIA Vera Rubin NVL72 versus an initial NVIDIA GB300 NVL72 baseline, with...
 - [PyTorch Profiler Integration with Spyre - PyTorch](https://pytorch.org/blog/pytorch-profiler-integration-with-spyre) — TL;DR Earlier PyTorch Profiler supported accelerator profiling by requiring accelerator backends to check in backend specific profiling code into PyTorch Kineto. With the new REGISTER_PRIVATEUSE1_PROFILER macro, any out-of-tree backend can.
 - [Introducing torchneuron native pytorch backend for aws trainium](https://pytorch.org/blog/introducing-torchneuron-native-pytorch-backend-for-aws-trainium)

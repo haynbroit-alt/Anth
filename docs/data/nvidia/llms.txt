@@ -1,6 +1,6 @@
 # Atlas NVIDIA — index machine-lisible de tout ce qui existe publiquement chez NVIDIA
 
-> Généré le 2026-12-11 — 9344 URL (dont 9344 en anglais) sur 2 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-12 — 9344 URL (dont 9344 en anglais) sur 2 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -71,6 +71,7 @@
 ## developer.nvidia.com (6975 pages en anglais)
 
 - [Blog](https://developer.nvidia.com/blog)
+- [Serve more shoppers at once scale your retail ai assistant with nvidia nemotron](https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron)
 - [Develop nvidia optix applications faster with mockoptix](https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix)
 - [How to evaluate autonomous vehicle behavior and safety performance with nvidia halos safe](https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe)
 - [Running frontier class ai models across 8 nvidia dgx spark nodes](https://developer.nvidia.com/blog/running-frontier-class-ai-models-across-8-nvidia-dgx-spark-nodes)
@@ -129,4 +130,3 @@
 - [Accelerating reinforcement learning weight refit with the reshard collective](https://developer.nvidia.com/blog/accelerating-reinforcement-learning-weight-refit-with-the-reshard-collective)
 - [Make a robot arm feel weightless with nvidia holoscan 5](https://developer.nvidia.com/blog/make-a-robot-arm-feel-weightless-with-nvidia-holoscan-5)
 - [Nvidia nemotron 3 5 super vl powers specialized agents with multimodal reasoning](https://developer.nvidia.com/blog/nvidia-nemotron-3-5-super-vl-powers-specialized-agents-with-multimodal-reasoning)
-- [Accelerated x ray analysis for nanoscale imaging xani of novel materials](https://developer.nvidia.com/blog/accelerated-x-ray-analysis-for-nanoscale-imaging-xani-of-novel-materials)
