@@ -1,15 +1,15 @@
 # Atlas Amazon IA — index machine-lisible de tout ce qui existe publiquement chez Amazon IA
 
-> Généré le 2026-12-12 — 7573 URL (dont 7573 en anglais) sur 8 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-13 — 7573 URL (dont 7573 en anglais) sur 8 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
 ## www.amazon.science (7566 pages en anglais)
 
-- [PerfDecode: Accelerating LLM decoding on systolic arrays via performance modeling](https://www.amazon.science/publications/perfdecode-accelerating-llm-decoding-on-systolic-arrays-via-performance-modeling) — The autoregressive nature of large language model (LLM) decoding results in matrix multiplications with small token dimensions, which underutilize systolic arrays and exhibit low arithmetic intensity. Efficient execution of these workloads 
 - [DREAM: Deep research evaluation with agentic metrics](https://www.amazon.science/publications/dream-deep-research-evaluation-with-agentic-metrics) — Deep Research Agents generate analyst-grade reports, yet evaluating them remains challenging due to the absence of a single ground truth and the multidimensional nature of research quality. Recent benchmarks propose distinct methodologies, 
 - [Offline reinforcement learning for warehouse SLAM throughput control](https://www.amazon.science/publications/offline-reinforcement-learning-for-warehouse-slam-throughput-control) — We present an offline reinforcement learning (RL) framework for optimizing SLAM throughput control in a warehouse fulfillment environment. SLAM (Scan/Label/Apply/Manifest) throughput directly influences system congestion and operational eff
+- [PerfDecode: Accelerating LLM decoding on systolic arrays via performance modeling](https://www.amazon.science/publications/perfdecode-accelerating-llm-decoding-on-systolic-arrays-via-performance-modeling) — The autoregressive nature of large language model (LLM) decoding results in matrix multiplications with small token dimensions, which underutilize systolic arrays and exhibit low arithmetic intensity. Efficient execution of these workloads 
 - [Formally verifying authorization decisions with Verus](https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus) — Mathematically proving that the Amazon Web Services authorization service does what it’s supposed to not only prevents bugs but enables more aggressive optimization and greater design flexibility.
 - [Shoring up the AutomationBench benchmark](https://www.amazon.science/blog/shoring-up-the-automationbench-benchmark) — New analysis shows that about 40% of AutomationBench’s 600 public tasks have verifier or instruction defects and need modification.
 - [Does the LLM earn its place? Benchmark validity and a deployable cascade for LLM-based CVE triage](https://www.amazon.science/publications/does-the-llm-earn-its-place-benchmark-validity-and-a-deployable-cascade-for-llm-based-cve-triage) — Cyber-threat-intelligence teams triaging newly disclosed CVEs need to separate remote code execution (RCE), server-side request forgery (SSRF) and XML external entity (XXE) disclosures, the three classes most commonly chained into cloud cre

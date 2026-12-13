@@ -1,6 +1,6 @@
 # Atlas OpenAI — index machine-lisible de tout ce qui existe publiquement chez OpenAI
 
-> Généré le 2026-12-12 — 3638 URL (dont 3615 en anglais) sur 18 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-13 — 3634 URL (dont 3611 en anglais) sur 18 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -9,26 +9,30 @@
 ## openai.com (2449 pages en anglais)
 
 - [OpenAI | Research & Deployment](https://openai.com/) — We believe our research will eventually lead to artificial general intelligence, a system that can solve human-level problems.
-- [Business](https://openai.com/business)
 - [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](https://openai.com/business/customer-stories/mozilla-firefox-security) — Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.
 - [Dots for Business: AI Agents for Ongoing Work](https://openai.com/business/dots) — Meet your dot. It learns your priorities, takes on ongoing tasks, and keeps making progress between conversations, giving you more time for what matters.
-- [Lessons from Nubank and what’s next in banking](https://openai.com/business/learn/ai-in-banking-nubank-webinar) — Hear how Nubank applies AI to everyday work, and see a demo of ChatGPT for Financial Services. Watch the webinar on demand.
-- [The CIO’s new mandate: Turning AI into business value](https://openai.com/business/learn/cio-ai-business-value) — Watch OpenAI’s CIO webinar to learn how AI can resolve IT service requests, turn access policies into controls, and guide software investment decisions.
 - [Getting started with OpenAI for cybersecurity](https://openai.com/business/learn/getting-started-with-openai-for-cybersecurity) — See how security teams can choose where to start with OpenAI, pilot a defensive workflow, and put safeguards in place before expanding to more teams.
-- [Sia](https://openai.com/business/partners/sia) — Sia is an AI-first consulting firm operating across 20 countries, blending strategy, AI, and consulting.
-- [Pricing](https://openai.com/business/pricing)
-- [ChatGPT Work for every team](https://openai.com/chatgpt-work) — ChatGPT Work, powered by GPT-6 helps teams take on ambitious work and turn goals into finished outputs. Connect tools, automate tasks, and keep projects moving.
+- [Twilio Developer Kit plugin for ChatGPT](https://openai.com/business/plugins/twilio-developer-kit) — SMS, voice, email and Verify sms, messaging, whatsapp, voice, email, rcs, mms, otp, 2fa, verify, phone-numbers, a2p-10dlc, toll-free, compliance, notifications, twilio-email, voice
 - [OpenAI models for cybersecurity](https://openai.com/daybreak/access) — Compare OpenAI models for cybersecurity, see what you can do without approval, and learn how to apply for Daybreak Blue or Red.
 - [OpenAI Education for Countries](https://openai.com/education/countries) — Education for Countries partners with governments to support educators and learners through access to frontier AI tools, literacy initiatives, and rigorous outcomes research.
 - [Bringing dots to more people in chatgpt](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt)
 - [Honoring human rights defenders](https://openai.com/index/honoring-human-rights-defenders) — On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.
+- [Introducing gpt 5 2](https://openai.com/index/introducing-gpt-5-2)
+- [Reconstructing molecular structures with AI](https://openai.com/index/reconstructing-molecular-structures-with-ai) — OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.
+- [Sharing AI progress in mathematics](https://openai.com/index/sharing-ai-progress-in-mathematics) — OpenAI publishes new results on open problems in mathematics from an internal frontier model and shares Lean proof formalizations and research details on GitHub.
+- [OpenAI Newsroom | Recent news](https://openai.com/news/company-announcements) — Stay up to speed on the rapid advancement of AI technology and the benefits it offers to humanity.
+- [Disclosure under Japan’s Act on Specified Commercial Transactions](https://openai.com/policies/japan-commerce-disclosure) — Read the OpenAI disclosure for paid ChatGPT plans purchased on the web in Japan, including seller details and terms for billing, cancellation, and refunds.
+- [Privacy policy](https://openai.com/policies/services-communications-privacy-policy) — Privacy Policy at OpenAI
+- [Business](https://openai.com/business)
+- [Lessons from Nubank and what’s next in banking](https://openai.com/business/learn/ai-in-banking-nubank-webinar) — Hear how Nubank applies AI to everyday work, and see a demo of ChatGPT for Financial Services. Watch the webinar on demand.
+- [The CIO’s new mandate: Turning AI into business value](https://openai.com/business/learn/cio-ai-business-value) — Watch OpenAI’s CIO webinar to learn how AI can resolve IT service requests, turn access policies into controls, and guide software investment decisions.
+- [Sia](https://openai.com/business/partners/sia) — Sia is an AI-first consulting firm operating across 20 countries, blending strategy, AI, and consulting.
+- [Pricing](https://openai.com/business/pricing)
+- [ChatGPT Work for every team](https://openai.com/chatgpt-work) — ChatGPT Work, powered by GPT-6 helps teams take on ambitious work and turn goals into finished outputs. Connect tools, automate tasks, and keep projects moving.
 - [Investing in San Francisco](https://openai.com/index/investing-in-san-francisco-housing) — OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.
 - [How Mazda and OpenAI are rethinking automotive design with Astra](https://openai.com/index/mazda-openai-automotive-design-astra) — Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.
-- [Sharing AI progress in mathematics](https://openai.com/index/sharing-ai-progress-in-mathematics) — OpenAI publishes new results on open problems in mathematics from an internal frontier model and shares Lean proof formalizations and research details on GitHub.
 - [Breaking world records with ChatGPT](https://openai.com/index/transforming-athlete-training) — Joshua Iyalla used ChatGPT to rethink his training and went on to break three speed-punching world records. Now he and his brother Joel are working to make martial arts more accessible.
 - [OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm](https://openai.com/index/violence-interventions-in-chatgpt) — Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.
-- [OpenAI Newsroom | Recent news](https://openai.com/news/company-announcements) — Stay up to speed on the rapid advancement of AI technology and the benefits it offers to humanity.
-- [Privacy policy](https://openai.com/policies/services-communications-privacy-policy) — Privacy Policy at OpenAI
 - [Release notes](https://openai.com/products/release-notes)
 - [dots Privacy Center](https://openai.com/security-and-privacy/dots-privacy) — Learn how your dot accesses apps and devices, protects your information, and gives you control over permissions, memory, data use, and account security.
 - [Api](https://openai.com/api)
@@ -64,12 +68,8 @@
 - [ChatGPT Enterprise now available in AWS Marketplace](https://openai.com/index/chatgpt-enterprise-aws-marketplace) — ChatGPT Enterprise is now available through AWS Marketplace, helping organizations simplify procurement through existing AWS purchasing and billing relationships.
 - [Accelerating scientific discovery with ChatGPT for Academic Researchers](https://openai.com/index/chatgpt-for-academic-researchers) — OpenAI is giving 100,000 academic researchers free access to ChatGPT's most advanced AI models to accelerate scientific research, collaboration, and discovery.
 - [Supporting research on AI and children’s safety](https://openai.com/index/children-first-declaration) — OpenAI commits $2 million to research on AI and children’s safety. The work supports shared tools to measure risks and opportunities for young people.
-- [CodeRabbit scales agentic software development and ships 20x more](https://openai.com/index/coderabbit-codex-daybreak) — CodeRabbit uses OpenAI models to govern and trust AI-generated code and Codex to ship 20 times more software with the same engineering team.
-- [Combatting adversarial distillation](https://openai.com/index/combatting-adversarial-distillation)
-- [Deep research System Card](https://openai.com/index/deep-research-system-card) — This report outlines the safety work carried out prior to releasing deep research including external red teaming, frontier risk evaluations according to our Preparedness Framework, and an overview of the mitigations we built in to address k
-- [Disrupting a coordinated model-distillation campaign](https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign) — Learn how OpenAI disrupted a campaign to extract protected model reasoning and is strengthening defenses against adversarial distillation.
 
-## developers.openai.com (559 pages en anglais)
+## developers.openai.com (557 pages en anglais)
 
 - [OpenAI Developers](https://developers.openai.com/) — Docs and resources to help you build with, for, and on OpenAI.
 - [Ads | OpenAI Developers](https://developers.openai.com/ads) — Programmatically create and track performance of ChatGPT Ads
@@ -138,7 +138,7 @@
 - [OpenAI Platform](https://platform.openai.com/login)
 - [OpenAI Platform](https://platform.openai.com/tokenizer)
 
-## cookbook.openai.com (569 pages en anglais)
+## cookbook.openai.com (567 pages en anglais)
 
 - [Cookbook](https://cookbook.openai.com/) — Cookbooks to help you build with OpenAI models.
 - [Ads](https://cookbook.openai.com/ads)

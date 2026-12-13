@@ -1,6 +1,6 @@
 # Atlas Meta IA — index machine-lisible de tout ce qui existe publiquement chez Meta IA
 
-> Généré le 2026-12-12 — 4119 URL (dont 4114 en anglais) sur 20 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-13 — 4119 URL (dont 4114 en anglais) sur 20 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -205,6 +205,7 @@
 - [Meta VR Developer Center](https://developers.meta.com/vr) — Shape the future of spatial computing on Meta Quest with groundbreaking mixed reality technologies to reinvent how people connect, work, and play.
 - [Designing hand interactions for mixed reality games](https://developers.meta.com/vr/blog/designing-hand-interactions-for-mixed-reality-games)
 - [Instrumenting in app purchases iap measure your funnel](https://developers.meta.com/vr/blog/instrumenting-in-app-purchases-iap-measure-your-funnel)
+- [Meet the winners meta vr start developer competition 2026](https://developers.meta.com/vr/blog/meet-the-winners-meta-vr-start-developer-competition-2026)
 - [Meta for Developers](https://developers.meta.com/vr/develop/android-apps)
 - [Building with Unity](https://developers.meta.com/vr/develop/unity) — Use our development tools to create immersive mixed reality experiences for users in Unity.
 - [Building with Unreal Engine](https://developers.meta.com/vr/develop/unreal) — Successfully design, develop, test, and distribute your mixed reality app with the right technology.
@@ -219,7 +220,6 @@
 - [Targo](https://developers.meta.com/vr/discover/success-stories/targo)
 - [Support](https://developers.meta.com/vr/support)
 - [Build for AI glasses from Meta](https://developers.meta.com/wearables) — Build for AI glasses with the tools you already know. Extend a mobile app, launch a web app, or connect your service to Meta AI.
-- [Meet the winners meta vr start developer competition 2026](https://developers.meta.com/vr/blog/meet-the-winners-meta-vr-start-developer-competition-2026)
 
 ## ai.facebook.com (12 pages en anglais)
 

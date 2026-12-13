@@ -1,5 +1,5 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "changements": [
   {
    "org": "Allen AI (AI2)",
@@ -279,7 +279,6 @@
    "type": "CONFIRMÉ",
    "canaux": [
     "site",
-    "articles",
     "github"
    ]
   },
@@ -299,15 +298,6 @@
    "canaux": [
     "site",
     "emploi"
-   ]
-  },
-  {
-   "org": "Apple ML",
-   "thème": "agents",
-   "type": "CONFIRMÉ",
-   "canaux": [
-    "site",
-    "articles"
    ]
   },
   {
@@ -345,14 +335,23 @@
     "github",
     "modèles_hf"
    ]
+  },
+  {
+   "org": "Microsoft IA",
+   "thème": "agents",
+   "type": "CONFIRMÉ",
+   "canaux": [
+    "articles",
+    "github"
+   ]
   }
  ],
  "fiabilité": {
   "précision_thèmes": 0.675,
   "test_passé": {
-   "signal": 0.33,
-   "témoin": 0.26,
-   "n": 46
+   "signal": 0.32,
+   "témoin": 0.24,
+   "n": 47
   }
  },
  "décisions_pour_le_fondateur": [

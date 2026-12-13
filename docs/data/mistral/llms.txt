@@ -1,6 +1,6 @@
 # Atlas Mistral AI — index machine-lisible de tout ce qui existe publiquement chez Mistral AI
 
-> Généré le 2026-12-12 — 2631 URL (dont 1201 en anglais) sur 11 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-13 — 2629 URL (dont 1200 en anglais) sur 11 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -68,7 +68,7 @@
 - [Codestral 25.01 | Mistral AI](https://mistral.ai/news/codestral-2501) — The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
 - [Codestral Embed | Mistral AI](https://mistral.ai/news/codestral-embed) — The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
 
-## docs.mistral.ai (948 pages en anglais)
+## docs.mistral.ai (947 pages en anglais)
 
 - [docs.mistral.ai](https://docs.mistral.ai/)
 - [Admin overview | Mistral documentation](https://docs.mistral.ai/admin) — Understand how the Admin Panel organizes your Organization, Workspaces, and members, and where to manage access, usage, and policies.

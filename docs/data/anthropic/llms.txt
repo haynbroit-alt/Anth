@@ -1,6 +1,6 @@
 # Atlas Anthropic — index machine-lisible de tout ce qui existe publiquement chez Anthropic
 
-> Généré le 2026-12-12 — 26719 URL (dont 7415 en anglais) sur 20 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-13 — 26686 URL (dont 7426 en anglais) sur 20 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -342,6 +342,7 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [November update](https://transformer-circuits.pub/2025/november-update/index.html)
 - [October update](https://transformer-circuits.pub/2025/october-update/index.html)
 - [September update](https://transformer-circuits.pub/2025/september-update/index.html)
+- [Circuits Updates – December 2026](https://transformer-circuits.pub/2026/december-update/index.html) — A short update on new evals and improvements for natural language autoencoders.
 - [Emotion Concepts and their Function in a Large Language Model](https://transformer-circuits.pub/2026/emotions/index.html)
 - [Headvis](https://transformer-circuits.pub/2026/headvis/index.html)
 - [Interference effectiveness helpfulness](https://transformer-circuits.pub/2026/interference_effectiveness_helpfulness/index.html)
@@ -351,9 +352,8 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [Circuits Updates – October 2026](https://transformer-circuits.pub/2026/october-update/index.html) — A short update on an extension to the Jacobian lens.
 - [Interpretability team priorities update](https://transformer-circuits.pub/2026/priorities-update/index.html) — We describe our team's current research directions, which are now geared toward present-day safety applications. We're focusing on monitoring unverbalized misalignment and root-causing unwanted behaviors, alongside basic science of model co
 - [Workspace](https://transformer-circuits.pub/2026/workspace/index.html)
-- [Circuits Updates – December 2026](https://transformer-circuits.pub/2026/december-update/index.html) — A short update on new evals and improvements for natural language autoencoders.
 
-## claude.com (3514 pages en anglais)
+## claude.com (3526 pages en anglais)
 
 - [claude.com](https://claude.com/)
 - [Changelog](https://claude.com/changelog)
@@ -668,14 +668,14 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [AI capabilities and limitations · AI Fluency for pK–12 educators · Claude Academy](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/ai-capabilities-and-limitations) — AI capabilities and limitations — AI Fluency for pK–12 educators on Claude Academy
 - [AI's constitution, pedagogy, and you · AI Fluency for pK–12 educators · Claude Academy](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/ai-s-constitution-pedagogy-and-you) — AI's constitution, pedagogy, and you — AI Fluency for pK–12 educators on Claude Academy
 
-## support.claude.com (427 pages en anglais)
+## support.claude.com (426 pages en anglais)
 
+- [Use Claude's personalization features](https://support.claude.com/en/articles/10185728-use-claude-s-personalization-features)
 - [Export your organization's data](https://support.claude.com/en/articles/13346720-export-your-organization-s-data)
 - [Cyber Verification Program](https://support.claude.com/en/articles/14604842-cyber-verification-program)
 - [Manage model access for your organization](https://support.claude.com/en/articles/15694740-manage-model-access-for-your-organization)
-- [Claude’s response to my prompt is too brief.](https://support.claude.com/en/articles/8114518-claude-s-response-to-my-prompt-is-too-brief)
-- [Use Claude's personalization features](https://support.claude.com/en/articles/10185728-use-claude-s-personalization-features)
 - [Anthropic Cyber Defender Program Requirements](https://support.claude.com/en/articles/18991323-anthropic-cyber-defender-program-requirements)
+- [Claude’s response to my prompt is too brief.](https://support.claude.com/en/articles/8114518-claude-s-response-to-my-prompt-is-too-brief)
 - [Important considerations before enabling single sign-on (SSO) and JIT/SCIM provisioning](https://support.claude.com/en/articles/10276682-important-considerations-before-enabling-single-sign-on-sso-and-jit-scim-provisioning)
 - [Public vulnerability reporting](https://support.claude.com/en/articles/11427875-public-vulnerability-reporting)
 - [How am I billed for my Enterprise plan?](https://support.claude.com/en/articles/11526368-how-am-i-billed-for-my-enterprise-plan)
