@@ -1,6 +1,6 @@
 # Atlas Meta IA — index machine-lisible de tout ce qui existe publiquement chez Meta IA
 
-> Généré le 2026-12-13 — 4119 URL (dont 4114 en anglais) sur 20 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-14 — 4121 URL (dont 4116 en anglais) sur 20 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -125,8 +125,10 @@
 - [Introducing your algorithm facebook](https://about.fb.com/news/2026/10/introducing-your-algorithm-facebook)
 - [Meta tech companies law enforcement crackdown global scam networks](https://about.fb.com/news/2026/10/meta-tech-companies-law-enforcement-crackdown-global-scam-networks)
 
-## engineering.fb.com (2969 pages en anglais)
+## engineering.fb.com (2971 pages en anglais)
 
+- [Exploring AI-Assisted Privacy Vulnerability Discovery](https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery) — Part of privacy compliance is continuously testing for privacy vulnerabilities — checking whether implementations meet the privacy requirements they are built against. We’re experimenting with an A…
+- [From Batch to Streaming: Reusing a Migration Methodology at Meta Scale](https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale) — We’re sharing how we applied the methodology we recently used to migrate Meta’s data ingestion system to the migration of our ads ranking data pipelines. This post covers what we reused, what we ha…
 - [Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta](https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta) — As part of our ongoing commitment to enhancing privacy across our products and services, we use Oblivious HTTP (OHTTP) for select features in WhatsApp and Messenger. OHTTP is used to separate a use…
 - [How We’re Building Scam Alert on WhatsApp With End-to-End Encryption and Verifiability Guarantees](https://engineering.fb.com/2026/08/12/security/how-were-building-scam-alert-whatsapp) — WhatsApp is committed to helping people stay safe while protecting the privacy of their messages. As scam tactics evolve — from impersonation to social engineering to AI-generated lures — we’…
 - [Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L](https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l) — We used AI to take a sharper measure of the safety margin of AEGIS-128L, a fast industry-standard cipher. We beat the best published cryptanalysis results on two distinct fronts: Our attacks went f…
@@ -185,8 +187,6 @@
 - [Reel Friends: Building Social Discovery that Scales to Billions](https://engineering.fb.com/2026/05/13/ml-applications/reel-friends-building-social-discovery-that-scales-to-billions) — On its face the new Friend Bubbles feature looks simple enough. It highlights Reels your friends have watched and reacted to. But sometimes the features that seem the most straightforward require t…
 - [Migrating Data Ingestion Systems at Meta Scale](https://engineering.fb.com/2026/05/12/data-infrastructure/migrating-data-ingestion-systems-at-meta-scale) — Meta’s data ingestion system, which our engineering teams leverage for up-to-date snapshots of the social graph, has recently undergone a significant revamp to enhance its reliability at scale.  Mo…
 - [Labyrinth 1.1: Making End-to-End Encrypted Backups Even More Reliable](https://engineering.fb.com/2026/05/11/security/labyrinth-1-1-end-to-end-encrypted-e2ee-backups-more-reliable) — We’re rolling out version 1.1 of Labyrinth, the encrypted storage system and protocol that secures messages and history on Messenger. Labyrinth 1.1 enhances the reliability of end-to-end encrypted …
-- [How Meta Is Strengthening End-to-End Encrypted Backups](https://engineering.fb.com/2026/05/01/security/meta-strengthening-end-to-end-encrypted-backups) — The HSM-based Backup Key Vault Meta’s HSM-based Backup Key Vault provides the foundation for end-to-end encrypted backups for WhatsApp and Messenger. The system allows people to protect their…
-- [Meta Adaptive Ranking Model: Bending the Inference Scaling Curve to Serve LLM-Scale Models for Ads](https://engineering.fb.com/2026/03/31/ml-applications/meta-adaptive-ranking-model-bending-the-inference-scaling-curve-to-serve-llm-scale-models-for-ads) — Meta continues to lead the industry in utilizing groundbreaking AI Recommendation Systems (RecSys) to deliver better experiences for people, and better results for advertisers. To reach the next fr…
 
 ## developers.meta.com (30 pages en anglais)
 
@@ -203,7 +203,6 @@
 - [Success stories | Meta for Developers](https://developers.meta.com/resources/success-stories) — Get the latest developer news from Meta.
 - [Video library | Meta for Developers](https://developers.meta.com/resources/videos) — Get the latest developer news from Meta.
 - [Meta VR Developer Center](https://developers.meta.com/vr) — Shape the future of spatial computing on Meta Quest with groundbreaking mixed reality technologies to reinvent how people connect, work, and play.
-- [Designing hand interactions for mixed reality games](https://developers.meta.com/vr/blog/designing-hand-interactions-for-mixed-reality-games)
 - [Instrumenting in app purchases iap measure your funnel](https://developers.meta.com/vr/blog/instrumenting-in-app-purchases-iap-measure-your-funnel)
 - [Meet the winners meta vr start developer competition 2026](https://developers.meta.com/vr/blog/meet-the-winners-meta-vr-start-developer-competition-2026)
 - [Meta for Developers](https://developers.meta.com/vr/develop/android-apps)
@@ -220,6 +219,7 @@
 - [Targo](https://developers.meta.com/vr/discover/success-stories/targo)
 - [Support](https://developers.meta.com/vr/support)
 - [Build for AI glasses from Meta](https://developers.meta.com/wearables) — Build for AI glasses with the tools you already know. Extend a mobile app, launch a web app, or connect your service to Meta AI.
+- [Designing for the meta vr glasses field of view](https://developers.meta.com/vr/blog/designing-for-the-meta-vr-glasses-field-of-view)
 
 ## ai.facebook.com (12 pages en anglais)
 

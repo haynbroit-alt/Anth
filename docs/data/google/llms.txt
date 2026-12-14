@@ -1,6 +1,6 @@
 # Atlas Google IA — index machine-lisible de tout ce qui existe publiquement chez Google IA
 
-> Généré le 2026-12-13 — 22833 URL (dont 22833 en anglais) sur 16 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-14 — 22837 URL (dont 22837 en anglais) sur 16 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -70,12 +70,12 @@
 
 ## ai.google (26 pages en anglais)
 
-- [AI and Economy Research Program — Google AI](https://ai.google/economy)
 - [Google AI - How we're making AI helpful for everyone](https://ai.google/)
+- [Breakthrough AI research — Google AI](https://ai.google/research)
+- [AI and Economy Research Program — Google AI](https://ai.google/economy)
 - [Unlock AI capabilities for your organization — Google AI](https://ai.google/for-organizations)
 - [Understanding AI: AI tools, training, and skills — Google AI](https://ai.google/learn-ai-skills)
 - [Experience AI in our products and experimental tools — Google AI](https://ai.google/products)
-- [Breakthrough AI research — Google AI](https://ai.google/research)
 - [Gemini for Science — Google AI](https://ai.google/gemini-for-science)
 - [Advancing AI safely and responsibly — Google AI](https://ai.google/safety)
 - [AI Principles — Google AI](https://ai.google/principles)
@@ -97,8 +97,10 @@
 - [Prompts](https://ai.google/prompts)
 - [Our AI journey and milestones — Google AI](https://ai.google/our-ai-journey)
 
-## research.google (20962 pages en anglais)
+## research.google (20963 pages en anglais)
 
+- [research.google](https://research.google/)
+- [Ai for education](https://research.google/research-areas/ai-for-education)
 - [10 years from a landmark paper to one million ai eye screenings](https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings)
 - [Grounding ai in reality with a little help from data commons](https://research.google/blog/grounding-ai-in-reality-with-a-little-help-from-data-commons)
 - [Google at neurips 2026 sydney](https://research.google/conferences-and-events/google-at-neurips-2026-sydney)
@@ -107,7 +109,6 @@
 - [Commitment tuning training reasoning models without annotated rationales](https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales)
 - [Global models local rivers our flood forecasting pilot with the wmo](https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo)
 - [Google at neurips 2026 paris](https://research.google/conferences-and-events/google-at-neurips-2026-paris)
-- [research.google](https://research.google/)
 - [Bringing climate risk into focus with genfocal](https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal)
 - [Early fault tolerant quantum algorithms](https://research.google/programs-and-events/early-fault-tolerant-quantum-algorithms)
 - [Early fault tolerant quantum algorithms applications](https://research.google/programs-and-events/early-fault-tolerant-quantum-algorithms-applications)
@@ -158,15 +159,14 @@
 - [Google at deep learning indaba 2026](https://research.google/conferences-and-events/google-at-deep-learning-indaba-2026)
 - [Google at eccv 2026](https://research.google/conferences-and-events/google-at-eccv-2026)
 - [Google at iclr 2026](https://research.google/conferences-and-events/google-at-iclr-2026)
-- [Google at icml 2026](https://research.google/conferences-and-events/google-at-icml-2026)
 
 ## ai.google.dev (19 pages en anglais)
 
 - [Fine tuning embeddinggemma with sentence transformers](https://ai.google.dev/gemma/docs/embeddinggemma/fine-tuning-embeddinggemma-with-sentence-transformers)
 - [Inference embeddinggemma with sentence transformers](https://ai.google.dev/gemma/docs/embeddinggemma/inference-embeddinggemma-with-sentence-transformers)
 - [Omni](https://ai.google.dev/gemini-api/docs/eap/omni/omni)
-- [Lyria 3.5 clip preview](https://ai.google.dev/gemini-api/docs/models/lyria-3.5-clip-preview)
 - [Lyria 3.5 pro preview](https://ai.google.dev/gemini-api/docs/models/lyria-3.5-pro-preview)
+- [Lyria 3.5 clip preview](https://ai.google.dev/gemini-api/docs/models/lyria-3.5-clip-preview)
 - [Quickstart](https://ai.google.dev/gemini-api/docs/interactions/quickstart)
 - [Android](https://ai.google.dev/edge/mediapipe/solutions/genai/rag/android)
 - [Deprecation](https://ai.google.dev/palm_docs/deprecation)
@@ -182,7 +182,7 @@
 - [Docs](https://ai.google.dev/gemma/docs)
 - [Run](https://ai.google.dev/gemma/docs/run)
 
-## blog.google (977 pages en anglais)
+## blog.google (978 pages en anglais)
 
 - [Nano banana trends 2026](https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026)
 - [New updates to synthid detector](https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector)
@@ -252,7 +252,7 @@
 - [Personal intelligence](https://gemini.google/overview/personal-intelligence)
 - [Subscriptions](https://gemini.google/subscriptions)
 
-## developers.googleblog.com (26 pages en anglais)
+## developers.googleblog.com (28 pages en anglais)
 
 - [developers.googleblog.com](https://developers.googleblog.com/)
 - [A2ui 10 build delightful fast reliable agentic experiences](https://developers.googleblog.com/a2ui-10-build-delightful-fast-reliable-agentic-experiences)
@@ -280,6 +280,8 @@
 - [Securing machine to machine access to gemini enterprise agents](https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents)
 - [Smaller apps and faster gpu inference with litert in google play services](https://developers.googleblog.com/smaller-apps-and-faster-gpu-inference-with-litert-in-google-play-services)
 - [Whats new in tensorflow 222](https://developers.googleblog.com/whats-new-in-tensorflow-222)
+- [Connecting the agentic web with ard and ai catalog](https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog)
+- [Tuning evaluation metrics to your agents domain](https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain)
 
 ## aistudio.google.com (3 pages en anglais)
 

@@ -1,4 +1,4 @@
-{"meta":{"generated":"2026-12-13","run":14,"total":2646,"live":2629,"hosts":["mistral.ai","docs.mistral.ai","help.mistral.ai","chat.mistral.ai","console.mistral.ai","discord.gg","legal.mistral.ai","trust.mistral.ai","www.linkedin.com","www.youtube.com","x.com"],"profile":"mistral","name":"Mistral AI","root":"Mistral AI","labels":{"mistral.ai":"mistral.ai","docs.mistral.ai":"Docs","help.mistral.ai":"Aide","console.mistral.ai":"Console"},"per_host_all_langs":{"chat.mistral.ai":1,"console.mistral.ai":1,"discord.gg":1,"docs.mistral.ai":1894,"help.mistral.ai":150,"legal.mistral.ai":3,"mistral.ai":575,"trust.mistral.ai":1,"www.linkedin.com":1,"www.youtube.com":1,"x.com":1},"langs":{"en":1200,"fr":1188,"it":241},"sources":{"main":574,"docs":1894,"help":150,"home":43,"news":139},"enriched":1090},"cols":["p","h","k","s","t","x","d","ev","g","f","cf","src"],"rows":[
+{"meta":{"generated":"2026-12-14","run":15,"total":2654,"live":2637,"hosts":["mistral.ai","docs.mistral.ai","help.mistral.ai","chat.mistral.ai","console.mistral.ai","discord.gg","legal.mistral.ai","trust.mistral.ai","www.linkedin.com","www.youtube.com","x.com"],"profile":"mistral","name":"Mistral AI","root":"Mistral AI","labels":{"mistral.ai":"mistral.ai","docs.mistral.ai":"Docs","help.mistral.ai":"Aide","console.mistral.ai":"Console"},"per_host_all_langs":{"chat.mistral.ai":5,"console.mistral.ai":1,"discord.gg":1,"docs.mistral.ai":1898,"help.mistral.ai":150,"legal.mistral.ai":3,"mistral.ai":575,"trust.mistral.ai":1,"www.linkedin.com":1,"www.youtube.com":1,"x.com":1},"langs":{"en":1206,"fr":1190,"it":241},"sources":{"main":574,"docs":1898,"help":150,"home":47,"news":143},"enriched":1092},"cols":["p","h","k","s","t","x","d","ev","g","f","cf","src"],"rows":[
 ["/",0,"home","(accueil)","Mistral | #1 in Sovereign AI: Frontier Open Models You Own","Mistral AI builds frontier open-weight models you own. Customize with Forge, deploy agents with Studio, run on-prem, your VPC, or our European sovereign cloud.","2026-12-09","","agents,modèles,open-source","2026-12-06","","main"],
 ["/about",0,"about","about","About","","2026-10-19","","","2026-12-06","","main"],
 ["/brand",0,"brand","brand","Brand","","2026-07-08","","","2026-12-06","","main"],
@@ -888,6 +888,8 @@
 ["/studio/connectors/providers/google",1,"studio","studio","Google","","","","mcp","2026-12-06","","docs"],
 ["/studio/connectors/providers/microsoft",1,"studio","studio","Microsoft","","","","mcp","2026-12-06","","docs"],
 ["/studio/connectors/quickstart",1,"studio","studio","Quickstart","","","","mcp","2026-12-06","","docs"],
+["/studio/connectors/required-changes",1,"studio","studio","Required changes | Mistral documentation","Upcoming and recent breaking changes for Connectors, with what changes and how to prepare.","","","mcp","2026-12-14","","docs"],
+["/studio/connectors/required-changes/workspace-scoping",1,"studio","studio","Workspace scoping","","","","mcp","2026-12-14","","docs"],
 ["/studio/connectors/tool-calling",1,"studio","studio","Tool calling","","","","mcp","2026-12-06","","docs"],
 ["/studio/deployments",1,"studio","studio","Deployments","","","","","2026-12-06","","docs"],
 ["/studio/deployments/managed",1,"studio","studio","Managed","","","","","2026-12-06","","docs"],
@@ -1190,6 +1192,10 @@
 ["/en/collections/789629-vibe",2,"collections","collections","Vibe | Mistral Help Center","Le Chat is now Vibe. Find out what changed and where to go for product documentation.","2026-08-12","","","2026-12-06","","help"],
 ["/en/collections/789666-trust-security-compliance",2,"collections","collections","Trust, Security, Compliance | Mistral Help Center","Learn about our policies, stay informed and secure, and see how we manage your data.","2026-06-15","","cybersécurité,politique","2026-12-06","","help"],
 ["/",3,"home","(accueil)","chat.mistral.ai","","","","","2026-12-06","","home"],
+["/download/vibe-desktop/linux-appimage",3,"download","download","Linux appimage","","","","produit","2026-12-14","","home"],
+["/download/vibe-desktop/linux-deb",3,"download","download","Linux deb","","","","produit","2026-12-14","","home"],
+["/download/vibe-desktop/mac",3,"download","download","Mac","","","","produit","2026-12-14","","home"],
+["/download/vibe-desktop/windows",3,"download","download","Windows","","","","produit","2026-12-14","","home"],
 ["/",4,"home","(accueil)","Login - Mistral AI","","","","","2026-12-06","","home"],
 ["/mistralai",5,"externe","discord.gg","Mistralai","","","","","2026-12-06","","home"],
 ["/terms",6,"terms","terms","Welcome to our Legal Center","Welcome to the Mistral AI Legal Center, your resource for understanding our compliance with the EU AI Act and accessing model documentation.","","","juridique,modèles","2026-12-06","","home"],

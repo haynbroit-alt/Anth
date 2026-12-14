@@ -1,4 +1,4 @@
-# Résumé du 2026-12-13
+# Résumé du 2026-12-14
 
 ## Ce qui a changé
 - **Allen AI (AI2)** : 337 nouvelles pages ; notables : allenai.org/dmca-policy, allenai.org/dmca-policy/2024-10-14, allenai.org/olmo/release-notes
@@ -29,6 +29,6 @@
 
 ## Fiabilité
 - Thèmes : 68 % de précision mesurée.
-- Test sur le passé (site seul) : signal 32 % contre témoin 24 % (n=47).
+- Test sur le passé (site seul) : signal 30 % contre témoin 24 % (n=43).
 
 Mon erreur la plus probable : lire un changement de pages comme un changement de stratégie.

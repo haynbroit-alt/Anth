@@ -1,6 +1,6 @@
 # Atlas IBM Research — index machine-lisible de tout ce qui existe publiquement chez IBM Research
 
-> Généré le 2026-12-13 — 2425 URL (dont 2425 en anglais) sur 1 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-14 — 2425 URL (dont 2425 en anglais) sur 1 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -223,9 +223,12 @@
 
 ## research.ibm.com (2425 pages en anglais)
 
+- [Ponder This Challenge - December 2026 - Big Fish](https://research.ibm.com/blog/ponder-this-december-2026)
+- [Ponder This Challenge - November 2026 - The SumSum](https://research.ibm.com/blog/ponder-this-november-2026)
+- [Ponder This Challenge - October 2026 - The Ultimate Ultimate Tic-Tac-Toe Game](https://research.ibm.com/blog/ponder-this-october-2026)
+- [Israel](https://research.ibm.com/labs/israel) — For over 50 years, IBM Research – Israel has driven breakthroughs in AI, agentic AI, computer vision, quantum computing, security, and automation.
 - [Benevolent AI agent swarms can bend a rogue agent’s behavior](https://research.ibm.com/blog/ai-peer-pressure-swarms-of-benevolent-agents-can-bend-a-rogue-agents-behavior) — IBM researchers are investigating how AI agents themselves can help govern multi-agent systems.
 - [Making 3D nanostack transistors the future of chip scaling](https://research.ibm.com/blog/making-3-d-nanostack-transistors-the-future-of-chip-scaling) — IBM’s nanostack transistor architecture builds chips up, not out. We and our strategic partners are circumventing Moore’s law for next-gen silicon.
-- [Israel](https://research.ibm.com/labs/israel) — For over 50 years, IBM Research – Israel has driven breakthroughs in AI, agentic AI, computer vision, quantum computing, security, and automation.
 - [Algorithms](https://research.ibm.com/algorithms) — The bridge to applications
 - [Artificial Intelligence](https://research.ibm.com/artificial-intelligence) — We’re inventing what’s next in AI research. Explore our recent work, access unique toolkits, and discover the breadth of topics that matter to us.
 - [Dynamic short convolutions: a new primitive for transformers](https://research.ibm.com/blog/dynamic-short-convolutions-a-new-primitive-for-transformers) — This new lightweight primitive for Transformers can yield a 1.33x to 1.60x compute advantage over standard models with relatively little training overhead.
@@ -251,7 +254,6 @@
 - [How we get to 1 nanometer chips and beyond](https://research.ibm.com/blog/1nm-chips-vtfet-ruthenium) — At this year’s IEDM conference, we lay the groundwork for a near future where semiconductors with nodes at 1nm and smaller are possible.
 - [Albany is where tomorrow’s computer chips are being designed](https://research.ibm.com/blog/albany-semiconductor-research-ibm) — To meet semiconductor shortage, researchers in Albany, NY, are coming up with new ways to design and test the computer chips of tomorrow.
 - [How atomic clocks keep time](https://research.ibm.com/blog/how-atomic-clocks-keep-time) — And here’s how researchers are making them small enough to go anywhere.
-- [Ponder This Challenge - December 2026 - Big Fish](https://research.ibm.com/blog/ponder-this-december-2026)
 - [10 Year Anniversary IBM Research UK - London, United Kingdom](https://research.ibm.com/events/10y-anniversary-uk) — Please note that this is an invitation only event. For any further details please contact drmbradley@uk.ibm.com IBM Research UK Celebrates 10 Years of…
 - [IBM at ACL 2026 - San Diego, CA, United States](https://research.ibm.com/events/acl-2026) — ACL 2026 is the 64th Annual Meeting of the Association for Computational Linguistics. We look forward to meeting you at the event and telling you more about…
 - [IBM at Commercialising Quantum Global 2025 - London, United Kingdom](https://research.ibm.com/events/commercialising-quantum-global-2025) — IBM is proud to sponsor Europe’s largest quantum event, the 4th annual Commercialising Quantum Global 2025. The case study-led agenda sets the stage for vital…
@@ -277,9 +279,7 @@
 - [Why are silicon wafers round?](https://research.ibm.com/blog/why-are-silicon-wafers-round) — It’s a result of metallurgy, but circular silicon wafers are also the best shape to ensure uniformity in the chip production process.
 - [First light brings High NA EUV research to Albany](https://research.ibm.com/blog/first-light-brings-high-na-euv-research-to-albany) — The next generation of semiconductor lithography has reached a major milestone in Albany.
 - [How low-SWaP radar is making sophisticated sensing smarter](https://research.ibm.com/blog/how-low-sWaP-radar-is-making-sensing-smarter) — Rethinking radar as an integrated system to greatly reduce cost
-- [Ponder This Challenge - October 2026 - The Ultimate Ultimate Tic-Tac-Toe Game](https://research.ibm.com/blog/ponder-this-october-2026)
 - [A cognitive in-car companion to help us enjoy the journey](https://research.ibm.com/blog/a-cognitive-in-car-companion-to-help-us-enjoy-the-journey) — Scientists in Dublin are developing and testing a Cognitive In-Car Companion to look after the driver and the passengers while being as unobtrusive as possible.
 - [What is sample-based quantum diagonalization?](https://research.ibm.com/blog/how-to-use-sample-based-quantum-diagonalization-on-ibm-hardware) — A new video from IBM shows how quantum and classical hardware work in tandem to perform massive calculations that can help unlock materials science mysteries.
 - [Using quantum to understand the OS of the universe](https://research.ibm.com/blog/ibm-think-2026-modeling-the-universe-with-quantum-computing) — At Think 2026, IBM Research leadership emphasized that useful quantum computing is already here.
 - [Renowned mathematician Subhash Khot joins IBM Research](https://research.ibm.com/blog/subhash-khot-ibm) — At IBM Research, we’re inventing what’s next in AI, quantum computing, and hybrid cloud to shape the world ahead.
-- [TerraStackAI: Bringing Earth and space AI to Red Hat and the world](https://research.ibm.com/blog/terrastackai) — This is a companion piece to [the Red Hat blog announcing](https://www.redhat.com/en/blog/scaling-earth-and-space-ai-models-red-hat-ai-inference-server-and-red-hat-openshift-ai) enterprises can now serve Earth and space AI models on Red Hat

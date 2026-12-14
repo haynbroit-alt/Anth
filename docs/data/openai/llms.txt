@@ -1,75 +1,75 @@
 # Atlas OpenAI — index machine-lisible de tout ce qui existe publiquement chez OpenAI
 
-> Généré le 2026-12-13 — 3634 URL (dont 3611 en anglais) sur 18 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-14 — 3666 URL (dont 3643 en anglais) sur 18 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 - [OpenAI at AWS re:Invent](https://openai.com/events/aws-reinvent) — date inconnue — Meet OpenAI at AWS re:Invent. Explore event details, participating leaders, and request a meeting with our team.
 
-## openai.com (2449 pages en anglais)
+## openai.com (2454 pages en anglais)
 
 - [OpenAI | Research & Deployment](https://openai.com/) — We believe our research will eventually lead to artificial general intelligence, a system that can solve human-level problems.
+- [OpenAI Academy](https://openai.com/academy) — Explore OpenAI Academy—your hub for practical ChatGPT guides on prompting, organizing chats, data analysis, workflow automation, responsible use, and more.
+- [ChatGPT for work | OpenAI Academy](https://openai.com/academy/chatgpt-for-work) — Explore practical ways to use ChatGPT at work, from writing and research to data analysis, coding, and workflows tailored to different roles and industries.
+- [ChatGPT | OpenAI Academy](https://openai.com/academy/chatgpt-work) — Learn how to use ChatGPT. Get started with guides, explore real use cases, and use automations and tools to improve everyday workflows.
+- [Operations workflows with ChatGPT](https://openai.com/academy/chatgpt-work/how-business-operations-teams-use-codex) — Learn practical ChatGPT workflows for initiative briefs, strategy updates, decision packets, and progress reporting.
+- [Data science workflows with ChatGPT](https://openai.com/academy/chatgpt-work/how-data-science-teams-use-codex) — Learn practical ChatGPT workflows for root-cause briefs, KPI memos, scoped analyses, and dashboard specifications.
+- [Sales workflows with ChatGPT](https://openai.com/academy/chatgpt-work/how-sales-teams-use-codex) — Learn practical ChatGPT workflows for pipeline briefs, meeting prep, account plans, forecast reviews, and deal diagnosis.
+- [Finance workflows with ChatGPT Work](https://openai.com/academy/how-finance-teams-use-codex) — Learn practical ChatGPT Work workflows for reporting, variance analysis, forecasts, monthly reviews, and decision-ready finance deliverables.
+- [Everyday work with ChatGPT](https://openai.com/academy/how-to-use-chatgpt-work-for-everyday-tasks) — Learn practical ChatGPT workflows for recurring tasks, updates, research, planning, and team operations.
+- [Business](https://openai.com/business)
+- [Business data privacy, security, and compliance](https://openai.com/business-data) — Trust, security, and privacy are at the core of our mission at OpenAI. Your organization’s data always remains confidential, secure, and entirely owned by you—across ChatGPT Enterprise, ChatGPT Business, ChatGPT Edu, ChatGPT for Healthcare,
+- [Contact Sales for Retail](https://openai.com/business/contact-sales-retail) — Connect with OpenAI about AI for retail and e-commerce. Explore better product catalogs and shopping experiences built with the API and Codex.
+- [Customer stories](https://openai.com/business/customer-stories)
 - [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](https://openai.com/business/customer-stories/mozilla-firefox-security) — Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.
 - [Dots for Business: AI Agents for Ongoing Work](https://openai.com/business/dots) — Meet your dot. It learns your priorities, takes on ongoing tasks, and keeps making progress between conversations, giving you more time for what matters.
-- [Getting started with OpenAI for cybersecurity](https://openai.com/business/learn/getting-started-with-openai-for-cybersecurity) — See how security teams can choose where to start with OpenAI, pilot a defensive workflow, and put safeguards in place before expanding to more teams.
-- [Twilio Developer Kit plugin for ChatGPT](https://openai.com/business/plugins/twilio-developer-kit) — SMS, voice, email and Verify sms, messaging, whatsapp, voice, email, rcs, mms, otp, 2fa, verify, phone-numbers, a2p-10dlc, toll-free, compliance, notifications, twilio-email, voice
-- [OpenAI models for cybersecurity](https://openai.com/daybreak/access) — Compare OpenAI models for cybersecurity, see what you can do without approval, and learn how to apply for Daybreak Blue or Red.
-- [OpenAI Education for Countries](https://openai.com/education/countries) — Education for Countries partners with governments to support educators and learners through access to frontier AI tools, literacy initiatives, and rigorous outcomes research.
-- [Bringing dots to more people in chatgpt](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt)
-- [Honoring human rights defenders](https://openai.com/index/honoring-human-rights-defenders) — On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.
-- [Introducing gpt 5 2](https://openai.com/index/introducing-gpt-5-2)
-- [Reconstructing molecular structures with AI](https://openai.com/index/reconstructing-molecular-structures-with-ai) — OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.
-- [Sharing AI progress in mathematics](https://openai.com/index/sharing-ai-progress-in-mathematics) — OpenAI publishes new results on open problems in mathematics from an internal frontier model and shares Lean proof formalizations and research details on GitHub.
-- [OpenAI Newsroom | Recent news](https://openai.com/news/company-announcements) — Stay up to speed on the rapid advancement of AI technology and the benefits it offers to humanity.
-- [Disclosure under Japan’s Act on Specified Commercial Transactions](https://openai.com/policies/japan-commerce-disclosure) — Read the OpenAI disclosure for paid ChatGPT plans purchased on the web in Japan, including seller details and terms for billing, cancellation, and refunds.
-- [Privacy policy](https://openai.com/policies/services-communications-privacy-policy) — Privacy Policy at OpenAI
-- [Business](https://openai.com/business)
+- [Building with the GPT-5 Model Series: A Practical Guide](https://openai.com/business/guides-and-resources/a-practical-guide-to-building-with-ai) — A practical guide for startups on migrating to the Responses API, designing agents, tuning prompts, steering GPT-5 models, and building reliable AI workflows.
+- [Chatgpt usage and adoption patterns at work](https://openai.com/business/guides-and-resources/chatgpt-usage-and-adoption-patterns-at-work)
 - [Lessons from Nubank and what’s next in banking](https://openai.com/business/learn/ai-in-banking-nubank-webinar) — Hear how Nubank applies AI to everyday work, and see a demo of ChatGPT for Financial Services. Watch the webinar on demand.
 - [The CIO’s new mandate: Turning AI into business value](https://openai.com/business/learn/cio-ai-business-value) — Watch OpenAI’s CIO webinar to learn how AI can resolve IT service requests, turn access policies into controls, and guide software investment decisions.
-- [Sia](https://openai.com/business/partners/sia) — Sia is an AI-first consulting firm operating across 20 countries, blending strategy, AI, and consulting.
-- [Pricing](https://openai.com/business/pricing)
-- [ChatGPT Work for every team](https://openai.com/chatgpt-work) — ChatGPT Work, powered by GPT-6 helps teams take on ambitious work and turn goals into finished outputs. Connect tools, automate tasks, and keep projects moving.
-- [Investing in San Francisco](https://openai.com/index/investing-in-san-francisco-housing) — OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.
-- [How Mazda and OpenAI are rethinking automotive design with Astra](https://openai.com/index/mazda-openai-automotive-design-astra) — Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.
-- [Breaking world records with ChatGPT](https://openai.com/index/transforming-athlete-training) — Joshua Iyalla used ChatGPT to rethink his training and went on to break three speed-punching world records. Now he and his brother Joel are working to make martial arts more accessible.
-- [OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm](https://openai.com/index/violence-interventions-in-chatgpt) — Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.
-- [Release notes](https://openai.com/products/release-notes)
-- [dots Privacy Center](https://openai.com/security-and-privacy/dots-privacy) — Learn how your dot accesses apps and devices, protects your information, and gives you control over permissions, memory, data use, and account security.
-- [Api](https://openai.com/api)
-- [Fast mode for API Customers](https://openai.com/api-fast-mode) — Unlock fast, consistent API performance with Fast mode. Enjoy low latency, flexible pay-as-you-go access, and predictable throughput—even during peak demand.
-- [Contact Sales for Financial Services](https://openai.com/business/contact-sales-financial-services) — Contact OpenAI sales to explore how your financial institution can use AI for research, modeling, client service, operations, and product development.
-- [Perplexity builds and secures AI search with Codex and Daybreak](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex) — See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.
-- [Forward deployed engineering](https://openai.com/business/forward-deployed-engineering)
+- [Download the ChatGPT guide for data teams](https://openai.com/business/learn/download-the-chatgpt-work-guide-for-data-teams) — Download the guide to see how OpenAI’s data team uses ChatGPT to investigate business questions, build dashboards, and turn findings into clear next steps.
+- [Download the ChatGPT guide for finance teams](https://openai.com/business/learn/download-the-chatgpt-work-guide-for-finance-teams) — See how OpenAI’s Finance team uses ChatGPT to trace changes across board materials and keep close reviews current.
+- [Download the ChatGPT guide for marketing teams](https://openai.com/business/learn/download-the-chatgpt-work-guide-for-marketing-teams) — Read the guide to see how OpenAI’s marketing team uses ChatGPT to turn customer insights into sharper messaging and creative assets—and campaign results into smarter next steps.
+- [Download the ChatGPT Work guide for sales teams](https://openai.com/business/learn/download-the-chatgpt-work-guide-for-sales-teams) — Download the guide to learn how OpenAI’s Sales team uses ChatGPT Work to carry customer context from account transitions into QBRs and account plans.
+- [Gartner® Magic Quadrant™ for Enterprise AI Assistants](https://openai.com/business/learn/gartner-2026-enterprise-ai-assistants-leader) — Read the 2026 Gartner Magic Quadrant for Enterprise AI Assistants and explore how ChatGPT helps teams turn company context into finished work.
+- [Getting started with OpenAI for cybersecurity](https://openai.com/business/learn/getting-started-with-openai-for-cybersecurity) — See how security teams can choose where to start with OpenAI, pilot a defensive workflow, and put safeguards in place before expanding to more teams.
+- [How our data analytics team uses ChatGPT](https://openai.com/business/learn/how-our-data-analytics-team-uses-chatgpt-work) — In this on-demand webinar, see how OpenAI’s data analytics team uses ChatGPT to connect data and feedback, build dashboards, and recommend next steps.
+- [How our finance team uses ChatGPT](https://openai.com/business/learn/how-our-finance-team-uses-chatgpt-work) — Watch the on-demand webinar to see how OpenAI’s Finance team uses ChatGPT to validate executive and board figures, explore forecast scenarios, and turn the monthly close into a decision-ready business story.
+- [How Our Marketing Team Uses ChatGPT](https://openai.com/business/learn/how-our-marketing-team-uses-chatgpt-work) — See how OpenAI’s Marketing team uses ChatGPT to bring campaign context and performance together and improve the next launch in this on-demand webinar.
+- [How our sales team uses ChatGPT Work](https://openai.com/business/learn/how-our-sales-team-uses-chatgpt-work) — Watch the on-demand webinar to see how OpenAI’s sales team uses ChatGPT Work to prioritize opportunities, keep account plans current, and advance strategic deals.
 - [GPT-6 Astra: AI for Complex Business Work](https://openai.com/business/model) — Meet GPT-6 Astra, OpenAI’s most intelligent model for business. Use advanced reasoning and computer use to complete complex workflows and polished work.
-- [Frontier AI for Cybersecurity Teams](https://openai.com/business/solutions/cybersecurity) — Find and fix software vulnerabilities at scale with OpenAI’s frontier AI. Explore Daybreak, cybersecurity partners, and programs for frontline defenders.
+- [Plugins](https://openai.com/business/plugins)
+- [Atlassian Teamwork Graph CLI plugin for ChatGPT](https://openai.com/business/plugins/atlassian-teammate-graph) — Atlassian Context Graph as CLI atlassian, twg, teamwork graph, teamwork graph cli, jira, confluence, bitbucket, jsm, jira service management, assets, teams, goals, projects, loom,
+- [ChatGPT Admin plugin for ChatGPT](https://openai.com/business/plugins/chatgpt-admin) — Manage ChatGPT workspaces for workspace owners or admins. admin-console, agents, alternative-authentication, analytics, audit-logs, billing, codex, gpts, groups, invitations, membe
+- [Pricing](https://openai.com/business/pricing)
+- [Privacy by product | OpenAI Private Intelligence](https://openai.com/business/private-intelligence/privacy-by-product) — Understand how we protect your information, explore your product’s controls and review the evidence behind our commitments.
+- [Data](https://openai.com/business/solutions/data)
+- [Design](https://openai.com/business/solutions/design)
+- [Education](https://openai.com/business/solutions/education)
+- [Finance](https://openai.com/business/solutions/finance)
+- [AI Workflows for Finance Teams](https://openai.com/business/solutions/finance/workflows) — Explore 16 strategic finance workflows built with ChatGPT and Codex, from decision support and close to forecasting, planning, and agent orchestration.
+- [AI for Financial Services](https://openai.com/business/solutions/financial-services) — Fast, secure, and scalable AI that transforms how financial institutions analyze data, manage risk, and serve clients.
 - [It](https://openai.com/business/solutions/it)
-- [ChatGPT for in-house legal teams](https://openai.com/business/solutions/legal) — Put legal intelligence to work with ChatGPT Work. Connect business context, work through complex questions, and give your legal team capacity to take on more.
-- [AI for Marketing Teams: Customer Insights and Campaigns](https://openai.com/business/solutions/marketing) — Use ChatGPT Work to understand customers, create stronger campaigns, and carry ideas further—then reach people as decisions take shape with ChatGPT Ads.
-- [ChatGPT for real estate](https://openai.com/business/solutions/real-estate) — Use ChatGPT for real estate to write and market property listings, create market reports, draft client follow-ups, and track deals from first call to closing.
+- [ChatGPT for in-house legal teams](https://openai.com/business/solutions/legal) — Put legal intelligence to work with ChatGPT. Connect business context, work through complex questions, and give your legal team capacity to take on more.
+- [AI for Marketing Teams: Customer Insights and Campaigns](https://openai.com/business/solutions/marketing) — Use ChatGPT to understand customers, create stronger campaigns, and carry ideas further—then reach people as decisions take shape with ChatGPT Ads.
+- [ChatGPT for Business Operations](https://openai.com/business/solutions/operations) — Use ChatGPT to streamline operations, manage projects, analyze data, automate workflows, and create reports with AI built for operations teams.
+- [Sales](https://openai.com/business/solutions/sales)
 - [ChatGPT for small business](https://openai.com/business/why-openai/small-business) — OpenAI helps small businesses automate workflows, boost productivity, and scale faster with secure AI tools for teams, content, data, and code.
 - [Codex](https://openai.com/codex)
-- [Project primrose](https://openai.com/compute-campus/project-primrose)
-- [Daybreak](https://openai.com/daybreak)
-- [Partners](https://openai.com/daybreak/partners)
-- [Creator Community interest form](https://openai.com/form/creator-community) — Interested in the OpenAI Creator Community? Share your work and tell us what you’d like to try with ChatGPT and Dots.
-- [OpenAI CSAM classifier application](https://openai.com/form/csam-classifier-intake) — Apply for access to the OpenAI CSAM classifier by sharing your organization’s child-safety safeguards, intended use case, and legal attestations.
-- [Become a Daybreak partner](https://openai.com/form/daybreak-cyber-partner-program) — Register interest in partnering with OpenAI on governed cyber products, integrations, or services.
-- [A thousand fewer paths to root](https://openai.com/index/a-thousand-fewer-paths-to-root)
-- [Advancing chip design with OpenAI models](https://openai.com/index/advancing-chip-design-with-our-models) — OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.
-- [Advancing computer-use agents for healthcare teams](https://openai.com/index/advancing-computer-use-for-healthcare-teams)
-- [Advancing computer use with Ironclad](https://openai.com/index/advancing-computer-use-with-ironclad) — Learn how OpenAI and Ironclad are training and evaluating AI agents on complex contracting workflows to advance computer use for professional work.
-- [Ai effect on freelance work](https://openai.com/index/ai-effect-on-freelance-work)
-- [AI is becoming a first hire for small businesses](https://openai.com/index/ai-first-hire-small-business) — New research shows how 4 million Americans use ChatGPT to start, run, and grow small businesses, lowering the cost of entrepreneurship with AI.
-- [An Alien Mind](https://openai.com/index/an-alien-mind) — Jakub Pachocki reflects on increasingly capable AI and the challenge of keeping it aligned. He calls for stronger safeguards and international coordination.
-- [Astra for law](https://openai.com/index/astra-for-law)
+- [OpenAI models for cybersecurity](https://openai.com/daybreak/access) — Compare OpenAI models for cybersecurity, see what you can do without approval, and learn how to apply for Daybreak Blue or Red.
+- [OpenAI Education for Countries](https://openai.com/education/countries) — Education for Countries partners with governments to support educators and learners through access to frontier AI tools, literacy initiatives, and rigorous outcomes research.
+- [Codex for Open Source](https://openai.com/form/codex-for-oss) — Open-source maintainers can apply to Codex for Open Source, including ChatGPT Pro, AI-powered code review, and security tools for critical projects.
 - [Astra for Law leads in legal intelligence](https://openai.com/index/astra-law-6-2) — Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.
-- [Australian universities are creating AI-native graduates](https://openai.com/index/australian-universities-ai-native-graduates) — Australian universities are expanding access to ChatGPT and bringing AI into teaching and learning to prepare students for an AI-enabled workforce.
-- [Our response to the Axios developer tool compromise](https://openai.com/index/axios-developer-tool-compromise) — OpenAI responds to the Axios supply chain attack by rotating macOS code signing certificates, updating apps, and confirming no user data was compromised.
-- [ChatGPT Enterprise now available in AWS Marketplace](https://openai.com/index/chatgpt-enterprise-aws-marketplace) — ChatGPT Enterprise is now available through AWS Marketplace, helping organizations simplify procurement through existing AWS purchasing and billing relationships.
-- [Accelerating scientific discovery with ChatGPT for Academic Researchers](https://openai.com/index/chatgpt-for-academic-researchers) — OpenAI is giving 100,000 academic researchers free access to ChatGPT's most advanced AI models to accelerate scientific research, collaboration, and discovery.
-- [Supporting research on AI and children’s safety](https://openai.com/index/children-first-declaration) — OpenAI commits $2 million to research on AI and children’s safety. The work supports shared tools to measure risks and opportunities for young people.
+- [ATV Big Air Tour turned 3 days of work into 3 hours with ChatGPT](https://openai.com/index/atv-big-air-tour) — ATV Big Air Tour uses ChatGPT Work to speed up marketing, merchandising, and more. It even turned merchandise photos into an inventory website in 15 minutes.
+- [Bringing dots to more people in chatgpt](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt)
+- [Chatgpt for your most ambitious work](https://openai.com/index/chatgpt-for-your-most-ambitious-work)
+- [Chip Ganassi Racing × OpenAI](https://openai.com/index/chip-ganassi-racing) — Discover how Chip Ganassi Racing and OpenAI are using AI to advance racing innovation, optimize performance, and gain an edge on the track.
+- [Using ChatGPT to detect wildfires early](https://openai.com/index/detecting-wildfires-early) — How college freshman Ryan Honary used ChatGPT to turn a science project into SensoRy AI, a sensor network that detects wildfires early.
+- [Devday 2026 recap](https://openai.com/index/devday-2026-recap)
+- [Broadening access to AI for scientists](https://openai.com/index/expanding-chatgpt-for-academic-researchers) — We’re expanding our ChatGPT for Academic Researchers program to offer 200,000 researchers worldwide free access to our frontier models.
+- [Honoring human rights defenders](https://openai.com/index/honoring-human-rights-defenders) — On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.
 
-## developers.openai.com (557 pages en anglais)
+## developers.openai.com (571 pages en anglais)
 
 - [OpenAI Developers](https://developers.openai.com/) — Docs and resources to help you build with, for, and on OpenAI.
 - [Ads | OpenAI Developers](https://developers.openai.com/ads) — Programmatically create and track performance of ChatGPT Ads
@@ -138,7 +138,7 @@
 - [OpenAI Platform](https://platform.openai.com/login)
 - [OpenAI Platform](https://platform.openai.com/tokenizer)
 
-## cookbook.openai.com (567 pages en anglais)
+## cookbook.openai.com (580 pages en anglais)
 
 - [Cookbook](https://cookbook.openai.com/) — Cookbooks to help you build with OpenAI models.
 - [Ads](https://cookbook.openai.com/ads)

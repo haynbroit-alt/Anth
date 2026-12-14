@@ -1,6 +1,6 @@
 # Atlas Mistral AI — index machine-lisible de tout ce qui existe publiquement chez Mistral AI
 
-> Généré le 2026-12-13 — 2629 URL (dont 1200 en anglais) sur 11 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-14 — 2637 URL (dont 1206 en anglais) sur 11 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -68,7 +68,7 @@
 - [Codestral 25.01 | Mistral AI](https://mistral.ai/news/codestral-2501) — The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
 - [Codestral Embed | Mistral AI](https://mistral.ai/news/codestral-embed) — The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
 
-## docs.mistral.ai (947 pages en anglais)
+## docs.mistral.ai (949 pages en anglais)
 
 - [docs.mistral.ai](https://docs.mistral.ai/)
 - [Admin overview | Mistral documentation](https://docs.mistral.ai/admin) — Understand how the Admin Panel organizes your Organization, Workspaces, and members, and where to manage access, usage, and policies.
@@ -184,9 +184,13 @@
 - [About our Models | Mistral Help Center](https://help.mistral.ai/en/collections/789601-about-our-models) — Discover general information about the AI models powering Vibe and Studio.
 - [Trust, Security, Compliance | Mistral Help Center](https://help.mistral.ai/en/collections/789666-trust-security-compliance) — Learn about our policies, stay informed and secure, and see how we manage your data.
 
-## chat.mistral.ai (1 pages en anglais)
+## chat.mistral.ai (5 pages en anglais)
 
 - [chat.mistral.ai](https://chat.mistral.ai/)
+- [Linux appimage](https://chat.mistral.ai/download/vibe-desktop/linux-appimage)
+- [Linux deb](https://chat.mistral.ai/download/vibe-desktop/linux-deb)
+- [Mac](https://chat.mistral.ai/download/vibe-desktop/mac)
+- [Windows](https://chat.mistral.ai/download/vibe-desktop/windows)
 
 ## console.mistral.ai (1 pages en anglais)
 

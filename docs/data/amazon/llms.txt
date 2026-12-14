@@ -1,11 +1,11 @@
 # Atlas Amazon IA — index machine-lisible de tout ce qui existe publiquement chez Amazon IA
 
-> Généré le 2026-12-13 — 7573 URL (dont 7573 en anglais) sur 8 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-14 — 7575 URL (dont 7575 en anglais) sur 8 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## www.amazon.science (7566 pages en anglais)
+## www.amazon.science (7568 pages en anglais)
 
 - [DREAM: Deep research evaluation with agentic metrics](https://www.amazon.science/publications/dream-deep-research-evaluation-with-agentic-metrics) — Deep Research Agents generate analyst-grade reports, yet evaluating them remains challenging due to the absence of a single ground truth and the multidimensional nature of research quality. Recent benchmarks propose distinct methodologies, 
 - [Offline reinforcement learning for warehouse SLAM throughput control](https://www.amazon.science/publications/offline-reinforcement-learning-for-warehouse-slam-throughput-control) — We present an offline reinforcement learning (RL) framework for optimizing SLAM throughput control in a warehouse fulfillment environment. SLAM (Scan/Label/Apply/Manifest) throughput directly influences system congestion and operational eff
