@@ -1,6 +1,6 @@
 # Atlas Together AI — index machine-lisible de tout ce qui existe publiquement chez Together AI
 
-> Généré le 2026-12-14 — 716 URL (dont 716 en anglais) sur 3 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-16 — 716 URL (dont 716 en anglais) sur 3 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -29,11 +29,17 @@
 
 ## www.together.ai (714 pages en anglais)
 
+- [Pricing](https://www.together.ai/pricing)
 - [www.together.ai](https://www.together.ai/)
 - [Batch inference](https://www.together.ai/batch-inference)
+- [Deepseek v4 1 flash](https://www.together.ai/models/deepseek-v4-1-flash)
+- [Deepseek v4 1 flash 1017](https://www.together.ai/models/deepseek-v4-1-flash-1017)
+- [Deepseek v4 1 flash 1214](https://www.together.ai/models/deepseek-v4-1-flash-1214)
+- [Deepseek v4 flash 0731](https://www.together.ai/models/deepseek-v4-flash-0731)
+- [Deepseek v4 pro](https://www.together.ai/models/deepseek-v4-pro)
+- [Deepseek v4 pro 0813](https://www.together.ai/models/deepseek-v4-pro-0813)
 - [Minimax h3](https://www.together.ai/models/minimax-h3)
 - [Wan 27](https://www.together.ai/models/wan-27)
-- [Pricing](https://www.together.ai/pricing)
 - [Kimi k3 1 pro api](https://www.together.ai/blog/kimi-k3-1-pro-api)
 - [What is grpo](https://www.together.ai/blog/what-is-grpo)
 - [DeepSeek V4.1 Flash vs Claude Opus 5.5 | Together AI](https://www.together.ai/compare/deepseek-v4-1-flash-vs-claude-opus-5-5) — Compare DeepSeek V4.1 Flash and Claude Opus 5.5 side by side: pricing per 1M tokens, context length, benchmarks and features.
@@ -83,12 +89,6 @@
 - [NVIDIA models | Together AI](https://www.together.ai/models-providers/nvidia) — Deploy the latest NVIDIA Nemotron models on Together AI. Hybrid Mamba-Transformer architecture, long context, and fully open weights and recipes.
 - [OpenAI Open Models on Together AI](https://www.together.ai/models-providers/openai) — Deploy gpt-oss-120B and gpt-oss-20B on Together AI. Frontier reasoning performance under Apache 2.0 with complete model ownership.
 - [Qwen Models on Together AI](https://www.together.ai/models-providers/qwen) — Deploy Qwen3 and QwQ models on Together AI. Hybrid reasoning, agentic coding, and OpenAI-compatible API — open source under Apache 2.0.
-- [RunDiffusion models | Together AI](https://www.together.ai/models-providers/rundiffusion) — Deploy the latest RunDiffusion Juggernaut models on Together AI. Professional, photorealistic image generation built on FLUX, served serverless.
-- [Z.ai models | Together AI](https://www.together.ai/models-providers/zai-org) — Deploy the latest GLM models from Z.ai on Together AI. Open-weight frontier coding, configurable reasoning, and OpenAI-compatible APIs.
-- [Deepseek v4 1 flash](https://www.together.ai/models/deepseek-v4-1-flash)
-- [Deepseek v4 1 flash 1017](https://www.together.ai/models/deepseek-v4-1-flash-1017)
-- [Deepseek v4 pro 0813](https://www.together.ai/models/deepseek-v4-pro-0813)
-- [Gemini 31 flash image](https://www.together.ai/models/gemini-31-flash-image)
 
 ## www.linkedin.com (1 pages en anglais)
 

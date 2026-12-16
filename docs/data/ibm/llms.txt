@@ -1,6 +1,6 @@
 # Atlas IBM Research — index machine-lisible de tout ce qui existe publiquement chez IBM Research
 
-> Généré le 2026-12-14 — 2425 URL (dont 2425 en anglais) sur 1 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-16 — 2426 URL (dont 2426 en anglais) sur 1 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -221,13 +221,15 @@
 - [IBM at 2025 Symposium on VLSI Technology and Circuits - Kyoto, Japan](https://research.ibm.com/events/vlsi-tc-2025) — date inconnue — The VLSI Symposium is a premier international conference on semiconductor technology and circuits, held from June 8th to 12th, 2025 in Kyoto, Japan. It brings…
 - [IBM TechXchange 2025 Pre-conference watsonx Hackathon - Virtual](https://research.ibm.com/events/watsonx-hackathon-2025) — date inconnue — Hack your way to the IBM TechXchange 2025 conference! Join us for an exciting virtual event where innovators like YOU will dive into the power of AI agents to…
 
-## research.ibm.com (2425 pages en anglais)
+## research.ibm.com (2426 pages en anglais)
 
+- [Benevolent AI agent swarms can bend a rogue agent’s behavior](https://research.ibm.com/blog/ai-peer-pressure-swarms-of-benevolent-agents-can-bend-a-rogue-agents-behavior) — IBM researchers are investigating how AI agents themselves can help govern multi-agent systems.
+- [NeurIPS 2026 - Sydney, Australia](https://research.ibm.com/events/neurips-2026) — Neural Information Processing Systems (NeurIPS) is one of the world’s leading conferences for advances in artificial intelligence, machine learning, and…
+- [Israel](https://research.ibm.com/labs/israel) — For over 50 years, IBM Research – Israel has driven breakthroughs in AI, agentic AI, computer vision, quantum computing, security, and automation.
+- [Japan](https://research.ibm.com/labs/japan) — IBM Research – Japan advances foundation models, digital health, accessibility, quantum, and semiconductors.
 - [Ponder This Challenge - December 2026 - Big Fish](https://research.ibm.com/blog/ponder-this-december-2026)
 - [Ponder This Challenge - November 2026 - The SumSum](https://research.ibm.com/blog/ponder-this-november-2026)
 - [Ponder This Challenge - October 2026 - The Ultimate Ultimate Tic-Tac-Toe Game](https://research.ibm.com/blog/ponder-this-october-2026)
-- [Israel](https://research.ibm.com/labs/israel) — For over 50 years, IBM Research – Israel has driven breakthroughs in AI, agentic AI, computer vision, quantum computing, security, and automation.
-- [Benevolent AI agent swarms can bend a rogue agent’s behavior](https://research.ibm.com/blog/ai-peer-pressure-swarms-of-benevolent-agents-can-bend-a-rogue-agents-behavior) — IBM researchers are investigating how AI agents themselves can help govern multi-agent systems.
 - [Making 3D nanostack transistors the future of chip scaling](https://research.ibm.com/blog/making-3-d-nanostack-transistors-the-future-of-chip-scaling) — IBM’s nanostack transistor architecture builds chips up, not out. We and our strategic partners are circumventing Moore’s law for next-gen silicon.
 - [Algorithms](https://research.ibm.com/algorithms) — The bridge to applications
 - [Artificial Intelligence](https://research.ibm.com/artificial-intelligence) — We’re inventing what’s next in AI research. Explore our recent work, access unique toolkits, and discover the breadth of topics that matter to us.
@@ -242,7 +244,6 @@
 - [Cambridge](https://research.ibm.com/labs/cambridge) — IBM Research – Cambridge in Kendall Square invents next-generation AI behind IBM products like watsonx, alongside the MIT-IBM Computing Research Lab.
 - [India](https://research.ibm.com/labs/india) — IBM Research – India, in Bengaluru and Gurgaon since 1998, advances hybrid cloud, AI, climate and sustainability, and quantum computing applications.
 - [Ireland](https://research.ibm.com/labs/ireland) — IBM Research – Ireland in Dublin, founded in 2011, delivers innovations in AI, security, hybrid cloud, and quantum computing with European partners.
-- [Japan](https://research.ibm.com/labs/japan) — IBM Research – Japan advances foundation models, digital health, accessibility, quantum, and semiconductors.
 - [Malibu](https://research.ibm.com/labs/malibu) — IBM Research – Malibu, on a historic campus overlooking the Pacific Ocean, pushes the frontier of sensors, materials, and quantum technology.
 - [Silicon Valley](https://research.ibm.com/labs/silicon-valley) — IBM Research – Silicon Valley pioneers breakthroughs in AI and machine learning, hybrid cloud, quantum computing, security, and storage.
 - [United Kingdom](https://research.ibm.com/labs/uk) — IBM Research – UK at Hursley advances AI and quantum computing applications, working with strategic partners on UK and global challenges.
@@ -261,7 +262,6 @@
 - [IBM at KubeCon & CloudNativeCon Europe 2026 - Amsterdam, Netherlands](https://research.ibm.com/events/kube-con-cloud-native-con-europe-2026) — The Cloud Native Computing Foundation’s flagship conference brings together adopters and technologists from leading open source and cloud native communities.…
 - [IBM at KubeCon & CloudNativeCon Europe 2025 - London, United Kingdom](https://research.ibm.com/events/kubecon-cloudnativecon-europe-2025) — The Cloud Native Computing Foundation’s flagship conference brings together adopters and technologists from leading open source and cloud native communities.
 - [IBM at NeurIPS 2025 - San Diego, California, United States](https://research.ibm.com/events/neurips-2025) — Neural Information Processing Systems (NeurIPS) is a leading machine learning and computational neuroscience conference. IBM Research is excited to sponsor…
-- [NeurIPS 2026 - Sydney, Australia](https://research.ibm.com/events/neurips-2026) — Neural Information Processing Systems (NeurIPS) is one of the world’s leading conferences for advances in artificial intelligence, machine learning, and…
 - [IBM at Open Source Summit Korea 2026 - Seoul, South Korea](https://research.ibm.com/events/open-source-summit-korea-2026) — IBM and Red Hat are proud to sponsor the 2026 Open Source Summit Korea. This is the premier event for open source developers and contributors. It’s where…
 - [IBM at Semicon West 2025 - Phoenix, Arizona, United States](https://research.ibm.com/events/semicon-west-2025) — SEMICON West 2025 makes its debut in Phoenix. This milestone event gathers global leaders across the microelectronics supply chain to explore transformative…
 - [IBM at VLDB 2025 - London, United Kingdom](https://research.ibm.com/events/vldb-2025) — IBM is proud to sponsor the International Conference on Very Large Data Bases 2025 (VLDB 2025). VLDB is a premier annual international forum for data…

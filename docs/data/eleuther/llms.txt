@@ -1,6 +1,6 @@
 # Atlas EleutherAI — index machine-lisible de tout ce qui existe publiquement chez EleutherAI
 
-> Généré le 2026-12-14 — 48 URL (dont 48 en anglais) sur 7 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-16 — 48 URL (dont 48 en anglais) sur 7 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -28,10 +28,10 @@
 
 - [EleutherAI Blog](https://blog.eleuther.ai/) — Research notes, announcements, and technical essays from EleutherAI.
 - [What We Learned Trying to Catch AI Liars: An Aletheia's Quest Retrospective | EleutherAI Blog](https://blog.eleuther.ai/aletheia-retrospective) — What we learned while building black-box and white-box detectors for AI deception during Aletheia's Quest.
+- [Which Tokens Lead to Emergent Misalignment? | EleutherAI Blog](https://blog.eleuther.ai/em-tokens) — Token-level influence functions find the tokens in bad advice that cause emergent misalignment. Masking the top 20% of reply tokens removes most of it, and the change follows the masked tokens' summed influence.
 - [FineBooks: are open OCR models good enough to unlock historical knowledge? | EleutherAI Blog](https://blog.eleuther.ai/historical-books-ocr-leaderboard) — Testing open OCR models on historical books with the FineBooks BHL OCR Leaderboard.
 - [Investigating the Stability of Natural Language Autoencoders | EleutherAI Blog](https://blog.eleuther.ai/nla-stability) — Testing how robust Natural Language Autoencoder verbalizations are to changes in training seed, paraphrasing, and targeted text edits. Work done during SOAR 2026, by Kaylee, Daniel and Abhinav, with author order randomized.
 - [Tracing Subliminal Learning Through Pretraining | EleutherAI Blog](https://blog.eleuther.ai/subliminal-learning-pretraining) — Cross-model distillation shows subliminal learning survives differences in initialization, data order, corpus, size, and architecture — and that transmitting and acquiring a preference are separable abilities.
-- [Which Tokens Lead to Emergent Misalignment? | EleutherAI Blog](https://blog.eleuther.ai/em-tokens) — Token-level influence functions find the tokens in bad advice that cause emergent misalignment. Masking the top 20% of reply tokens removes most of it, and the change follows the masked tokens' summed influence.
 
 ## discord.gg (1 pages en anglais)
 

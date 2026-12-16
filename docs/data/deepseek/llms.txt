@@ -1,6 +1,6 @@
 # Atlas DeepSeek — index machine-lisible de tout ce qui existe publiquement chez DeepSeek
 
-> Généré le 2026-12-14 — 132 URL (dont 128 en anglais) sur 8 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-16 — 132 URL (dont 128 en anglais) sur 8 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -76,6 +76,7 @@
 - [Speech to Text | DeepSeek API Docs](https://api-docs.deepseek.com/guides/asr) — Transcribe an audio file into text, for example for voice input in a chatbot.
 - [Build a Chatbot | DeepSeek API Docs](https://api-docs.deepseek.com/guides/build_a_chatbot) — The DeepSeek API offers the same conversation features as DeepSeek Chat on the web and in the app: web search, deep thinking search, file input and URL reading, plus basic risk control for model content safety. You can use them to build you
 - [Chat Prefix Completion (Beta) | DeepSeek API Docs](https://api-docs.deepseek.com/guides/chat_prefix_completion) — The chat prefix completion follows the Chat Completion API, where users provide an assistant's prefix message for the model to complete the rest of the message.
+- [Computer Use | DeepSeek API Docs](https://api-docs.deepseek.com/guides/computer_use) — Computer Use lets the model follow your instructions to complete tasks in desktop apps.
 - [Conversation Title | DeepSeek API Docs](https://api-docs.deepseek.com/guides/conversation_title) — Set "title" true} to have the response carry a short title for the conversation, for example to show in a conversation list. The model writes the title together with the answer, so no extra request is needed.
 - [File Parsing | DeepSeek API Docs](https://api-docs.deepseek.com/guides/document_parsing) — Have the model answer questions based on your files, like uploading files in DeepSeek Chat. There are two steps:
 - [Files API | DeepSeek API Docs](https://api-docs.deepseek.com/guides/files_api) — The Files API lets you upload files and reference them later by file_id. You can upload two kinds of files:
@@ -113,9 +114,8 @@
 - [DeepSeek-V4.1-Flash: Smarter, Faster, More Efficient | DeepSeek API Docs](https://api-docs.deepseek.com/news/news260910) — 🚀 Introducing DeepSeek-V4.1-Flash: smarter, faster, more efficient.
 - [DeepSeek-V4.1-Flash-1017: Wish-Driven Programming Made Real | DeepSeek API Docs](https://api-docs.deepseek.com/news/news261017) — 🚀 DeepSeek-V4.1-Flash-1017 is here!
 - [The full DeepSeek App experience, now via API | DeepSeek API Docs](https://api-docs.deepseek.com/news/news261113) — Search, files, links, safety, and voice. The capabilities behind the DeepSeek App are now available through the DeepSeek API.
+- [DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort | DeepSeek API Docs](https://api-docs.deepseek.com/news/news261214) — 🚀 DeepSeek-V4.1-Flash-1214 is here!
 - [Integrate with Claude Code | DeepSeek API Docs](https://api-docs.deepseek.com/quick_start/agent_integrations/claude_code) — Claude Code is an AI coding assistant that runs in the terminal.
-- [Integrate with Codex | DeepSeek API Docs](https://api-docs.deepseek.com/quick_start/agent_integrations/codex) — Codex is an AI coding assistant from OpenAI. It talks to models via the Responses API, which the DeepSeek API natively supports.
-- [Integrate with Hermes Agent | DeepSeek API Docs](https://api-docs.deepseek.com/quick_start/agent_integrations/hermes) — Hermes is an open-source AI agent built by Nous Research.
 
 ## chat.deepseek.com (1 pages en anglais)
 

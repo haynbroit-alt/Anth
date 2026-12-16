@@ -1,4 +1,4 @@
-{"meta":{"generated":"2026-12-14","run":10,"total":411,"live":411,"hosts":["blog.tensorflow.org"],"profile":"tensorflow","name":"TensorFlow","root":"TensorFlow","labels":{"blog.tensorflow.org":"blog.tensorflow.org","www.tensorflow.org":"www.tensorflow.org"},"per_host_all_langs":{"blog.tensorflow.org":411},"langs":{"en":411},"sources":{"blog":409,"home":1},"enriched":410},"cols":["p","h","k","s","t","x","d","ev","g","f","cf","src"],"rows":[
+{"meta":{"generated":"2026-12-16","run":11,"total":415,"live":415,"hosts":["blog.tensorflow.org","github.com"],"profile":"tensorflow","name":"TensorFlow","root":"TensorFlow","labels":{"blog.tensorflow.org":"blog.tensorflow.org","www.tensorflow.org":"www.tensorflow.org"},"per_host_all_langs":{"blog.tensorflow.org":413,"github.com":2},"langs":{"en":415},"sources":{"blog":411,"home":3},"enriched":411},"cols":["p","h","k","s","t","x","d","ev","g","f","cf","src"],"rows":[
 ["/",0,"home","(accueil)","The TensorFlow Blog","","","","","2026-12-06","","home"],
 ["/2017/11/interactive-supervision-with-tensorboard.html",0,"post","archives 2017","Interactive supervision with TensorBoard — The TensorFlow Blog","","2020-03-19","","","2026-12-06","","blog"],
 ["/2018/03/highlights-from-tensorflow-developer-summit-2018.html",0,"post","archives 2018","Highlights from the TensorFlow Developer Summit, 2018 — The TensorFlow Blog","","2020-01-06","","conférence","2026-12-06","","blog"],
@@ -409,5 +409,9 @@
 ["/2024/12/introducing-wake-vision-new-dataset-for-person-detection-in-tinyml.html",0,"post","archives 2024","Introducing Wake Vision: A High-Quality, Large-Scale Dataset for TinyML Computer Vision Applications — The TensorFlow Blog","","2024-12-05","","multimodal","2026-12-06","","blog"],
 ["/2025/03/whats-new-in-tensorflow-2-19.html",0,"post","archives 2025","What's new in TensorFlow 2.19 — The TensorFlow Blog","","2025-08-19","","","2026-12-06","","blog"],
 ["/2025/08/whats-new-in-tensorflow-2-20.html",0,"post","archives 2025","What's new in TensorFlow 2.20 — The TensorFlow Blog","","2025-08-19","","","2026-12-06","","blog"],
-["/feeds/posts/default",0,"feeds","feeds","Default","","","","","2026-12-06","","home"]
+["/2026/03/whats-new-in-tensorflow-221.html",0,"post","archives 2026","What's new in TensorFlow 2.21 — The TensorFlow Blog","","2026-12-15","","","2026-12-16","","blog"],
+["/2026/12/whats-new-in-tensorflow-222.html",0,"post","archives 2026","Whats new in tensorflow 222","","2026-12-15","","","2026-12-16","","blog"],
+["/feeds/posts/default",0,"feeds","feeds","Default","","","","","2026-12-06","","home"],
+["/tensorflow/tensorflow/blob/r2.22/RELEASE.md",1,"externe","github.com","RELEASE","","","","","2026-12-16","","home"],
+["/tensorflow/tensorflow/releases/tag/v2.22.0",1,"externe","github.com","V2.22.0","","","","","2026-12-16","","home"]
 ]}

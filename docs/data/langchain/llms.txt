@@ -1,6 +1,6 @@
 # Atlas LangChain — index machine-lisible de tout ce qui existe publiquement chez LangChain
 
-> Généré le 2026-12-14 — 690 URL (dont 690 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-16 — 690 URL (dont 690 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -8,21 +8,23 @@
 ## www.langchain.com (687 pages en anglais)
 
 - [www.langchain.com](https://www.langchain.com/)
+- [Evaluation of agentic products powered by langsmith at expedia group](https://www.langchain.com/blog/evaluation-of-agentic-products-powered-by-langsmith-at-expedia-group)
+- [Introducing Polly: Your AI Agent Engineer](https://www.langchain.com/blog/introducing-polly-your-ai-agent-engineer) — Meet Polly, your AI agent engineer in LangSmith. Debug traces, analyze conversations, and optimize prompts to ship better agents faster.
+- [Polly is generally available everywhere you work in LangSmith](https://www.langchain.com/blog/polly-langsmith-ga) — Polly LangSmith integration now available everywhere. Debug complex agent traces, write evaluators, compare experiments, and get insights instantly.
+- [LangChain vs LlamaIndex: from retrieval to reliable AI agents](https://www.langchain.com/resources/langchain-vs-llamaindex) — Compare LangChain and LlamaIndex for building production-grade AI agents.
+- [What is LangSmith?](https://www.langchain.com/resources/what-is-langsmith) — Learn what LangSmith is, how it fits into the Agent Development Lifecycle (ADLC), and why teams use it to test, deploy, monitor, and improve agents.
 - [LangChain Blog](https://www.langchain.com/blog) — Explore tutorials, case studies, and technical insights on building AI agents with LangSmith, Deep Agents, LangGraph, and LangChain. Learn from experts.
 - [Agent Evaluation Readiness Checklist](https://www.langchain.com/blog/agent-evaluation-readiness-checklist) — A practical checklist for agent evaluation: error analysis, dataset construction, grader design, offline & online evals, and production readiness.
 - [Debugging Deep Agents with LangSmith](https://www.langchain.com/blog/debugging-deep-agents-with-langsmith) — Debug deep agents with LangSmith's tracing and analysis. Analyze complex traces, optimize prompts with Polly, and improve performance.
+- [December 2026 LangChain Newsletter: State of Agent Engineering findings and new releases](https://www.langchain.com/blog/december-2026-langchain-newsletter) — Top findings from our 2027 State of Agent Engineering report, from 1,100+ agent engineers and executives, plus LangSmith Managed Agents and Engine Goals.
 - [How we build evals for Deep Agents](https://www.langchain.com/blog/how-we-build-evals-for-deep-agents) — Build targeted evals for Deep Agents that measure real behaviors. Discover data curation, metrics, and testing strategies to improve agent accuracy.
-- [Introducing Polly: Your AI Agent Engineer](https://www.langchain.com/blog/introducing-polly-your-ai-agent-engineer) — Meet Polly, your AI agent engineer in LangSmith. Debug traces, analyze conversations, and optimize prompts to ship better agents faster.
+- [How we rebuilt LangSmith Chat into a persistent agent](https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent) — We rebuilt LangSmith Chat as a persistent agent. Here's how we handled ongoing work, identity, tool access, and evals, with patterns you can reuse.
 - [What's New in Managed Deep Agents: schedules, per-run configuration, and Slack reactions](https://www.langchain.com/blog/managed-deep-agents-schedules-per-run-configuration-slack) — LangChain just released new capabilities in Managed Deep Agents. Agents can now schedule follow-ups, reconfigure themselves on every run, and react to Slack messages.
-- [Polly is generally available everywhere you work in LangSmith](https://www.langchain.com/blog/polly-langsmith-ga) — Polly LangSmith integration now available everywhere. Debug complex agent traces, write evaluators, compare experiments, and get insights instantly.
+- [November 2026 LangChain Newsletter: Our $300M Series C and what's next for agents](https://www.langchain.com/blog/november-2026-langchain-newsletter) — LangChain raised a $300M Series C led by CapitalG. This month: a live session with Harrison on the future of agents and a new LangChain Academy course on Managed Agents.
 - [The Runtime Behind Production Deep Agents](https://www.langchain.com/blog/runtime-behind-production-deep-agents) — Deploying long horizon agents in production requires purpose-built infrastructure. This guide covers durable execution, memory, HITL, observability, and how deepagents deploy ships it all to production.
 - [LangSmith Engine](https://www.langchain.com/langsmith/engine) — LangSmith Engine analyzes production traces, groups related failures, and recommends fixes so your team can improve agent quality faster.
 - [LangSmith: AI Agent & LLM Model Evaluation Platform](https://www.langchain.com/langsmith/evaluation) — Test prompts, monitor quality, debug agent failures with our LLM & AI agent evaluation platform. Catch regressions before users do.
 - [LangSmith Plans and Pricing](https://www.langchain.com/pricing) — Pricing for LangChain products for teams of any size. Choose the plan that suits your needs, whether you're an individual developer or enterprise.
-- [December 2026 LangChain Newsletter: State of Agent Engineering findings and new releases](https://www.langchain.com/blog/december-2026-langchain-newsletter) — Top findings from our 2027 State of Agent Engineering report, from 1,100+ agent engineers and executives, plus LangSmith Managed Agents and Engine Goals.
-- [Evaluation of agentic products powered by langsmith at expedia group](https://www.langchain.com/blog/evaluation-of-agentic-products-powered-by-langsmith-at-expedia-group)
-- [How we rebuilt LangSmith Chat into a persistent agent](https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent) — We rebuilt LangSmith Chat as a persistent agent. Here's how we handled ongoing work, identity, tool access, and evals, with patterns you can reuse.
-- [November 2026 LangChain Newsletter: Our $300M Series C and what's next for agents](https://www.langchain.com/blog/november-2026-langchain-newsletter) — LangChain raised a $300M Series C led by CapitalG. This month: a live session with Harrison on the future of agents and a new LangChain Academy course on Managed Agents.
 - [What It Actually Takes to Build on the Second Frontier of Intelligence](https://www.langchain.com/blog/second-frontier-of-intelligence) — How we used LangSmith to cut our agent’s costs by 42% without sacrificing quality.
 - [Privacy Policy | LangChain](https://www.langchain.com/privacy-policy) — Learn how LangChain collects, uses, and shares personal information, and how to exercise your privacy rights.
 - [State of AI Agents](https://www.langchain.com/2026-state-of-agent-engineering) — LangChain provides the engineering platform and open source frameworks developers use to build, test, and deploy reliable AI agents.
@@ -59,14 +61,12 @@
 - [Evaluating LLMs and Agents: Benchmarks, Evals & Guardrails](https://www.langchain.com/resources/how-to-evaluate-llms) — Learn how to evaluate LLMs and AI agents with practical benchmarking methods, LLM-as-judge, deterministic checks, and human feedback workflows.
 - [LangChain Alternatives: A Full Comparison for Agent Engineering](https://www.langchain.com/resources/langchain-alternatives) — An overview of LangChain alternatives, what aspects of agent engineering they cover, and what other tools you may still need to run agents in production.
 - [LangChain vs. AutoGen in 2026: What the Maintenance Announcement Changed](https://www.langchain.com/resources/langchain-vs-autogen) — AutoGen entered maintenance mode in October 2025; Microsoft Agent Framework reached 1.0 GA in April 2026. Compare LangGraph vs. MAF across nine production dimensions.
-- [LangChain vs LlamaIndex: from retrieval to reliable AI agents](https://www.langchain.com/resources/langchain-vs-llamaindex) — Compare LangChain and LlamaIndex for building production-grade AI agents.
 - [LangGraph vs Temporal: AI Agent Orchestration Compared](https://www.langchain.com/resources/langgraph-vs-temporal) — Compare LangGraph and Temporal for AI agent workflows. See how LangGraph's agent-native orchestration differs from Temporal's durable execution approach.
 - [LangSmith vs Arize: AI agent observability, evals, and deployment compared](https://www.langchain.com/resources/langsmith-vs-arize) — Compare LangSmith and Arize for AI agent engineering. Feature-by-feature breakdown of observability, evaluation, deployment, pricing, and migration.
 - [LangSmith vs Braintrust: Which AI Agent-Native Platform Fits Your Stack?](https://www.langchain.com/resources/langsmith-vs-braintrust) — Compare LangSmith and Braintrust to see how a complete agent engineering platform differs from an evaluation-focused tool.
 - [LangSmith vs Datadog: Which platform fits your AI agent engineering stack?](https://www.langchain.com/resources/langsmith-vs-datadog-which-platform-fits-your-ai-agent-engineering-stack) — Compare LangSmith and Datadog for AI agent observability, evaluation, and deployment. See feature differences, pricing, and which platform fits your needs.
 - [LangSmith vs. Galileo: Which Feedback Loop Fits Your Stack?](https://www.langchain.com/resources/langsmith-vs-galileo) — Compare LangSmith vs. Galileo across tracing, evals, and loops to see which platform best fits your AI agent development workflow and governance needs.
 - [LangSmith vs. Langfuse](https://www.langchain.com/resources/langsmith-vs-langfuse) — Comparing LangSmith vs LangFuse? LangSmith goes beyond tracing with integrated evals and managed deployment, covering the full AI agent lifecycle.
-- [What is LLM-as-a-Judge & How Can it Evaluate AI Agents?](https://www.langchain.com/resources/llm-as-a-judge) — Learn how LLM-as-a-judge evaluates AI responses for accuracy, helpfulness, and tone, and how human feedback improves evaluator reliability.
 
 ## twitter.com (1 pages en anglais)
 

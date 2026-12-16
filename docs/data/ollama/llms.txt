@@ -1,21 +1,22 @@
 # Atlas Ollama — index machine-lisible de tout ce qui existe publiquement chez Ollama
 
-> Généré le 2026-12-14 — 357 URL (dont 357 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-16 — 357 URL (dont 357 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
 ## ollama.com (354 pages en anglais)
 
-- [deepseek-v4.1-flash](https://ollama.com/library/deepseek-v4.1-flash) — Designed for greater capability, faster inference, higher throughput, and scaling to larger models.
+- [inkling-2-mini](https://ollama.com/library/inkling-2-mini) — Thinking Machines' small open-weights model: 26B parameters, 5.4B active, with looped layers for more computation per token.
+- [nemotron-3.5-bolt](https://ollama.com/library/nemotron-3.5-bolt) — Nemotron 3.5 Bolt is NVIDIA’s compact vision-language model for local coding, reasoning, and tool use.
+- [qwen3.8](https://ollama.com/library/qwen3.8) — Qwen3.8 delivers substantial gains across coding, professional work, research, and long-horizon agentic tasks.
 - [qwen4](https://ollama.com/library/qwen4) — Qwen 4 is Alibaba's newest open model, is fast and efficient, built for long, multi-step work like coding, agents and everyday knowledge tasks.
+- [deepseek-v4.1-flash](https://ollama.com/library/deepseek-v4.1-flash) — Designed for greater capability, faster inference, higher throughput, and scaling to larger models.
 - [ergo](https://ollama.com/library/ergo) — Amazon's frontier open-weights model for software engineering and agentic workflows.
 - [flint-1.1](https://ollama.com/library/flint-1.1) — Recursive's mixture-of-experts model for coding agents, with 39.8B total parameters, about 2.5B active per token, and a 256K context window.
 - [glm-5.4](https://ollama.com/library/glm-5.4) — GLM-5.4 is Z.ai’s new flagship model built on a Loop Transformer architecture.
-- [inkling-2-mini](https://ollama.com/library/inkling-2-mini) — Thinking Machines' small open-weights model: 26B parameters, 5.4B active, with looped layers for more computation per token.
 - [medgemma2](https://ollama.com/library/medgemma2) — Google's most advanced open model for health AI, built for real-world clinical workflows.
 - [molmo3](https://ollama.com/library/molmo3) — Ai2's fully open vision-language model, with stronger multi-image, 3D and spatial understanding.
-- [qwen3.8](https://ollama.com/library/qwen3.8) — Qwen3.8 delivers substantial gains across coding, professional work, research, and long-horizon agentic tasks.
 - [hy4](https://ollama.com/library/hy4) — Tencent's flagship 770B open-weight model for coding, office work and research, with a 1M-token context and image and video understanding.
 - [beam](https://ollama.com/library/beam) — Beam is an open model by Reflection designed to deliver strong performance for areas such as agentic tool use, coding and general reasoning with an emphasis on token efficient usage.
 - [Making open models work for long-horizon agentic workloads · Ollama Blog](https://ollama.com/blog/open-models-long-horizon-agents) — Prefix caching helps coding agents stay fast as conversations grow. Prompts, tool calls, and inference routing determine how much work the model can reuse.
@@ -40,7 +41,6 @@
 - [d1-omni](https://ollama.com/library/d1-omni) — d1-omni is a multimodal 600M decision model from Liquid AI
 - [Speech models in Ollama · Ollama Blog](https://ollama.com/blog/speech-models) — Ollama now supports speech models, starting with Phonon from Gradium. Read text aloud in five languages and dozens of voices, streamed as it is generated, over 100 times faster than real time on Apple Silicon.
 - [phonon](https://ollama.com/library/phonon) — Phonon is Gradium’s text-to-speech family. It turns written text into spoken audio as it generates, making it useful for reading assistant replies, narrating passages, and adding a voice to local apps.
-- [nemotron-3.5-bolt](https://ollama.com/library/nemotron-3.5-bolt) — Nemotron 3.5 Bolt is NVIDIA’s compact vision-language model for local coding, reasoning, and tool use.
 - [flint](https://ollama.com/library/flint) — Flint is a 39.8 billion-parameter mixture-of-experts model from Recursive, built for coding agents.
 - [ornith-1.5](https://ollama.com/library/ornith-1.5) — Chirp Chirp! 🐦 We are introducing Ornith-1.5, a major step toward building foundation models through end-to-end self-improvement.
 - [qwen3-vl](https://ollama.com/library/qwen3-vl) — The most powerful vision-language model in the Qwen model family to date.

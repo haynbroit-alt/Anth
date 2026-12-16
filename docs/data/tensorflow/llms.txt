@@ -1,12 +1,14 @@
 # Atlas TensorFlow — index machine-lisible de tout ce qui existe publiquement chez TensorFlow
 
-> Généré le 2026-12-14 — 411 URL (dont 411 en anglais) sur 1 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-16 — 415 URL (dont 415 en anglais) sur 2 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## blog.tensorflow.org (411 pages en anglais)
+## blog.tensorflow.org (413 pages en anglais)
 
+- [Whats new in tensorflow 222](https://blog.tensorflow.org/2026/12/whats-new-in-tensorflow-222.html)
+- [What's new in TensorFlow 2.21 — The TensorFlow Blog](https://blog.tensorflow.org/2026/03/whats-new-in-tensorflow-221.html)
 - [What's new in TensorFlow 2.17 — The TensorFlow Blog](https://blog.tensorflow.org/2024/07/whats-new-in-tensorflow-217.html)
 - [What's new in TensorFlow 2.18 — The TensorFlow Blog](https://blog.tensorflow.org/2024/10/whats-new-in-tensorflow-218.html)
 - [What's new in TensorFlow 2.19 — The TensorFlow Blog](https://blog.tensorflow.org/2025/03/whats-new-in-tensorflow-2-19.html)
@@ -65,5 +67,8 @@
 - [Building best-in-class recommendation systems with the TensorFlow ecosystem — The TensorFlow Blog](https://blog.tensorflow.org/2022/12/building-best-in-class-recommendation-systems-with-tensorflow-ecosystem.html)
 - [Unfolding the Universe using TensorFlow — The TensorFlow Blog](https://blog.tensorflow.org/2022/12/unfolding-universe-using-tensorflow.html)
 - [Building a TensorFlow Lite based computer vision emoji input device with OpenMV — The TensorFlow Blog](https://blog.tensorflow.org/2022/11/building-tensorflow-lite-based-computer-vision-emoji-input-device-openmv.html)
-- [How Hugging Face improved Text Generation performance with XLA — The TensorFlow Blog](https://blog.tensorflow.org/2022/11/how-hugging-face-improved-text-generation-performance-with-xla.html)
-- [Join us at the 2nd Women in Machine Learning Symposium — The TensorFlow Blog](https://blog.tensorflow.org/2022/11/join-us-at-2nd-women-in-machine.html)
+
+## github.com (2 pages en anglais)
+
+- [RELEASE](https://github.com/tensorflow/tensorflow/blob/r2.22/RELEASE.md)
+- [V2.22.0](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0)

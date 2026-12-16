@@ -1,11 +1,11 @@
 # Atlas NVIDIA — index machine-lisible de tout ce qui existe publiquement chez NVIDIA
 
-> Généré le 2026-12-14 — 9349 URL (dont 9349 en anglais) sur 2 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-16 — 9353 URL (dont 9353 en anglais) sur 2 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## blogs.nvidia.com (2371 pages en anglais)
+## blogs.nvidia.com (2372 pages en anglais)
 
 - [NVIDIA Blog](https://blogs.nvidia.com/) — Keep up to date with the latest news from the world leader in accelerated computing.
 - [Accelerated Computing, Networking Drive Supercomputing in Age of AI](https://blogs.nvidia.com/blog/accelerated-computing-networking-supercomputing-ai) — At SC25, NVIDIA unveiled advances across NVIDIA BlueField DPUs, next-generation networking, quantum computing, national research, AI physics and more — as accelerated systems drive the next chapter in AI supercomputing. NVIDIA also highligh
@@ -28,6 +28,7 @@
 - [Artisan Baking: How Creators Worldwide Cooked Up GTC Keynote's Virtual Kitchen](https://blogs.nvidia.com/blog/gtc-keynote-virtual-kitchen) — With their marbled counters, neoclassical oven alcove and iconic bouquets of spatulas, the kitchen that has been the backdrop for the “kitchen keynotes” delivered by NVIDIA founder and CEO Jensen Huang during pandemic-era GTCs have been a m
 - [India Manufacturers Build Factory Digital Twins With NVIDIA AI and Omniverse](https://blogs.nvidia.com/blog/india-manufacturers-digital-twins) — Manufacturers and service providers in India are adopting NVIDIA Omniverse to tap into simulation, digital twins and generative AI to accelerate their factory planning and drive automation for more efficient operations. India’s exports have
 - [Redefining Workstations: NVIDIA, Intel Unlock Full Potential of Creativity and Productivity for Professionals](https://blogs.nvidia.com/blog/intel-rtx-ada-workstation) — Intel and NVIDIA are powering new platforms with the latest Intel Xeon W and Intel Xeon Scalable processors, paired with NVIDIA RTX 6000 Ada generation GPUs, as well as NVIDIA ConnectX-6 SmartNICs.
+- [What Should Companies Invest in When AI Models Keep Getting Better?](https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better) — NVIDIA experts explain why companies should invest in specializing open models with their own data and evaluations as AI models advance.
 - [NVIDIA Brings Advanced Autonomy to Mobile Robots With Isaac AMR](https://blogs.nvidia.com/blog/isaac-amr-nova-orin-autonomous-mobile-robots) — Isaac AMR brings advanced mapping, autonomy and simulation to mobile robots and will soon be available for early customers.
 - [NVIDIA Expands Isaac Software Access and Jetson Platform Availability, Accelerating Robotics From Cloud to Edge](https://blogs.nvidia.com/blog/isaac-jetson-robotics) — NVIDIA announced today at GTC that Omniverse Cloud will be hosted on Microsoft Azure, increasing access to Isaac Sim, the company’s platform for developing and managing AI-based robots. The company also said that a full lineup of Jetson Ori
 - [Japan’s Market Innovators Bring Physical AI to Industries With NVIDIA AI and Omniverse](https://blogs.nvidia.com/blog/japan-innovators-physical-ai-omniverse) — Physical AI and industrial AI, powered by NVIDIA Omniverse and Isaac and Metropolis, are propelling Japan’s industrial giants into the future.
@@ -52,7 +53,6 @@
 - [It Was a Really Virtual Year: Top Five NVIDIA Videos of 2021](https://blogs.nvidia.com/blog/top-youtube-videos) — From a virtual flyover of Taipei to a talk with Toy Jensen, our YouTube highlights of the year showed very real capabilities created with RTX graphics and NVIDIA AI.
 - [What Is Robotics Simulation?](https://blogs.nvidia.com/blog/what-is-robotics-simulation) — Robotics simulation enables developers to virtually train, test and validate robots in physics-based digital representations of the real world.
 - [Taste of Success: Zordi Plants AI and Robotics to Grow Flavorful Strawberries Indoors](https://blogs.nvidia.com/blog/zordi-ai-robotics-isaac-omniverse) — With startup Zordi, founder Gilwoo Lee’s enthusiasm for robotics, healthy eating, better produce and sustainable farming has taken root. Lee hadn’t even finished her Ph.D. in AI and robotics at the University of Washington when investors se
-- [What Should Companies Invest in When AI Models Keep Getting Better?](https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better) — NVIDIA experts explain why companies should invest in specializing open models with their own data and evaluations as AI models advance.
 - [Silicon Express Lanes: AI, Acceleration Pave Fast Routes for Chip Designers](https://blogs.nvidia.com/blog/ai-acceleration-dally-dac) — Machine learning and accelerated computing are giving engineers ways to design better semiconductors faster, according to research detailed in a keynote by NVIDIA’s chief scientist.
 - [The Man With 100,000 Brains: AI’s Big Donation to Science](https://blogs.nvidia.com/blog/ai-brain-images-kcl) — Researchers at King’s College London used the NVIDIA Cambridge-1 supercomputer and MONAI to create a treasure trove of open source synthetic brain images, accelerating AI in healthcare.
 - [Shelter From the Storm: AI Helps Gauge Catastrophe Risks](https://blogs.nvidia.com/blog/ai-catastrophe-risk-masterful) — Masterful AI is one of many companies using NVIDIA technologies to help enterprises predict and manage the costs of disasters.
@@ -68,11 +68,14 @@
 - [Stormy Weather? Scientist Sharpens Forecasts With AI](https://blogs.nvidia.com/blog/ai-weather-forecasts-durran) — Machine learning is the latest tool in the pioneering career of meteorologist Dale Durran.
 - [HPC Researchers Seed the Future of In-Network Computing With NVIDIA DPUs](https://blogs.nvidia.com/blog/bluefield-dpus-hpc-isc2022) — Supercomputing centers around the world are taking accelerated computing to the next level with NVIDIA BlueField DPUs on NVIDIA Quantum InfiniBand networks.
 
-## developer.nvidia.com (6978 pages en anglais)
+## developer.nvidia.com (6981 pages en anglais)
 
 - [Blog](https://developer.nvidia.com/blog)
-- [Serve more shoppers at once scale your retail ai assistant with nvidia nemotron](https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron)
+- [Scaling data processing for agentic workloads with nvidia reference architecture](https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture)
+- [Nvidia nemotron 3 5 decision brings fast accurate decisions to ai agents](https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents)
+- [Whats new for game developers directx shader model 6 10 and rtx mega geometry](https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry)
 - [Discover reusable mip algorithms with coding agents and nvidia cuopt](https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt)
+- [Serve more shoppers at once scale your retail ai assistant with nvidia nemotron](https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron)
 - [Develop nvidia optix applications faster with mockoptix](https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix)
 - [How to evaluate autonomous vehicle behavior and safety performance with nvidia halos safe](https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe)
 - [Running frontier class ai models across 8 nvidia dgx spark nodes](https://developer.nvidia.com/blog/running-frontier-class-ai-models-across-8-nvidia-dgx-spark-nodes)
@@ -88,7 +91,6 @@
 - [Run global kilometer scale weather simulations with 50x more energy efficiency](https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency)
 - [How nvidia nim tuning delivers 2x throughput for open models](https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models)
 - [Measure gpu compute efficiency at scale with nvidia tensor flop utilization](https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization)
-- [Scaling data processing for agentic workloads with nvidia reference architecture](https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture)
 - [Boost protein expression and predict variant effects with codonfm 5b](https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b)
 - [Combine tile code and simt library calls in one kernel with nvidia cuda tile](https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile)
 - [Enable reasoning based robotic navigation with nvidia alpamayo](https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo)
@@ -128,5 +130,3 @@
 - [When one gpu isnt enough serving glm 5 3 across two nvidia dgx stations with vllm](https://developer.nvidia.com/blog/when-one-gpu-isnt-enough-serving-glm-5-3-across-two-nvidia-dgx-stations-with-vllm)
 - [Manage kubernetes clusters for gpu infrastructure with nvidia kubernetes engine](https://developer.nvidia.com/blog/manage-kubernetes-clusters-for-gpu-infrastructure-with-nvidia-kubernetes-engine)
 - [Start and restore gpu workloads in seconds with nvidia snapshot](https://developer.nvidia.com/blog/start-and-restore-gpu-workloads-in-seconds-with-nvidia-snapshot)
-- [Validating gpu platforms with runtime ai inventory via the nvidia dsx ai factory](https://developer.nvidia.com/blog/validating-gpu-platforms-with-runtime-ai-inventory-via-the-nvidia-dsx-ai-factory)
-- [Accelerating reinforcement learning weight refit with the reshard collective](https://developer.nvidia.com/blog/accelerating-reinforcement-learning-weight-refit-with-the-reshard-collective)
