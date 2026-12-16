@@ -1,4 +1,4 @@
-{"meta":{"generated":"2026-12-16","run":11,"total":357,"live":357,"hosts":["ollama.com","docs.ollama.com","github.com","twitter.com"],"profile":"ollama","name":"Ollama","root":"Ollama","labels":{"ollama.com":"ollama.com"},"per_host_all_langs":{"docs.ollama.com":1,"github.com":1,"ollama.com":354,"twitter.com":1},"langs":{"en":357},"sources":{"main":350,"home":14},"enriched":355},"cols":["p","h","k","s","t","x","d","ev","g","f","cf","src"],"rows":[
+{"meta":{"generated":"2026-12-16","run":12,"total":361,"live":361,"hosts":["ollama.com","docs.ollama.com","github.com","twitter.com"],"profile":"ollama","name":"Ollama","root":"Ollama","labels":{"ollama.com":"ollama.com"},"per_host_all_langs":{"docs.ollama.com":1,"github.com":1,"ollama.com":358,"twitter.com":1},"langs":{"en":361},"sources":{"main":352,"home":18},"enriched":359},"cols":["p","h","k","s","t","x","d","ev","g","f","cf","src"],"rows":[
 ["/",0,"home","(accueil)","Ollama · Run AI models locally and in the cloud","Run and build with open AI models locally or in the cloud on macOS, Windows, and Linux.","","","modèles","2026-12-06","","main"],
 ["/blog",0,"blog","blog","Blog · Ollama","Ollama news, announcements, open model releases, product updates, tutorials, and technical guides.","","","modèles,éducation","2026-12-06","","main"],
 ["/blog/all-aboard-open-models",0,"blog","blog","Ollama: all aboard open models · Ollama Blog","Serving 8.9 million developers, Ollama has raised $88M from Benchmark, Theory Ventures, 8VC, Y Combinator, and many incredible angel investors.","2026-07-09","","modèles,évaluation","2026-12-06","","main"],
@@ -352,7 +352,11 @@
 ["/signin",0,"signin","signin","Sign in","","","","","2026-12-06","","home"],
 ["/signup",0,"signup","signup","Sign up","","","","","2026-12-06","","home"],
 ["/support",0,"support","support","Support · Ollama","Get help with Ollama, find out where to send common support requests, and learn what to include for a faster reply.","","","modèles","2026-12-06","","home"],
+["/teams/new",0,"teams","teams","Sign in","","","","","2026-12-16","","home"],
 ["/terms",0,"terms","terms","Terms of Service","Terms governing Ollama's website, software, APIs, and cloud services.","","","juridique,modèles","2026-12-06","","main"],
+["/upgrade",0,"upgrade","upgrade","Sign in","","","","","2026-12-16","","home"],
+["/use-cases/coding",0,"use-cases","use-cases","Ollama for Coding","Ollama brings open models into every step of shipping code so your AI budget goes further.","","","code,modèles","2026-12-16","","main"],
+["/use-cases/security",0,"use-cases","use-cases","Ollama for Security","From code review to red-team testing, Ollama takes on the security work frontier models often refuse.","","","code,cybersécurité,modèles,sécurité-ia,économie","2026-12-16","","main"],
 ["/",1,"home","(accueil)","Ollama documentation - Ollama","","","","modèles","2026-12-06","","home"],
 ["/ollama/ollama",2,"externe","github.com","Ollama","","","","modèles","2026-12-06","","home"],
 ["/ollama",3,"externe","twitter.com","Ollama","","","","modèles","2026-12-06","","home"]

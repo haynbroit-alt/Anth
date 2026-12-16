@@ -1,11 +1,11 @@
 # Atlas LangChain — index machine-lisible de tout ce qui existe publiquement chez LangChain
 
-> Généré le 2026-12-16 — 690 URL (dont 690 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-16 — 688 URL (dont 688 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## www.langchain.com (687 pages en anglais)
+## www.langchain.com (685 pages en anglais)
 
 - [www.langchain.com](https://www.langchain.com/)
 - [Evaluation of agentic products powered by langsmith at expedia group](https://www.langchain.com/blog/evaluation-of-agentic-products-powered-by-langsmith-at-expedia-group)

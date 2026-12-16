@@ -1,23 +1,24 @@
 # Atlas Google IA — index machine-lisible de tout ce qui existe publiquement chez Google IA
 
-> Généré le 2026-12-16 — 22844 URL (dont 22844 en anglais) sur 16 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-16 — 22847 URL (dont 22847 en anglais) sur 16 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## deepmind.google (770 pages en anglais)
+## deepmind.google (771 pages en anglais)
 
+- [AlphaFold Kinome: Mapping the internal wiring of the cell — Google DeepMind](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell)
+- [Lyria 4 - Model Card — Google DeepMind](https://deepmind.google/models/model-cards/lyria-4)
+- [CreativeTrace: Benchmarking the Provenance of Ideas in Long Multi-Party Deliberation — Google DeepMind](https://deepmind.google/research/publications/275202)
 - [Google DeepMind](https://deepmind.google/)
 - [Models — Google DeepMind](https://deepmind.google/models)
 - [Lyria 4 — Google DeepMind](https://deepmind.google/models/lyria)
 - [How to create effective prompts with Lyria — Google DeepMind](https://deepmind.google/models/lyria/prompt-guide)
 - [Model cards — Google DeepMind](https://deepmind.google/models/model-cards)
-- [Lyria 4 - Model Card — Google DeepMind](https://deepmind.google/models/model-cards/lyria-4)
 - [Easing Power Grid Congestion with CANOS-PST & CANOS-Switch — Google DeepMind](https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion)
 - [Gemini Audio – AI transcription — Google DeepMind](https://deepmind.google/models/gemini-audio/ai-transcription)
 - [Nano banana 3](https://deepmind.google/models/nano-banana/nano-banana-3)
 - [AlphaFold — Google DeepMind](https://deepmind.google/science/alphafold)
-- [AlphaFold Kinome: Mapping the internal wiring of the cell — Google DeepMind](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell)
 - [Gemini Audio — Google DeepMind](https://deepmind.google/models/gemini-audio)
 - [CellGemma — Google DeepMind](https://deepmind.google/models/gemma/cellgemma)
 - [Gemini Transcribe 1 & Gemini Transcribe Live 1 - Model Card — Google DeepMind](https://deepmind.google/models/model-cards/gemini-transcribe-1)
@@ -66,7 +67,6 @@
 - [Frontier safety at Google DeepMind — Google DeepMind](https://deepmind.google/frontier-safety)
 - [Genie 4: A new generation of world simulation — Google DeepMind](https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation)
 - [On-Device AI Against Scams: Google DeepMind & MDDI — Google DeepMind](https://deepmind.google/blog/on-device-ai-scam-detection-mddi)
-- [Gemini Omni Flash - Model Card — Google DeepMind](https://deepmind.google/models/model-cards/gemini-omni-flash)
 
 ## ai.google (26 pages en anglais)
 
@@ -97,7 +97,7 @@
 - [Prompts](https://ai.google/prompts)
 - [Our AI journey and milestones — Google AI](https://ai.google/our-ai-journey)
 
-## research.google (20963 pages en anglais)
+## research.google (20969 pages en anglais)
 
 - [research.google](https://research.google/)
 - [Asking bold questions accelerating breakthroughs](https://research.google/blog/asking-bold-questions-accelerating-breakthroughs)
@@ -165,8 +165,8 @@
 - [Fine tuning embeddinggemma with sentence transformers](https://ai.google.dev/gemma/docs/embeddinggemma/fine-tuning-embeddinggemma-with-sentence-transformers)
 - [Inference embeddinggemma with sentence transformers](https://ai.google.dev/gemma/docs/embeddinggemma/inference-embeddinggemma-with-sentence-transformers)
 - [Omni](https://ai.google.dev/gemini-api/docs/eap/omni/omni)
-- [Lyria 3.5 clip preview](https://ai.google.dev/gemini-api/docs/models/lyria-3.5-clip-preview)
 - [Lyria 3.5 pro preview](https://ai.google.dev/gemini-api/docs/models/lyria-3.5-pro-preview)
+- [Lyria 3.5 clip preview](https://ai.google.dev/gemini-api/docs/models/lyria-3.5-clip-preview)
 - [Quickstart](https://ai.google.dev/gemini-api/docs/interactions/quickstart)
 - [Android](https://ai.google.dev/edge/mediapipe/solutions/genai/rag/android)
 - [Deprecation](https://ai.google.dev/palm_docs/deprecation)
@@ -182,7 +182,7 @@
 - [Docs](https://ai.google.dev/gemma/docs)
 - [Run](https://ai.google.dev/gemma/docs/run)
 
-## blog.google (983 pages en anglais)
+## blog.google (982 pages en anglais)
 
 - [Ai economy atlas december 2026](https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026)
 - [Ai science research december 2026](https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026)
@@ -252,22 +252,19 @@
 - [Personal intelligence](https://gemini.google/overview/personal-intelligence)
 - [Subscriptions](https://gemini.google/subscriptions)
 
-## developers.googleblog.com (29 pages en anglais)
+## developers.googleblog.com (26 pages en anglais)
 
 - [developers.googleblog.com](https://developers.googleblog.com/)
 - [A2ui 10 build delightful fast reliable agentic experiences](https://developers.googleblog.com/a2ui-10-build-delightful-fast-reliable-agentic-experiences)
 - [Accelerating development for massive git repositories](https://developers.googleblog.com/accelerating-development-for-massive-git-repositories)
 - [Announcing adk for kotlin 20 graph based workflows and production ready agents for the jvm](https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm)
-- [Benchmarking moe training on ironwood part 1 scaling to 8k chips](https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips)
 - [Benchmarking moe training on ironwood part 2 pursuing peak performance](https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance)
 - [Bringing google antigravity to your eclipse ide](https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide)
 - [Bringing health ai to the edge with medgemma 2](https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2)
 - [Build full stack android apps with gemini in google ai studio](https://developers.googleblog.com/build-full-stack-android-apps-with-gemini-in-google-ai-studio)
 - [Build generative ui apps with a2ui copilotkit agents](https://developers.googleblog.com/build-generative-ui-apps-with-a2ui-copilotkit-agents)
 - [Building conversational commerce with multi agent swarms on gcp a working prototype](https://developers.googleblog.com/building-conversational-commerce-with-multi-agent-swarms-on-gcp-a-working-prototype)
-- [Catch token misuse with agent anomaly detection](https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection)
 - [Connecting the agentic web with ard and ai catalog](https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog)
-- [Did the user ask for this securing ai agents against intent hijacking with semantic governance policies](https://developers.googleblog.com/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies)
 - [Evaluating personal ai agents with longitudinal simulation](https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation)
 - [Fast reliable a2ui](https://developers.googleblog.com/fast-reliable-a2ui)
 - [From prompt to app build with google maps in ai studio](https://developers.googleblog.com/from-prompt-to-app-build-with-google-maps-in-ai-studio)
@@ -276,13 +273,13 @@
 - [On device speech recognition and text to speech in google ai edge gallery](https://developers.googleblog.com/on-device-speech-recognition-and-text-to-speech-in-google-ai-edge-gallery)
 - [On device structured decisions in google ai edge gallery](https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery)
 - [Optimizing splash attention with jax and xla on ironwood tpu v7x](https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x)
+- [Publish more apps google ai studio](https://developers.googleblog.com/publish-more-apps-google-ai-studio)
 - [Run ai agents on kubernetes with ax](https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax)
 - [Search](https://developers.googleblog.com/search)
 - [Securing machine to machine access to gemini enterprise agents](https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents)
 - [Smaller apps and faster gpu inference with litert in google play services](https://developers.googleblog.com/smaller-apps-and-faster-gpu-inference-with-litert-in-google-play-services)
 - [Tuning evaluation metrics to your agents domain](https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain)
 - [Whats new in tensorflow 222](https://developers.googleblog.com/whats-new-in-tensorflow-222)
-- [Publish more apps google ai studio](https://developers.googleblog.com/publish-more-apps-google-ai-studio)
 
 ## aistudio.google.com (3 pages en anglais)
 

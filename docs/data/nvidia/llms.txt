@@ -1,6 +1,6 @@
 # Atlas NVIDIA — index machine-lisible de tout ce qui existe publiquement chez NVIDIA
 
-> Généré le 2026-12-16 — 9353 URL (dont 9353 en anglais) sur 2 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-16 — 9355 URL (dont 9355 en anglais) sur 2 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -68,11 +68,12 @@
 - [Stormy Weather? Scientist Sharpens Forecasts With AI](https://blogs.nvidia.com/blog/ai-weather-forecasts-durran) — Machine learning is the latest tool in the pioneering career of meteorologist Dale Durran.
 - [HPC Researchers Seed the Future of In-Network Computing With NVIDIA DPUs](https://blogs.nvidia.com/blog/bluefield-dpus-hpc-isc2022) — Supercomputing centers around the world are taking accelerated computing to the next level with NVIDIA BlueField DPUs on NVIDIA Quantum InfiniBand networks.
 
-## developer.nvidia.com (6981 pages en anglais)
+## developer.nvidia.com (6983 pages en anglais)
 
 - [Blog](https://developer.nvidia.com/blog)
-- [Scaling data processing for agentic workloads with nvidia reference architecture](https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture)
+- [Build your next ai project using open models on nvidia jetson](https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson)
 - [Nvidia nemotron 3 5 decision brings fast accurate decisions to ai agents](https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents)
+- [Scaling data processing for agentic workloads with nvidia reference architecture](https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture)
 - [Whats new for game developers directx shader model 6 10 and rtx mega geometry](https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry)
 - [Discover reusable mip algorithms with coding agents and nvidia cuopt](https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt)
 - [Serve more shoppers at once scale your retail ai assistant with nvidia nemotron](https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron)
@@ -129,4 +130,3 @@
 - [Enabling real time ai for scientific instruments with gpu native data acquisition](https://developer.nvidia.com/blog/enabling-real-time-ai-for-scientific-instruments-with-gpu-native-data-acquisition)
 - [When one gpu isnt enough serving glm 5 3 across two nvidia dgx stations with vllm](https://developer.nvidia.com/blog/when-one-gpu-isnt-enough-serving-glm-5-3-across-two-nvidia-dgx-stations-with-vllm)
 - [Manage kubernetes clusters for gpu infrastructure with nvidia kubernetes engine](https://developer.nvidia.com/blog/manage-kubernetes-clusters-for-gpu-infrastructure-with-nvidia-kubernetes-engine)
-- [Start and restore gpu workloads in seconds with nvidia snapshot](https://developer.nvidia.com/blog/start-and-restore-gpu-workloads-in-seconds-with-nvidia-snapshot)

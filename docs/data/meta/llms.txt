@@ -1,6 +1,6 @@
 # Atlas Meta IA — index machine-lisible de tout ce qui existe publiquement chez Meta IA
 
-> Généré le 2026-12-16 — 4122 URL (dont 4117 en anglais) sur 20 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-16 — 4127 URL (dont 4122 en anglais) sur 20 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -62,15 +62,19 @@
 - [Subscribe](https://www.llama.com/subscribe)
 - [Support](https://www.llama.com/support)
 
-## about.fb.com (1023 pages en anglais)
+## about.fb.com (1027 pages en anglais)
 
+- [Newsroom | Meta Newsroom](https://about.fb.com/news) — View the latest news, announcements and media resources from Meta.
+- [Disrupting the connectivity behind myanmar based scam center](https://about.fb.com/news/2026/12/disrupting-the-connectivity-behind-myanmar-based-scam-center)
+- [Muse is now available in india the worlds first personal ai agent built for everyone](https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone)
+- [Muse is now in india and connects people with the brands they love and use daily](https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily)
 - [Metas scam se bacho goes musical as adnan sami takes on adnan scammy](https://about.fb.com/news/2026/12/metas-scam-se-bacho-goes-musical-as-adnan-sami-takes-on-adnan-scammy)
+- [Introducing strongest standard teens instagram and facebook](https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook)
 - [Muse for small business launches in australia](https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia)
 - [Instagram launches a real time microdrama celebrating the connections behind creative collaboration](https://about.fb.com/news/2026/12/instagram-launches-a-real-time-microdrama-celebrating-the-connections-behind-creative-collaboration)
 - [Aneet padda and ahaan panday are the first international guests on instagrams original series close friends only](https://about.fb.com/news/2026/12/aneet-padda-and-ahaan-panday-are-the-first-international-guests-on-instagrams-original-series-close-friends-only)
 - [Helping older adults stay safe from scams](https://about.fb.com/news/2026/12/helping-older-adults-stay-safe-from-scams)
 - [Introducing reeltalk jimmy rees asks what shapes your instagram algorithms](https://about.fb.com/news/2026/12/introducing-reeltalk-jimmy-rees-asks-what-shapes-your-instagram-algorithms)
-- [Newsroom | Meta Newsroom](https://about.fb.com/news) — View the latest news, announcements and media resources from Meta.
 - [Meta partners with five us universities to accelerate medical and scientific breakthroughs](https://about.fb.com/news/2026/10/meta-partners-with-five-us-universities-to-accelerate-medical-and-scientific-breakthroughs)
 - [Meta continues fight against sextortion educating teens and empowering parents](https://about.fb.com/news/2026/12/meta-continues-fight-against-sextortion-educating-teens-and-empowering-parents)
 - [Whatsapp launches scam alert strengthens collaboration with sebi to drive awareness on investment scams in india](https://about.fb.com/news/2026/12/whatsapp-launches-scam-alert-strengthens-collaboration-with-sebi-to-drive-awareness-on-investment-scams-in-india)
@@ -120,10 +124,6 @@
 - [Meta milans pinacoteca di brera and essilorluxottica expand access to art through ai glasses](https://about.fb.com/news/2026/10/meta-milans-pinacoteca-di-brera-and-essilorluxottica-expand-access-to-art-through-ai-glasses)
 - [More than three quarters of small business owners say ai makes them more productive but most need more guidance](https://about.fb.com/news/2026/10/more-than-three-quarters-of-small-business-owners-say-ai-makes-them-more-productive-but-most-need-more-guidance)
 - [Farah khan at edits film festival content breakthroughs come from spontaneity relatability and realness](https://about.fb.com/news/2026/10/farah-khan-at-edits-film-festival-content-breakthroughs-come-from-spontaneity-relatability-and-realness)
-- [Introducing whatsapp guest calling](https://about.fb.com/news/2026/10/introducing-whatsapp-guest-calling)
-- [Announcing the official selection for the edits film festival](https://about.fb.com/news/2026/10/announcing-the-official-selection-for-the-edits-film-festival)
-- [Introducing muse wonder models](https://about.fb.com/news/2026/10/introducing-muse-wonder-models)
-- [Introducing your algorithm facebook](https://about.fb.com/news/2026/10/introducing-your-algorithm-facebook)
 
 ## engineering.fb.com (2971 pages en anglais)
 
@@ -188,7 +188,7 @@
 - [Migrating Data Ingestion Systems at Meta Scale](https://engineering.fb.com/2026/05/12/data-infrastructure/migrating-data-ingestion-systems-at-meta-scale) — Meta’s data ingestion system, which our engineering teams leverage for up-to-date snapshots of the social graph, has recently undergone a significant revamp to enhance its reliability at scale.  Mo…
 - [Labyrinth 1.1: Making End-to-End Encrypted Backups Even More Reliable](https://engineering.fb.com/2026/05/11/security/labyrinth-1-1-end-to-end-encrypted-e2ee-backups-more-reliable) — We’re rolling out version 1.1 of Labyrinth, the encrypted storage system and protocol that secures messages and history on Messenger. Labyrinth 1.1 enhances the reliability of end-to-end encrypted …
 
-## developers.meta.com (30 pages en anglais)
+## developers.meta.com (31 pages en anglais)
 
 - [Meta for Developers](https://developers.meta.com/) — Developers can build successfully for their future and grow their business globally with Meta by leveraging its industry-leading and open technologies, and a vast ecosystem of tools and tailored...
 - [Developer News | Meta for Developers](https://developers.meta.com/blog) — Get the latest developer news from Meta.
@@ -204,7 +204,6 @@
 - [Video library | Meta for Developers](https://developers.meta.com/resources/videos) — Get the latest developer news from Meta.
 - [Meta VR Developer Center](https://developers.meta.com/vr) — Shape the future of spatial computing on Meta Quest with groundbreaking mixed reality technologies to reinvent how people connect, work, and play.
 - [Designing for the meta vr glasses field of view](https://developers.meta.com/vr/blog/designing-for-the-meta-vr-glasses-field-of-view)
-- [Instrumenting in app purchases iap measure your funnel](https://developers.meta.com/vr/blog/instrumenting-in-app-purchases-iap-measure-your-funnel)
 - [Meet the winners meta vr start developer competition 2026](https://developers.meta.com/vr/blog/meet-the-winners-meta-vr-start-developer-competition-2026)
 - [Meta for Developers](https://developers.meta.com/vr/develop/android-apps)
 - [Building with Unity](https://developers.meta.com/vr/develop/unity) — Use our development tools to create immersive mixed reality experiences for users in Unity.
@@ -220,6 +219,8 @@
 - [Targo](https://developers.meta.com/vr/discover/success-stories/targo)
 - [Support](https://developers.meta.com/vr/support)
 - [Build for AI glasses from Meta](https://developers.meta.com/wearables) — Build for AI glasses with the tools you already know. Extend a mobile app, launch a web app, or connect your service to Meta AI.
+- [Meta for Developers Newsletter](https://developers.meta.com/newsletter) — Sign up for the latest developer growth tips, trends and product announcements from Meta.
+- [Ndreams](https://developers.meta.com/vr/discover/success-stories/ndreams)
 
 ## ai.facebook.com (12 pages en anglais)
 

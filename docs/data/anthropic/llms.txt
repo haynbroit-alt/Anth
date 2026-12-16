@@ -1,6 +1,6 @@
 # Atlas Anthropic — index machine-lisible de tout ce qui existe publiquement chez Anthropic
 
-> Généré le 2026-12-16 — 27000 URL (dont 7597 en anglais) sur 20 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-16 — 27237 URL (dont 7630 en anglais) sur 20 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -37,14 +37,17 @@
 - [AWS re:Invent 2024](https://www.anthropic.com/events/aws-reinvent-2024) — 2024-12-02 — At Anthropic, we develop large-scale AI systems, and our research teams help us to create safer, steerable, and more reliable models.
 - [Hands-on with Claude.](https://www.anthropic.com/events/build-with-claude) — date inconnue — Whether you’re technical or new to AI tooling, there is a session for you.
 
-## www.anthropic.com (667 pages en anglais)
+## www.anthropic.com (668 pages en anglais)
 
-- [The Anthropic Economic Index](https://www.anthropic.com/economic-index) — The Anthropic Economic Index reveals the shape of AI adoption across the world. Here, you can explore the data behind our research to understand how people are using Claude across every US state and hundreds of occupations.  Track the topic
-- [Model hardware standard research preview](https://www.anthropic.com/news/model-hardware-standard-research-preview)
-- [Updating the alignment and AI R&D risk assessments from our August Risk Report](https://www.anthropic.com/news/risk-report-updates) — We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.
 - [Scaling agents](https://www.anthropic.com/institute/scaling-agents)
-- [Disrupting deceptive recruitment russia](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia)
+- [Model hardware standard research preview](https://www.anthropic.com/news/model-hardware-standard-research-preview)
 - [Policy principles for embedding independent evaluators in frontier AI companies](https://www.anthropic.com/news/policy-principles-embedded-evaluators) — Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.
+- [Understanding the acceleration in AI capabilities](https://www.anthropic.com/research/acceleration-in-ai-capabilities) — Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does?
+- [Measuring model capabilities for pacing the frontier](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) — Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.
+- [Advancing the Model Hardware Standard with Arm](https://www.anthropic.com/news/model-hardware-standard-arm) — We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.
+- [The Anthropic Economic Index](https://www.anthropic.com/economic-index) — The Anthropic Economic Index reveals the shape of AI adoption across the world. Here, you can explore the data behind our research to understand how people are using Claude across every US state and hundreds of occupations.  Track the topic
+- [Disrupting deceptive recruitment russia](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia)
+- [Updating the alignment and AI R&D risk assessments from our August Risk Report](https://www.anthropic.com/news/risk-report-updates) — We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.
 - [Physical AI: Model Hardware Standard case studies](https://www.anthropic.com/physical-ai) — See how labs and companies are using the Model Hardware Standard (MHS), a shared specification for AI agents to safely operate physical devices.
 - [Carnegie Mellon University: Determining dose-response curves through rapid automation](https://www.anthropic.com/physical-ai/carnegie-mellon-university) — Carnegie Mellon University researchers used the Model Hardware Standard (MHS) to run dose-response experiments about three times faster.
 - [Genentech: Implementing MHS for lab automation](https://www.anthropic.com/physical-ai/genentech) — Genentech used the Model Hardware Standard (MHS) to automate a standard protein assay across a liquid handler, robotic arm, and plate reader.
@@ -67,7 +70,6 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [Inside Anthropic \ Episode 2](https://www.anthropic.com/podcast/what-could-ai-help-us-discover) — Could AI compress a century of scientific progress into a decade? Meet the scientists trying to make that happen, and hear the story behind one of their first findings.
 - [81k interviews](https://www.anthropic.com/features/81k-interviews)
 - [Privacy](https://www.anthropic.com/legal/privacy)
-- [Understanding the acceleration in AI capabilities](https://www.anthropic.com/research/acceleration-in-ai-capabilities) — Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does?
 - [Economic Scenarios for Transformative AI](https://www.anthropic.com/research/working-papers/2026-02) — A framework for how AI could affect GDP growth, wages, and unemployment by 2030, illustrated with three scenarios: modest, substantial, and extreme.
 - [한국 동의 고지문](https://www.anthropic.com/legal/korea-consent-notice) — Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.
 - [The political economy of multi-agent governance](https://www.anthropic.com/research/multi-agent-governance) — Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human s
@@ -79,7 +81,6 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [Can coding agents accelerate social science?](https://www.anthropic.com/research/social-science-rct) — We randomly gave 400 social scientists access to Claude Code. After six months, they had started 14% more empirical projects than a control group, but hadn’t submitted or posted more papers.
 - [Anthropic announces closing of initial public offering](https://www.anthropic.com/news/ipo-close) — Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of
 - [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) — Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.
-- [Measuring model capabilities for pacing the frontier](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) — Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.
 - [Claude Science, an AI workbench for scientists](https://www.anthropic.com/news/claude-science-ai-workbench) — Claude Science integrates the tools researchers use most, produces auditable artifacts, and provides flexible access to computing resources.
 - [Economics](https://www.anthropic.com/research/team/economics) — Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.
 - [Claude Corps](https://www.anthropic.com/claude-corps) — Claude Corps connects early-career talent with mission-driven nonprofits to put AI to work. Apply to be a fellow or host.
@@ -190,7 +191,6 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [Responsible Scaling Policy Version 3.0](https://www.anthropic.com/news/responsible-scaling-policy-v3) — An update to Anthropic's policy to mitigate catastrophic risks from AI
 - [Anthropic's position on the diffusion rule](https://www.anthropic.com/news/securing-america-s-compute-advantage-anthropic-s-position-on-the-diffusion-rule) — Anthropic's recommendations for strengthening US export controls on advanced AI chips and model weights to secure America's compute advantage.
 - [Statement on the comments from Secretary of War Pete Hegseth](https://www.anthropic.com/news/statement-comments-secretary-war) — Anthropic's response to the Secretary of War and advice for customers
-- [A framework for AI development transparency](https://www.anthropic.com/news/the-need-for-transparency-in-frontier-ai) — A targeted approach to increasing transparency in frontier AI development, focusing on safety standards and accountability measures for advanced AI systems.
 
 ## alignment.anthropic.com (74 pages en anglais)
 
@@ -353,7 +353,7 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [Interpretability team priorities update](https://transformer-circuits.pub/2026/priorities-update/index.html) — We describe our team's current research directions, which are now geared toward present-day safety applications. We're focusing on monitoring unverbalized misalignment and root-causing unwanted behaviors, alongside basic science of model co
 - [Workspace](https://transformer-circuits.pub/2026/workspace/index.html)
 
-## claude.com (3645 pages en anglais)
+## claude.com (3669 pages en anglais)
 
 - [claude.com](https://claude.com/)
 - [Changelog](https://claude.com/changelog)
@@ -384,6 +384,7 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [Block files and email by sensitivity label](https://claude.com/changelog/block-files-and-email-by-sensitivity-label)
 - [Bringing quickbooks financial platform into claude](https://claude.com/changelog/bringing-quickbooks-financial-platform-into-claude)
 - [Browser use tool](https://claude.com/changelog/browser-use-tool)
+- [Buddy is now available in claude code](https://claude.com/changelog/buddy-is-now-available-in-claude-code)
 - [Cache diagnostics beta](https://claude.com/changelog/cache-diagnostics-beta)
 - [Cache diagnostics out of beta](https://claude.com/changelog/cache-diagnostics-out-of-beta)
 - [Cards come to iphone and android](https://claude.com/changelog/cards-come-to-iphone-and-android)
@@ -414,72 +415,71 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [Claude code managed mcp servers](https://claude.com/changelog/claude-code-managed-mcp-servers)
 - [Claude code max effort level](https://claude.com/changelog/claude-code-max-effort-level)
 - [Claude code mcp tasks](https://claude.com/changelog/claude-code-mcp-tasks)
-- [Claude code model picker setting](https://claude.com/changelog/claude-code-model-picker-setting)
 
-## code.claude.com (230 pages en anglais)
+## code.claude.com (229 pages en anglais)
 
-- [Python](https://code.claude.com/docs/en/agent-sdk/python)
-- [Typescript](https://code.claude.com/docs/en/agent-sdk/typescript)
-- [Changelog](https://code.claude.com/docs/en/changelog)
-- [Claude apps gateway config](https://code.claude.com/docs/en/claude-apps-gateway-config)
-- [Hooks](https://code.claude.com/docs/en/hooks)
-- [Vs code guide](https://code.claude.com/docs/en/vs-code-guide)
-- [Desktop ssh admin](https://code.claude.com/docs/en/desktop-ssh-admin)
-- [Set up Claude Code for your organization](https://code.claude.com/docs/en/admin-setup) — A decision map for administrators deploying Claude Code, covering API providers, managed settings, policy enforcement, usage monitoring, and data handling.
-- [File checkpointing](https://code.claude.com/docs/en/agent-sdk/file-checkpointing)
-- [Hosting](https://code.claude.com/docs/en/agent-sdk/hosting)
+- [Escalate hard decisions with the advisor tool](https://code.claude.com/docs/en/advisor) — Pair your main model with a stronger advisor model that Claude consults at key moments during a task.
+- [Custom tools](https://code.claude.com/docs/en/agent-sdk/custom-tools)
+- [Mcp](https://code.claude.com/docs/en/agent-sdk/mcp)
 - [Observability with OpenTelemetry](https://code.claude.com/docs/en/agent-sdk/observability) — Export traces, metrics, and events from the Agent SDK to your observability backend using OpenTelemetry.
 - [Permissions](https://code.claude.com/docs/en/agent-sdk/permissions)
-- [User input](https://code.claude.com/docs/en/agent-sdk/user-input)
+- [Python](https://code.claude.com/docs/en/agent-sdk/python)
+- [Securely deploying AI agents](https://code.claude.com/docs/en/agent-sdk/secure-deployment) — A guide to securing Claude Code and Agent SDK deployments with isolation, credential management, and network controls
+- [Typescript](https://code.claude.com/docs/en/agent-sdk/typescript)
 - [Agent teams](https://code.claude.com/docs/en/agent-teams)
-- [Agent view](https://code.claude.com/docs/en/agent-view)
-- [Amazon bedrock](https://code.claude.com/docs/en/amazon-bedrock)
-- [Artifacts](https://code.claude.com/docs/en/artifacts)
-- [Champion kit](https://code.claude.com/docs/en/champion-kit) — A playbook for engineers advocating Claude Code internally: what to share, how to answer questions, and how to grow adoption on your team.
-- [Push events into a running session with channels](https://code.claude.com/docs/en/channels) — Use channels to push messages, alerts, and webhooks into your Claude Code session from an MCP server. Forward CI results, chat messages, and monitoring events so Claude can react while you're away.
-- [Channels reference](https://code.claude.com/docs/en/channels-reference)
-- [Use Claude Code with Chrome](https://code.claude.com/docs/en/chrome) — Connect Claude Code to your Chrome browser to test web apps, debug with console logs, automate form filling, and extract data from web pages.
-- [Claude apps gateway](https://code.claude.com/docs/en/claude-apps-gateway)
-- [Claude apps gateway deploy](https://code.claude.com/docs/en/claude-apps-gateway-deploy)
+- [Track team usage with analytics](https://code.claude.com/docs/en/analytics) — View Claude Code usage metrics, track adoption, and measure engineering velocity in the analytics dashboard.
+- [Changelog](https://code.claude.com/docs/en/changelog)
+- [Claude apps gateway config](https://code.claude.com/docs/en/claude-apps-gateway-config)
 - [Claude code on the web](https://code.claude.com/docs/en/claude-code-on-the-web)
+- [Claude Code on Claude Platform on AWS](https://code.claude.com/docs/en/claude-platform-on-aws) — Configure Claude Code to use the Anthropic-operated Claude API with AWS authentication, IAM access control, and AWS Marketplace billing.
+- [Claude projects](https://code.claude.com/docs/en/claude-projects)
 - [Cli reference](https://code.claude.com/docs/en/cli-reference)
+- [Cloud environments](https://code.claude.com/docs/en/cloud-environments)
 - [Code mode](https://code.claude.com/docs/en/code-mode)
 - [Review locally with /code-review](https://code.claude.com/docs/en/code-review-local) — Run /code-review in a Claude Code session to find bugs in your branch's changes, point the review at a pull request or path, and have Claude apply the fixes.
 - [Commands](https://code.claude.com/docs/en/commands)
 - [Common workflows](https://code.claude.com/docs/en/common-workflows)
-- [Costs](https://code.claude.com/docs/en/costs)
-- [Launch sessions from links](https://code.claude.com/docs/en/deep-links) — Open a Claude Code terminal session from a URL. Embed claude-cli:// links in runbooks, alerts, and dashboards so a click opens Claude Code in the right repo with the right prompt.
 - [Desktop](https://code.claude.com/docs/en/desktop)
-- [Test iOS apps in the simulator](https://code.claude.com/docs/en/desktop-ios-simulator) — Claude Code Desktop opens your app in the iOS Simulator pane when Claude builds, runs, or checks it.
-- [Get started with the desktop app](https://code.claude.com/docs/en/desktop-quickstart) — Install the Claude desktop app, open the Code tab, and start your first Claude Code session on a project folder on your computer.
+- [Schedule recurring tasks in Claude Code Desktop](https://code.claude.com/docs/en/desktop-scheduled-tasks) — Set up scheduled tasks in Claude Code Desktop to run Claude automatically on a recurring basis for daily code reviews, dependency audits, or morning briefings.
+- [Desktop ssh admin](https://code.claude.com/docs/en/desktop-ssh-admin)
+- [Claude Code Desktop in WSL](https://code.claude.com/docs/en/desktop-wsl) — Run Code sessions inside a WSL 2 distribution on Windows
 - [Env vars](https://code.claude.com/docs/en/env-vars)
 - [Errors](https://code.claude.com/docs/en/errors)
+- [Test and tune code review with /eval-builder](https://code.claude.com/docs/en/eval-builder) — Find out which of your past bugs /code-review catches, tune REVIEW.md from the results, and test Claude Approvals classifiers.
 - [Speed up responses with fast mode](https://code.claude.com/docs/en/fast-mode) — Get faster Opus and Fable responses in Claude Code by toggling fast mode with /fast.
 - [Feature availability](https://code.claude.com/docs/en/feature-availability) — Compare which Claude Code features work on each Anthropic subscription plan, the Anthropic Console, and cloud providers such as Amazon Bedrock and Google Cloud.
-- [Fullscreen rendering](https://code.claude.com/docs/en/fullscreen) — Enable a smoother, flicker-free rendering mode with mouse support and stable memory usage in long conversations.
-- [Use Claude Code GitHub Actions with cloud providers](https://code.claude.com/docs/en/github-actions-cloud-providers) — Run Claude Code GitHub Actions through Amazon Bedrock, Google Cloud's Agent Platform, or Microsoft Foundry instead of the Claude API
-- [Glossary](https://code.claude.com/docs/en/glossary) — Definitions for Claude Code terminology. Learn what agentic loop, compaction, CLAUDE.md, hooks, subagents, MCP, and other core concepts mean.
-- [Claude Code on Google Cloud's Agent Platform](https://code.claude.com/docs/en/google-vertex-ai) — Learn about configuring Claude Code through Google Cloud's Agent Platform, formerly Vertex AI, including setup, IAM configuration, and troubleshooting.
 - [Headless](https://code.claude.com/docs/en/headless)
 - [Set up Claude Code (local mode) for a HIPAA-ready organization](https://code.claude.com/docs/en/hipaa-setup) — Prepare developers' computers to run Claude Code (local mode) under the HIPAA configuration. Covers versions, network access, managed settings, and local data.
-- [How Claude Code works](https://code.claude.com/docs/en/how-claude-code-works) — Understand the agentic loop, built-in tools, and how Claude Code interacts with your project.
+- [Hooks](https://code.claude.com/docs/en/hooks)
+- [Hooks guide](https://code.claude.com/docs/en/hooks-guide)
 - [Interactive mode](https://code.claude.com/docs/en/interactive-mode)
-- [Keybindings](https://code.claude.com/docs/en/keybindings)
-- [Llm gateway connect](https://code.claude.com/docs/en/llm-gateway-connect)
-- [Llm gateway protocol](https://code.claude.com/docs/en/llm-gateway-protocol)
-- [Managed settings](https://code.claude.com/docs/en/managed-settings)
 - [Mcp](https://code.claude.com/docs/en/mcp)
-- [Memory](https://code.claude.com/docs/en/memory)
 - [Model config](https://code.claude.com/docs/en/model-config)
 - [Monitoring usage](https://code.claude.com/docs/en/monitoring-usage)
-- [Network config](https://code.claude.com/docs/en/network-config)
 - [Permission modes](https://code.claude.com/docs/en/permission-modes)
-- [Platforms and integrations](https://code.claude.com/docs/en/platforms) — Choose where to run Claude Code and what to connect it to. Compare the CLI, Desktop, VS Code, JetBrains, web, mobile, and integrations like Chrome, Slack, and CI/CD.
+- [Permissions](https://code.claude.com/docs/en/permissions)
+- [Plugin evals](https://code.claude.com/docs/en/plugin-evals)
+- [Cli reference](https://code.claude.com/docs/en/plugins/cli-reference)
+- [Code intelligence plugins](https://code.claude.com/docs/en/plugins/code-intelligence) — Install a language server plugin so Claude sees type errors after edits and navigates code by symbol, and answer the LSP plugin recommendation dialog.
+- [Components](https://code.claude.com/docs/en/plugins/components)
+- [Create a Claude Code plugin](https://code.claude.com/docs/en/plugins/create) — Build your first Claude Code plugin from an empty directory, test it without a marketplace, and convert an existing .claude/ setup.
 - [Host marketplace](https://code.claude.com/docs/en/plugins/host-marketplace)
+- [Install](https://code.claude.com/docs/en/plugins/install)
+- [Loading](https://code.claude.com/docs/en/plugins/loading)
 - [Marketplace reference](https://code.claude.com/docs/en/plugins/marketplace-reference)
+- [Measure plugin cost and usage](https://code.claude.com/docs/en/plugins/measure) — Measure a Claude Code plugin's token cost, find out whether people still use it, and pick the telemetry events for organization-wide plugin questions.
 - [Mods overview](https://code.claude.com/docs/en/plugins/mods/overview) — Add panes, commands, and tool call rules to Claude Code with a mod. See what a mod can do, how to make or install one, and where mods run.
+- [Org](https://code.claude.com/docs/en/plugins/org)
+- [Plugins overview](https://code.claude.com/docs/en/plugins/overview) — Understand what a Claude Code plugin is, when you need one instead of a standalone skill or MCP server, and which page to read to install or create one.
+- [Publish and distribute a plugin](https://code.claude.com/docs/en/plugins/publish) — Publish a Claude Code plugin through your own marketplace or Anthropic's directory, with a pre-release checklist and how users get updates.
+- [Plugin security and trust](https://code.claude.com/docs/en/plugins/security) — Decide whether to trust a plugin before you install it, from what a plugin can do on your machine to how to review one and remove it.
+- [Troubleshooting](https://code.claude.com/docs/en/plugins/troubleshooting)
+- [Work with PR Steward on a pull request](https://code.claude.com/docs/en/pr-steward-pull-requests) — See what PR Steward adds to your GitHub pull request, give it instructions, start or stop it with a comment or a label, and limit what it does for you
+- [Prompt caching](https://code.claude.com/docs/en/prompt-caching)
+- [Routines](https://code.claude.com/docs/en/routines)
+- [Bash sandboxing reference](https://code.claude.com/docs/en/sandbox-reference) — Reference for Bash sandboxing: default access, what runs outside the sandbox, new hosts by permission mode, and sandbox settings files.
 
-## platform.claude.com (1191 pages en anglais)
+## platform.claude.com (1200 pages en anglais)
 
 - [Claude Platform](https://platform.claude.com/) — Build on the Claude Platform
 - [Agent quickstart](https://platform.claude.com/agent-quickstart)

@@ -1,11 +1,11 @@
 # Atlas Ollama — index machine-lisible de tout ce qui existe publiquement chez Ollama
 
-> Généré le 2026-12-16 — 357 URL (dont 357 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-16 — 361 URL (dont 361 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## ollama.com (354 pages en anglais)
+## ollama.com (358 pages en anglais)
 
 - [inkling-2-mini](https://ollama.com/library/inkling-2-mini) — Thinking Machines' small open-weights model: 26B parameters, 5.4B active, with looped layers for more computation per token.
 - [nemotron-3.5-bolt](https://ollama.com/library/nemotron-3.5-bolt) — Nemotron 3.5 Bolt is NVIDIA’s compact vision-language model for local coding, reasoning, and tool use.

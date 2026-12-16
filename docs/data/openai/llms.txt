@@ -1,6 +1,6 @@
 # Atlas OpenAI — index machine-lisible de tout ce qui existe publiquement chez OpenAI
 
-> Généré le 2026-12-16 — 3678 URL (dont 3655 en anglais) sur 18 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-16 — 3673 URL (dont 3650 en anglais) sur 18 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -8,13 +8,20 @@
 
 ## openai.com (2462 pages en anglais)
 
+- [OpenAI | Research & Deployment](https://openai.com/) — We believe our research will eventually lead to artificial general intelligence, a system that can solve human-level problems.
 - [OpenAI brand guidelines](https://openai.com/brand) — Find official OpenAI, ChatGPT, and Codex logos, plus brand guidelines for product naming, model references, and describing your relationship with OpenAI.
+- [Business](https://openai.com/business)
+- [How Meesho lets AI clear low-risk pull requests](https://openai.com/business/customer-stories/meesho-code-review-codex) — Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.
+- [How teams across MIXI build software with Codex](https://openai.com/business/customer-stories/mixi-codex) — MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.
+- [Ollive AI keeps agents in check with the Decisions API and Codex](https://openai.com/business/customer-stories/ollive-ai-decisions-api) — Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.
+- [Marketplace](https://openai.com/business/marketplace)
 - [Pricing](https://openai.com/business/pricing)
 - [ChatGPT for work](https://openai.com/chatgpt-for-work) — Help your team research, analyze data, create presentations, and get work done with ChatGPT. Explore capabilities, learning resources, and plans.
 - [Project primrose](https://openai.com/compute-campus/project-primrose)
 - [Accelerating the cyber defense ecosystem that protects us all](https://openai.com/index/accelerating-cyber-defense-ecosystem) — Leading security firms and enterprises join OpenAI’s Trusted Access for Cyber, using GPT-5.4-Cyber and $10M in API grants to strengthen global cyber defense.
 - [AI literacy resources for teens and parents](https://openai.com/index/ai-literacy-resources-for-teens-and-parents) — OpenAI shares new AI literacy resources to help teens and parents use ChatGPT thoughtfully, safely, and with confidence. The guides include expert-vetted tips for responsible use, critical thinking, healthy boundaries, and supporting teens 
 - [An Alien Mind](https://openai.com/index/an-alien-mind) — Jakub Pachocki reflects on increasingly capable AI and the challenge of keeping it aligned. He calls for stronger safeguards and international coordination.
+- [Astra for Law leads in legal intelligence](https://openai.com/index/astra-law-6-2) — Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.
 - [Broad access through consistent standards](https://openai.com/index/broad-access-through-consistent-standards) — How OpenAI works with distribution partners to uphold consistent safeguards, support responsible access, and clarify expectations in our Usage Policies.
 - [Community safety report and new protections for teens](https://openai.com/index/community-safety-report-and-new-protections-for-teens) — OpenAI is strengthening violence prevention in ChatGPT with expanded safeguards, earlier interventions, and a new commitment to public safety reporting.
 - [Control Room: A central system to track and stop model workloads across our research infrastructure](https://openai.com/index/control-room) — Learn how OpenAI’s Control Room tracks model workloads across our research infrastructure and can rapidly stop them when safety or security concerns arise.
@@ -43,6 +50,8 @@
 - [Vixen and Keyhole Panda: China-linked cyber operations](https://openai.com/index/disrupting-malicious-uses-of-ai-vixen-keyhole-panda) — OpenAI banned accounts associated with threat actors publicly attributed to the PRC, using AI to support vulnerability research, scripting, translation, and operational troubleshooting.
 - [Operation “Wrong Number”: AI-assisted task scam](https://openai.com/index/disrupting-malicious-uses-of-ai-wrong-number) — OpenAI banned accounts that likely originated in Cambodia and used AI to support scam workflows targeting people in the UK.
 - [Operation "Zero Zeno": Israel-linked influence activity](https://openai.com/index/disrupting-malicious-uses-of-ai-zero-zeno) — OpenAI banned accounts linked to a previously unreported Israel-origin operation we dubbed “Zero Zeno,” using AI to generate anti-Hamas, anti-Qatar, pro-Israel, anti-BJP, and pro-Histadrut content.
+- [Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming) — OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.
+- [Enterprise ai in 2027](https://openai.com/index/enterprise-ai-in-2027)
 - [Our approach to EU text provenance rules](https://openai.com/index/eu-text-provenance) — How OpenAI is approaching text watermarking under EU rules. Learn where watermarks apply, how detection works, and why access starts with researchers.
 - [Expanding on how Voice Engine works and our safety research](https://openai.com/index/expanding-on-how-voice-engine-works-and-our-safety-research) — Exploring the technology behind our text-to-speech model.
 - [Expert Council on Well-Being and AI](https://openai.com/index/expert-council-on-well-being-and-ai) — OpenAI’s new Expert Council on Well-Being and AI brings together leading psychologists, clinicians, and researchers to guide how ChatGPT supports emotional health, especially for teens. Learn how their insights are shaping safer, more carin
@@ -59,17 +68,8 @@
 - [Helping people when they need it most](https://openai.com/index/helping-people-when-they-need-it-most) — How we think about safety for users experiencing mental or emotional distress, the limits of today’s systems, and the work underway to refine them.
 - [How we detect frontier model misalignment](https://openai.com/index/how-we-detect-frontier-model-misalignment)
 - [How we measure alignment](https://openai.com/index/how-we-measure-alignment) — We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.
-- [How we monitor internal coding agents misalignment](https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment)
-- [How we will do better for Australia](https://openai.com/index/how-we-will-do-better-for-australia) — OpenAI apologises for incidents involving Australian government websites and outlines stronger safeguards and support to strengthen Australia’s cyber defences.
-- [Introducing the Child Safety Blueprint](https://openai.com/index/introducing-child-safety-blueprint) — Discover OpenAI’s Child Safety Blueprint—a roadmap for building AI responsibly with safeguards, age-appropriate design, and collaboration to protect and empower young people online.
-- [Introducing gpt 6 cyber](https://openai.com/index/introducing-gpt-6-cyber)
-- [Introducing Lockdown Mode and Elevated Risk labels in ChatGPT](https://openai.com/index/introducing-lockdown-mode-and-elevated-risk-labels-in-chatgpt) — Introducing Lockdown Mode and Elevated Risk labels in ChatGPT to help organizations defend against prompt injection and AI-driven data exfiltration.
-- [Introducing the OpenAI Safety Fellowship](https://openai.com/index/introducing-openai-safety-fellowship) — A pilot program to support independent safety and alignment research and develop the next generation of talent
-- [Introducing parental controls](https://openai.com/index/introducing-parental-controls) — We’re rolling out parental controls and a new parent resource page to help families guide how ChatGPT works in their homes.
-- [Introducing the Teen Safety Blueprint](https://openai.com/index/introducing-the-teen-safety-blueprint) — Discover OpenAI’s Teen Safety Blueprint—a roadmap for building AI responsibly with safeguards, age-appropriate design, and collaboration to protect and empower young people online.
-- [Introducing Trusted Contact in ChatGPT](https://openai.com/index/introducing-trusted-contact-in-chatgpt) — Introducing Trusted Contact in ChatGPT, an optional safety feature that notifies someone you trust if serious self-harm concerns are detected.
 
-## developers.openai.com (573 pages en anglais)
+## developers.openai.com (570 pages en anglais)
 
 - [OpenAI Developers](https://developers.openai.com/) — Docs and resources to help you build with, for, and on OpenAI.
 - [Ads | OpenAI Developers](https://developers.openai.com/ads) — Programmatically create and track performance of ChatGPT Ads
@@ -138,7 +138,7 @@
 - [OpenAI Platform](https://platform.openai.com/login)
 - [OpenAI Platform](https://platform.openai.com/tokenizer)
 
-## cookbook.openai.com (582 pages en anglais)
+## cookbook.openai.com (579 pages en anglais)
 
 - [Cookbook](https://cookbook.openai.com/) — Cookbooks to help you build with OpenAI models.
 - [Ads](https://cookbook.openai.com/ads)
@@ -201,7 +201,7 @@
 - [Web search](https://cookbook.openai.com/api/docs/guides/agents-api/tools/web-search)
 - [Tracing](https://cookbook.openai.com/api/docs/guides/agents-api/tracing)
 
-## help.openai.com (14 pages en anglais)
+## help.openai.com (15 pages en anglais)
 
 - [OpenAI Help Center](https://help.openai.com/) — OpenAI Help Center
 - [OpenAI Help Center](https://help.openai.com/en) — OpenAI Help Center
@@ -217,6 +217,7 @@
 - [ChatGPT Enterprise and Edu | OpenAI Help Center](https://help.openai.com/en/collections/5688074-chatgpt-enterprise-and-edu) — Guides for workspace setup, security, and day-to-day use in ChatGPT Enterprise and Edu.
 - [Privacy and policies | OpenAI Help Center](https://help.openai.com/en/collections/6864268-privacy-and-policies) — Details on data privacy and usage policies
 - [ChatGPT Business | OpenAI Help Center](https://help.openai.com/en/collections/7835004-chatgpt-business) — Guides and FAQs to help you manage your ChatGPT Business workspace, including billing, roles and permissions, and troubleshooting.
+- [Login](https://help.openai.com/auth/login)
 
 ## chatgpt.com (6 pages en anglais)
 

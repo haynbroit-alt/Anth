@@ -10,8 +10,8 @@
 ## stability.ai (266 pages en anglais)
 
 - [Explainers, FAQs & Industry Answers — Stability AI](https://stability.ai/explainers) — Get clear explainers on Stability AI's models, answers to frequently asked questions, and insights into industry queries, from Stable Audio 3.0 and beyond.
-- [Guides — Stability AI](https://stability.ai/guides) — Reference Stable Diffusion prompt guides
 - [How to use AI to generate song ideas with Stable Audio — Stability AI](https://stability.ai/explainers/how-to-use-ai-to-generate-song-ideas) — Use AI to generate song ideas. Stable Audio turns a written brief, a style reference, or a voice memo into instrumental takes you can audition in minutes.
+- [Guides — Stability AI](https://stability.ai/guides) — Reference Stable Diffusion prompt guides
 - [How to write songs with AI: a step-by-step guide — Stability AI](https://stability.ai/explainers/how-to-write-songs-with-ai) — AI can write the music, not the words. See how to use Stable Audio to sketch song ideas, build arrangements, and export stems, plus where lyrics come from.
 - [Events — Stability AI](https://stability.ai/events)
 - [Montreal hackathon 2026: Stable Audio projects and winners — Stability AI](https://stability.ai/events/montreal-hackathon-stable-audio-projects-winners) — See what teams built with Stable Audio 3.0 at the Music Hackspace Montreal hackathon, from a real-time AI drum machine to a hum-to-song DAW and a jam partner.

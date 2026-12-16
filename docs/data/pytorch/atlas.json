@@ -1,4 +1,4 @@
-{"meta":{"version":1,"profile":"pytorch","name":"PyTorch (Linux Foundation)","root":"PyTorch (Linux Foundation)","labels":{"pytorch.org":"pytorch.org"},"generated":"2026-12-16","run":11,"total":621,"live":621,"sources":{"posts":538,"pages":61,"projects":6,"home":60},"enriched":615},
+{"meta":{"version":1,"profile":"pytorch","name":"PyTorch (Linux Foundation)","root":"PyTorch (Linux Foundation)","labels":{"pytorch.org":"pytorch.org"},"generated":"2026-12-16","run":12,"total":621,"live":621,"sources":{"posts":538,"pages":61,"projects":6,"home":60},"enriched":615},
 "items":{
 "https://discuss.pytorch.org/":{"d":"","e":1,"f":"2026-12-06","g":["code"],"h":"discuss.pytorch.org","k":"home","l":"en","s":"(accueil)","src":"home","t":"PyTorch Forums","v":"2026-12-16","x":"A place to discuss PyTorch code, issues, install, research"},
 "https://docs.pytorch.org/tutorials/recipes_index.html":{"d":"","e":1,"f":"2026-12-06","g":["éducation"],"h":"docs.pytorch.org","k":"tutorials","l":"en","s":"tutorials","src":"home","t":"Recipes — PyTorch Tutorials 2.15.0+cu132 documentation","v":"2026-12-16"},

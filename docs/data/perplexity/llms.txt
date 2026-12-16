@@ -1,12 +1,22 @@
 # Atlas Perplexity — index machine-lisible de tout ce qui existe publiquement chez Perplexity
 
-> Généré le 2026-12-16 — 30964 URL (dont 2036 en anglais) sur 13 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-16 — 31059 URL (dont 2040 en anglais) sur 13 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## www.perplexity.ai (1787 pages en anglais)
+## www.perplexity.ai (1791 pages en anglais)
 
+- [Computer is Now Your Personal CFO](https://www.perplexity.ai/hub/blog/plaid-integration-provides-full-view-of-personal-finances) — Perplexity links to accounts through Plaid for personalized debt plans, retirement dashboards, and cash flow forecasts.
+- [Интернет је бољи уз Comet](https://www.perplexity.ai/sr-Cyrl-ME/hub/blog/comet-is-now-available-to-everyone-worldwide) — Данас свјетској јавности бесплатно представљамо прегледач Comet.
+- [Perplexity Enterprise за образовање](https://www.perplexity.ai/sr-Cyrl-ME/hub/solutions/education) — Омогућите студентима и наставницима приступ платформи Perplexity на цијелом кампусу. Студенти развијају истраживачке вјештине које ће користити и дуго након дипломирања, а наставници могу провјерити извор сваког одговора.
+- [Perplexity за технологију](https://www.perplexity.ai/sr-Cyrl-ME/hub/solutions/tech) — Тим агената за сваки тим
+- [Perplexity Enterprise za obrazovanje](https://www.perplexity.ai/sr-Latn/hub/solutions/education) — Omogućite studentima i nastavnom osoblju pristup platformi Perplexity u celom kampusu. Studenti razvijaju istraživačke veštine koje će koristiti i dugo nakon diplomiranja, a nastavnici mogu da prate svaki odgovor do njegovog izvora.
+- [Perplexity za tehnologiju](https://www.perplexity.ai/sr-Latn/hub/solutions/tech) — Tim agenata za svaki tim
+- [Responsible AI at Perplexity | Perplexity](https://www.perplexity.ai/hub/legal/responsible-ai) — How Perplexity approaches responsible AI: verifiable answers, privacy and user controls, acceptable use safeguards, and internal AI governance.
+- [Тражење додатног уноса преко MCP-а: дефиниција, начин рада и примјери](https://www.perplexity.ai/sr-Cyrl-ME/hub/blog/mcp-elicitation) — Сазнајте шта је тражење додатног уноса преко MCP-а, како функционишу режим обрасца и режим URL-а, гдје се најчешће примјењују и која правила сервери и клијенти морају да поштују.
+- [Collaboration beats routing](https://www.perplexity.ai/sr-Latn/hub/blog/collaboration-beats-routing)
+- [Traženje korisničkog unosa putem MCP-a: definicija, način rada i primeri](https://www.perplexity.ai/sr-Latn/hub/blog/mcp-elicitation) — Saznajte šta je traženje korisničkog unosa putem MCP-a, kako rade režim obrasca i režim sa URL-om, kada se najčešće koriste i koja pravila serveri i klijenti moraju da poštuju.
 - [Computer for Pro subscribers, Computer for Slack](https://www.perplexity.ai/changelog/what-we-shipped---march-13-2026) — This week we shipped Perplexity Computer to all Pro users, Computer for Enterprise, Computer in Slack, and Comet Enterprise.
 - [GPT-4.1, Perplexity Travel on mobile, and Trending Discover](https://www.perplexity.ai/changelog/what-we-shipped-april-18th) — Better answers, smoother travel, and faster ways to stay informed. From GPT-4.1 and hotel booking on mobile, to live NBA playoff coverage and fresh Discover…
 - [Improved Research, voice mode speed adjustment, and tasks](https://www.perplexity.ai/changelog/what-we-shipped-june-13th) — This week, Perplexity empowers users with richer, more actionable research—making it easier to visualize data, automate recurring tasks, explore financial…
@@ -18,9 +28,9 @@
 - [The Internet is Better on Comet](https://www.perplexity.ai/hub/blog/comet-is-now-available-to-everyone-worldwide) — Today we are releasing the Comet browser to the world, for free.
 - [How Perplexity Enterprise Pro Keeps Your Data Secure](https://www.perplexity.ai/hub/blog/how-perplexity-enterprise-pro-keeps-your-data-secure) — With advanced privacy protections, admin controls, and compliance-ready infrastructure, Enterprise Pro provides your team with a powerful answer engine…
 - [Introducing the Election Information Hub](https://www.perplexity.ai/hub/blog/introducing-the-election-information-hub) — Understand key issues, vote intelligently, and track election results all on Perplexity.
+- [9 Best No-Code AI Agent Builders and How to Pick One](https://www.perplexity.ai/hub/blog/no-code-ai-agent-builder) — Compare the 9 best no-code AI agent builders by features, pricing, and setup, plus an 8-question checklist to pick one.
 - [Optimizing On-Device Inference for Apple Silicon](https://www.perplexity.ai/hub/blog/optimizing-on-device-inference-for-apple-silicon) — A custom local engine that improves prefill and decode throughput
 - [Perplexity Partners with Wiley to Power Educational AI Search](https://www.perplexity.ai/hub/blog/perplexity-partners-with-wiley-to-power-educational-ai-search) — Perplexity is partnering with Wiley, one of the world’s largest publishers and trusted leader in research and learning to combine our answer engine with…
-- [Computer is Now Your Personal CFO](https://www.perplexity.ai/hub/blog/plaid-integration-provides-full-view-of-personal-finances) — Perplexity links to accounts through Plaid for personalized debt plans, retirement dashboards, and cash flow forecasts.
 - [Shop like a Pro: Perplexity’s new AI-powered shopping assistant](https://www.perplexity.ai/hub/blog/shop-like-a-pro) — Perplexity’s new AI-powered shopping assistant
 - [Perplexity Privacy Notice](https://www.perplexity.ai/hub/legal/privacy-notice) — Perplexity's Privacy Notice explaining what personal data we collect across our websites, Comet browser, and apps, and how we use, share, and protect it.
 - [Perplexity Terms of Service (Prior Version)](https://www.perplexity.ai/hub/legal/terms-of-service-prior-2026-01-23) — Archived prior version of the Perplexity Terms of Service, superseded by the updated Terms effective January 1, 2027.
@@ -31,8 +41,8 @@
 - [iOS редизајн, Повратак у школу и Comet пречице](https://www.perplexity.ai/sr-Cyrl-ME/changelog/what-we-shipped-september-5th) — Ове недјеље Perplexity је покренуо редизајн наше iOS апликације, најавио рани приступ апликацији Comet за студенте заједно са новим режимом учења...
 - [Ubrzavanje Sonar-a kroz spekulaciju](https://www.perplexity.ai/sr-Cyrl-ME/hub/blog/accelerating-sonar-through-speculation) — Speculativno dekodiranje ubrzava Sonar LLM-ove putem provjere nacrtnog modela
 - [Пројектовање и евалуација API-ја за претрагу са примарним фокусом на AI](https://www.perplexity.ai/sr-Cyrl-ME/hub/blog/architecting-and-evaluating-an-ai-first-search-api) — Изградња скалабилног API-ја за претрагу који обрађује 200 милиона упита дневно користећи хибридно проналажење и интелигентно уређивање контекста за AI моделе
+- [Collaboration beats routing](https://www.perplexity.ai/sr-Cyrl-ME/hub/blog/collaboration-beats-routing)
 - [Comet асистент вам даје контролу](https://www.perplexity.ai/sr-Cyrl-ME/hub/blog/comet-assistant-puts-you-in-control) — Надоградње Comet асистента изграђене на три принципа: транспарентност, контрола корисника и здрава просудба.
-- [Интернет је бољи уз Comet](https://www.perplexity.ai/sr-Cyrl-ME/hub/blog/comet-is-now-available-to-everyone-worldwide) — Данас свјетској јавности бесплатно представљамо прегледач Comet.
 - [Како Perplexity Enterprise Pro чува ваше податке безбједним](https://www.perplexity.ai/sr-Cyrl-ME/hub/blog/how-perplexity-enterprise-pro-keeps-your-data-secure) — Са напредним заштитама приватности, администраторским контролама и инфраструктуром спремном за усклађеност, Enterprise Pro пружа вашем тиму моћан погон за одговоре...
 - [Представљање pplx-api-ја](https://www.perplexity.ai/sr-Cyrl-ME/hub/blog/introducing-pplx-api) — Брзи и ефикасни API Perplexity Lab-а за отворене LLM-ове
 - [Представљамо центар информација о изборима](https://www.perplexity.ai/sr-Cyrl-ME/hub/blog/introducing-the-election-information-hub) — Разумите кључна питања, гласајте паметно и пратите резултате избора, све на Perplexity-ју.
@@ -57,16 +67,6 @@
 - [Perplexity i Wiley zajedno za pametnu AI pretragu](https://www.perplexity.ai/sr-Latn/hub/blog/perplexity-partners-with-wiley-to-power-educational-ai-search) — Perplexity sarađuje sa kompanijom Wiley, jednim od najvećih svetskih izdavača, kako bi kombinovao naš mehanizam za odgovore sa...
 - [Computer je sada vaš lični finansijski direktor](https://www.perplexity.ai/sr-Latn/hub/blog/plaid-integration-provides-full-view-of-personal-finances) — Perplexity se povezuje sa računima preko Plaid-a za personalizovane planove dugova, kontrolne table za penziju i prognoze novčanog toka.
 - [Kupujte kao Pro: Perplexity-jev novi asistent za kupovinu](https://www.perplexity.ai/sr-Latn/hub/blog/shop-like-a-pro) — Perplexity-jev novi asistent za kupovinu koji koristi veštačku inteligenciju
-- [Obaveštenje o privatnosti kompanije Perplexity](https://www.perplexity.ai/sr-Latn/hub/legal/privacy-notice) — Perplexity Obaveštenje o privatnosti koje objašnjava koje lične podatke prikupljamo na našim veb-sajtovima, pretraživaču Comet i aplikacijama, i kako ih koristimo, delimo i štitimo.
-- [9 Best No-Code AI Agent Builders and How to Pick One](https://www.perplexity.ai/hub/blog/no-code-ai-agent-builder) — Compare the 9 best no-code AI agent builders by features, pricing, and setup, plus an 8-question checklist to pick one.
-- [Collaboration beats routing](https://www.perplexity.ai/sr-Cyrl-ME/hub/blog/collaboration-beats-routing)
-- [Collaboration beats routing](https://www.perplexity.ai/hub/blog/collaboration-beats-routing)
-- [MCP Elicitation: Definition, How It Works, and Examples](https://www.perplexity.ai/hub/blog/mcp-elicitation) — Learn what MCP elicitation is, how form and URL modes work, key use cases, and mandatory rules for servers and clients.
-- [Terms of service](https://www.perplexity.ai/hub/legal/terms-of-service)
-- [AI chief of staff for email, Slack and calendar | Perplexity](https://www.perplexity.ai/hub/use-cases/create-a-chief-of-staff-teammate) — Set up a teammate to check Gmail, Slack and Google Calendar, flag decisions and draft replies for approval.
-- [Шта је tokenmaxxing и има ли пословну вриједност?](https://www.perplexity.ai/sr-Cyrl-ME/hub/blog/tokenmaxxing) — Сазнајте шта је tokenmaxxing, зашто су компаније одустале од ранг-листа коришћења вјештачке интелигенције и како примјена усмјерена на вриједност доноси стварни поврат на улагање.
-- [Како је власник ранча у Тексасу направио GusRanch уз Perplexity Computer](https://www.perplexity.ai/sr-Cyrl-ME/hub/customers/gusranch) — GusRanch, направљен уз Computer, скратио је вријеме прегледа историје лијечења за 97%, а сада га користи више од 20 ранчева с преко 10.000 животиња.
-- [Како NVIDIA задржава предност над конкуренцијом уз Perplexity](https://www.perplexity.ai/sr-Cyrl-ME/hub/customers/nvidia) — Уз Perplexity Enterprise, NVIDIA је повећала тачност мапирања производа на 99% и скратила припрему извјештаја за руководство на неколико минута.
 
 ## docs.perplexity.ai (214 pages en anglais)
 
