@@ -1,18 +1,20 @@
 # Atlas LangChain — index machine-lisible de tout ce qui existe publiquement chez LangChain
 
-> Généré le 2026-12-16 — 688 URL (dont 688 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-17 — 689 URL (dont 689 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## www.langchain.com (685 pages en anglais)
+## www.langchain.com (686 pages en anglais)
 
 - [www.langchain.com](https://www.langchain.com/)
+- [Build persistent agents with LangSmith Managed Agents](https://www.langchain.com/blog/langsmith-managed-agents) — LangSmith Managed Agents gives teams a simple path to build, deploy and improve persistent agents on any model provider, in LangSmith Cloud, BYOC or self-hosted.
+- [LangChain vs LlamaIndex: from retrieval to reliable AI agents](https://www.langchain.com/resources/langchain-vs-llamaindex) — Compare LangChain and LlamaIndex for building production-grade AI agents.
+- [What is LangSmith?](https://www.langchain.com/resources/what-is-langsmith) — Learn what LangSmith is, how it fits into the Agent Development Lifecycle (ADLC), and why teams use it to test, deploy, monitor, and improve agents.
+- [Protein binder design with Deep Agents and open-weight models](https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models) — Deep Agents running Kimi K3 and GLM-5.3 designed protein binders for five disease targets, often matching frontier closed models on the small targets.
 - [Evaluation of agentic products powered by langsmith at expedia group](https://www.langchain.com/blog/evaluation-of-agentic-products-powered-by-langsmith-at-expedia-group)
 - [Introducing Polly: Your AI Agent Engineer](https://www.langchain.com/blog/introducing-polly-your-ai-agent-engineer) — Meet Polly, your AI agent engineer in LangSmith. Debug traces, analyze conversations, and optimize prompts to ship better agents faster.
 - [Polly is generally available everywhere you work in LangSmith](https://www.langchain.com/blog/polly-langsmith-ga) — Polly LangSmith integration now available everywhere. Debug complex agent traces, write evaluators, compare experiments, and get insights instantly.
-- [LangChain vs LlamaIndex: from retrieval to reliable AI agents](https://www.langchain.com/resources/langchain-vs-llamaindex) — Compare LangChain and LlamaIndex for building production-grade AI agents.
-- [What is LangSmith?](https://www.langchain.com/resources/what-is-langsmith) — Learn what LangSmith is, how it fits into the Agent Development Lifecycle (ADLC), and why teams use it to test, deploy, monitor, and improve agents.
 - [LangChain Blog](https://www.langchain.com/blog) — Explore tutorials, case studies, and technical insights on building AI agents with LangSmith, Deep Agents, LangGraph, and LangChain. Learn from experts.
 - [Agent Evaluation Readiness Checklist](https://www.langchain.com/blog/agent-evaluation-readiness-checklist) — A practical checklist for agent evaluation: error analysis, dataset construction, grader design, offline & online evals, and production readiness.
 - [Debugging Deep Agents with LangSmith](https://www.langchain.com/blog/debugging-deep-agents-with-langsmith) — Debug deep agents with LangSmith's tracing and analysis. Analyze complex traces, optimize prompts with Polly, and improve performance.
@@ -34,7 +36,6 @@
 - [The Citizen Evaluator: the missing half of the Citizen Developer](https://www.langchain.com/blog/citizen-evaluator-developer) — To get agents into production successfully, SMEs also need to evaluate and improve agent behavior over time. We call this role the Citizen Evaluator. Learn more.
 - [Toward goal-oriented agent improvement with LangSmith Engine](https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine) — LangChain introduces Goals in LangSmith Engine. Users describe what they want to achieve in natural language, and Engine uses that objective to decide where to investigate and which improvements to pursue. Learn more.
 - [How cogent security is building the first ai native cyber defense factory with langsmith](https://www.langchain.com/blog/how-cogent-security-is-building-the-first-ai-native-cyber-defense-factory-with-langsmith)
-- [Build persistent agents with LangSmith Managed Agents](https://www.langchain.com/blog/langsmith-managed-agents) — LangSmith Managed Agents gives teams a simple path to build, deploy and improve persistent agents on any model provider, in LangSmith Cloud, BYOC or self-hosted.
 - [LangSmith Tool Gateway: Secure, governed tool use for agents](https://www.langchain.com/blog/langsmith-tool-gateway) — LangSmith Tool Gateway, now in Public Beta, handles credentials, identity, and access for every agent tool call, with policies, approvals, and traces.
 - [[WIP] Pricing - First month free preview](https://www.langchain.com/draft-pages/pricing-first-month-free-preview)
 - [LangSmith Managed Agents | LangChain](https://www.langchain.com/langsmith/managed-agents) — Build, deploy, and improve persistent agents on a single platform.
@@ -66,7 +67,6 @@
 - [LangSmith vs Braintrust: Which AI Agent-Native Platform Fits Your Stack?](https://www.langchain.com/resources/langsmith-vs-braintrust) — Compare LangSmith and Braintrust to see how a complete agent engineering platform differs from an evaluation-focused tool.
 - [LangSmith vs Datadog: Which platform fits your AI agent engineering stack?](https://www.langchain.com/resources/langsmith-vs-datadog-which-platform-fits-your-ai-agent-engineering-stack) — Compare LangSmith and Datadog for AI agent observability, evaluation, and deployment. See feature differences, pricing, and which platform fits your needs.
 - [LangSmith vs. Galileo: Which Feedback Loop Fits Your Stack?](https://www.langchain.com/resources/langsmith-vs-galileo) — Compare LangSmith vs. Galileo across tracing, evals, and loops to see which platform best fits your AI agent development workflow and governance needs.
-- [LangSmith vs. Langfuse](https://www.langchain.com/resources/langsmith-vs-langfuse) — Comparing LangSmith vs LangFuse? LangSmith goes beyond tracing with integrated evals and managed deployment, covering the full AI agent lifecycle.
 
 ## twitter.com (1 pages en anglais)
 

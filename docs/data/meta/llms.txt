@@ -1,6 +1,6 @@
 # Atlas Meta IA — index machine-lisible de tout ce qui existe publiquement chez Meta IA
 
-> Généré le 2026-12-16 — 4127 URL (dont 4122 en anglais) sur 20 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-17 — 4133 URL (dont 4128 en anglais) sur 20 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -14,7 +14,7 @@
 - [Reimagining Independence: How Meta’s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics](https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino)
 - [Meta ai](https://ai.meta.com/meta-ai)
 
-## www.llama.com (45 pages en anglais)
+## www.llama.com (49 pages en anglais)
 
 - [www.llama.com](https://www.llama.com/)
 - [Login](https://www.llama.com/api/auth/login)
@@ -61,6 +61,10 @@
 - [Status](https://www.llama.com/status)
 - [Subscribe](https://www.llama.com/subscribe)
 - [Support](https://www.llama.com/support)
+- [1026](https://www.llama.com/media/1026)
+- [Muse image 1](https://www.llama.com/models/muse-image-1)
+- [Muse video](https://www.llama.com/models/muse-video)
+- [Build with muse image 2 and muse video 2](https://www.llama.com/resources/blog/build-with-muse-image-2-and-muse-video-2)
 
 ## about.fb.com (1027 pages en anglais)
 
@@ -68,8 +72,9 @@
 - [Disrupting the connectivity behind myanmar based scam center](https://about.fb.com/news/2026/12/disrupting-the-connectivity-behind-myanmar-based-scam-center)
 - [Muse is now available in india the worlds first personal ai agent built for everyone](https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone)
 - [Muse is now in india and connects people with the brands they love and use daily](https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily)
-- [Metas scam se bacho goes musical as adnan sami takes on adnan scammy](https://about.fb.com/news/2026/12/metas-scam-se-bacho-goes-musical-as-adnan-sami-takes-on-adnan-scammy)
+- [Introducing muse image 2 muse video 2 new ai features](https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features)
 - [Introducing strongest standard teens instagram and facebook](https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook)
+- [Metas scam se bacho goes musical as adnan sami takes on adnan scammy](https://about.fb.com/news/2026/12/metas-scam-se-bacho-goes-musical-as-adnan-sami-takes-on-adnan-scammy)
 - [Muse for small business launches in australia](https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia)
 - [Instagram launches a real time microdrama celebrating the connections behind creative collaboration](https://about.fb.com/news/2026/12/instagram-launches-a-real-time-microdrama-celebrating-the-connections-behind-creative-collaboration)
 - [Aneet padda and ahaan panday are the first international guests on instagrams original series close friends only](https://about.fb.com/news/2026/12/aneet-padda-and-ahaan-panday-are-the-first-international-guests-on-instagrams-original-series-close-friends-only)
@@ -123,16 +128,16 @@
 - [New tools for the admins who build communities on forum](https://about.fb.com/news/2026/10/new-tools-for-the-admins-who-build-communities-on-forum)
 - [Meta milans pinacoteca di brera and essilorluxottica expand access to art through ai glasses](https://about.fb.com/news/2026/10/meta-milans-pinacoteca-di-brera-and-essilorluxottica-expand-access-to-art-through-ai-glasses)
 - [More than three quarters of small business owners say ai makes them more productive but most need more guidance](https://about.fb.com/news/2026/10/more-than-three-quarters-of-small-business-owners-say-ai-makes-them-more-productive-but-most-need-more-guidance)
-- [Farah khan at edits film festival content breakthroughs come from spontaneity relatability and realness](https://about.fb.com/news/2026/10/farah-khan-at-edits-film-festival-content-breakthroughs-come-from-spontaneity-relatability-and-realness)
 
-## engineering.fb.com (2971 pages en anglais)
+## engineering.fb.com (2972 pages en anglais)
 
+- [A Framework for Anonymizing Unstructured Data](https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data) — Anonymization of unstructured data is a hard problem for the industry to solve. At Meta, we’ve developed a set of data transformation techniques that reduce identifiability rates of unstructured te…
+- [Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling](https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search) — Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertis…
 - [From Batch to Streaming: Reusing a Migration Methodology at Meta Scale](https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale) — We’re sharing how we applied the methodology we recently used to migrate Meta’s data ingestion system to the migration of our ads ranking data pipelines. This post covers what we reused, what we ha…
 - [Exploring AI-Assisted Privacy Vulnerability Discovery](https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery) — Part of privacy compliance is continuously testing for privacy vulnerabilities — checking whether implementations meet the privacy requirements they are built against. We’re experimenting with an A…
 - [Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta](https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta) — As part of our ongoing commitment to enhancing privacy across our products and services, we use Oblivious HTTP (OHTTP) for select features in WhatsApp and Messenger. OHTTP is used to separate a use…
 - [How We’re Building Scam Alert on WhatsApp With End-to-End Encryption and Verifiability Guarantees](https://engineering.fb.com/2026/08/12/security/how-were-building-scam-alert-whatsapp) — WhatsApp is committed to helping people stay safe while protecting the privacy of their messages. As scam tactics evolve — from impersonation to social engineering to AI-generated lures — we’…
 - [Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L](https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l) — We used AI to take a sharper measure of the safety margin of AEGIS-128L, a fast industry-standard cipher. We beat the best published cryptanalysis results on two distinct fronts: Our attacks went f…
-- [Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling](https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search) — Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertis…
 - [From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta](https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta) — We’re introducing the Ads Serving Efficiency Agent (ASEA), a top-level orchestration agent that coordinates capacity optimization in Meta’s ads inference fleet. ASEA empowers engineers to scale inf…
 - [Battery Life Engineering for AI Glasses](https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses) — Our last episode delved into the hardware engineering that goes into the ultra-narrow batteries for Meta’s AI Glasses. On this episode of the Meta Tech Podcast, Pascal is joined by Rey and Dmitrii …
 - [Meta Is Contributing Velox to the Linux Foundation](https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation) — Today, we’re announcing that Velox, Meta’s open-source unified execution engine, is being released to the Linux Foundation. Under the Linux Foundation, Velox will have the resources and neutrality …
@@ -186,9 +191,8 @@
 - [Open-sourcing homomorphic hashing to secure update propagation](https://engineering.fb.com/2019/03/01/security/homomorphic-hashing) — Maintaining scalability and infrastructure reliability are important considerations for any large-scale network. Ensuring consistency when propagating updates across a large network of peers is a p…
 - [Reel Friends: Building Social Discovery that Scales to Billions](https://engineering.fb.com/2026/05/13/ml-applications/reel-friends-building-social-discovery-that-scales-to-billions) — On its face the new Friend Bubbles feature looks simple enough. It highlights Reels your friends have watched and reacted to. But sometimes the features that seem the most straightforward require t…
 - [Migrating Data Ingestion Systems at Meta Scale](https://engineering.fb.com/2026/05/12/data-infrastructure/migrating-data-ingestion-systems-at-meta-scale) — Meta’s data ingestion system, which our engineering teams leverage for up-to-date snapshots of the social graph, has recently undergone a significant revamp to enhance its reliability at scale.  Mo…
-- [Labyrinth 1.1: Making End-to-End Encrypted Backups Even More Reliable](https://engineering.fb.com/2026/05/11/security/labyrinth-1-1-end-to-end-encrypted-e2ee-backups-more-reliable) — We’re rolling out version 1.1 of Labyrinth, the encrypted storage system and protocol that secures messages and history on Messenger. Labyrinth 1.1 enhances the reliability of end-to-end encrypted …
 
-## developers.meta.com (31 pages en anglais)
+## developers.meta.com (32 pages en anglais)
 
 - [Meta for Developers](https://developers.meta.com/) — Developers can build successfully for their future and grow their business globally with Meta by leveraging its industry-leading and open technologies, and a vast ecosystem of tools and tailored...
 - [Developer News | Meta for Developers](https://developers.meta.com/blog) — Get the latest developer news from Meta.
@@ -198,6 +202,7 @@
 - [Meta](https://developers.meta.com/horizon-worlds/learn)
 - [Support](https://developers.meta.com/horizon-worlds/support)
 - [Unity](https://developers.meta.com/horizon/downloads/unity)
+- [Meta for Developers Newsletter](https://developers.meta.com/newsletter) — Sign up for the latest developer growth tips, trends and product announcements from Meta.
 - [Developer News | Meta for Developers](https://developers.meta.com/resources/blog) — Get the latest developer news from Meta.
 - [Programs | Meta for Developers](https://developers.meta.com/resources/programs) — Developers can build successfully for their future and grow their business globally with Meta by leveraging its industry-leading and open technologies, and a vast ecosystem of tools and tailored...
 - [Success stories | Meta for Developers](https://developers.meta.com/resources/success-stories) — Get the latest developer news from Meta.
@@ -213,14 +218,14 @@
 - [Chess club odders lab](https://developers.meta.com/vr/discover/success-stories/chess-club-odders-lab)
 - [Fitxr](https://developers.meta.com/vr/discover/success-stories/fitxr)
 - [Hand physics lab holonautic](https://developers.meta.com/vr/discover/success-stories/hand-physics-lab-holonautic)
+- [Ndreams](https://developers.meta.com/vr/discover/success-stories/ndreams)
 - [Nordvpn](https://developers.meta.com/vr/discover/success-stories/nordvpn)
 - [Owlchemy labs](https://developers.meta.com/vr/discover/success-stories/owlchemy-labs)
 - [Table troopers](https://developers.meta.com/vr/discover/success-stories/table-troopers)
 - [Targo](https://developers.meta.com/vr/discover/success-stories/targo)
 - [Support](https://developers.meta.com/vr/support)
 - [Build for AI glasses from Meta](https://developers.meta.com/wearables) — Build for AI glasses with the tools you already know. Extend a mobile app, launch a web app, or connect your service to Meta AI.
-- [Meta for Developers Newsletter](https://developers.meta.com/newsletter) — Sign up for the latest developer growth tips, trends and product announcements from Meta.
-- [Ndreams](https://developers.meta.com/vr/discover/success-stories/ndreams)
+- [Muse code meta vr cli unity](https://developers.meta.com/vr/blog/muse-code-meta-vr-cli-unity)
 
 ## ai.facebook.com (12 pages en anglais)
 

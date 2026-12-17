@@ -1,17 +1,18 @@
 # Atlas Stability AI — index machine-lisible de tout ce qui existe publiquement chez Stability AI
 
-> Généré le 2026-12-16 — 273 URL (dont 273 en anglais) sur 7 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-17 — 274 URL (dont 274 en anglais) sur 7 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 - [ADE Lab Hackathon 2026: Stable Audio projects and winners — Stability AI](https://stability.ai/events/ade-lab-hackathon-2026-stable-audio-projects-winners) — date inconnue — See what teams built with Stable Audio 3.0 at the Music Hackspace ADE Lab Hackathon in Amsterdam, from an AI-scored art gallery to a sample-sculpting app.
 - [Montreal hackathon 2026: Stable Audio projects and winners — Stability AI](https://stability.ai/events/montreal-hackathon-stable-audio-projects-winners) — date inconnue — See what teams built with Stable Audio 3.0 at the Music Hackspace Montreal hackathon, from a real-time AI drum machine to a hum-to-song DAW and a jam partner.
 
-## stability.ai (266 pages en anglais)
+## stability.ai (267 pages en anglais)
 
+- [Guides — Stability AI](https://stability.ai/guides) — Reference Stable Diffusion prompt guides
+- [News & Updates — Stability AI](https://stability.ai/news-updates) — Discover the latest product announcements, company updates, and industry news with Stability AI.  We build the foundation to activate humanity’s potential.
 - [Explainers, FAQs & Industry Answers — Stability AI](https://stability.ai/explainers) — Get clear explainers on Stability AI's models, answers to frequently asked questions, and insights into industry queries, from Stable Audio 3.0 and beyond.
 - [How to use AI to generate song ideas with Stable Audio — Stability AI](https://stability.ai/explainers/how-to-use-ai-to-generate-song-ideas) — Use AI to generate song ideas. Stable Audio turns a written brief, a style reference, or a voice memo into instrumental takes you can audition in minutes.
-- [Guides — Stability AI](https://stability.ai/guides) — Reference Stable Diffusion prompt guides
 - [How to write songs with AI: a step-by-step guide — Stability AI](https://stability.ai/explainers/how-to-write-songs-with-ai) — AI can write the music, not the words. See how to use Stable Audio to sketch song ideas, build arrangements, and export stems, plus where lyrics come from.
 - [Events — Stability AI](https://stability.ai/events)
 - [Montreal hackathon 2026: Stable Audio projects and winners — Stability AI](https://stability.ai/events/montreal-hackathon-stable-audio-projects-winners) — See what teams built with Stable Audio 3.0 at the Music Hackspace Montreal hackathon, from a real-time AI drum machine to a hum-to-song DAW and a jam partner.
@@ -54,7 +55,6 @@
 - [Terms of Service | Learn & Engage Now — Stability AI](https://stability.ai/terms-of-service) — Explore Stability AI's Terms of Service to understand usage rules, privacy policies, and legal agreements for our AI-powered content creation services.
 - [Acceptable Use Policy | Ensure Responsible AI Use Today — Stability AI](https://stability.ai/use-policy) — Explore Stability AI's Acceptable Use Policy to understand safe, lawful, and ethical use of AI models and services, ensuring responsible AI deployment and compliance.
 - [Sign up for a Stability AI Enterprise Membership — Stability AI](https://stability.ai/enterprise)
-- [News & Updates — Stability AI](https://stability.ai/news-updates) — Discover the latest product announcements, company updates, and industry news with Stability AI.  We build the foundation to activate humanity’s potential.
 - [Stability AI latest funding backed by entertainment industry biggest names — Stability AI](https://stability.ai/news-updates/stability-ai-latest-funding-backed-by-entertainment-industry-biggest-names) — We've closed our Series B, bringing total funding to $232M under new leadership. This round welcomes entertainment titans Electronic Arts, Sony Music Group, Universal Music Group, Warner Music Group, and more.
 - [Stability ai](https://stability.ai/stability-ai)
 - [Make your first mix with Stable Audio — Stability AI](https://stability.ai/guides/make-your-first-mix-with-stable-audio) — Stable Audio is built for the iterative creative process. To get started, create an account or sign in at stableaudio.com. This is an early beta, so features are experimental and we would love any feedback you have.

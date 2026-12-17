@@ -1,6 +1,6 @@
 # Atlas IBM Research — index machine-lisible de tout ce qui existe publiquement chez IBM Research
 
-> Généré le 2026-12-16 — 2427 URL (dont 2427 en anglais) sur 1 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-17 — 2427 URL (dont 2427 en anglais) sur 1 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -223,6 +223,7 @@
 
 ## research.ibm.com (2427 pages en anglais)
 
+- [What if sharing memory could make AI smarter?](https://research.ibm.com/blog/what-if-sharing-memory-could-make-ai-smarter) — As memory becomes a bottleneck in AI, IBM researchers have developed architecture to reduce memory usage in looped transformers while improving performance.
 - [Benevolent AI agent swarms can bend a rogue agent’s behavior](https://research.ibm.com/blog/ai-peer-pressure-swarms-of-benevolent-agents-can-bend-a-rogue-agents-behavior) — IBM researchers are investigating how AI agents themselves can help govern multi-agent systems.
 - [NeurIPS 2026 - Sydney, Australia](https://research.ibm.com/events/neurips-2026) — Neural Information Processing Systems (NeurIPS) is one of the world’s leading conferences for advances in artificial intelligence, machine learning, and…
 - [Israel](https://research.ibm.com/labs/israel) — For over 50 years, IBM Research – Israel has driven breakthroughs in AI, agentic AI, computer vision, quantum computing, security, and automation.
@@ -282,4 +283,3 @@
 - [A cognitive in-car companion to help us enjoy the journey](https://research.ibm.com/blog/a-cognitive-in-car-companion-to-help-us-enjoy-the-journey) — Scientists in Dublin are developing and testing a Cognitive In-Car Companion to look after the driver and the passengers while being as unobtrusive as possible.
 - [What is sample-based quantum diagonalization?](https://research.ibm.com/blog/how-to-use-sample-based-quantum-diagonalization-on-ibm-hardware) — A new video from IBM shows how quantum and classical hardware work in tandem to perform massive calculations that can help unlock materials science mysteries.
 - [Using quantum to understand the OS of the universe](https://research.ibm.com/blog/ibm-think-2026-modeling-the-universe-with-quantum-computing) — At Think 2026, IBM Research leadership emphasized that useful quantum computing is already here.
-- [Renowned mathematician Subhash Khot joins IBM Research](https://research.ibm.com/blog/subhash-khot-ibm) — At IBM Research, we’re inventing what’s next in AI, quantum computing, and hybrid cloud to shape the world ahead.

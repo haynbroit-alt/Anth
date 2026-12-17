@@ -1,4 +1,4 @@
-{"meta":{"generated":"2026-12-16","run":12,"total":4816,"live":4815,"hosts":["www.databricks.com","twitter.com","www.facebook.com","www.linkedin.com","www.youtube.com"],"profile":"databricks","name":"Databricks","root":"Databricks","labels":{"www.databricks.com":"www.databricks.com"},"per_host_all_langs":{"twitter.com":1,"www.databricks.com":4811,"www.facebook.com":1,"www.linkedin.com":1,"www.youtube.com":1},"langs":{"en":4811,"de":1,"es":1,"fr":1,"it":1},"sources":{"blog":4715,"home":102},"enriched":4806},"cols":["p","h","k","s","t","x","d","ev","g","f","cf","src"],"rows":[
+{"meta":{"generated":"2026-12-17","run":13,"total":4819,"live":4818,"hosts":["www.databricks.com","twitter.com","www.facebook.com","www.linkedin.com","www.youtube.com"],"profile":"databricks","name":"Databricks","root":"Databricks","labels":{"www.databricks.com":"www.databricks.com"},"per_host_all_langs":{"twitter.com":1,"www.databricks.com":4814,"www.facebook.com":1,"www.linkedin.com":1,"www.youtube.com":1},"langs":{"en":4814,"de":1,"es":1,"fr":1,"it":1},"sources":{"blog":4718,"home":102},"enriched":4809},"cols":["p","h","k","s","t","x","d","ev","g","f","cf","src"],"rows":[
 ["/",0,"home","(accueil)","www.databricks.com","","","","","2026-12-06","","home"],
 ["/500",0,"500","500","500","","","","","2026-12-06","","blog"],
 ["/500.html",0,"500.html","500.html","500","","","","","2026-12-06","","blog"],
@@ -804,6 +804,7 @@
 ["/blog/author/charis-doidge",0,"blog","blog","Charis doidge","","","","","2026-12-06","","blog"],
 ["/blog/author/charles-gong",0,"blog","blog","Charles gong","","","","","2026-12-06","","blog"],
 ["/blog/author/charlie-klein",0,"blog","blog","Charlie klein","","","","","2026-12-06","","blog"],
+["/blog/author/chelsea-ip",0,"blog","blog","Chelsea ip","","","","","2026-12-17","","blog"],
 ["/blog/author/chen-he",0,"blog","blog","Chen he","","","","","2026-12-06","","blog"],
 ["/blog/author/chen-wang",0,"blog","blog","Chen wang","","","","","2026-12-06","","blog"],
 ["/blog/author/chenen-liang",0,"blog","blog","Chenen liang","","","","","2026-12-06","","blog"],
@@ -896,6 +897,7 @@
 ["/blog/author/craig-lukasik",0,"blog","blog","Craig lukasik","","","","","2026-12-06","","blog"],
 ["/blog/author/craig-ng",0,"blog","blog","Craig ng","","","","","2026-12-06","","blog"],
 ["/blog/author/craig-wiley",0,"blog","blog","Craig wiley","","","","","2026-12-06","","blog"],
+["/blog/author/cristopher-rios-martinez",0,"blog","blog","Cristopher rios martinez","","","","","2026-12-17","","blog"],
 ["/blog/author/cynthya-peranandam",0,"blog","blog","Cynthya peranandam","","","","","2026-12-06","","blog"],
 ["/blog/author/cyrielle-simeone",0,"blog","blog","Cyrielle simeone","","","","","2026-12-06","","blog"],
 ["/blog/author/cyril-cymbler",0,"blog","blog","Cyril cymbler","","","","","2026-12-06","","blog"],
@@ -3948,6 +3950,7 @@
 ["/blog/jefferies-modernizes-equity-research-scale-databricks-and-agentic-analytics",0,"blog","blog","Jefferies modernizes equity research scale databricks and agentic analytics","","","","agents","2026-12-06","","blog"],
 ["/blog/judging-confidence-meet-pgrm-promptable-reward-model",0,"blog","blog","Judging confidence meet pgrm promptable reward model","","","","modèles","2026-12-06","","blog"],
 ["/blog/jumpstart-your-data-modeling-databricks-industry-data-models",0,"blog","blog","Jumpstart your data modeling databricks industry data models","","","","modèles","2026-12-06","","blog"],
+["/blog/just-in-time-audiences-iterable-databricks-customerlake",0,"blog","blog","Just in time audiences iterable databricks customerlake","","","","entreprise","2026-12-17","","blog"],
 ["/blog/key-production-ai-agents-evaluations",0,"blog","blog","Key production ai agents evaluations","","","","agents,évaluation","2026-12-06","","blog"],
 ["/blog/kimi-k3-moonshot-ai-now-available-databricks-through-unity-ai-gateway",0,"blog","blog","Kimi k3 moonshot ai now available databricks through unity ai gateway","","","","","2026-12-06","","blog"],
 ["/blog/kx-and-databricks-integration-advancing-time-series-data-analytics-capital-markets-and-beyond",0,"blog","blog","Kx and databricks integration advancing time series data analytics capital markets and beyond","","","","","2026-12-06","","blog"],

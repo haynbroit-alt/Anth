@@ -1,17 +1,20 @@
 # Atlas Ollama — index machine-lisible de tout ce qui existe publiquement chez Ollama
 
-> Généré le 2026-12-16 — 361 URL (dont 361 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-17 — 364 URL (dont 364 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## ollama.com (358 pages en anglais)
+## ollama.com (361 pages en anglais)
 
+- [clef-2](https://ollama.com/library/clef-2) — Cloudflare's multimodal decision model that turns text, JSON and images into choices, yes/no probabilities and scores.
+- [d3.1-nano](https://ollama.com/library/d3.1-nano) — A 2.2B decision model from Semantic Router Labs that answers multiple-choice, yes-or-no and rating questions about text and images.
+- [deepseek-v4.1-flash](https://ollama.com/library/deepseek-v4.1-flash) — Designed for greater capability, faster inference, higher throughput, and scaling to larger models.
+- [nemotron-3.5-decision](https://ollama.com/library/nemotron-3.5-decision) — NVIDIA's open 8B decision model returns choices, yes/no probabilities, and scores for the questions you supply
 - [inkling-2-mini](https://ollama.com/library/inkling-2-mini) — Thinking Machines' small open-weights model: 26B parameters, 5.4B active, with looped layers for more computation per token.
 - [nemotron-3.5-bolt](https://ollama.com/library/nemotron-3.5-bolt) — Nemotron 3.5 Bolt is NVIDIA’s compact vision-language model for local coding, reasoning, and tool use.
 - [qwen3.8](https://ollama.com/library/qwen3.8) — Qwen3.8 delivers substantial gains across coding, professional work, research, and long-horizon agentic tasks.
 - [qwen4](https://ollama.com/library/qwen4) — Qwen 4 is Alibaba's newest open model, is fast and efficient, built for long, multi-step work like coding, agents and everyday knowledge tasks.
-- [deepseek-v4.1-flash](https://ollama.com/library/deepseek-v4.1-flash) — Designed for greater capability, faster inference, higher throughput, and scaling to larger models.
 - [ergo](https://ollama.com/library/ergo) — Amazon's frontier open-weights model for software engineering and agentic workflows.
 - [flint-1.1](https://ollama.com/library/flint-1.1) — Recursive's mixture-of-experts model for coding agents, with 39.8B total parameters, about 2.5B active per token, and a 256K context window.
 - [glm-5.4](https://ollama.com/library/glm-5.4) — GLM-5.4 is Z.ai’s new flagship model built on a Loop Transformer architecture.
@@ -64,9 +67,6 @@
 - [nimble](https://ollama.com/library/nimble) — A 9B decision model from Bespoke Labs for fast, typed classification.
 - [tev1](https://ollama.com/library/tev1) — A 4B decision model from Together AI for fast classification.
 - [Run AI agents safely with Ollama and Fly.io · Ollama Blog](https://ollama.com/blog/fly-io-sprites) — AI agents can now use Ollama's cloud models safely inside Fly.io's cloud computers.
-- [nimble-v3](https://ollama.com/library/nimble-v3) — A 9B decision model from Bespoke Labs for fast classification, routing, and scoring.
-- [qwen3.5](https://ollama.com/library/qwen3.5) — Qwen 3.5 is a family of open-source multimodal models that delivers exceptional utility and performance.
-- [strands-decider](https://ollama.com/library/strands-decider) — A 2B decision model from Strands Agents for fast classification, routing, and scoring.
 
 ## docs.ollama.com (1 pages en anglais)
 
