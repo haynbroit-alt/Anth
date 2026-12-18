@@ -1,29 +1,32 @@
 # Atlas Google IA — index machine-lisible de tout ce qui existe publiquement chez Google IA
 
-> Généré le 2026-12-17 — 22842 URL (dont 22842 en anglais) sur 16 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-18 — 22852 URL (dont 22852 en anglais) sur 16 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## deepmind.google (772 pages en anglais)
+## deepmind.google (773 pages en anglais)
 
+- [AlphaFold — Google DeepMind](https://deepmind.google/science/alphafold)
+- [Introducing AlphaProof Code: a breakthrough in verifying complex software at depth — Google DeepMind](https://deepmind.google/blog/introducing-alphaproof-code)
 - [The Fairwind Program: Gemini Cyber Models for Defenders — Google DeepMind](https://deepmind.google/fairwind-program)
+- [Gemini Audio – Live dialogue — Google DeepMind](https://deepmind.google/models/gemini-audio/live-dialogue)
 - [Lyria 4 - Model Card — Google DeepMind](https://deepmind.google/models/model-cards/lyria-4)
+- [How to create effective image prompts with Nano Banana — Google DeepMind](https://deepmind.google/models/nano-banana/prompt-guide)
+- [EmbeddingGemma for Biomedicine — Google DeepMind](https://deepmind.google/models/gemma/embeddinggemma-biomed)
 - [AlphaFold Kinome: Mapping the internal wiring of the cell — Google DeepMind](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell)
 - [Gemini Audio — Google DeepMind](https://deepmind.google/models/gemini-audio)
 - [Gemini Audio – AI transcription — Google DeepMind](https://deepmind.google/models/gemini-audio/ai-transcription)
-- [Gemini Audio – Live dialogue — Google DeepMind](https://deepmind.google/models/gemini-audio/live-dialogue)
 - [Model cards — Google DeepMind](https://deepmind.google/models/model-cards)
-- [CreativeTrace: Benchmarking the Provenance of Ideas in Long Multi-Party Deliberation — Google DeepMind](https://deepmind.google/research/publications/275202)
-- [Gemini Live Duplex 1 - Model Card — Google DeepMind](https://deepmind.google/models/model-cards/gemini-live-duplex-1)
 - [Gemini Live 1 - Model Card — Google DeepMind](https://deepmind.google/models/model-cards/gemini-live-1)
+- [Gemini Live Duplex 1 - Model Card — Google DeepMind](https://deepmind.google/models/model-cards/gemini-live-duplex-1)
+- [CreativeTrace: Benchmarking the Provenance of Ideas in Long Multi-Party Deliberation — Google DeepMind](https://deepmind.google/research/publications/275202)
 - [Google DeepMind](https://deepmind.google/)
 - [Models — Google DeepMind](https://deepmind.google/models)
 - [Lyria 4 — Google DeepMind](https://deepmind.google/models/lyria)
 - [How to create effective prompts with Lyria — Google DeepMind](https://deepmind.google/models/lyria/prompt-guide)
 - [Easing Power Grid Congestion with CANOS-PST & CANOS-Switch — Google DeepMind](https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion)
 - [Nano banana 3](https://deepmind.google/models/nano-banana/nano-banana-3)
-- [AlphaFold — Google DeepMind](https://deepmind.google/science/alphafold)
 - [CellGemma — Google DeepMind](https://deepmind.google/models/gemma/cellgemma)
 - [Gemini Transcribe 1 & Gemini Transcribe Live 1 - Model Card — Google DeepMind](https://deepmind.google/models/model-cards/gemini-transcribe-1)
 - [Nano Banana 3 - Model Card — Google DeepMind](https://deepmind.google/models/model-cards/nano-banana-3)
@@ -59,19 +62,16 @@
 - [Agricultural Understanding Platform — Google DeepMind](https://deepmind.google/science/agricultural-understanding)
 - [AlphaGenome — Google DeepMind](https://deepmind.google/science/alphagenome)
 - [PARDIG & SatWeave: Foundational Datasets for Earth Science — Google DeepMind](https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models)
-- [Introducing AlphaProof Code: a breakthrough in verifying complex software at depth — Google DeepMind](https://deepmind.google/blog/introducing-alphaproof-code)
 - [Gemini 4 Carbon - Model Card — Google DeepMind](https://deepmind.google/models/model-cards/gemini-4-carbon)
 - [Gemini Robotics 2.5: Accelerating Physical Intelligence — Google DeepMind](https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence)
 - [Gemini Robotics — Google DeepMind](https://deepmind.google/models/gemini-robotics)
 - [Gemini Robotics 2.5 — Google DeepMind](https://deepmind.google/models/gemini-robotics/vla)
 - [Gemini 4 Argon - Model Card — Google DeepMind](https://deepmind.google/models/model-cards/gemini-4-argon)
-- [Reasoning or Rationalization? Moral Robustness as a Frontier for Non-Verifiable Reasoning in LLMs — Google DeepMind](https://deepmind.google/research/publications/250558)
-- [Frontier safety at Google DeepMind — Google DeepMind](https://deepmind.google/frontier-safety)
 
 ## ai.google (22 pages en anglais)
 
-- [Google AI - How we're making AI helpful for everyone](https://ai.google/)
 - [Experience AI in our products and experimental tools — Google AI](https://ai.google/products)
+- [Google AI - How we're making AI helpful for everyone](https://ai.google/)
 - [Breakthrough AI research — Google AI](https://ai.google/research)
 - [Unlock AI capabilities for your organization — Google AI](https://ai.google/for-organizations)
 - [Understanding AI: AI tools, training, and skills — Google AI](https://ai.google/learn-ai-skills)
@@ -93,13 +93,14 @@
 - [Prompts](https://ai.google/prompts)
 - [Our AI journey and milestones — Google AI](https://ai.google/our-ai-journey)
 
-## research.google (20969 pages en anglais)
+## research.google (20974 pages en anglais)
 
+- [Latest News from Google Research Blog - Google Research](https://research.google/blog)
 - [Google Research 2026: Asking bold questions, accelerating breakthroughs](https://research.google/blog/asking-bold-questions-accelerating-breakthroughs)
+- [Building planetary resilience against disease outbreaks](https://research.google/blog/building-planetary-resilience-against-disease-outbreaks)
 - [Google Earth AI](https://research.google/research-areas/google-earth-ai) — Explore Google Earth AI research. Discover how our geospatial foundation models and Gemini-powered reasoning agents transform planetary data into actionable intelligence.
 - [Sustainability & crisis resilience](https://research.google/research-areas/sustainability-crisis-resilience) — Explore how Google Research leverages AI for climate sustainability and crisis resilience. Discover models for flood forecasting, wildfire tracking, and weather.
 - [Projects – Google Research](https://research.google/resources/our-projects) — Our teams leverage research developments across domains to build tools and technology that impact billions of people. Sharing our learnings and tools to fuel progress in…
-- [Building planetary resilience against disease outbreaks](https://research.google/blog/building-planetary-resilience-against-disease-outbreaks)
 - [Google Research - Explore Our Latest Research in Science and AI](https://research.google/) — Discover Google Research. We publish research papers across a wide range of domains and share our latest developments in AI and science research.
 - [AI for Education](https://research.google/research-areas/ai-for-education)
 - [10 years: From a landmark paper to one million AI eye screenings](https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings)
@@ -150,7 +151,6 @@
 - [Google at EMNLP 2026](https://research.google/conferences-and-events/google-at-emnlp-2026)
 - [Bringing foundational models to the front lines of TB screening](https://research.google/blog/bringing-foundational-models-to-the-front-lines-of-tb-screening)
 - [The anatomy of a personal health agent](https://research.google/blog/the-anatomy-of-a-personal-health-agent)
-- [Latest News from Google Research Blog - Google Research](https://research.google/blog)
 - [Empowering frontline maternal care with AI-assisted ultrasound](https://research.google/blog/empowering-frontline-maternal-care-with-ai-assisted-ultrasound)
 - [Google at CHI 2026](https://research.google/conferences-and-events/google-at-chi-2026)
 - [Google at COLM 2026](https://research.google/conferences-and-events/google-at-colm-2026)
@@ -174,8 +174,10 @@
 - [Eloquent](https://ai.google.dev/edge/eloquent)
 - [Docs](https://ai.google.dev/gemini-api/docs)
 
-## blog.google (983 pages en anglais)
+## blog.google (985 pages en anglais)
 
+- [Ai creativity artists lessons 2026](https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026)
+- [Google finance ios app](https://blog.google/products-and-platforms/products/search/google-finance-ios-app)
 - [Ai economy atlas december 2026](https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026)
 - [Ai science research december 2026](https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026)
 - [Nano banana trends 2026](https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026)
@@ -234,8 +236,6 @@
 - [Love rendered film](https://blog.google/innovation-and-ai/technology/ai/love-rendered-film)
 - [Ai navigate bureaucracy](https://blog.google/products-and-platforms/products/gemini/ai-navigate-bureaucracy)
 - [Football features google search](https://blog.google/products-and-platforms/products/search/football-features-google-search)
-- [New controls website owners](https://blog.google/products-and-platforms/products/search/new-controls-website-owners)
-- [Book travel ai mode](https://blog.google/products-and-platforms/products/search/book-travel-ai-mode)
 
 ## gemini.google (4 pages en anglais)
 
@@ -244,11 +244,12 @@
 - [Personal intelligence](https://gemini.google/overview/personal-intelligence)
 - [Subscriptions](https://gemini.google/subscriptions)
 
-## developers.googleblog.com (27 pages en anglais)
+## developers.googleblog.com (29 pages en anglais)
 
 - [developers.googleblog.com](https://developers.googleblog.com/)
 - [A2ui 10 build delightful fast reliable agentic experiences](https://developers.googleblog.com/a2ui-10-build-delightful-fast-reliable-agentic-experiences)
 - [Accelerating development for massive git repositories](https://developers.googleblog.com/accelerating-development-for-massive-git-repositories)
+- [Announcing adk for java 20 graph based workflows for production jvm agents](https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents)
 - [Announcing adk for kotlin 20 graph based workflows and production ready agents for the jvm](https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm)
 - [Bringing google antigravity to your eclipse ide](https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide)
 - [Bringing health ai to the edge with medgemma 2](https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2)
@@ -257,6 +258,7 @@
 - [Building conversational commerce with multi agent swarms on gcp a working prototype](https://developers.googleblog.com/building-conversational-commerce-with-multi-agent-swarms-on-gcp-a-working-prototype)
 - [Connecting the agentic web with ard and ai catalog](https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog)
 - [Evaluating personal ai agents with longitudinal simulation](https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation)
+- [Evaluating sandbox agents with harbor on gemini platform](https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform)
 - [Fast reliable a2ui](https://developers.googleblog.com/fast-reliable-a2ui)
 - [From prompt to app build with google maps in ai studio](https://developers.googleblog.com/from-prompt-to-app-build-with-google-maps-in-ai-studio)
 - [How payermax lifted checkout conversion by 63 and payment success rate by 38 with the dynamic google pay button](https://developers.googleblog.com/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button)
@@ -271,8 +273,8 @@
 - [Smaller apps and faster gpu inference with litert in google play services](https://developers.googleblog.com/smaller-apps-and-faster-gpu-inference-with-litert-in-google-play-services)
 - [Tuning evaluation metrics to your agents domain](https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain)
 - [Whats new in tensorflow 222](https://developers.googleblog.com/whats-new-in-tensorflow-222)
-- [Announcing adk for java 20 graph based workflows for production jvm agents](https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents)
-- [Evaluating sandbox agents with harbor on gemini platform](https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform)
+- [Beyond the chat window calling gemini enterprise agents with a2a](https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a)
+- [Run gemma 4 faster on desktop with new litert accelerators](https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators)
 
 ## aistudio.google.com (3 pages en anglais)
 

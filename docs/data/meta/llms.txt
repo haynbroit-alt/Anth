@@ -1,6 +1,6 @@
 # Atlas Meta IA — index machine-lisible de tout ce qui existe publiquement chez Meta IA
 
-> Généré le 2026-12-17 — 4133 URL (dont 4128 en anglais) sur 20 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-18 — 4136 URL (dont 4131 en anglais) sur 20 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -14,7 +14,7 @@
 - [Reimagining Independence: How Meta’s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics](https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino)
 - [Meta ai](https://ai.meta.com/meta-ai)
 
-## www.llama.com (49 pages en anglais)
+## www.llama.com (52 pages en anglais)
 
 - [www.llama.com](https://www.llama.com/)
 - [Login](https://www.llama.com/api/auth/login)
@@ -33,6 +33,7 @@
 - [Help](https://www.llama.com/help)
 - [Acceptable use policy](https://www.llama.com/legal/acceptable-use-policy)
 - [Llama](https://www.llama.com/llama)
+- [1026](https://www.llama.com/media/1026)
 - [6](https://www.llama.com/media/6)
 - [63](https://www.llama.com/media/63)
 - [80](https://www.llama.com/media/80)
@@ -40,10 +41,12 @@
 - [Muse ember 1 0](https://www.llama.com/models/muse-ember-1-0)
 - [Muse glimmer](https://www.llama.com/models/muse-glimmer)
 - [Muse image](https://www.llama.com/models/muse-image)
+- [Muse image 1](https://www.llama.com/models/muse-image-1)
 - [Muse spark](https://www.llama.com/models/muse-spark)
 - [Muse spark 1 1](https://www.llama.com/models/muse-spark-1-1)
 - [Muse spark 1 2](https://www.llama.com/models/muse-spark-1-2)
 - [Muse spark open](https://www.llama.com/models/muse-spark-open)
+- [Muse video](https://www.llama.com/models/muse-video)
 - [Muse voice transcribe](https://www.llama.com/models/muse-voice-transcribe)
 - [Muse wonder](https://www.llama.com/models/muse-wonder)
 - [Sam 3 1](https://www.llama.com/models/sam-3-1)
@@ -54,6 +57,7 @@
 - [Blog](https://www.llama.com/resources/blog)
 - [Build 3d models with muse code](https://www.llama.com/resources/blog/build-3d-models-with-muse-code)
 - [Build with muse ember 1 1](https://www.llama.com/resources/blog/build-with-muse-ember-1-1)
+- [Build with muse image 2 and muse video 2](https://www.llama.com/resources/blog/build-with-muse-image-2-and-muse-video-2)
 - [Meet the winners of the meta global ai developer hackathon](https://www.llama.com/resources/blog/meet-the-winners-of-the-meta-global-ai-developer-hackathon)
 - [Case studies](https://www.llama.com/resources/case-studies)
 - [Cookbook](https://www.llama.com/resources/cookbook)
@@ -61,18 +65,17 @@
 - [Status](https://www.llama.com/status)
 - [Subscribe](https://www.llama.com/subscribe)
 - [Support](https://www.llama.com/support)
-- [1026](https://www.llama.com/media/1026)
-- [Muse image 1](https://www.llama.com/models/muse-image-1)
-- [Muse video](https://www.llama.com/models/muse-video)
-- [Build with muse image 2 and muse video 2](https://www.llama.com/resources/blog/build-with-muse-image-2-and-muse-video-2)
+- [1455](https://www.llama.com/media/1455)
+- [Muse realtime voice](https://www.llama.com/models/muse-realtime-voice)
+- [Introducing muse realtime voice](https://www.llama.com/resources/blog/introducing-muse-realtime-voice)
 
 ## about.fb.com (1027 pages en anglais)
 
+- [Introducing muse image 2 muse video 2 new ai features](https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features)
 - [Newsroom | Meta Newsroom](https://about.fb.com/news) — View the latest news, announcements and media resources from Meta.
 - [Disrupting the connectivity behind myanmar based scam center](https://about.fb.com/news/2026/12/disrupting-the-connectivity-behind-myanmar-based-scam-center)
 - [Muse is now available in india the worlds first personal ai agent built for everyone](https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone)
 - [Muse is now in india and connects people with the brands they love and use daily](https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily)
-- [Introducing muse image 2 muse video 2 new ai features](https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features)
 - [Introducing strongest standard teens instagram and facebook](https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook)
 - [Metas scam se bacho goes musical as adnan sami takes on adnan scammy](https://about.fb.com/news/2026/12/metas-scam-se-bacho-goes-musical-as-adnan-sami-takes-on-adnan-scammy)
 - [Muse for small business launches in australia](https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia)
@@ -210,6 +213,7 @@
 - [Meta VR Developer Center](https://developers.meta.com/vr) — Shape the future of spatial computing on Meta Quest with groundbreaking mixed reality technologies to reinvent how people connect, work, and play.
 - [Designing for the meta vr glasses field of view](https://developers.meta.com/vr/blog/designing-for-the-meta-vr-glasses-field-of-view)
 - [Meet the winners meta vr start developer competition 2026](https://developers.meta.com/vr/blog/meet-the-winners-meta-vr-start-developer-competition-2026)
+- [Muse code meta vr cli unity](https://developers.meta.com/vr/blog/muse-code-meta-vr-cli-unity)
 - [Meta for Developers](https://developers.meta.com/vr/develop/android-apps)
 - [Building with Unity](https://developers.meta.com/vr/develop/unity) — Use our development tools to create immersive mixed reality experiences for users in Unity.
 - [Building with Unreal Engine](https://developers.meta.com/vr/develop/unreal) — Successfully design, develop, test, and distribute your mixed reality app with the right technology.
@@ -225,7 +229,6 @@
 - [Targo](https://developers.meta.com/vr/discover/success-stories/targo)
 - [Support](https://developers.meta.com/vr/support)
 - [Build for AI glasses from Meta](https://developers.meta.com/wearables) — Build for AI glasses with the tools you already know. Extend a mobile app, launch a web app, or connect your service to Meta AI.
-- [Muse code meta vr cli unity](https://developers.meta.com/vr/blog/muse-code-meta-vr-cli-unity)
 
 ## ai.facebook.com (12 pages en anglais)
 

@@ -1,14 +1,20 @@
 # Atlas Mistral AI — index machine-lisible de tout ce qui existe publiquement chez Mistral AI
 
-> Généré le 2026-12-17 — 2665 URL (dont 1219 en anglais) sur 11 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-18 — 2672 URL (dont 1222 en anglais) sur 11 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## mistral.ai (194 pages en anglais)
+## mistral.ai (195 pages en anglais)
 
-- [Pricing | Mistral](https://mistral.ai/pricing/enterprise-deployments) — Explore pricing for Mistral Vibe and APIs.
+- [Mistral | #1 in Sovereign AI: Frontier Open Models You Own](https://mistral.ai/) — Mistral AI builds frontier open-weight models you own. Customize with Forge, deploy agents with Studio, run on-prem, your VPC, or our European sovereign cloud.
+- [Inference API: Frontier & Open Models by Region | Mistral](https://mistral.ai/cloud/inference) — Run Mistral and leading open models on one API, tuned for production and served in the region you choose. 99.5% uptime SLA, EU or US data residency.
 - [News](https://mistral.ai/news)
+- [Research](https://mistral.ai/research)
+- [Mistral 5. Nano and Flash](https://mistral.ai/news/mistral-5) — The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
+- [Mistral Crash Dynamics (Crashtral): physics foundation model](https://mistral.ai/news/mistral-crash-dynamics) — Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.
+- [Mistral Pricing | Vibe Plans, API Rates and Enterprise](https://mistral.ai/pricing) — Free, Pro ($14.99/mo), Team ($24.99/user/mo) and Enterprise Vibe plans with custom models and SSO, plus pay-as-you-go API pricing for every Mistral model.
+- [Pricing | Mistral](https://mistral.ai/pricing/enterprise-deployments) — Explore pricing for Mistral Vibe and APIs.
 - [Bringing open AI models to the frontier](https://mistral.ai/news/about-mistral-ai) — Why we're building Mistral AI.
 - [Customers](https://mistral.ai/customers)
 - [DSO National Laboratories and Mistral | Mistral AI](https://mistral.ai/customers/dso) — DSO National Laboratories partnered with Mistral to build a custom large language model (LLM) using Forge, Mistral’s end-to-end training system.
@@ -18,18 +24,13 @@
 - [Stellantis & Mistral: Sovereign AI for Automotive Innovation](https://mistral.ai/customers/stellantis) — Stellantis uses Mistral for an in-car AI assistant, BOM intelligence and manufacturing anomaly detection, and validates Crashtral physics AI on its crash data.
 - [TotalEnergies and Mistral: AI for Energy & Lower Emissions](https://mistral.ai/customers/totalenergies) — Via a joint innovation lab, TotalEnergies and Mistral apply AI to optimize energy production, cut emissions and run predictive maintenance and earth sciences.
 - [Le Chat | Mistral AI](https://mistral.ai/news/le-chat-mistral) — The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
-- [Mistral | #1 in Sovereign AI: Frontier Open Models You Own](https://mistral.ai/) — Mistral AI builds frontier open-weight models you own. Customize with Forge, deploy agents with Studio, run on-prem, your VPC, or our European sovereign cloud.
 - [AI for Cybersecurity: Open-Weight Models You Own | Mistral](https://mistral.ai/industry/cybersecurity) — Find and fix vulnerabilities with sovereign open-weight AI you adapt to your security practice and run on your own infrastructure, on-prem or air-gapped.
-- [Mistral Pricing | Vibe Plans, API Rates and Enterprise](https://mistral.ai/pricing) — Free, Pro ($14.99/mo), Team ($24.99/user/mo) and Enterprise Vibe plans with custom models and SSO, plus pay-as-you-go API pricing for every Mistral model.
 - [Remote agents in Vibe. Powered by Mistral Medium 3.5. | Mistral AI](https://mistral.ai/news/vibe-remote-agents-mistral-medium-3-5) — Introducing Mistral Medium 3.5, remote coding agents in Vibe, plus new Work mode in Le Chat for complex tasks.
 - [AI Cloud for training and inference at scale | Mistral](https://mistral.ai/cloud/compute) — Dedicated GPU compute on EU soil for sovereign AI: managed Slurm and Kubernetes, enterprise SLAs, BYOK encryption, for enterprises, labs and researchers.
-- [Inference API: Frontier & Open Models by Region | Mistral](https://mistral.ai/cloud/inference) — Run Mistral and leading open models on one API, tuned for production and served in the region you choose. 99.5% uptime SLA, EU or US data residency.
 - [Mistral Multimodal Embed, aka Clipstral | Mistral](https://mistral.ai/news/mistral-multimodal-embed) — Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.
 - [Enterprise AI Coding Agents: Codestral & Vibe | Mistral](https://mistral.ai/solutions/coding) — Agentic coding with Codestral and Vibe: cross-file refactors, code review and migrations on your codebase, deployable on-prem, in your VPC, or on Mistral Cloud.
 - [Custom LLM Training & Fine-Tuning for Enterprises | Mistral](https://mistral.ai/solutions/custom-model-training) — Custom model training and fine-tuning on your proprietary data: domain-specialized frontier models you deploy on-prem, in your VPC, or on Mistral Cloud.
 - [GLM 5.4 is now available on Mistral Cloud | Mistral](https://mistral.ai/news/glm-5-4) — Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window.
-- [Mistral Crash Dynamics (Crashtral): physics foundation model](https://mistral.ai/news/mistral-crash-dynamics) — Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.
-- [Research](https://mistral.ai/research)
 - [Build Enterprise Agents, Workflows & Apps in Mistral Studio](https://mistral.ai/news/build-with-studio) — Build and deploy enterprise agents, workflows and apps faster with Mistral Studio and Le Chonk full control over your models, data and infrastructure.
 - [Content authenticity and detection tools for generative AI transparency | Mistral](https://mistral.ai/news/content-authenticity) — The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
 - [Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding | Mistral](https://mistral.ai/news/keyrings-textorca-watermark) — The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
@@ -66,9 +67,8 @@
 - [Build, tweak, repeat | Mistral AI](https://mistral.ai/news/build-tweak-repeat) — The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
 - [Codestral | Mistral AI](https://mistral.ai/news/codestral) — The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
 - [Announcing Codestral 25.08 and the Complete Mistral Coding Stack for Enterprise | Mistral AI](https://mistral.ai/news/codestral-25-08) — The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
-- [Codestral 25.01 | Mistral AI](https://mistral.ai/news/codestral-2501) — The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
 
-## docs.mistral.ai (961 pages en anglais)
+## docs.mistral.ai (963 pages en anglais)
 
 - [docs.mistral.ai](https://docs.mistral.ai/)
 - [Admin overview | Mistral documentation](https://docs.mistral.ai/admin) — Understand how the Admin Panel organizes your Organization, Workspaces, and members, and where to manage access, usage, and policies.
@@ -84,6 +84,7 @@
 - [Billing | Mistral documentation](https://docs.mistral.ai/admin/billing-usage/billing) — Manage payment methods, billing information, prepaid credits, and invoices for your Organization.
 - [Invoices | Mistral documentation](https://docs.mistral.ai/admin/billing-usage/invoices) — Find and download your invoices.
 - [Limits | Mistral documentation](https://docs.mistral.ai/admin/billing-usage/limits) — Cap what your Organization, Workspaces, user groups, users, and API keys spend, and see what happens when a spending limit is reached.
+- [Studio Pricing | Mistral documentation](https://docs.mistral.ai/admin/billing-usage/studio-pricing) — Self-serve prices for Studio features on Mistral Cloud: per-execution Workflows rates, how executions are counted, and how usage draws on your monthly included budget.
 - [Subscription | Mistral documentation](https://docs.mistral.ai/admin/billing-usage/subscriptions) — Review your Mistral plan, seats, included monthly usage, and pay-as-you-go settings across Vibe, Studio, and the API.
 - [Usage and rate limits | Mistral documentation](https://docs.mistral.ai/admin/billing-usage/usage-limits) — Monitor Organization usage and review API rate limits.
 - [Access and permissions | Mistral documentation](https://docs.mistral.ai/admin/identity-access) — Manage members, roles, groups, Connectors, API keys, and machine identities, and control who can do what in your Organization.
@@ -129,12 +130,11 @@
 - [Billing](https://docs.mistral.ai/api/endpoint/beta/admin/billing)
 - [Scim](https://docs.mistral.ai/api/endpoint/beta/admin/scim)
 - [User groups](https://docs.mistral.ai/api/endpoint/beta/admin/user-groups)
-- [Users](https://docs.mistral.ai/api/endpoint/beta/admin/users)
 
 ## help.mistral.ai (50 pages en anglais)
 
-- [How can I quickly test your AI models? | Mistral Help Center](https://help.mistral.ai/en/articles/347391-how-can-i-quickly-test-your-ai-models)
 - [How do I contact support? | Mistral Help Center](https://help.mistral.ai/en/articles/347458-how-do-i-contact-support)
+- [How can I quickly test your AI models? | Mistral Help Center](https://help.mistral.ai/en/articles/347391-how-can-i-quickly-test-your-ai-models)
 - [Can I activate Zero Data Retention (ZDR)? | Mistral Help Center](https://help.mistral.ai/en/articles/347612-can-i-activate-zero-data-retention-zdr)
 - [Can I delete a chat conversation? | Mistral Help Center](https://help.mistral.ai/en/articles/347613-can-i-delete-a-chat-conversation)
 - [Do you sell or share my data for marketing? | Mistral Help Center](https://help.mistral.ai/en/articles/347615-do-you-sell-or-share-my-data-for-marketing)

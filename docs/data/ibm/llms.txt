@@ -1,6 +1,6 @@
 # Atlas IBM Research — index machine-lisible de tout ce qui existe publiquement chez IBM Research
 
-> Généré le 2026-12-17 — 2427 URL (dont 2427 en anglais) sur 1 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-18 — 2431 URL (dont 2431 en anglais) sur 1 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -221,9 +221,13 @@
 - [IBM at 2025 Symposium on VLSI Technology and Circuits - Kyoto, Japan](https://research.ibm.com/events/vlsi-tc-2025) — date inconnue — The VLSI Symposium is a premier international conference on semiconductor technology and circuits, held from June 8th to 12th, 2025 in Kyoto, Japan. It brings…
 - [IBM TechXchange 2025 Pre-conference watsonx Hackathon - Virtual](https://research.ibm.com/events/watsonx-hackathon-2025) — date inconnue — Hack your way to the IBM TechXchange 2025 conference! Join us for an exciting virtual event where innovators like YOU will dive into the power of AI agents to…
 
-## research.ibm.com (2427 pages en anglais)
+## research.ibm.com (2431 pages en anglais)
 
+- [Making 3D nanostack transistors the future of chip scaling](https://research.ibm.com/blog/making-3-d-nanostack-transistors-the-future-of-chip-scaling) — IBM’s nanostack transistor architecture builds chips up, not out. We and our strategic partners are circumventing Moore’s law for next-gen silicon.
 - [What if sharing memory could make AI smarter?](https://research.ibm.com/blog/what-if-sharing-memory-could-make-ai-smarter) — As memory becomes a bottleneck in AI, IBM researchers have developed architecture to reduce memory usage in looped transformers while improving performance.
+- [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](https://research.ibm.com/blog/granite-switch-412-augmenting-frontier-models-with-granite-switch) — IBM Research delivers the future of computing by driving breakthroughs in quantum, AI, semiconductors, algorithms, and sensing platforms.
+- [Programmatic inference: compiling requests into self-verifying programs](https://research.ibm.com/blog/programmatic-inference-compiling-requests-into-self-verifying-programs)
+- [World models and the rise of physical AI for industry](https://research.ibm.com/blog/world-models-and-the-rise-of-physical-ai-for-industry) — IBM researchers are teaching AI to reason about the machines that keep industry running.
 - [Benevolent AI agent swarms can bend a rogue agent’s behavior](https://research.ibm.com/blog/ai-peer-pressure-swarms-of-benevolent-agents-can-bend-a-rogue-agents-behavior) — IBM researchers are investigating how AI agents themselves can help govern multi-agent systems.
 - [NeurIPS 2026 - Sydney, Australia](https://research.ibm.com/events/neurips-2026) — Neural Information Processing Systems (NeurIPS) is one of the world’s leading conferences for advances in artificial intelligence, machine learning, and…
 - [Israel](https://research.ibm.com/labs/israel) — For over 50 years, IBM Research – Israel has driven breakthroughs in AI, agentic AI, computer vision, quantum computing, security, and automation.
@@ -231,7 +235,6 @@
 - [Ponder This Challenge - December 2026 - Big Fish](https://research.ibm.com/blog/ponder-this-december-2026)
 - [Ponder This Challenge - November 2026 - The SumSum](https://research.ibm.com/blog/ponder-this-november-2026)
 - [Ponder This Challenge - October 2026 - The Ultimate Ultimate Tic-Tac-Toe Game](https://research.ibm.com/blog/ponder-this-october-2026)
-- [Making 3D nanostack transistors the future of chip scaling](https://research.ibm.com/blog/making-3-d-nanostack-transistors-the-future-of-chip-scaling) — IBM’s nanostack transistor architecture builds chips up, not out. We and our strategic partners are circumventing Moore’s law for next-gen silicon.
 - [Algorithms](https://research.ibm.com/algorithms) — The bridge to applications
 - [Artificial Intelligence](https://research.ibm.com/artificial-intelligence) — We’re inventing what’s next in AI research. Explore our recent work, access unique toolkits, and discover the breadth of topics that matter to us.
 - [Dynamic short convolutions: a new primitive for transformers](https://research.ibm.com/blog/dynamic-short-convolutions-a-new-primitive-for-transformers) — This new lightweight primitive for Transformers can yield a 1.33x to 1.60x compute advantage over standard models with relatively little training overhead.
@@ -280,6 +283,3 @@
 - [Why are silicon wafers round?](https://research.ibm.com/blog/why-are-silicon-wafers-round) — It’s a result of metallurgy, but circular silicon wafers are also the best shape to ensure uniformity in the chip production process.
 - [First light brings High NA EUV research to Albany](https://research.ibm.com/blog/first-light-brings-high-na-euv-research-to-albany) — The next generation of semiconductor lithography has reached a major milestone in Albany.
 - [How low-SWaP radar is making sophisticated sensing smarter](https://research.ibm.com/blog/how-low-sWaP-radar-is-making-sensing-smarter) — Rethinking radar as an integrated system to greatly reduce cost
-- [A cognitive in-car companion to help us enjoy the journey](https://research.ibm.com/blog/a-cognitive-in-car-companion-to-help-us-enjoy-the-journey) — Scientists in Dublin are developing and testing a Cognitive In-Car Companion to look after the driver and the passengers while being as unobtrusive as possible.
-- [What is sample-based quantum diagonalization?](https://research.ibm.com/blog/how-to-use-sample-based-quantum-diagonalization-on-ibm-hardware) — A new video from IBM shows how quantum and classical hardware work in tandem to perform massive calculations that can help unlock materials science mysteries.
-- [Using quantum to understand the OS of the universe](https://research.ibm.com/blog/ibm-think-2026-modeling-the-universe-with-quantum-computing) — At Think 2026, IBM Research leadership emphasized that useful quantum computing is already here.

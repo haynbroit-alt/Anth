@@ -1,6 +1,6 @@
 # Atlas Together AI — index machine-lisible de tout ce qui existe publiquement chez Together AI
 
-> Généré le 2026-12-17 — 717 URL (dont 717 en anglais) sur 3 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-18 — 717 URL (dont 717 en anglais) sur 3 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -30,6 +30,7 @@
 ## www.together.ai (715 pages en anglais)
 
 - [www.together.ai](https://www.together.ai/)
+- [Multi teacher on policy distillation](https://www.together.ai/blog/multi-teacher-on-policy-distillation)
 - [Compare Models: Pricing, Benchmarks & Specs | Together AI](https://www.together.ai/compare) — Compare any two models side by side: pricing, context length, benchmarks and features.
 - [Fine tuning](https://www.together.ai/fine-tuning)
 - [Gpu clusters](https://www.together.ai/gpu-clusters)
@@ -49,7 +50,6 @@
 - [Pricing](https://www.together.ai/pricing)
 - [Provisioned throughput](https://www.together.ai/provisioned-throughput)
 - [Serverless inference](https://www.together.ai/serverless-inference)
-- [Multi teacher on policy distillation](https://www.together.ai/blog/multi-teacher-on-policy-distillation)
 - [About Us | Together AI](https://www.together.ai/about-us) — Meet the team building the AI Native Cloud. Together AI is the full-stack platform for production AI, powered by cutting-edge systems research.
 - [Accelerated compute](https://www.together.ai/accelerated-compute)
 - [Inside the together ai kernels team](https://www.together.ai/blog/inside-the-together-ai-kernels-team)

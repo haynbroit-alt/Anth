@@ -1,75 +1,75 @@
 # Atlas OpenAI — index machine-lisible de tout ce qui existe publiquement chez OpenAI
 
-> Généré le 2026-12-17 — 3675 URL (dont 3652 en anglais) sur 18 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-18 — 3687 URL (dont 3664 en anglais) sur 18 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 - [OpenAI at AWS re:Invent](https://openai.com/events/aws-reinvent) — date inconnue — Meet OpenAI at AWS re:Invent. Explore event details, participating leaders, and request a meeting with our team.
 
-## openai.com (2464 pages en anglais)
+## openai.com (2470 pages en anglais)
 
 - [OpenAI brand guidelines](https://openai.com/brand) — Find official OpenAI, ChatGPT, and Codex logos, plus brand guidelines for product naming, model references, and describing your relationship with OpenAI.
+- [Long Lake ships specialized agents in a day with the Agents API](https://openai.com/business/customer-stories/long-lake-agents-api) — How Long Lake pairs its managed agents platform with the Codex harness to accelerate building frontier agents across its companies.
 - [How Meesho lets AI clear low-risk pull requests](https://openai.com/business/customer-stories/meesho-code-review-codex) — Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.
 - [Ollive AI keeps agents in check with the Decisions API and Codex](https://openai.com/business/customer-stories/ollive-ai-decisions-api) — Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.
+- [PerfectTed is making AI everyone’s advantage](https://openai.com/business/customer-stories/perfectted) — Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.
 - [Dots for Business: AI Agents for Ongoing Work](https://openai.com/business/dots) — Meet your dot. It learns your priorities, takes on ongoing tasks, and keeps making progress between conversations, giving you more time for what matters.
-- [Careers](https://openai.com/careers) — Developing safe and beneficial AI systems requires people from a wide range of disciplines and backgrounds. We’re always looking for curious minds to join our team.
-- [Codex Ambassador application form](https://openai.com/form/codex-ambassadors) — Codex Ambassador applications are closed. Applications will reopen in 2027.
-- [Codex for Open Source](https://openai.com/form/codex-for-oss) — Open-source maintainers can apply to Codex for Open Source, including ChatGPT Pro, AI-powered code review, and security tools for critical projects.
-- [Accelerating the cyber defense ecosystem that protects us all](https://openai.com/index/accelerating-cyber-defense-ecosystem) — Leading security firms and enterprises join OpenAI’s Trusted Access for Cyber, using GPT-5.4-Cyber and $10M in API grants to strengthen global cyber defense.
-- [AI literacy resources for teens and parents](https://openai.com/index/ai-literacy-resources-for-teens-and-parents) — OpenAI shares new AI literacy resources to help teens and parents use ChatGPT thoughtfully, safely, and with confidence. The guides include expert-vetted tips for responsible use, critical thinking, healthy boundaries, and supporting teens 
-- [An Alien Mind](https://openai.com/index/an-alien-mind) — Jakub Pachocki reflects on increasingly capable AI and the challenge of keeping it aligned. He calls for stronger safeguards and international coordination.
-- [Astra for Law leads in legal intelligence](https://openai.com/index/astra-law-6-2) — Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.
-- [Bringing dots to more people in chatgpt](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt)
-- [Broad access through consistent standards](https://openai.com/index/broad-access-through-consistent-standards) — How OpenAI works with distribution partners to uphold consistent safeguards, support responsible access, and clarify expectations in our Usage Policies.
-- [Community safety report and new protections for teens](https://openai.com/index/community-safety-report-and-new-protections-for-teens) — OpenAI is strengthening violence prevention in ChatGPT with expanded safeguards, earlier interventions, and a new commitment to public safety reporting.
-- [Control Room: A central system to track and stop model workloads across our research infrastructure](https://openai.com/index/control-room) — Learn how OpenAI’s Control Room tracks model workloads across our research infrastructure and can rapidly stop them when safety or security concerns arise.
-- [Disrupting malicious uses of AI](https://openai.com/index/disrupting-malicious-uses-of-ai) — A public hub for OpenAI investigations into attempted misuse of AI, with case studies and source reports collected in one place.
-- [Operation “A2Z”: Multilingual influence activity](https://openai.com/index/disrupting-malicious-uses-of-ai-a2z) — OpenAI banned “A2Z” accounts using AI to generate multilingual influence content about elections, Ukraine, and politics across platforms.
-- ["Bad Grammar": Russian-linked Telegram comment activity](https://openai.com/index/disrupting-malicious-uses-of-ai-bad-grammar) — OpenAI banned accounts linked to a previously unreported Russia-origin operation we dubbed "Bad Grammar", using AI to generate English- and Russian-language Telegram comments on Ukraine, Moldova, Baltic, and US politics.
-- [Bet Bot: Gambling spam network](https://openai.com/index/disrupting-malicious-uses-of-ai-bet-bot) — OpenAI banned accounts that accessed its models through an Israel-based startup to generate conversations and send links to gambling sites on X.
-- [Corrupt Comment: Anti-corruption foundation criticism](https://openai.com/index/disrupting-malicious-uses-of-ai-corrupt-comment) — OpenAI banned accounts using AI to generate comments criticizing a Russian anti-corruption foundation and related figures.
-- [Disrupting a Cambodia-based criminal scam operation](https://openai.com/index/disrupting-malicious-uses-of-ai-criminal-scam-operation) — OpenAI disrupted a Cambodia-based scam operation using ChatGPT to support investment, romance, gambling, and impersonation schemes.
-- [Cyber threat actors: AI-assisted intrusion research](https://openai.com/index/disrupting-malicious-uses-of-ai-cyber-threat-actors) — OpenAI banned accounts potentially associated with publicly reported DPRK-affiliated threat actors using AI to research intrusion tooling, phishing, malware, and cryptocurrency targeting.
-- [Silver lining playbook: Likely China-origin activity targeting US persons](https://openai.com/index/disrupting-malicious-uses-of-ai-silver-lining-playbook) — OpenAI banned likely China-origin accounts using AI to research US persons, locations, and social-engineering tactics.
-- [Operation “Sneer Review”: China-origin influence activity](https://openai.com/index/disrupting-malicious-uses-of-ai-sneer-review) — OpenAI banned accounts using AI to generate posts criticizing a Taiwanese social media influencer and related US topics.
-- [Operation "Spamouflage": China-linked influence activity](https://openai.com/index/disrupting-malicious-uses-of-ai-spamouflage) — OpenAI banned accounts associated with the PRC-origin operation "Spamouflage", using AI to research social media activity, generate posts, and debug a previously unreported website.
-- [Operation “Sponsored Discontent”: Influence activity](https://openai.com/index/disrupting-malicious-uses-of-ai-sponsored-discontent) — OpenAI banned likely China-origin accounts using AI to generate English social posts and Spanish-language articles.
-- [Operation “Stop News”: Russia-origin influence activity](https://openai.com/index/disrupting-malicious-uses-of-ai-stop-news-2024) — OpenAI banned Russia-origin “Stop News” accounts using AI to generate multilingual articles and posts targeting Ukraine and the West.
-- [Operation “Stop News”: Recidivist influence activity](https://openai.com/index/disrupting-malicious-uses-of-ai-stop-news-2025) — OpenAI banned accounts linked to a Russia-origin operation we dubbed “Stop News”, using AI to generate recidivist influence content targeting Africa and the UK.
-- [STORM-0817: Iran-linked malware and scraping activity](https://openai.com/index/disrupting-malicious-uses-of-ai-storm-0817) — OpenAI banned Iran-linked STORM-0817 accounts using AI to debug Android malware, scrape social platforms, and translate tooling.
-- [Operation “STORM-2035”: Iran-origin influence activity](https://openai.com/index/disrupting-malicious-uses-of-ai-storm-2035-2024) — OpenAI banned Iran-origin STORM-2035 accounts using AI to generate US and UK election content and publish it across sites.
-- [STORM-2035: Recidivist influence activity](https://openai.com/index/disrupting-malicious-uses-of-ai-storm-2035-2025) — OpenAI banned accounts associated with the likely Iran-linked STORM-2035 operation using AI to create influence content about US, UK, Irish, and Venezuelan politics.
-- [SweetSpecter: China-linked cyber activity](https://openai.com/index/disrupting-malicious-uses-of-ai-sweetspecter) — OpenAI banned accounts likely belonging to a suspected China-based adversary tracked as SweetSpecter, using AI to research vulnerabilities, write code, and support spear-phishing activity.
-- [Task scam: AI-assisted fake review jobs](https://openai.com/index/disrupting-malicious-uses-of-ai-task-scam) — OpenAI banned accounts that appeared to originate in Cambodia and used AI to translate messages for fake-review job scams that asked victims to pay fees.
-- [“Tech and Tariffs” Campaign: Influence activity targeting US tech policy](https://openai.com/index/disrupting-malicious-uses-of-ai-tech-and-tariffs) — OpenAI banned likely PRC-origin accounts using AI to create comments and cartoons about US tech policy, tariffs, and trade restrictions.
-- [Tort Report: Abusive reporting activity](https://openai.com/index/disrupting-malicious-uses-of-ai-tort-report) — OpenAI banned accounts using AI to draft abusive reports and complaints targeting Vietnamese public figures and platforms.
-- [Operation “Uncle Spam”: US polarization influence activity](https://openai.com/index/disrupting-malicious-uses-of-ai-uncle-spam) — OpenAI banned China-origin accounts using AI to generate US political content and research people, movements, and online communities.
-- [Operation “VAGue Focus”: Social engineering and influence activity](https://openai.com/index/disrupting-malicious-uses-of-ai-vague-focus) — OpenAI banned accounts using AI for social engineering, surveillance-themed research, and influence activity targeting critics.
-- [Vixen and Keyhole Panda: China-linked cyber operations](https://openai.com/index/disrupting-malicious-uses-of-ai-vixen-keyhole-panda) — OpenAI banned accounts associated with threat actors publicly attributed to the PRC, using AI to support vulnerability research, scripting, translation, and operational troubleshooting.
-- [Operation “Wrong Number”: AI-assisted task scam](https://openai.com/index/disrupting-malicious-uses-of-ai-wrong-number) — OpenAI banned accounts that likely originated in Cambodia and used AI to support scam workflows targeting people in the UK.
-- [Operation "Zero Zeno": Israel-linked influence activity](https://openai.com/index/disrupting-malicious-uses-of-ai-zero-zeno) — OpenAI banned accounts linked to a previously unreported Israel-origin operation we dubbed “Zero Zeno,” using AI to generate anti-Hamas, anti-Qatar, pro-Israel, anti-BJP, and pro-Histadrut content.
-- [Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming) — OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.
-- [Enterprise ai in 2027](https://openai.com/index/enterprise-ai-in-2027)
-- [Our approach to EU text provenance rules](https://openai.com/index/eu-text-provenance) — How OpenAI is approaching text watermarking under EU rules. Learn where watermarks apply, how detection works, and why access starts with researchers.
-- [Expert Council on Well-Being and AI](https://openai.com/index/expert-council-on-well-being-and-ai) — OpenAI’s new Expert Council on Well-Being and AI brings together leading psychologists, clinicians, and researchers to guide how ChatGPT supports emotional health, especially for teens. Learn how their insights are shaping safer, more carin
-- [GPT-5.1-Codex-Max System Card](https://openai.com/index/gpt-5-1-codex-max-system-card) — This system card outlines the comprehensive safety measures implemented for GPT‑5.1-CodexMax. It details both model-level mitigations, such as specialized safety training for harmful tasks and prompt injections, and product-level mitigation
-- [GPT-5.3-Codex System Card](https://openai.com/index/gpt-5-3-codex-system-card) — GPT‑5.3-Codex is the most capable agentic coding model to date, combining the frontier coding performance of GPT‑5.2-Codex with the reasoning and professional knowledge capabilities of GPT‑5.2.
-- [From hard refusals to safe-completions: toward output-centric safety training](https://openai.com/index/gpt-5-safe-completions) — Discover how OpenAI's new safe-completions approach in GPT-5 improves both safety and helpfulness in AI responses—moving beyond hard refusals to nuanced, output-centric safety training for handling dual-use prompts.
-- [GPT-5.1 Instant and GPT-5.1 Thinking System Card Addendum](https://openai.com/index/gpt-5-system-card-addendum-gpt-5-1) — This GPT-5 system card addendum provides updated safety metrics for GPT-5.1 Instant and Thinking, including new evaluations for mental health and emotional reliance.
-- [Addendum to GPT-5 system card: GPT-5-Codex](https://openai.com/index/gpt-5-system-card-addendum-gpt-5-codex) — This addendum to the GPT-5 system card shares a new model: GPT-5-Codex, a version of GPT-5 further optimized for agentic coding in Codex. GPT-5-Codex adjusts its thinking effort more dynamically based on task complexity, responding quickly 
-- [Addendum to GPT-5 System Card: Sensitive conversations](https://openai.com/index/gpt-5-system-card-sensitive-conversations) — This system card details GPT-5’s improvements in handling sensitive conversations, including new benchmarks for emotional reliance, mental health, and jailbreak resistance.
-- [Update to GPT-5 System Card: GPT-5.2](https://openai.com/index/gpt-5-system-card-update-gpt-5-2) — GPT-5.2 is the latest model family in the GPT-5 series. The comprehensive safety mitigation approach for these models is largely the same as that described in the GPT-5 System Card and GPT-5.1 System Card. Like OpenAI’s other models, the GP
-- [gpt-oss-120b & gpt-oss-20b Model Card](https://openai.com/index/gpt-oss-model-card) — We introduce gpt-oss-120b and gpt-oss-20b, two open-weight reasoning models available under the Apache 2.0 license and our gpt-oss usage policy.
-- [gpt-oss-safeguard technical report](https://openai.com/index/gpt-oss-safeguard-technical-report) — gpt-oss-safeguard-120b and gpt-oss-safeguard-20b are two open-weight reasoning models post-trained from the gpt-oss models and trained to reason from a provided policy in order to label content under that policy. In this report, we describe
-- [Parenting and artificial intelligence: a guide from ChatGPT and Internet Sans Crainte](https://openai.com/index/guide-parentalite-ia-chatgpt-internet-sans-crainte) — Explore ChatGPT and Internet Sans Crainte’s guide to helping teenagers use artificial intelligence responsibly, with practical advice for families.
-- [Launching Health in ChatGPT](https://openai.com/index/health-in-chatgpt) — Health in ChatGPT now lets eligible U.S. users securely connect medical records and Apple Health to get more personalized insights and better understand their health.
-- [Helping people when they need it most](https://openai.com/index/helping-people-when-they-need-it-most) — How we think about safety for users experiencing mental or emotional distress, the limits of today’s systems, and the work underway to refine them.
-- [How we detect frontier model misalignment](https://openai.com/index/how-we-detect-frontier-model-misalignment)
-- [How we measure alignment](https://openai.com/index/how-we-measure-alignment) — We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.
-- [How we monitor internal coding agents misalignment](https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment)
-- [How we will do better for Australia](https://openai.com/index/how-we-will-do-better-for-australia) — OpenAI apologises for incidents involving Australian government websites and outlines stronger safeguards and support to strengthen Australia’s cyber defences.
+- [Partners](https://openai.com/business/partners)
+- [Accenture](https://openai.com/business/partners/accenture) — Accenture helps the world’s leading enterprises reinvent by building their digital core and unleashing AI.
+- [Altimetrik](https://openai.com/business/partners/altimetrik) — Altimetrik is an AI engineering company helping enterprises build, govern, and scale AI with ALTi AIOS™.
+- [Artium](https://openai.com/business/partners/artium) — Build production grade custom AI agents that deliver real ROI and increase development velocity with Codex.
+- [Bain & Company](https://openai.com/business/partners/bain-and-company) — Bain & Company helps the world’s most ambitious change makers define the future and achieve results.
+- [Blend360](https://openai.com/business/partners/blend360) — Blend360 is a premier AI and data science services provider, helping organizations unlock growth.
+- [Cognizant](https://openai.com/business/partners/cognizant) — Cognizant helps organizations turn AI into business value through industry expertise and innovation.
+- [Distyl AI](https://openai.com/business/partners/distyl-ai) — Distyl captures how experts handle complex work and turns that judgment into production AI systems.
+- [Eliza](https://openai.com/business/partners/eliza) — An AI-native services firm embedding forward-deployed engineers to take enterprises from idea to production.
+- [EXL Service](https://openai.com/business/partners/exl-service) — EXL embeds OpenAI models into regulated insurance, banking, and healthcare workflows.
+- [Fellow Intelligence](https://openai.com/business/partners/fellow-intelligence) — Practical AI, built for real-world impact. Helping teams learn, build responsibly, and turn AI into advantage.
+- [Fractal](https://openai.com/business/partners/fractal) — Enterprise AI partner helping global organizations build and scale generative AI applications.
+- [Nablon AI](https://openai.com/business/partners/nablon-ai) — Nablon AI runs complex Fortune 500 workflows as one operating system, combining models with domain context.
+- [Rosetree Solutions](https://openai.com/business/partners/rosetree-solutions) — Enterprise AI delivered by forward-deployed engineers: workforce productivity, Codex, and AI agents.
+- [Sia](https://openai.com/business/partners/sia) — Sia is an AI-first consulting firm operating across 20 countries, blending strategy, AI, and consulting.
+- [Slalom](https://openai.com/business/partners/slalom) — Slalom is an OpenAI services partner helping organizations accelerate AI transformation with AI solutions.
+- [Thinking Machines Data Science](https://openai.com/business/partners/thinking-machines-data-science) — Thinking Machines helps organizations to design and deploy AI apps and workflows.
+- [Tredence](https://openai.com/business/partners/tredence) — Tredence is the world's leading data and AI services company, helping enterprises drive AI adoption.
+- [Intuit Mailchimp plugin for ChatGPT](https://openai.com/business/plugins/mailchimp) — Create marketing campaigns
+- [MailerLite plugin for ChatGPT](https://openai.com/business/plugins/mailerlite) — Manage email marketing
+- [Malwarebytes plugin for ChatGPT](https://openai.com/business/plugins/malwarebytes) — Verify links, domains, phones.
+- [Manatal plugin for ChatGPT](https://openai.com/business/plugins/manatal) — Manage your recruiting process
+- [Manus plugin for ChatGPT](https://openai.com/business/plugins/manus) — Create slides, websites, video
+- [Massive plugin for ChatGPT](https://openai.com/business/plugins/massive) — Real-time stocks data and more
+- [Mercury plugin for ChatGPT](https://openai.com/business/plugins/mercury) — Understand & manage your money banking, cash-flow, finance, mercury, spend, invoicing
+- [Mermaid Chart plugin for ChatGPT](https://openai.com/business/plugins/mermaid-chart) — Create, edit, and fix diagrams
+- [Metabase plugin for ChatGPT](https://openai.com/business/plugins/metabase) — Query and explore your Metabase data
+- [Metaview plugin for ChatGPT](https://openai.com/business/plugins/metaview) — Analyze interview data
+- [Meticulate plugin for ChatGPT](https://openai.com/business/plugins/meticulate) — Manage prospecting
+- [Metricool plugin for ChatGPT](https://openai.com/business/plugins/metricool) — Analyze and schedule posts
+- [Azure Cosmos DB plugin for ChatGPT](https://openai.com/business/plugins/microsoft-azure-cosmosdb) — Azure Cosmos DB plugin azure, cosmosdb, cosmos-db, nosql, database, vector-search, agent-skills
+- [Microsoft Dataverse plugin for ChatGPT](https://openai.com/business/plugins/microsoft-dataverse) — Build and manage Dataverse dataverse, mcp, power-platform, dynamics-365, microsoft
+- [Outlook Calendar plugin for ChatGPT](https://openai.com/business/plugins/microsoft-outlook-calendar) — Look up events and availability outlook-calendar, outlook, calendar, microsoft, microsoft 365, office 365, exchange, events, meetings, availability, scheduling, teams, daily-brief,
+- [Outlook Email plugin for ChatGPT](https://openai.com/business/plugins/microsoft-outlook-email) — Search and reference your Outlook email outlook-email, outlook, email, microsoft, microsoft 365, office 365, exchange, mail, inbox
+- [Microsoft Power BI plugin for ChatGPT](https://openai.com/business/plugins/microsoft-power-bi) — Explore and author analytics in your browser microsoft power bi, powerbi, browser, business intelligence, reports, dashboards, visuals, semantic models
+- [SharePoint plugin for ChatGPT](https://openai.com/business/plugins/microsoft-sharepoint) — Search and pull from shared sites and OneDrive sharepoint, documents, microsoft, microsoft 365, office 365, onedrive, files, intranet, collaboration
+- [Teams plugin for ChatGPT](https://openai.com/business/plugins/microsoft-teams) — Look up chats and messages teams, microsoft teams, chat, microsoft, microsoft 365, office 365, meetings, messages, channels, video conferencing
+- [Midpage Legal Research: US Law plugin for ChatGPT](https://openai.com/business/plugins/midpage) — Case law, statutes, regulation legal research, case law, court opinions, statutes, regulations, court dockets, litigation
+- [Miro plugin for ChatGPT](https://openai.com/business/plugins/miro) — Visualize and structure ideas
+- [Mixpanel plugin for ChatGPT](https://openai.com/business/plugins/mixpanel) — Query and analyze Mixpanel
+- [Mixpanel Headless plugin for ChatGPT](https://openai.com/business/plugins/mixpanel-headless) — Analyze Mixpanel data with Python
+- [Mobbin plugin for ChatGPT](https://openai.com/business/plugins/mobbin) — Real-world UI references mobbin, design, mcp, ui, ux
+- [monday.com plugin for ChatGPT](https://openai.com/business/plugins/monday-com) — Manage work in monday.com
+- [monday CRM plugin for ChatGPT](https://openai.com/business/plugins/monday-crm) — Sales pipeline workflows monday-crm, crm, sales, sales-pipeline, deals, leads, contacts, forecast, morning-briefing, board-diagnosis, data-hygiene, my-focus, update-crm, event-subs
+- [MongoDB Atlas plugin for ChatGPT](https://openai.com/business/plugins/mongodb) — Connect to MongoDB Atlas
+- [Morningstar plugin for ChatGPT](https://openai.com/business/plugins/morningstar) — Investment and market insights
+- [MotherDuck plugin for ChatGPT](https://openai.com/business/plugins/motherduck) — Get answers from your data
+- [Muninx plugin for ChatGPT](https://openai.com/business/plugins/muninx) — Manage support tickets
+- [Namecheap plugin for ChatGPT](https://openai.com/business/plugins/namecheap) — Search domains & pricing
+- [Neon plugin for ChatGPT](https://openai.com/business/plugins/neon) — Manage your Neon backend neon, lakebase, postgres, serverless, database, mcp
+- [NetDocuments plugin for ChatGPT](https://openai.com/business/plugins/netdocuments) — Search and retrieve documents
+- [Netlify plugin for ChatGPT](https://openai.com/business/plugins/netlify) — Build and deploy on Netlify netlify, deploy, serverless, functions, edge-functions, blobs, database, image-cdn, forms, mcp
+- [NGS Analysis Workbench plugin for ChatGPT](https://openai.com/business/plugins/ngs-analysis-workbench) — Analyze sequencing data ngs, sequencing, bioinformatics, fastq, rnaseq, scrnaseq, pipeline-routing, snakemake, nextflow, nf-core
+- [Nooks plugin for ChatGPT](https://openai.com/business/plugins/nooks) — AI Agents for Revenue Teams sales, revenue, crm, sequences, coaching
 
-## developers.openai.com (570 pages en anglais)
+## developers.openai.com (573 pages en anglais)
 
 - [OpenAI Developers](https://developers.openai.com/) — Docs and resources to help you build with, for, and on OpenAI.
 - [Ads | OpenAI Developers](https://developers.openai.com/ads) — Programmatically create and track performance of ChatGPT Ads
@@ -138,7 +138,7 @@
 - [OpenAI Platform](https://platform.openai.com/login)
 - [OpenAI Platform](https://platform.openai.com/tokenizer)
 
-## cookbook.openai.com (579 pages en anglais)
+## cookbook.openai.com (582 pages en anglais)
 
 - [Cookbook](https://cookbook.openai.com/) — Cookbooks to help you build with OpenAI models.
 - [Ads](https://cookbook.openai.com/ads)

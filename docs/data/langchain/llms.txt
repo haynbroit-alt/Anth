@@ -1,6 +1,6 @@
 # Atlas LangChain — index machine-lisible de tout ce qui existe publiquement chez LangChain
 
-> Généré le 2026-12-17 — 689 URL (dont 689 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-18 — 689 URL (dont 689 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -9,9 +9,9 @@
 
 - [www.langchain.com](https://www.langchain.com/)
 - [Build persistent agents with LangSmith Managed Agents](https://www.langchain.com/blog/langsmith-managed-agents) — LangSmith Managed Agents gives teams a simple path to build, deploy and improve persistent agents on any model provider, in LangSmith Cloud, BYOC or self-hosted.
+- [Protein binder design with Deep Agents and open-weight models](https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models) — Deep Agents running Kimi K3 and GLM-5.3 designed protein binders for five disease targets, often matching frontier closed models on the small targets.
 - [LangChain vs LlamaIndex: from retrieval to reliable AI agents](https://www.langchain.com/resources/langchain-vs-llamaindex) — Compare LangChain and LlamaIndex for building production-grade AI agents.
 - [What is LangSmith?](https://www.langchain.com/resources/what-is-langsmith) — Learn what LangSmith is, how it fits into the Agent Development Lifecycle (ADLC), and why teams use it to test, deploy, monitor, and improve agents.
-- [Protein binder design with Deep Agents and open-weight models](https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models) — Deep Agents running Kimi K3 and GLM-5.3 designed protein binders for five disease targets, often matching frontier closed models on the small targets.
 - [Evaluation of agentic products powered by langsmith at expedia group](https://www.langchain.com/blog/evaluation-of-agentic-products-powered-by-langsmith-at-expedia-group)
 - [Introducing Polly: Your AI Agent Engineer](https://www.langchain.com/blog/introducing-polly-your-ai-agent-engineer) — Meet Polly, your AI agent engineer in LangSmith. Debug traces, analyze conversations, and optimize prompts to ship better agents faster.
 - [Polly is generally available everywhere you work in LangSmith](https://www.langchain.com/blog/polly-langsmith-ga) — Polly LangSmith integration now available everywhere. Debug complex agent traces, write evaluators, compare experiments, and get insights instantly.

@@ -1,21 +1,23 @@
 # Atlas PyTorch (Linux Foundation) — index machine-lisible de tout ce qui existe publiquement chez PyTorch (Linux Foundation)
 
-> Généré le 2026-12-17 — 622 URL (dont 622 en anglais) sur 9 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-18 — 625 URL (dont 625 en anglais) sur 9 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## pytorch.org (614 pages en anglais)
+## pytorch.org (617 pages en anglais)
 
+- [Ambassadors](https://pytorch.org/programs/ambassadors)
 - [Blog - PyTorch](https://pytorch.org/blog)
 - [PyTorch Archives - PyTorch](https://pytorch.org/blog/project/pytorch)
+- [Pytorch 2 16 release blog](https://pytorch.org/blog/pytorch-2-16-release-blog)
+- [PyTorch Foundation Ambassador Community Highlights December 2026 - PyTorch](https://pytorch.org/blog/pytorch-foundation-ambassador-community-highlights-december-2026) — PyTorch Foundation Ambassadors continue to bring communities together around the world, creating opportunities to learn, share knowledge and contribute to the open source AI ecosystem. Building on our November Community...
 - [Performant Profiling: Mapping CUDA Graph Kernels to Fully Qualified PyTorch Layer Names - PyTorch](https://pytorch.org/blog/performant-profiling-mapping-cuda-graph-kernels-to-fully-qualified-pytorch-layer-names) — If you tune performance in SGLang, TensorRT-LLM, or vLLM, you’ve probably seen a profiler trace full of kernels with no hint of which PyTorch layer each one came from. This...
 - [Save the Dates for PyTorch Conferences in 2027 - PyTorch](https://pytorch.org/blog/save-the-dates-for-pytorch-conferences-in-2027) — Expanding our footprint, PyTorch Conference will bring the global open source AI community together across Europe, China, India, and North America in 2027 to accelerate open intelligence and explore the...
 - [PyTorch Foundation - PyTorch](https://pytorch.org/) — PyTorch Foundation is the deep learning community home for the open source PyTorch framework and ecosystem.
 - [Join the PyTorch Foundation Ambassador Program: A Global Network of Community Leaders - PyTorch](https://pytorch.org/blog/join-the-pytorch-foundation-ambassador-program-a-global-network-of-community-leaders) — A little over a year ago, the PyTorch Foundation launched the Ambassador Program, an initiative that recognizes and supports independent, trusted voices in the PyTorch community who are passionate about...
 - [Meet the 2026 PyTorch Foundation Ambassadors - PyTorch](https://pytorch.org/blog/meet-the-2026-pytorch-foundation-ambassadors)
 - [Events - PyTorch](https://pytorch.org/events) — Find a complete list of PyTorch events, webinars, and podcasts to stay connected with the community
-- [Ambassadors](https://pytorch.org/programs/ambassadors)
 - [Meta and NVIDIA Accelerate a Muse Spark Open Pretraining Workload 4× on Vera Rubin NVL72 with TorchTitan - PyTorch](https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan) — Meta’s PyTorch team and NVIDIA sped up a workload modeled on Muse Spark Open pretraining by 4x on NVIDIA Vera Rubin NVL72 versus an initial NVIDIA GB300 NVL72 baseline, with...
 - [PyTorch Profiler Integration with Spyre - PyTorch](https://pytorch.org/blog/pytorch-profiler-integration-with-spyre) — TL;DR Earlier PyTorch Profiler supported accelerator profiling by requiring accelerator backends to check in backend specific profiling code into PyTorch Kineto. With the new REGISTER_PRIVATEUSE1_PROFILER macro, any out-of-tree backend can.
 - [Introducing torchneuron native pytorch backend for aws trainium](https://pytorch.org/blog/introducing-torchneuron-native-pytorch-backend-for-aws-trainium)
@@ -65,8 +67,6 @@
 - [Nscale Joins the PyTorch Foundation as a Platinum Member - PyTorch](https://pytorch.org/blog/nscale-joins-the-pytorch-foundation-as-a-platinum-member) — London, U. K., 20 October 2026 – The PyTorch Foundation, the vendor-neutral home for the open source intelligence layer, is announcing today that Nscale has joined as a Platinum member....
 - [PyTorch Foundation Welcomes Nine New Members As Momentum Builds Around Open Source AI Center of Gravity - PyTorch](https://pytorch.org/blog/pytorch-foundation-welcomes-nine-new-members-as-momentum-builds-around-open-source-ai-center-of-gravity) — New Platinum members include Nebius, Nscale and Shopify, deepening the PyTorch Foundation’s role as the intelligence layer for open source AI development Summary The PyTorch Foundation announced nine new members,...
 - [PyTorch Foundation - PyTorch](https://pytorch.org/foundation) — Learn how the PyTorch Foundation supports collaboration and growth in the deep learning ecosystem.
-- [One Search, Two Layers: Compiler Controls Inside PyTorch Helion using NVIDIA CompileIQ - PyTorch](https://pytorch.org/blog/one-search-two-layers-compiler-controls-inside-pytorch-helion-using-nvidia-compileiq) — With Helion’s release last year, it aimed at enabling developers to write GPU kernels in PyTorch-native Python and let its powerful autotuner do the work that used to require hand-written...
-- [Community Hub - PyTorch](https://pytorch.org/community-hub)
 
 ## discuss.pytorch.org (1 pages en anglais)
 

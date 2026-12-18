@@ -1,14 +1,16 @@
 # Atlas Ollama — index machine-lisible de tout ce qui existe publiquement chez Ollama
 
-> Généré le 2026-12-17 — 364 URL (dont 364 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-18 — 366 URL (dont 366 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## ollama.com (361 pages en anglais)
+## ollama.com (363 pages en anglais)
 
 - [clef-2](https://ollama.com/library/clef-2) — Cloudflare's multimodal decision model that turns text, JSON and images into choices, yes/no probabilities and scores.
 - [d3.1-nano](https://ollama.com/library/d3.1-nano) — A 2.2B decision model from Semantic Router Labs that answers multiple-choice, yes-or-no and rating questions about text and images.
+- [embeddinggemma-biomed](https://ollama.com/library/embeddinggemma-biomed) — Google DeepMind’s open embedding model for medical text and images, built on EmbeddingGemma 2 and designed to run on hardware you control.
+- [molmoweb2](https://ollama.com/library/molmoweb2) — Ai2's open browser agents, in four sizes from 2B to 27B, that complete tasks on websites by reading screenshots.
 - [deepseek-v4.1-flash](https://ollama.com/library/deepseek-v4.1-flash) — Designed for greater capability, faster inference, higher throughput, and scaling to larger models.
 - [nemotron-3.5-decision](https://ollama.com/library/nemotron-3.5-decision) — NVIDIA's open 8B decision model returns choices, yes/no probabilities, and scores for the questions you supply
 - [inkling-2-mini](https://ollama.com/library/inkling-2-mini) — Thinking Machines' small open-weights model: 26B parameters, 5.4B active, with looped layers for more computation per token.
@@ -65,8 +67,6 @@
 - [gemma3n](https://ollama.com/library/gemma3n) — Gemma 3n models are designed for efficient execution on everyday devices such as laptops, tablets or phones.
 - [glm-ocr](https://ollama.com/library/glm-ocr) — GLM-OCR is a multimodal OCR model for complex document understanding, built on the GLM-V encoder–decoder architecture.
 - [nimble](https://ollama.com/library/nimble) — A 9B decision model from Bespoke Labs for fast, typed classification.
-- [tev1](https://ollama.com/library/tev1) — A 4B decision model from Together AI for fast classification.
-- [Run AI agents safely with Ollama and Fly.io · Ollama Blog](https://ollama.com/blog/fly-io-sprites) — AI agents can now use Ollama's cloud models safely inside Fly.io's cloud computers.
 
 ## docs.ollama.com (1 pages en anglais)
 
