@@ -1,6 +1,6 @@
 # Atlas Meta IA — index machine-lisible de tout ce qui existe publiquement chez Meta IA
 
-> Généré le 2026-12-18 — 4136 URL (dont 4131 en anglais) sur 20 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-19 — 4133 URL (dont 4128 en anglais) sur 20 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -14,7 +14,7 @@
 - [Reimagining Independence: How Meta’s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics](https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino)
 - [Meta ai](https://ai.meta.com/meta-ai)
 
-## www.llama.com (52 pages en anglais)
+## www.llama.com (55 pages en anglais)
 
 - [www.llama.com](https://www.llama.com/)
 - [Login](https://www.llama.com/api/auth/login)
@@ -34,7 +34,7 @@
 - [Acceptable use policy](https://www.llama.com/legal/acceptable-use-policy)
 - [Llama](https://www.llama.com/llama)
 - [1026](https://www.llama.com/media/1026)
-- [6](https://www.llama.com/media/6)
+- [1455](https://www.llama.com/media/1455)
 - [63](https://www.llama.com/media/63)
 - [80](https://www.llama.com/media/80)
 - [Muse ember](https://www.llama.com/models/muse-ember)
@@ -42,6 +42,7 @@
 - [Muse glimmer](https://www.llama.com/models/muse-glimmer)
 - [Muse image](https://www.llama.com/models/muse-image)
 - [Muse image 1](https://www.llama.com/models/muse-image-1)
+- [Muse realtime voice](https://www.llama.com/models/muse-realtime-voice)
 - [Muse spark](https://www.llama.com/models/muse-spark)
 - [Muse spark 1 1](https://www.llama.com/models/muse-spark-1-1)
 - [Muse spark 1 2](https://www.llama.com/models/muse-spark-1-2)
@@ -58,21 +59,32 @@
 - [Build 3d models with muse code](https://www.llama.com/resources/blog/build-3d-models-with-muse-code)
 - [Build with muse ember 1 1](https://www.llama.com/resources/blog/build-with-muse-ember-1-1)
 - [Build with muse image 2 and muse video 2](https://www.llama.com/resources/blog/build-with-muse-image-2-and-muse-video-2)
-- [Meet the winners of the meta global ai developer hackathon](https://www.llama.com/resources/blog/meet-the-winners-of-the-meta-global-ai-developer-hackathon)
+- [Introducing muse realtime voice](https://www.llama.com/resources/blog/introducing-muse-realtime-voice)
 - [Case studies](https://www.llama.com/resources/case-studies)
 - [Cookbook](https://www.llama.com/resources/cookbook)
 - [Videos](https://www.llama.com/resources/videos)
 - [Status](https://www.llama.com/status)
 - [Subscribe](https://www.llama.com/subscribe)
 - [Support](https://www.llama.com/support)
-- [1455](https://www.llama.com/media/1455)
-- [Muse realtime voice](https://www.llama.com/models/muse-realtime-voice)
-- [Introducing muse realtime voice](https://www.llama.com/resources/blog/introducing-muse-realtime-voice)
+- [Api reference](https://www.llama.com/docs/api-reference)
+- [Quickstart](https://www.llama.com/docs/quickstart)
+- [Reasoning](https://www.llama.com/docs/reasoning)
+- [Sdks](https://www.llama.com/docs/sdks)
+- [Muse glimmer 1 0](https://www.llama.com/models/muse-glimmer-1-0)
 
-## about.fb.com (1027 pages en anglais)
+## about.fb.com (1023 pages en anglais)
 
-- [Introducing muse image 2 muse video 2 new ai features](https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features)
 - [Newsroom | Meta Newsroom](https://about.fb.com/news) — View the latest news, announcements and media resources from Meta.
+- [Introducing muse spark meta superintelligence labs](https://about.fb.com/news/2026/04/introducing-muse-spark-meta-superintelligence-labs)
+- [Introducing muse image meta ai](https://about.fb.com/news/2026/07/introducing-muse-image-meta-ai)
+- [Introducing muse personal ai agent](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent)
+- [Introducing muse small business](https://about.fb.com/news/2026/09/introducing-muse-small-business)
+- [Introducing muse wonder models](https://about.fb.com/news/2026/10/introducing-muse-wonder-models)
+- [Introducing muse ai voice expressive avatars](https://about.fb.com/news/2026/11/introducing-muse-ai-voice-expressive-avatars)
+- [Introducing spaces customize muse app](https://about.fb.com/news/2026/11/introducing-spaces-customize-muse-app)
+- [Meet muse charm the on the go device made just for your muse](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse)
+- [Meta 2026 highlights ai glasses data centers muse youth well being](https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being)
+- [Introducing muse image 2 muse video 2 new ai features](https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features)
 - [Disrupting the connectivity behind myanmar based scam center](https://about.fb.com/news/2026/12/disrupting-the-connectivity-behind-myanmar-based-scam-center)
 - [Muse is now available in india the worlds first personal ai agent built for everyone](https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone)
 - [Muse is now in india and connects people with the brands they love and use daily](https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily)
@@ -96,7 +108,6 @@
 - [Messaging interoperability whatsapp brings group messaging to third party chats in europe](https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe)
 - [Metas approach to labeling ai generated content and manipulated media](https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media)
 - [Build your facebook dating profile with instagram](https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram)
-- [Meet muse charm the on the go device made just for your muse](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse)
 - [New updates to messenger kids more control for parents](https://about.fb.com/news/2026/12/new-updates-to-messenger-kids-more-control-for-parents)
 - [King shah rukh khan at house of instagram storytelling lessons creative risk taking and a new song release](https://about.fb.com/news/2026/11/king-shah-rukh-khan-at-house-of-instagram-storytelling-lessons-creative-risk-taking-and-a-new-song-release)
 - [New ways to find start and join communities on threads](https://about.fb.com/news/2026/12/new-ways-to-find-start-and-join-communities-on-threads)
@@ -116,21 +127,13 @@
 - [Introducing direct an app just for messaging](https://about.fb.com/news/2026/11/introducing-direct-an-app-just-for-messaging)
 - [Creator fast track grow your audience earn money on facebook](https://about.fb.com/news/2026/03/creator-fast-track-grow-your-audience-earn-money-on-facebook)
 - [You can now have multiple personal profiles on facebook](https://about.fb.com/news/2023/09/you-can-now-have-multiple-personal-profiles-on-facebook)
-- [Introducing muse personal ai agent](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent)
 - [Metas compliance with australias social media ban](https://about.fb.com/news/2026/08/metas-compliance-with-australias-social-media-ban)
 - [Expanding teen account protections to teens around the world](https://about.fb.com/news/2026/11/expanding-teen-account-protections-to-teens-around-the-world)
-- [Introducing muse ai voice expressive avatars](https://about.fb.com/news/2026/11/introducing-muse-ai-voice-expressive-avatars)
-- [Introducing spaces customize muse app](https://about.fb.com/news/2026/11/introducing-spaces-customize-muse-app)
 - [Whatsapp events brings people together beyond the group chat](https://about.fb.com/news/2026/11/whatsapp-events-brings-people-together-beyond-the-group-chat)
 - [New meta alerts let parents know if teen may need support](https://about.fb.com/news/2026/02/new-meta-alerts-let-parents-know-if-teen-may-need-support)
 - [Keeping parents informed teens distress conversations meta ai](https://about.fb.com/news/2026/07/keeping-parents-informed-teens-distress-conversations-meta-ai)
 - [Lavenir appartient a tous meta et inca sassocient pour soutenir les personnes aveugles sourdes et aveugles ou ayant une basse vision au canada](https://about.fb.com/news/2026/10/lavenir-appartient-a-tous-meta-et-inca-sassocient-pour-soutenir-les-personnes-aveugles-sourdes-et-aveugles-ou-ayant-une-basse-vision-au-canada)
 - [The future is for everyone meta and cnib partner to support canadians who are blind deafblind or have low vision](https://about.fb.com/news/2026/10/the-future-is-for-everyone-meta-and-cnib-partner-to-support-canadians-who-are-blind-deafblind-or-have-low-vision)
-- [Muse is now available in singapore the worlds first personal ai agent built for everyone](https://about.fb.com/news/2026/10/muse-is-now-available-in-singapore-the-worlds-first-personal-ai-agent-built-for-everyone)
-- [Meta prepares for 2026 us midterms](https://about.fb.com/news/2026/02/meta-prepares-for-2026-us-midterms)
-- [New tools for the admins who build communities on forum](https://about.fb.com/news/2026/10/new-tools-for-the-admins-who-build-communities-on-forum)
-- [Meta milans pinacoteca di brera and essilorluxottica expand access to art through ai glasses](https://about.fb.com/news/2026/10/meta-milans-pinacoteca-di-brera-and-essilorluxottica-expand-access-to-art-through-ai-glasses)
-- [More than three quarters of small business owners say ai makes them more productive but most need more guidance](https://about.fb.com/news/2026/10/more-than-three-quarters-of-small-business-owners-say-ai-makes-them-more-productive-but-most-need-more-guidance)
 
 ## engineering.fb.com (2972 pages en anglais)
 
@@ -195,7 +198,7 @@
 - [Reel Friends: Building Social Discovery that Scales to Billions](https://engineering.fb.com/2026/05/13/ml-applications/reel-friends-building-social-discovery-that-scales-to-billions) — On its face the new Friend Bubbles feature looks simple enough. It highlights Reels your friends have watched and reacted to. But sometimes the features that seem the most straightforward require t…
 - [Migrating Data Ingestion Systems at Meta Scale](https://engineering.fb.com/2026/05/12/data-infrastructure/migrating-data-ingestion-systems-at-meta-scale) — Meta’s data ingestion system, which our engineering teams leverage for up-to-date snapshots of the social graph, has recently undergone a significant revamp to enhance its reliability at scale.  Mo…
 
-## developers.meta.com (32 pages en anglais)
+## developers.meta.com (30 pages en anglais)
 
 - [Meta for Developers](https://developers.meta.com/) — Developers can build successfully for their future and grow their business globally with Meta by leveraging its industry-leading and open technologies, and a vast ecosystem of tools and tailored...
 - [Developer News | Meta for Developers](https://developers.meta.com/blog) — Get the latest developer news from Meta.
@@ -212,12 +215,10 @@
 - [Video library | Meta for Developers](https://developers.meta.com/resources/videos) — Get the latest developer news from Meta.
 - [Meta VR Developer Center](https://developers.meta.com/vr) — Shape the future of spatial computing on Meta Quest with groundbreaking mixed reality technologies to reinvent how people connect, work, and play.
 - [Designing for the meta vr glasses field of view](https://developers.meta.com/vr/blog/designing-for-the-meta-vr-glasses-field-of-view)
-- [Meet the winners meta vr start developer competition 2026](https://developers.meta.com/vr/blog/meet-the-winners-meta-vr-start-developer-competition-2026)
 - [Muse code meta vr cli unity](https://developers.meta.com/vr/blog/muse-code-meta-vr-cli-unity)
 - [Meta for Developers](https://developers.meta.com/vr/develop/android-apps)
 - [Building with Unity](https://developers.meta.com/vr/develop/unity) — Use our development tools to create immersive mixed reality experiences for users in Unity.
 - [Building with Unreal Engine](https://developers.meta.com/vr/develop/unreal) — Successfully design, develop, test, and distribute your mixed reality app with the right technology.
-- [An explorer](https://developers.meta.com/vr/discover/success-stories/an-explorer)
 - [Beamxr live](https://developers.meta.com/vr/discover/success-stories/beamxr-live)
 - [Chess club odders lab](https://developers.meta.com/vr/discover/success-stories/chess-club-odders-lab)
 - [Fitxr](https://developers.meta.com/vr/discover/success-stories/fitxr)

@@ -1,6 +1,6 @@
 # Atlas NVIDIA — index machine-lisible de tout ce qui existe publiquement chez NVIDIA
 
-> Généré le 2026-12-18 — 9368 URL (dont 9368 en anglais) sur 2 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-19 — 9370 URL (dont 9370 en anglais) sur 2 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -9,7 +9,6 @@
 
 - [NVIDIA Blog](https://blogs.nvidia.com/) — Keep up to date with the latest news from the world leader in accelerated computing.
 - [Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents](https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents) — See how developers are combining AI agents with NVIDIA Omniverse libraries to build simulation applications, test physical behavior and guide improvements.
-- [More Performance From Every Byte: How Full-Stack Codesign Solves AI’s Memory Challenge](https://blogs.nvidia.com/blog/memory-full-stack-codesign) — NVIDIA intentionally designs GPUs, CPUs, networking, storage and software together to get more useful work out of memory at every layer of the AI factory.
 - [Accelerated Computing, Networking Drive Supercomputing in Age of AI](https://blogs.nvidia.com/blog/accelerated-computing-networking-supercomputing-ai) — At SC25, NVIDIA unveiled advances across NVIDIA BlueField DPUs, next-generation networking, quantum computing, national research, AI physics and more — as accelerated systems drive the next chapter in AI supercomputing. NVIDIA also highligh
 - [World’s Greatest Upskill: Consulting Giants Team With NVIDIA to Transform India Into Front Office for AI Era](https://blogs.nvidia.com/blog/accelerating-india-ai-adoption) — Information technology giants including Infosys, TCS, Tech Mahindra and Wipro are teaming with NVIDIA to accelerate AI adoption.
 - [4 Ways NVIDIA Is Accelerating Scientific Discovery at ISC](https://blogs.nvidia.com/blog/accelerating-scientific-discovery-at-isc-2022) — From digital twins to record-breaking life sciences projects, explore how NVIDIA technology is shaping our future at ISC 2022.
@@ -67,20 +66,22 @@
 - [Model Teachers: AI Startups Make Schools Smarter With Machine Learning](https://blogs.nvidia.com/blog/ai-startups-education) — SimInsights and Photomath show some of the ways startups are enhancing education with NVIDIA AI.
 - [Big Computer on Campus: Universities Graduate to AI Super Systems](https://blogs.nvidia.com/blog/ai-supercomputers-universities) — Colleges across the U.S. and Europe are embracing high-performance systems to accelerate machine learning across all fields of research and education.
 - [The King’s Swedish: AI Rewrites the Book in Scandinavia](https://blogs.nvidia.com/blog/ai-sweden-nlp) — A consortium in Sweden is developing a state-of-the-art language model with NVIDIA NeMo Megatron and will make it available to any user in the Nordic region.
+- [Stormy Weather? Scientist Sharpens Forecasts With AI](https://blogs.nvidia.com/blog/ai-weather-forecasts-durran) — Machine learning is the latest tool in the pioneering career of meteorologist Dale Durran.
 
-## developer.nvidia.com (6994 pages en anglais)
+## developer.nvidia.com (6996 pages en anglais)
 
 - [Blog](https://developer.nvidia.com/blog)
+- [Scaling data processing for agentic workloads with nvidia reference architecture](https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture)
 - [Build your next ai project using open models on nvidia jetson](https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson)
 - [Connecting energy use to scientific output with science per joule](https://developer.nvidia.com/blog/connecting-energy-use-to-scientific-output-with-science-per-joule)
 - [Controlling and tracing durable simulation agents with nvidia openshell and nvidia nemo relay](https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay)
-- [Flexible floating point precision and analysis in cccl](https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl)
 - [Cut diffusion model latency on rtx gpus with torch tensorrt rtx](https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx)
 - [Fine tune nvidia nemotron 3 5 decision with pytorch](https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch)
+- [Flexible floating point precision and analysis in cccl](https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl)
+- [Run any inference engine in its own container with a more modular dynamo](https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo)
 - [Ground agents in business context with nvidia auto ontology](https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology)
 - [Making agentic artifact distribution more secure with verifiable oci packaged skills](https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills)
 - [Nvidia nemotron 3 5 decision brings fast accurate decisions to ai agents](https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents)
-- [Scaling data processing for agentic workloads with nvidia reference architecture](https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture)
 - [Streaming market data at scale with nvidia holoscan finance](https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance)
 - [Whats new for game developers directx shader model 6 10 and rtx mega geometry](https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry)
 - [Discover reusable mip algorithms with coding agents and nvidia cuopt](https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt)
@@ -129,4 +130,3 @@
 - [Nvidia vera rubin nvl72 leads agentic inference performance on mlperf endpoints v1 0](https://developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-leads-agentic-inference-performance-on-mlperf-endpoints-v1-0)
 - [Running av reasoning models within onboard compute and latency limits](https://developer.nvidia.com/blog/running-av-reasoning-models-within-onboard-compute-and-latency-limits)
 - [Run native dla inference in python on nvidia jetson agx orin using cudla](https://developer.nvidia.com/blog/run-native-dla-inference-in-python-on-nvidia-jetson-agx-orin-using-cudla)
-- [Using ai agents to teach robots like microduck to walk in simulation](https://developer.nvidia.com/blog/using-ai-agents-to-teach-robots-like-microduck-to-walk-in-simulation)

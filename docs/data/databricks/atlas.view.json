@@ -1,4 +1,4 @@
-{"meta":{"generated":"2026-12-18","run":14,"total":4845,"live":4844,"hosts":["www.databricks.com","twitter.com","www.facebook.com","www.linkedin.com","www.youtube.com"],"profile":"databricks","name":"Databricks","root":"Databricks","labels":{"www.databricks.com":"www.databricks.com"},"per_host_all_langs":{"twitter.com":1,"www.databricks.com":4840,"www.facebook.com":1,"www.linkedin.com":1,"www.youtube.com":1},"langs":{"en":4840,"de":1,"es":1,"fr":1,"it":1},"sources":{"blog":4736,"home":107},"enriched":4835},"cols":["p","h","k","s","t","x","d","ev","g","f","cf","src"],"rows":[
+{"meta":{"generated":"2026-12-19","run":15,"total":4849,"live":4848,"hosts":["www.databricks.com","twitter.com","www.facebook.com","www.linkedin.com","www.youtube.com"],"profile":"databricks","name":"Databricks","root":"Databricks","labels":{"www.databricks.com":"www.databricks.com"},"per_host_all_langs":{"twitter.com":1,"www.databricks.com":4844,"www.facebook.com":1,"www.linkedin.com":1,"www.youtube.com":1},"langs":{"en":4844,"de":1,"es":1,"fr":1,"it":1},"sources":{"blog":4737,"home":107},"enriched":4839},"cols":["p","h","k","s","t","x","d","ev","g","f","cf","src"],"rows":[
 ["/",0,"home","(accueil)","www.databricks.com","","","","","2026-12-06","","home"],
 ["/500",0,"500","500","500","","","","","2026-12-06","","blog"],
 ["/500.html",0,"500.html","500.html","500","","","","","2026-12-06","","blog"],
@@ -1593,6 +1593,7 @@
 ["/blog/author/josh-bae",0,"blog","blog","Josh bae","","","","","2026-12-06","","blog"],
 ["/blog/author/josh-hartman",0,"blog","blog","Josh hartman","","","","","2026-12-06","","blog"],
 ["/blog/author/josh-howard",0,"blog","blog","Josh howard","","","","","2026-12-06","","blog"],
+["/blog/author/josh-joseph",0,"blog","blog","Josh joseph","","","","","2026-12-19","","blog"],
 ["/blog/author/josh-melton",0,"blog","blog","Josh melton","","","","","2026-12-06","","blog"],
 ["/blog/author/josh-rosen",0,"blog","blog","Josh rosen","","","","","2026-12-06","","blog"],
 ["/blog/author/josh-rosenberg",0,"blog","blog","Josh rosenberg","","","","","2026-12-06","","blog"],
@@ -2658,6 +2659,7 @@
 ["/blog/author/shiva-babu-rr",0,"blog","blog","Shiva babu rr","","","","","2026-12-06","","blog"],
 ["/blog/author/shiva-gurumurthy",0,"blog","blog","Shiva gurumurthy","","","","","2026-12-06","","blog"],
 ["/blog/author/shivakumar-govindaraju",0,"blog","blog","Shivakumar govindaraju","","","","","2026-12-06","","blog"],
+["/blog/author/shivam-dixit",0,"blog","blog","Shivam dixit","","","","","2026-12-19","","blog"],
 ["/blog/author/shivam-panicker",0,"blog","blog","Shivam panicker","","","","","2026-12-06","","blog"],
 ["/blog/author/shivansh-srivastava",0,"blog","blog","Shivansh srivastava","","","","","2026-12-06","","blog"],
 ["/blog/author/shivaram-venkataraman",0,"blog","blog","Shivaram venkataraman","","","","","2026-12-06","","blog"],
@@ -3439,6 +3441,7 @@
 ["/blog/databricks-databricks-kicking-journey-governance-unity-catalog",0,"blog","blog","Databricks databricks kicking journey governance unity catalog","","","","","2026-12-06","","blog"],
 ["/blog/databricks-databricks-scaling-database-reliability",0,"blog","blog","Databricks databricks scaling database reliability","","","","","2026-12-06","","blog"],
 ["/blog/databricks-databricks-transforming-sales-experience-using-genai-agents",0,"blog","blog","Databricks databricks transforming sales experience using genai agents","","","","agents","2026-12-06","","blog"],
+["/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms",0,"blog","blog","Databricks decisions api now generally available 28x faster and 10x cheaper frontier llms","","","","","2026-12-19","","blog"],
 ["/blog/databricks-document-intelligence-pushing-frontier-complex-document-extraction",0,"blog","blog","Databricks document intelligence pushing frontier complex document extraction","","","","","2026-12-06","","blog"],
 ["/blog/databricks-doubles-down-ai-products-opens-new-235000-square-foot-san-francisco-headquarters",0,"blog","blog","Databricks doubles down ai products opens new 235000 square foot san francisco headquarters","","","","","2026-12-06","","blog"],
 ["/blog/databricks-doubling-down-new-york-city-premier-ai-talent-hub",0,"blog","blog","Databricks doubling down new york city premier ai talent hub","","","","","2026-12-06","","blog"],
@@ -4554,6 +4557,7 @@
 ["/blog/upskill-yourself-and-your-teams-dataai-summit",0,"blog","blog","Upskill yourself and your teams dataai summit","","","","conférence","2026-12-06","","blog"],
 ["/blog/us-air-force-hackathon-how-large-language-models-will-revolutionize-usaf-flight-test",0,"blog","blog","Us air force hackathon how large language models will revolutionize usaf flight test","","","","modèles","2026-12-06","","blog"],
 ["/blog/using-aifunctions-your-data-warehouse-top-use-cases",0,"blog","blog","Using aifunctions your data warehouse top use cases","","","","","2026-12-06","","blog"],
+["/blog/using-lakebase-make-lakebase-more-reliable",0,"blog","blog","Using lakebase make lakebase more reliable","","","","","2026-12-19","","blog"],
 ["/blog/using-memalign-improve-evaluation-traditional-machine-learning-genie-code",0,"blog","blog","Using memalign improve evaluation traditional machine learning genie code","","","","code,évaluation","2026-12-06","","blog"],
 ["/blog/using-observability-data-prevent-incidents",0,"blog","blog","Using observability data prevent incidents","","","","","2026-12-06","","blog"],
 ["/blog/vector-search",0,"blog","blog","Vector search","","","","recherche-web","2026-12-06","","blog"],

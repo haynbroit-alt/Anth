@@ -1,6 +1,6 @@
 # Atlas Stability AI — index machine-lisible de tout ce qui existe publiquement chez Stability AI
 
-> Généré le 2026-12-18 — 276 URL (dont 276 en anglais) sur 7 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-19 — 276 URL (dont 276 en anglais) sur 7 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -12,10 +12,10 @@
 - [Guides — Stability AI](https://stability.ai/guides) — Reference Stable Diffusion prompt guides
 - [Stable Audio 3.0 Model Comparison: Large, Medium, and Small — Stability AI](https://stability.ai/guides/stable-audio-3-model-comparison-guide) — Stable Audio 3.0 includes four music and sound effects models. Compare Large, Medium, Small Music, and Small SFX to find the best fit for your use case.
 - [Stable Audio 3 Prompt Guide — Stability AI](https://stability.ai/guides/stable-audio-3-prompt-guide) — Stable Audio 3.0 is built for the iterative nature of audio production. So our models give you several different ways to work with audio.
-- [News & Updates — Stability AI](https://stability.ai/news-updates) — Discover the latest product announcements, company updates, and industry news with Stability AI.  We build the foundation to activate humanity’s potential.
-- [Introducing Stable Audio Signature Models: make an audio model yours — Stability AI](https://stability.ai/news-updates/introducing-stable-audio-signature-models) — Signature Models are here. Train Stable Audio 3 on your own music or sound effects, then blend models to discover new sounds.
 - [Stable Audio API implementation guide: how to start building — Stability AI](https://stability.ai/guides/stable-audio-api-implementation-guide) — A step-by-step guide to the Stable Audio API: setup, the Docs MCP, text-to-audio, audio-to-audio, inpainting, async polling, and Signature Model training.
 - [Stable Audio Signature Models: training best practices guide — Stability AI](https://stability.ai/guides/stable-audio-signature-models-training-best-practices-guide) — Use this guide to train Stable Audio Signature Models. Learn what audio to upload, which checkpoint to choose, and how to set strength and blend models.
+- [News & Updates — Stability AI](https://stability.ai/news-updates) — Discover the latest product announcements, company updates, and industry news with Stability AI.  We build the foundation to activate humanity’s potential.
+- [Introducing Stable Audio Signature Models: make an audio model yours — Stability AI](https://stability.ai/news-updates/introducing-stable-audio-signature-models) — Signature Models are here. Train Stable Audio 3 on your own music or sound effects, then blend models to discover new sounds.
 - [Explainers, FAQs & Industry Answers — Stability AI](https://stability.ai/explainers) — Get clear explainers on Stability AI's models, answers to frequently asked questions, and insights into industry queries, from Stable Audio 3.0 and beyond.
 - [How to use AI to generate song ideas with Stable Audio — Stability AI](https://stability.ai/explainers/how-to-use-ai-to-generate-song-ideas) — Use AI to generate song ideas. Stable Audio turns a written brief, a style reference, or a voice memo into instrumental takes you can audition in minutes.
 - [How to write songs with AI: a step-by-step guide — Stability AI](https://stability.ai/explainers/how-to-write-songs-with-ai) — AI can write the music, not the words. See how to use Stable Audio to sketch song ideas, build arrangements, and export stems, plus where lyrics come from.

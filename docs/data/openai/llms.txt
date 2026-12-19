@@ -1,75 +1,75 @@
 # Atlas OpenAI — index machine-lisible de tout ce qui existe publiquement chez OpenAI
 
-> Généré le 2026-12-18 — 3687 URL (dont 3664 en anglais) sur 18 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-19 — 3744 URL (dont 3721 en anglais) sur 18 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 - [OpenAI at AWS re:Invent](https://openai.com/events/aws-reinvent) — date inconnue — Meet OpenAI at AWS re:Invent. Explore event details, participating leaders, and request a meeting with our team.
 
-## openai.com (2470 pages en anglais)
+## openai.com (2529 pages en anglais)
 
 - [OpenAI brand guidelines](https://openai.com/brand) — Find official OpenAI, ChatGPT, and Codex logos, plus brand guidelines for product naming, model references, and describing your relationship with OpenAI.
-- [Long Lake ships specialized agents in a day with the Agents API](https://openai.com/business/customer-stories/long-lake-agents-api) — How Long Lake pairs its managed agents platform with the Codex harness to accelerate building frontier agents across its companies.
-- [How Meesho lets AI clear low-risk pull requests](https://openai.com/business/customer-stories/meesho-code-review-codex) — Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.
-- [Ollive AI keeps agents in check with the Decisions API and Codex](https://openai.com/business/customer-stories/ollive-ai-decisions-api) — Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.
-- [PerfectTed is making AI everyone’s advantage](https://openai.com/business/customer-stories/perfectted) — Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.
-- [Dots for Business: AI Agents for Ongoing Work](https://openai.com/business/dots) — Meet your dot. It learns your priorities, takes on ongoing tasks, and keeps making progress between conversations, giving you more time for what matters.
-- [Partners](https://openai.com/business/partners)
-- [Accenture](https://openai.com/business/partners/accenture) — Accenture helps the world’s leading enterprises reinvent by building their digital core and unleashing AI.
-- [Altimetrik](https://openai.com/business/partners/altimetrik) — Altimetrik is an AI engineering company helping enterprises build, govern, and scale AI with ALTi AIOS™.
-- [Artium](https://openai.com/business/partners/artium) — Build production grade custom AI agents that deliver real ROI and increase development velocity with Codex.
-- [Bain & Company](https://openai.com/business/partners/bain-and-company) — Bain & Company helps the world’s most ambitious change makers define the future and achieve results.
-- [Blend360](https://openai.com/business/partners/blend360) — Blend360 is a premier AI and data science services provider, helping organizations unlock growth.
-- [Cognizant](https://openai.com/business/partners/cognizant) — Cognizant helps organizations turn AI into business value through industry expertise and innovation.
-- [Distyl AI](https://openai.com/business/partners/distyl-ai) — Distyl captures how experts handle complex work and turns that judgment into production AI systems.
-- [Eliza](https://openai.com/business/partners/eliza) — An AI-native services firm embedding forward-deployed engineers to take enterprises from idea to production.
-- [EXL Service](https://openai.com/business/partners/exl-service) — EXL embeds OpenAI models into regulated insurance, banking, and healthcare workflows.
-- [Fellow Intelligence](https://openai.com/business/partners/fellow-intelligence) — Practical AI, built for real-world impact. Helping teams learn, build responsibly, and turn AI into advantage.
-- [Fractal](https://openai.com/business/partners/fractal) — Enterprise AI partner helping global organizations build and scale generative AI applications.
-- [Nablon AI](https://openai.com/business/partners/nablon-ai) — Nablon AI runs complex Fortune 500 workflows as one operating system, combining models with domain context.
-- [Rosetree Solutions](https://openai.com/business/partners/rosetree-solutions) — Enterprise AI delivered by forward-deployed engineers: workforce productivity, Codex, and AI agents.
-- [Sia](https://openai.com/business/partners/sia) — Sia is an AI-first consulting firm operating across 20 countries, blending strategy, AI, and consulting.
-- [Slalom](https://openai.com/business/partners/slalom) — Slalom is an OpenAI services partner helping organizations accelerate AI transformation with AI solutions.
-- [Thinking Machines Data Science](https://openai.com/business/partners/thinking-machines-data-science) — Thinking Machines helps organizations to design and deploy AI apps and workflows.
-- [Tredence](https://openai.com/business/partners/tredence) — Tredence is the world's leading data and AI services company, helping enterprises drive AI adoption.
-- [Intuit Mailchimp plugin for ChatGPT](https://openai.com/business/plugins/mailchimp) — Create marketing campaigns
-- [MailerLite plugin for ChatGPT](https://openai.com/business/plugins/mailerlite) — Manage email marketing
-- [Malwarebytes plugin for ChatGPT](https://openai.com/business/plugins/malwarebytes) — Verify links, domains, phones.
-- [Manatal plugin for ChatGPT](https://openai.com/business/plugins/manatal) — Manage your recruiting process
-- [Manus plugin for ChatGPT](https://openai.com/business/plugins/manus) — Create slides, websites, video
-- [Massive plugin for ChatGPT](https://openai.com/business/plugins/massive) — Real-time stocks data and more
-- [Mercury plugin for ChatGPT](https://openai.com/business/plugins/mercury) — Understand & manage your money banking, cash-flow, finance, mercury, spend, invoicing
-- [Mermaid Chart plugin for ChatGPT](https://openai.com/business/plugins/mermaid-chart) — Create, edit, and fix diagrams
-- [Metabase plugin for ChatGPT](https://openai.com/business/plugins/metabase) — Query and explore your Metabase data
-- [Metaview plugin for ChatGPT](https://openai.com/business/plugins/metaview) — Analyze interview data
-- [Meticulate plugin for ChatGPT](https://openai.com/business/plugins/meticulate) — Manage prospecting
-- [Metricool plugin for ChatGPT](https://openai.com/business/plugins/metricool) — Analyze and schedule posts
-- [Azure Cosmos DB plugin for ChatGPT](https://openai.com/business/plugins/microsoft-azure-cosmosdb) — Azure Cosmos DB plugin azure, cosmosdb, cosmos-db, nosql, database, vector-search, agent-skills
-- [Microsoft Dataverse plugin for ChatGPT](https://openai.com/business/plugins/microsoft-dataverse) — Build and manage Dataverse dataverse, mcp, power-platform, dynamics-365, microsoft
-- [Outlook Calendar plugin for ChatGPT](https://openai.com/business/plugins/microsoft-outlook-calendar) — Look up events and availability outlook-calendar, outlook, calendar, microsoft, microsoft 365, office 365, exchange, events, meetings, availability, scheduling, teams, daily-brief,
-- [Outlook Email plugin for ChatGPT](https://openai.com/business/plugins/microsoft-outlook-email) — Search and reference your Outlook email outlook-email, outlook, email, microsoft, microsoft 365, office 365, exchange, mail, inbox
-- [Microsoft Power BI plugin for ChatGPT](https://openai.com/business/plugins/microsoft-power-bi) — Explore and author analytics in your browser microsoft power bi, powerbi, browser, business intelligence, reports, dashboards, visuals, semantic models
-- [SharePoint plugin for ChatGPT](https://openai.com/business/plugins/microsoft-sharepoint) — Search and pull from shared sites and OneDrive sharepoint, documents, microsoft, microsoft 365, office 365, onedrive, files, intranet, collaboration
-- [Teams plugin for ChatGPT](https://openai.com/business/plugins/microsoft-teams) — Look up chats and messages teams, microsoft teams, chat, microsoft, microsoft 365, office 365, meetings, messages, channels, video conferencing
-- [Midpage Legal Research: US Law plugin for ChatGPT](https://openai.com/business/plugins/midpage) — Case law, statutes, regulation legal research, case law, court opinions, statutes, regulations, court dockets, litigation
-- [Miro plugin for ChatGPT](https://openai.com/business/plugins/miro) — Visualize and structure ideas
-- [Mixpanel plugin for ChatGPT](https://openai.com/business/plugins/mixpanel) — Query and analyze Mixpanel
-- [Mixpanel Headless plugin for ChatGPT](https://openai.com/business/plugins/mixpanel-headless) — Analyze Mixpanel data with Python
-- [Mobbin plugin for ChatGPT](https://openai.com/business/plugins/mobbin) — Real-world UI references mobbin, design, mcp, ui, ux
-- [monday.com plugin for ChatGPT](https://openai.com/business/plugins/monday-com) — Manage work in monday.com
-- [monday CRM plugin for ChatGPT](https://openai.com/business/plugins/monday-crm) — Sales pipeline workflows monday-crm, crm, sales, sales-pipeline, deals, leads, contacts, forecast, morning-briefing, board-diagnosis, data-hygiene, my-focus, update-crm, event-subs
-- [MongoDB Atlas plugin for ChatGPT](https://openai.com/business/plugins/mongodb) — Connect to MongoDB Atlas
-- [Morningstar plugin for ChatGPT](https://openai.com/business/plugins/morningstar) — Investment and market insights
-- [MotherDuck plugin for ChatGPT](https://openai.com/business/plugins/motherduck) — Get answers from your data
-- [Muninx plugin for ChatGPT](https://openai.com/business/plugins/muninx) — Manage support tickets
-- [Namecheap plugin for ChatGPT](https://openai.com/business/plugins/namecheap) — Search domains & pricing
-- [Neon plugin for ChatGPT](https://openai.com/business/plugins/neon) — Manage your Neon backend neon, lakebase, postgres, serverless, database, mcp
-- [NetDocuments plugin for ChatGPT](https://openai.com/business/plugins/netdocuments) — Search and retrieve documents
-- [Netlify plugin for ChatGPT](https://openai.com/business/plugins/netlify) — Build and deploy on Netlify netlify, deploy, serverless, functions, edge-functions, blobs, database, image-cdn, forms, mcp
-- [NGS Analysis Workbench plugin for ChatGPT](https://openai.com/business/plugins/ngs-analysis-workbench) — Analyze sequencing data ngs, sequencing, bioinformatics, fastq, rnaseq, scrnaseq, pipeline-routing, snakemake, nextflow, nf-core
-- [Nooks plugin for ChatGPT](https://openai.com/business/plugins/nooks) — AI Agents for Revenue Teams sales, revenue, crm, sequences, coaching
+- [Enterprise Signals](https://openai.com/business/learn/download-enterprise-signals) — Download OpenAI’s Enterprise Signals report to explore AI adoption, the shift to agentic work, and how leading firms use AI across roles, industries, and regions.
+- [Get access to OpenAI on AWS](https://openai.com/business/learn/gartner-2026-agentic-coding-leader) — Access OpenAI models, Codex, and Bedrock Managed Agents directly on AWS with native security, billing, and workflows. Build and scale intelligent agents and applications on the trusted infrastructure your business already uses.
+- [Plugins](https://openai.com/business/plugins)
+- [Framer plugin for ChatGPT](https://openai.com/business/plugins/framer) — Design and publish websites framer, website, design, cms, no-code, mcp
+- [Meltwater plugin for ChatGPT](https://openai.com/business/plugins/meltwater) — Intelligence you can act on
+- [Zendesk Plugin for ChatGPT](https://openai.com/business/plugins/zendesk) — Connect to Zendesk via OpenAI zendesk, mcp, customer support, support tickets, zendesk guide, zendesk bridge, zendesk talk, zendesk chat, zendesk omnichannel routing, zendesk for e
+- [Pricing](https://openai.com/business/pricing)
+- [Public Policy](https://openai.com/company/public-policy) — Learn how OpenAI approaches AI policy and governance, from safety and education to workforce transition, infrastructure, and public engagement.
+- [Advancing computer-use agents for healthcare teams](https://openai.com/index/advancing-computer-use-for-healthcare-teams)
+- [Advancing the price-performance frontier with GPT-5.6](https://openai.com/index/advancing-the-price-performance-frontier-with-gpt-5-6) — Explore lower GPT‑5.6 pricing for Luna and Terra—and how OpenAI’s more efficient models help enterprises deploy AI workflows at scale.
+- [Better prompt caching for GPT-6](https://openai.com/index/better-prompt-caching-for-gpt-6) — Learn how GPT-6 improves prompt caching with higher cache hit rates, new diagnostics, explicit breakpoints, and controls that reduce latency and costs.
+- [Bringing dots to more people in chatgpt](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt)
+- [Chatgpt](https://openai.com/index/chatgpt)
+- [ChatGPT Ads expands to 26 new countries as over 100,000 advertisers have used the platform](https://openai.com/index/chatgpt-ads-expands-26-new-countries) — From local businesses to global brands, more advertisers can now reach people as they explore, compare and decide what to buy in ChatGPT.
+- [ChatGPT Ads expands to Southeast Asia and Taiwan](https://openai.com/index/chatgpt-ads-expands-southeast-asia-taiwan) — ChatGPT Ads is expanding to Southeast Asia and Taiwan, giving eligible businesses new ways to reach people across more than 60 countries.
+- [ChatGPT can now see, hear, and speak](https://openai.com/index/chatgpt-can-now-see-hear-and-speak) — We are beginning to roll out new voice and image capabilities in ChatGPT. They offer a new, more intuitive type of interface by allowing you to have a voice conversation or show ChatGPT what you’re talking about.
+- [ChatGPT Enterprise now available in AWS Marketplace](https://openai.com/index/chatgpt-enterprise-aws-marketplace) — ChatGPT Enterprise is now available through AWS Marketplace, helping organizations simplify procurement through existing AWS purchasing and billing relationships.
+- [A free version of ChatGPT built for teachers](https://openai.com/index/chatgpt-for-teachers) — ChatGPT for Teachers is a secure workspace with education‑grade privacy and admin controls. Free for verified U.S. K–12 educators through June 2027.
+- [Chatgpt for your most ambitious work](https://openai.com/index/chatgpt-for-your-most-ambitious-work)
+- [Patch the Planet: global response coordination as agents uncover critical vulnerabilities](https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities) — Patch the Planet connects security researchers, maintainers, and incident responders to help address critical vulnerabilities across open source.
+- [Daybreak Red is now available in AWS GovCloud (US-East)](https://openai.com/index/daybreak-red-aws-govcloud) — Daybreak Red brings GPT-5.6 Cyber to approved customers in AWS GovCloud (US-East) through Amazon Bedrock for authorized cybersecurity work.
+- [Build more responsive apps with the Decisions API](https://openai.com/index/decisions-api) — Fast, focused, low-cost decisions for any application.
+- [Devday 2026 recap](https://openai.com/index/devday-2026-recap)
+- [Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming) — OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.
+- [Enterprise ai in 2027](https://openai.com/index/enterprise-ai-in-2027)
+- [A milestone in expanding access to AI](https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads) — ChatGPT Ads reaches $1 billion in annualized revenue run rate and expands globally, supporting broader access to AI through free and affordable options.
+- [Global post election report](https://openai.com/index/global-post-election-report)
+- [Gpt 5 6](https://openai.com/index/gpt-5-6)
+- [Gpt 6 astra](https://openai.com/index/gpt-6-astra)
+- [Gpt 6 astra next generation work](https://openai.com/index/gpt-6-astra-next-generation-work)
+- [Gpt 6 for everyone](https://openai.com/index/gpt-6-for-everyone)
+- [How chatgpt adoption has expanded](https://openai.com/index/how-chatgpt-adoption-has-expanded)
+- [How to connect AI usage to business value](https://openai.com/index/how-to-connect-ai-usage-to-business-value) — Learn how ChatGPT Work and Codex analytics help teams understand AI usage and spend, identify training needs, and connect adoption to business outcomes.
+- [Introducing Businesses in ChatGPT](https://openai.com/index/introducing-businesses-chatgpt) — Manage your business information, get insights about how your business shows up, and turn interest into action in ChatGPT.
+- [Introducing chatgpt financial services](https://openai.com/index/introducing-chatgpt-financial-services)
+- [Introducing ChatGPT for Sales](https://openai.com/index/introducing-chatgpt-for-sales) — Explore the new Sales plugin and 30+ new and expanded partner plugins in ChatGPT to research prospects, prepare pitches, update your CRM, and move deals forward.
+- [Introducing chatgpt images 2 0](https://openai.com/index/introducing-chatgpt-images-2-0)
+- [Introducing ChatGPT search](https://openai.com/index/introducing-chatgpt-search) — Get fast, timely answers with links to relevant web sources
+- [Introducing ChatGPT Wallet](https://openai.com/index/introducing-chatgpt-wallet) — Introducing ChatGPT Wallet, a secure way for agents in ChatGPT Work, Codex, and dots to complete purchases with user approval and existing card protections.
+- [Work smarter with your company knowledge in ChatGPT](https://openai.com/index/introducing-company-knowledge) — Company knowledge brings context from your apps into ChatGPT for answers specific to your business, with clear citations, security, privacy, and admin controls. Available now for Business, Enterprise, and Edu users.
+- [Introducing dots](https://openai.com/index/introducing-dots) — Dots by OpenAI are proactive assistants that can keep working across complex projects and everyday tasks. Learn how dots help you stay in control while work moves forward.
+- [Introducing gpt 4 5](https://openai.com/index/introducing-gpt-4-5)
+- [Introducing gpt 6 cyber](https://openai.com/index/introducing-gpt-6-cyber)
+- [Introducing gpt 6 sol and luna](https://openai.com/index/introducing-gpt-6-sol-and-luna)
+- [Introducing gpt live](https://openai.com/index/introducing-gpt-live)
+- [Introducing gpt live 1 in the api](https://openai.com/index/introducing-gpt-live-1-in-the-api)
+- [Introducing gpt-realtime and Realtime API updates for production voice agents](https://openai.com/index/introducing-gpt-realtime) — We’re releasing a more advanced speech-to-speech model and new API capabilities including MCP server support, image input, and SIP phone calling support.
+- [Introducing Images 2.6](https://openai.com/index/introducing-images-2-6) — Images 2.6 brings faster image generation, GIF creation, more precise editing, and new API controls across ChatGPT, Codex, and the API.
+- [Introducing OpenAI for Nonprofits](https://openai.com/index/introducing-openai-for-nonprofits) — We’re launching a new initiative to enhance the accessibility of our tools for nonprofit organizations, including discounted rates for ChatGPT Team and Enterprise.
+- [Introducing OpenAI Frontier](https://openai.com/index/introducing-openai-frontier) — OpenAI Frontier is an enterprise platform for building, deploying, and managing AI agents with shared context, onboarding, permissions, and governance.
+- [Introducing the OpenAI Partner Network](https://openai.com/index/introducing-openai-partner-network) — OpenAI launches the Partner Network, investing $150M to help global partners accelerate enterprise AI adoption, deployment, and transformation.
+- [Introducing OpenAI Presence](https://openai.com/index/introducing-openai-presence) — Introducing OpenAI Presence, a proven enterprise AI agent platform that helps organizations deploy trusted voice and chat agents for customer and internal workflows.
+- [Introducing next-generation audio models in the API](https://openai.com/index/introducing-our-next-generation-audio-models) — For the first time, developers can also instruct the text-to-speech model to speak in a specific way—for example, “talk like a sympathetic customer service agent”—unlocking a new level of customization for voice agents.
+- [Introducing parental controls](https://openai.com/index/introducing-parental-controls) — We’re rolling out parental controls and a new parent resource page to help families guide how ChatGPT works in their homes.
+- [Introducing Prism](https://openai.com/index/introducing-prism) — Prism is a free LaTeX-native workspace with GPT-5.2 built in, helping researchers write, collaborate, and reason in one place.
+- [Introducing the Agents API](https://openai.com/index/introducing-the-agents-api) — Build and launch cloud agents with the Agents API, a managed service powered by the Codex harness for orchestration, long-running sessions, and tool use.
+- [Introducing the Codex app](https://openai.com/index/introducing-the-codex-app) — Introducing the Codex app for macOS—a command center for AI coding and software development with multiple agents, parallel workflows, and long-running tasks.
+- [Introducing the rosalind academic plan](https://openai.com/index/introducing-the-rosalind-academic-plan)
+- [Introducing upgrades to codex](https://openai.com/index/introducing-upgrades-to-codex)
 
-## developers.openai.com (573 pages en anglais)
+## developers.openai.com (572 pages en anglais)
 
 - [OpenAI Developers](https://developers.openai.com/) — Docs and resources to help you build with, for, and on OpenAI.
 - [Ads | OpenAI Developers](https://developers.openai.com/ads) — Programmatically create and track performance of ChatGPT Ads
@@ -123,6 +123,7 @@
 - [Events](https://developers.openai.com/api/docs/guides/agents-api/sessions/events)
 - [Manage sessions | OpenAI API](https://developers.openai.com/api/docs/guides/agents-api/sessions/manage)
 - [Memory and history](https://developers.openai.com/api/docs/guides/agents-api/sessions/memory-and-history)
+- [Outcomes](https://developers.openai.com/api/docs/guides/agents-api/sessions/outcomes)
 - [Session webhooks | OpenAI API](https://developers.openai.com/api/docs/guides/agents-api/sessions/webhooks)
 - [Computer use](https://developers.openai.com/api/docs/guides/agents-api/tools/computer-use)
 - [Functions | OpenAI API](https://developers.openai.com/api/docs/guides/agents-api/tools/functions) — Define functions, handle pending calls, and return results.
@@ -130,7 +131,6 @@
 - [Plugins](https://developers.openai.com/api/docs/guides/agents-api/tools/plugins)
 - [Vaults](https://developers.openai.com/api/docs/guides/agents-api/tools/vaults)
 - [Web search | OpenAI API](https://developers.openai.com/api/docs/guides/agents-api/tools/web-search) — Use OpenAI's built-in web search to find information.
-- [Tracing | OpenAI API](https://developers.openai.com/api/docs/guides/agents-api/tracing) — Inspect agent activity in the dashboard and export session traces as OTLP JSON.
 
 ## platform.openai.com (3 pages en anglais)
 
@@ -138,7 +138,7 @@
 - [OpenAI Platform](https://platform.openai.com/login)
 - [OpenAI Platform](https://platform.openai.com/tokenizer)
 
-## cookbook.openai.com (582 pages en anglais)
+## cookbook.openai.com (581 pages en anglais)
 
 - [Cookbook](https://cookbook.openai.com/) — Cookbooks to help you build with OpenAI models.
 - [Ads](https://cookbook.openai.com/ads)
@@ -192,6 +192,7 @@
 - [Events](https://cookbook.openai.com/api/docs/guides/agents-api/sessions/events)
 - [Manage](https://cookbook.openai.com/api/docs/guides/agents-api/sessions/manage)
 - [Memory and history](https://cookbook.openai.com/api/docs/guides/agents-api/sessions/memory-and-history)
+- [Outcomes](https://cookbook.openai.com/api/docs/guides/agents-api/sessions/outcomes)
 - [Webhooks](https://cookbook.openai.com/api/docs/guides/agents-api/sessions/webhooks)
 - [Computer use](https://cookbook.openai.com/api/docs/guides/agents-api/tools/computer-use)
 - [Functions](https://cookbook.openai.com/api/docs/guides/agents-api/tools/functions)
@@ -199,7 +200,6 @@
 - [Plugins](https://cookbook.openai.com/api/docs/guides/agents-api/tools/plugins)
 - [Vaults](https://cookbook.openai.com/api/docs/guides/agents-api/tools/vaults)
 - [Web search](https://cookbook.openai.com/api/docs/guides/agents-api/tools/web-search)
-- [Tracing](https://cookbook.openai.com/api/docs/guides/agents-api/tracing)
 
 ## help.openai.com (15 pages en anglais)
 

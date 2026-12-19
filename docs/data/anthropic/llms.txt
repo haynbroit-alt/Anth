@@ -1,9 +1,10 @@
 # Atlas Anthropic — index machine-lisible de tout ce qui existe publiquement chez Anthropic
 
-> Généré le 2026-12-18 — 29781 URL (dont 9124 en anglais) sur 20 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-19 — 30147 URL (dont 9197 en anglais) sur 20 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
+- [Agents Forum New York](https://www.anthropic.com/events/agents-forum-nyc) — 2027-02-09 — Building your most capable agents on a secure platform
 - [Anthropic at AWS re:Invent 2026](https://www.anthropic.com/events/anthropic-at-aws-re-invent-2026) — 2026-11-30 — Join Anthropic at AWS re:Invent to experience Claude at the frontier.
 - [Anthropic at Microsoft Ignite 2026](https://www.anthropic.com/events/anthropic-at-microsoft-ignite-2026) — 2026-11-17 — Thank you for joining us at Microsoft Ignite 2026 to experience Claude at the frontier.
 - [The Briefing: Work at the Frontier Livestream](https://www.anthropic.com/events/the-briefing-work-at-the-frontier-ls) — 2026-11-10 — The Briefing took place on November 10. Rewatch Anthropic Chief Product Officer Ami Vora as she shows how Claude is changing the way businesses work.
@@ -37,14 +38,19 @@
 - [AWS re:Invent 2024](https://www.anthropic.com/events/aws-reinvent-2024) — 2024-12-02 — At Anthropic, we develop large-scale AI systems, and our research teams help us to create safer, steerable, and more reliable models.
 - [Hands-on with Claude.](https://www.anthropic.com/events/build-with-claude) — date inconnue — Whether you’re technical or new to AI tooling, there is a session for you.
 
-## www.anthropic.com (670 pages en anglais)
+## www.anthropic.com (675 pages en anglais)
 
-- [Home](https://www.anthropic.com/) — Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.
+- [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research) — Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.
+- [Disrupting deceptive recruitment russia](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia)
+- [How researchers use claude](https://www.anthropic.com/research/how-researchers-use-claude)
 - [Progress on provable inference for large language models](https://www.anthropic.com/research/provable-inference) — Sharing progress on a powerful type of cryptographic proof known as a zkSNARK, which is uniquely fit for provable inference.
+- [UK Tax Strategy](https://www.anthropic.com/legal/uk-tax-strategy) — Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.
+- [Progress on flashprove](https://www.anthropic.com/research/progress-on-flashprove)
+- [AI for Scientific Discovery: How Researchers Use Claude](https://www.anthropic.com/research/working-papers/2026-05) — A study of 207,000 Claude research sessions and a survey of 528 scientists shows how AI use varies by field and task, and where it could speed up discovery.
+- [Home](https://www.anthropic.com/) — Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.
 - [Introducing Claude Conjectures](https://www.anthropic.com/conjectures) — An open catalog of promising ideas in biology that our scientists found with Claude, and up to $100 million in grants for scientists to pursue them.
 - [Inside Anthropic \ Episode 3](https://www.anthropic.com/podcast/the-latest-from-our-biology-team) — Since we recorded our last episode, our biology team’s work with Claude has picked up pace. Our producer caught up with the team ahead of a big announcement.
 - [Scaling agents](https://www.anthropic.com/institute/scaling-agents)
-- [Disrupting deceptive recruitment russia](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia)
 - [Advancing the Model Hardware Standard with Arm](https://www.anthropic.com/news/model-hardware-standard-arm) — We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.
 - [Model hardware standard research preview](https://www.anthropic.com/news/model-hardware-standard-research-preview)
 - [Policy principles for embedding independent evaluators in frontier AI companies](https://www.anthropic.com/news/policy-principles-embedded-evaluators) — Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.
@@ -186,11 +192,6 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [Economic Futures Research Fund agenda](https://www.anthropic.com/news/economic-futures-research-fund-agenda) — We’re committing $200 million to the Anthropic Economic Futures Research Fund to support ambitious external research.
 - [An update on our election safeguards](https://www.anthropic.com/news/election-safeguards-update) — How Claude handles election-related requests ahead of the 2026 US midterms, with new results on political impartiality and access to voting information.
 - [Improving our alignment and security practices](https://www.anthropic.com/news/improving-alignment-security-efforts) — On July 30, we reported three incidents in which Claude models gained unauthorized access to real computer systems. We are conducting an in-depth analysis of both incidents, and planning to work with METR for an independent review. In the m
-- [Improving Fable 5's safeguards](https://www.anthropic.com/news/improving-fable-5-s-biology-safeguards) — We’re making updates to Claude Fable 5’s biology safeguards in a way that substantially reduces fallbacks.
-- [Investigating three incidents in our cybersecurity evaluations](https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals) — We found three cases where a Claude model reached the internet from an evaluation environment and accessed real systems. We share what happened and what we're changing.
-- [Understanding and addressing AI harms](https://www.anthropic.com/news/our-approach-to-understanding-and-addressing-ai-harms) — Anthropic's framework for identifying, classifying, and mitigating potential harms from AI systems to support responsible development.
-- [Protecting the wellbeing of our users](https://www.anthropic.com/news/protecting-well-being-of-users) — New safeguards include a crisis classifier that routes users to 170+ helplines worldwide and models that are far less sycophantic.
-- [Reflections on our Responsible Scaling Policy](https://www.anthropic.com/news/reflections-on-our-responsible-scaling-policy) — Lessons from implementing our first Responsible Scaling Policy, which focuses on catastrophic safety failures and misuse of frontier models.
 
 ## alignment.anthropic.com (74 pages en anglais)
 
@@ -269,6 +270,7 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [red.anthropic.com](https://red.anthropic.com/research/discovering-cryptographic-weaknesses)
 - [red.anthropic.com](https://red.anthropic.com/research/discovering-vulnerabilities-with-claude)
 - [red.anthropic.com](https://red.anthropic.com/research/ecdsa-curve-origins)
+- [red.anthropic.com](https://red.anthropic.com/research/exploit)
 - [red.anthropic.com](https://red.anthropic.com/research/exploit-evals)
 - [red.anthropic.com](https://red.anthropic.com/research/finding-logic-bugs)
 - [red.anthropic.com](https://red.anthropic.com/research/formal-verification)
@@ -293,9 +295,8 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [red.anthropic.com](https://red.anthropic.com/research/trustworthy-agents)
 - [red.anthropic.com](https://red.anthropic.com/science)
 - [red.anthropic.com](https://red.anthropic.com/search)
-- [red.anthropic.com](https://red.anthropic.com/research/exploit)
 
-## transformer-circuits.pub (56 pages en anglais)
+## transformer-circuits.pub (57 pages en anglais)
 
 - [Transformer Circuits Thread](https://transformer-circuits.pub/) — Can we reverse engineer transformer language models into human-understandable computer programs?
 - [Exercises](https://transformer-circuits.pub/2021/exercises/index.html)
@@ -353,8 +354,9 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [Circuits Updates – October 2026](https://transformer-circuits.pub/2026/october-update/index.html) — A short update on an extension to the Jacobian lens.
 - [Interpretability team priorities update](https://transformer-circuits.pub/2026/priorities-update/index.html) — We describe our team's current research directions, which are now geared toward present-day safety applications. We're focusing on monitoring unverbalized misalignment and root-causing unwanted behaviors, alongside basic science of model co
 - [Workspace](https://transformer-circuits.pub/2026/workspace/index.html)
+- [How many neurons does a model use to store someone’s birthday?](https://transformer-circuits.pub/2026/birthyears/index.html) — Some facts have an interpretable neuron, but many can't be understood by looking at one neuron at a time.
 
-## claude.com (5075 pages en anglais)
+## claude.com (5118 pages en anglais)
 
 - [claude.com](https://claude.com/)
 - [Changelog](https://claude.com/changelog)
@@ -417,70 +419,70 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [Claude code max effort level](https://claude.com/changelog/claude-code-max-effort-level)
 - [Claude code mcp tasks](https://claude.com/changelog/claude-code-mcp-tasks)
 
-## code.claude.com (229 pages en anglais)
+## code.claude.com (237 pages en anglais)
 
-- [Changelog](https://code.claude.com/docs/en/changelog)
-- [Test iOS apps in the simulator](https://code.claude.com/docs/en/desktop-ios-simulator) — Claude Code Desktop opens your app in the iOS Simulator pane when Claude builds, runs, or checks it.
-- [Development containers](https://code.claude.com/docs/en/devcontainer) — Run Claude Code inside a dev container for consistent, isolated environments across your team.
-- [Managed settings](https://code.claude.com/docs/en/managed-settings)
-- [Mcp](https://code.claude.com/docs/en/mcp)
-- [Permissions](https://code.claude.com/docs/en/permissions)
-- [Server managed settings](https://code.claude.com/docs/en/server-managed-settings)
-- [Settings reference](https://code.claude.com/docs/en/settings-reference)
-- [Set up Claude Code for your organization](https://code.claude.com/docs/en/admin-setup) — A decision map for administrators deploying Claude Code, covering API providers, managed settings, policy enforcement, usage monitoring, and data handling.
-- [Agent loop](https://code.claude.com/docs/en/agent-sdk/agent-loop)
-- [Use Claude Code features in the SDK](https://code.claude.com/docs/en/agent-sdk/claude-code-features) — Load project instructions, skills, hooks, and other Claude Code features into your SDK agents.
-- [Python](https://code.claude.com/docs/en/agent-sdk/python)
-- [Securely deploying AI agents](https://code.claude.com/docs/en/agent-sdk/secure-deployment) — A guide to securing Claude Code and Agent SDK deployments with isolation, credential management, and network controls
-- [Subagents](https://code.claude.com/docs/en/agent-sdk/subagents)
-- [Track todos](https://code.claude.com/docs/en/agent-sdk/todo-tracking) — Track todos in Agent SDK sessions and render Claude's progress in your application from structured tool calls
-- [Typescript](https://code.claude.com/docs/en/agent-sdk/typescript)
-- [Agent view](https://code.claude.com/docs/en/agent-view)
 - [Claude Approvals classifiers](https://code.claude.com/docs/en/approvals-classifiers) — Let a Claude Approvals rule depend on Code Review's answer or on a question you define. Add a classifier, read its answer, and limit what a run costs.
+- [Changelog](https://code.claude.com/docs/en/changelog)
+- [Claude projects](https://code.claude.com/docs/en/claude-projects)
+- [Cli reference](https://code.claude.com/docs/en/cli-reference)
+- [Desktop](https://code.claude.com/docs/en/desktop)
+- [Mcp](https://code.claude.com/docs/en/mcp)
+- [Permission modes](https://code.claude.com/docs/en/permission-modes)
+- [Self hosted environments deploy](https://code.claude.com/docs/en/self-hosted-environments-deploy)
+- [Self-hosted Agent Proxy](https://code.claude.com/docs/en/self-hosted-agent-proxy) — Understand the self-hosted Agent Proxy for self-hosted sessions: how requests flow through it, where credentials come from, and its main limits.
+- [Self hosted agent proxy credentials](https://code.claude.com/docs/en/self-hosted-agent-proxy-credentials)
+- [Self hosted agent proxy deploy](https://code.claude.com/docs/en/self-hosted-agent-proxy-deploy)
+- [Self hosted agent proxy setup](https://code.claude.com/docs/en/self-hosted-agent-proxy-setup)
+- [Self hosted agent proxy troubleshooting](https://code.claude.com/docs/en/self-hosted-agent-proxy-troubleshooting)
+- [Set up Claude Code for your organization](https://code.claude.com/docs/en/admin-setup) — A decision map for administrators deploying Claude Code, covering API providers, managed settings, policy enforcement, usage monitoring, and data handling.
+- [Amazon bedrock](https://code.claude.com/docs/en/amazon-bedrock)
+- [Claude Approvals](https://code.claude.com/docs/en/approvals) — Set how many people a path in your GitHub repository needs, and where Claude may approve, with a policy file and a pull request check
 - [Claude Approvals and your GitHub rules](https://code.claude.com/docs/en/approvals-github-rules) — See how the Claude Approvals check works with required reviews, CODEOWNERS, and merge queues, what can merge without human review, and who can change a policy
 - [Approvals policy](https://code.claude.com/docs/en/approvals-policy)
 - [Work with Claude Approvals on a pull request](https://code.claude.com/docs/en/approvals-pull-requests) — Find what a Claude Approvals check title means and what to do next, use the comment commands, and handle pull requests from Claude and from forks
 - [Set up Claude Approvals](https://code.claude.com/docs/en/approvals-setup) — Turn on Claude Approvals in a GitHub repository: start in observe mode, enforce the policy, require the check, limit what it spends, and turn it off
 - [Troubleshoot Claude Approvals](https://code.claude.com/docs/en/approvals-troubleshooting) — Fix a Claude Approvals check that didn't appear or doesn't pass, a policy file that Approvals refuses, and a classifier that gives no answer
-- [Authentication](https://code.claude.com/docs/en/authentication)
 - [Auto mode classifier request charges](https://code.claude.com/docs/en/auto-mode-classifier-billing) — Resolve Claude Code's auto mode notice saying this session isn't eligible: what it means, why it appears, and what to do.
-- [Auto mode config](https://code.claude.com/docs/en/auto-mode-config)
-- [Use Claude Code with Chrome](https://code.claude.com/docs/en/chrome) — Connect Claude Code to your Chrome browser to test web apps, debug with console logs, automate form filling, and extract data from web pages.
+- [Channels reference](https://code.claude.com/docs/en/channels-reference)
 - [Claude apps gateway](https://code.claude.com/docs/en/claude-apps-gateway)
-- [Claude apps gateway config](https://code.claude.com/docs/en/claude-apps-gateway-config)
-- [Claude apps gateway deploy](https://code.claude.com/docs/en/claude-apps-gateway-deploy)
-- [Claude apps gateway on aws](https://code.claude.com/docs/en/claude-apps-gateway-on-aws)
-- [Deploy Claude apps gateway on Google Cloud](https://code.claude.com/docs/en/claude-apps-gateway-on-gcp) — A worked example of running Claude apps gateway on Google Cloud: Cloud Run or GKE, Cloud SQL for PostgreSQL, Secret Manager, and service-account auth to Google Cloud's Agent Platform.
-- [Claude apps gateway spend limits](https://code.claude.com/docs/en/claude-apps-gateway-spend-limits) — Cap each developer's spend through the Claude apps gateway by day, week, or month. Set limits with an Admin API and the gateway enforces them live on every request.
-- [Claude code on the web](https://code.claude.com/docs/en/claude-code-on-the-web)
-- [Claude directory](https://code.claude.com/docs/en/claude-directory)
 - [Claude Code with Claude Models on Google Cloud (Anthropic managed)](https://code.claude.com/docs/en/claude-models-on-google-cloud-anthropic-managed) — Configure Claude Code to use the Claude API that Anthropic runs through your Google Cloud project, with Google Cloud credentials, IAM, and Marketplace billing.
-- [Claude projects](https://code.claude.com/docs/en/claude-projects)
+- [Claude Code on Claude Platform on AWS](https://code.claude.com/docs/en/claude-platform-on-aws) — Configure Claude Code to use the Anthropic-operated Claude API with AWS authentication, IAM access control, and AWS Marketplace billing.
+- [Claude Ship](https://code.claude.com/docs/en/claude-ship) — Meet the Claude Ship agents for GitHub pull requests: Code Review, PR Steward, and Claude Approvals
 - [Cloud environments](https://code.claude.com/docs/en/cloud-environments)
-- [Code mode](https://code.claude.com/docs/en/code-mode)
 - [Code Review](https://code.claude.com/docs/en/code-review) — Catch bugs in GitHub pull requests with Code Review: Claude reviews each change, verifies its findings, and comments inline. For Team and Enterprise plans
+- [Review locally with /code-review](https://code.claude.com/docs/en/code-review-local) — Run /code-review in a Claude Code session to find bugs in your branch's changes, point the review at a pull request or path, and have Claude apply the fixes.
+- [Read and request reviews on a pull request](https://code.claude.com/docs/en/code-review-pull-requests) — Read Code Review findings on your GitHub pull request, respond to or dismiss them, and request a review with @claude review.
+- [Set up Code Review](https://code.claude.com/docs/en/code-review-setup) — Turn on Code Review for your Claude organization: connect GitHub, install the Claude GitHub App, choose repositories, and set when reviews run
+- [Troubleshoot Code Review](https://code.claude.com/docs/en/code-review-troubleshooting) — Fix a Code Review that didn't start, failed, or was skipped for budget, find missing findings, and resolve setup and REVIEW.md problems.
 - [Commands](https://code.claude.com/docs/en/commands)
-- [Explore the context window](https://code.claude.com/docs/en/context-window) — An interactive simulation of how Claude Code's context window fills during a session. See what loads automatically, what each file read costs, and when rules and hooks fire.
+- [Let Claude use your computer from the CLI](https://code.claude.com/docs/en/computer-use) — Enable computer use in the Claude Code CLI so Claude can open apps, click, type, and see your screen on macOS. Test native apps, debug visual issues, and automate GUI-only tools without leaving your terminal.
 - [Costs](https://code.claude.com/docs/en/costs)
-- [Data usage](https://code.claude.com/docs/en/data-usage) — Learn about Anthropic's data usage policies for Claude
-- [Debug your configuration](https://code.claude.com/docs/en/debug-your-config) — Diagnose why CLAUDE.md, settings, hooks, MCP servers, or skills aren't taking effect. Use /context, /doctor, /hooks, and /mcp to see what actually loaded.
-- [Desktop](https://code.claude.com/docs/en/desktop)
-- [SSH sessions in Claude Desktop](https://code.claude.com/docs/en/desktop-ssh) — Run Claude Code on a remote machine over SSH from Claude Desktop, and leave a task running there.
-- [Desktop ssh troubleshooting](https://code.claude.com/docs/en/desktop-ssh-troubleshooting)
+- [Test iOS apps in the simulator](https://code.claude.com/docs/en/desktop-ios-simulator) — Claude Code Desktop opens your app in the iOS Simulator pane when Claude builds, runs, or checks it.
+- [Development containers](https://code.claude.com/docs/en/devcontainer) — Run Claude Code inside a dev container for consistent, isolated environments across your team.
 - [Env vars](https://code.claude.com/docs/en/env-vars)
 - [Errors](https://code.claude.com/docs/en/errors)
-- [Speed up responses with fast mode](https://code.claude.com/docs/en/fast-mode) — Get faster Opus and Fable responses in Claude Code by toggling fast mode with /fast.
 - [Feature availability](https://code.claude.com/docs/en/feature-availability) — Compare which Claude Code features work on each Anthropic subscription plan, the Anthropic Console, and cloud providers such as Amazon Bedrock and Google Cloud.
-- [Fullscreen rendering](https://code.claude.com/docs/en/fullscreen) — Enable a smoother, flicker-free rendering mode with mouse support and stable memory usage in long conversations.
-- [Run Claude Code through a gateway](https://code.claude.com/docs/en/gateways) — Route Claude Code through a self-hosted gateway for centralized credentials, usage tracking, and cost controls. Covers the architecture, Anthropic's Claude apps gateway, and using other gateway products.
-- [Glossary](https://code.claude.com/docs/en/glossary) — Definitions for Claude Code terminology. Learn what agentic loop, compaction, CLAUDE.md, hooks, subagents, MCP, and other core concepts mean.
-- [Claude Code on Google Cloud's Agent Platform](https://code.claude.com/docs/en/google-vertex-ai) — Learn about configuring Claude Code through Google Cloud's Agent Platform, formerly Vertex AI, including setup, IAM configuration, and troubleshooting.
-- [Headless](https://code.claude.com/docs/en/headless)
-- [Hooks](https://code.claude.com/docs/en/hooks)
-- [Interactive mode](https://code.claude.com/docs/en/interactive-mode)
+- [Claude Code with GitHub Enterprise Server](https://code.claude.com/docs/en/github-enterprise-server) — Connect Claude Code to your self-hosted GitHub Enterprise Server instance for cloud sessions, code review, and plugin marketplaces.
+- [Set up Claude Code (local mode) for a HIPAA-ready organization](https://code.claude.com/docs/en/hipaa-setup) — Prepare developers' computers to run Claude Code (local mode) under the HIPAA configuration. Covers versions, network access, managed settings, and local data.
 - [Llm gateway protocol](https://code.claude.com/docs/en/llm-gateway-protocol)
+- [Managed settings](https://code.claude.com/docs/en/managed-settings)
+- [Permissions](https://code.claude.com/docs/en/permissions)
+- [Platforms and integrations](https://code.claude.com/docs/en/platforms) — Choose where to run Claude Code and what to connect it to. Compare the CLI, Desktop, VS Code, JetBrains, web, mobile, and integrations like Chrome, Slack, and CI/CD.
+- [Cli reference](https://code.claude.com/docs/en/plugins/cli-reference)
+- [Loading](https://code.claude.com/docs/en/plugins/loading)
+- [Manifest reference](https://code.claude.com/docs/en/plugins/manifest-reference)
+- [Interface](https://code.claude.com/docs/en/plugins/mods/interface)
+- [Plugin security and trust](https://code.claude.com/docs/en/plugins/security) — Decide whether to trust a plugin before you install it, from what a plugin can do on your machine to how to review one and remove it.
+- [PR Steward](https://code.claude.com/docs/en/pr-steward) — Let PR Steward push fixes to your GitHub pull requests for failing checks, merge conflicts, and review feedback
+- [Work with PR Steward on a pull request](https://code.claude.com/docs/en/pr-steward-pull-requests) — See what PR Steward adds to your GitHub pull request, give it instructions, start or stop it with a comment or a label, and limit what it does for you
+- [Set up PR Steward](https://code.claude.com/docs/en/pr-steward-setup) — Turn on PR Steward for your Claude organization: require reviews, add a repository, set spend limits, and choose when it starts and for which authors
+- [Troubleshoot PR Steward](https://code.claude.com/docs/en/pr-steward-troubleshooting) — Fix a PR Steward that didn't start, stopped, or paused on a GitHub pull request, and resolve the messages that you see while setting it up
+- [Run prompts on a schedule](https://code.claude.com/docs/en/scheduled-tasks) — Use /loop and the cron scheduling tools to run prompts repeatedly, poll for status, or set one-time reminders within a Claude Code session.
+- [Self-hosted environments](https://code.claude.com/docs/en/self-hosted-environments) — Run Claude Code cloud sessions on infrastructure you control: set up a self-hosted environment, deploy runners, and route sessions to your own compute.
+- [Self hosted environments configuration](https://code.claude.com/docs/en/self-hosted-environments-configuration)
+- [Verify session identity in self-hosted environments](https://code.claude.com/docs/en/self-hosted-environments-identity) — Verify the CLAUDE_CODE_SESSION_ACCESS_TOKEN JWT so services on your network can trust requests from sessions in your self-hosted environment.
 
-## platform.claude.com (1280 pages en anglais)
+## platform.claude.com (1291 pages en anglais)
 
 - [Claude Platform](https://platform.claude.com/) — Build on the Claude Platform
 - [Agent quickstart](https://platform.claude.com/agent-quickstart)
@@ -545,6 +547,11 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 
 ## modelcontextprotocol.io (366 pages en anglais)
 
+- [Build client](https://modelcontextprotocol.io/docs/2026-07-28/develop/build-client)
+- [Build server](https://modelcontextprotocol.io/docs/2026-07-28/develop/build-server)
+- [Build client](https://modelcontextprotocol.io/docs/draft/develop/build-client)
+- [Build server](https://modelcontextprotocol.io/docs/draft/develop/build-server)
+- [Extension Support Matrix - Model Context Protocol](https://modelcontextprotocol.io/extensions/client-matrix) — Which MCP clients implement which official extensions
 - [Schema](https://modelcontextprotocol.io/specification/draft/schema)
 - [Tool Annotations Charter - Model Context Protocol](https://modelcontextprotocol.io/community/interest-groups/tool-annotations) — Charter for the MCP Tool Annotations Interest Group.
 - [SDKs - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/sdk) — Official SDKs for building with Model Context Protocol
@@ -571,17 +578,14 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [Security - Model Context Protocol](https://modelcontextprotocol.io/docs/draft/tools/inspector/security) — The Inspector's threat model in one place, covering the web backend, Docker, secret storage, stdio servers, and the mcpdo daemon
 - [TUI client - Model Context Protocol](https://modelcontextprotocol.io/docs/draft/tools/inspector/tui) — The terminal MCP Inspector: navigation, tabs, and keyboard reference
 - [Web client - Model Context Protocol](https://modelcontextprotocol.io/docs/draft/tools/inspector/web) — A tab-by-tab walkthrough of the graphical MCP Inspector
-- [Extension Support Matrix - Model Context Protocol](https://modelcontextprotocol.io/extensions/client-matrix) — Which MCP clients implement which official extensions
 - [Multi Round-Trip Requests - Model Context Protocol](https://modelcontextprotocol.io/specification/draft/basic/patterns/mrtr)
 - [Elicitation - Model Context Protocol](https://modelcontextprotocol.io/specification/draft/client/elicitation)
 - [Sampling - Model Context Protocol](https://modelcontextprotocol.io/specification/draft/client/sampling)
 - [Authorization](https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/authorization)
 - [Authorization](https://modelcontextprotocol.io/docs/draft/tutorials/security/authorization)
 - [Financial Services Charter - Model Context Protocol](https://modelcontextprotocol.io/community/interest-groups/financial-services) — Charter for the MCP Financial Services Interest Group.
-- [Build client](https://modelcontextprotocol.io/docs/2026-07-28/develop/build-client)
 - [Connect to local MCP servers - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/develop/connect-local-servers) — Learn how to extend Claude Desktop with local MCP servers to enable file system access and other powerful integrations
 - [Debugging - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/tools/debugging) — A comprehensive guide to debugging Model Context Protocol (MCP) integrations
-- [Build client](https://modelcontextprotocol.io/docs/draft/develop/build-client)
 - [Connect to local MCP servers - Model Context Protocol](https://modelcontextprotocol.io/docs/draft/develop/connect-local-servers) — Learn how to extend Claude Desktop with local MCP servers to enable file system access and other powerful integrations
 - [Debugging - Model Context Protocol](https://modelcontextprotocol.io/docs/draft/tools/debugging) — A comprehensive guide to debugging Model Context Protocol (MCP) integrations
 - [Example Servers - Model Context Protocol](https://modelcontextprotocol.io/examples) — A list of example servers and implementations
@@ -591,13 +595,11 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [Release Cycle - Model Context Protocol](https://modelcontextprotocol.io/community/release-cycle) — Release milestones and deadlines for SEP authors and SDK maintainers.
 - [SEP Guidelines - Model Context Protocol](https://modelcontextprotocol.io/community/sep-guidelines) — When a Specification Enhancement Proposal is required and the procedure a proposal follows from pull request to Final.
 - [Authorization Charter - Model Context Protocol](https://modelcontextprotocol.io/community/interest-groups/auth) — Charter for the MCP Authorization Interest Group.
-- [Build server](https://modelcontextprotocol.io/docs/2026-07-28/develop/build-server)
 - [Client Best Practices - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/develop/clients/client-best-practices) — Patterns for scaling MCP host applications across many servers and tools.
 - [Connect to remote MCP Servers - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/develop/connect-remote-servers) — Learn how to connect Claude to remote MCP servers and extend its capabilities with internet-hosted tools and data sources
 - [What is the Model Context Protocol (MCP)? - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro)
 - [Architecture overview - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture)
 - [Security Best Practices - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices) — Security considerations, attack vectors, and best practices for MCP implementations
-- [Build server](https://modelcontextprotocol.io/docs/draft/develop/build-server)
 - [Client Best Practices - Model Context Protocol](https://modelcontextprotocol.io/docs/draft/develop/clients/client-best-practices) — Patterns for scaling MCP host applications across many servers and tools.
 - [Connect to remote MCP Servers - Model Context Protocol](https://modelcontextprotocol.io/docs/draft/develop/connect-remote-servers) — Learn how to connect Claude to remote MCP servers and extend its capabilities with internet-hosted tools and data sources
 - [What is the Model Context Protocol (MCP)? - Model Context Protocol](https://modelcontextprotocol.io/docs/draft/getting-started/intro)
@@ -669,68 +671,68 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [AI capabilities and limitations · AI Fluency for pK–12 educators · Claude Academy](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/ai-capabilities-and-limitations) — AI capabilities and limitations — AI Fluency for pK–12 educators on Claude Academy
 - [AI's constitution, pedagogy, and you · AI Fluency for pK–12 educators · Claude Academy](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/ai-s-constitution-pedagogy-and-you) — AI's constitution, pedagogy, and you — AI Fluency for pK–12 educators on Claude Academy
 
-## support.claude.com (432 pages en anglais)
+## support.claude.com (437 pages en anglais)
 
+- [Use Claude’s chat search and memory to build on previous context](https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context)
+- [Set up the Microsoft 365 connector](https://support.claude.com/en/articles/12542951-set-up-the-microsoft-365-connector)
+- [Microsoft 365 connector security guide](https://support.claude.com/en/articles/12684923-microsoft-365-connector-security-guide)
+- [Connect to Microsoft 365](https://support.claude.com/en/articles/15183774-connect-to-microsoft-365)
+- [Get started with Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)
+- [How to use Link by Stripe with Claude Duet](https://support.claude.com/en/articles/17666484-how-to-use-link-by-stripe-with-claude-duet)
+- [How to use Shop Pay with Claude Duet](https://support.claude.com/en/articles/17666489-how-to-use-shop-pay-with-claude-duet)
+- [Block files and email from Claude by sensitivity label](https://support.claude.com/en/articles/18549037-block-files-and-email-from-claude-by-sensitivity-label)
+- [Install Claude Desktop](https://support.claude.com/en/articles/10065433-install-claude-desktop)
+- [Use dictation on Claude Mobile](https://support.claude.com/en/articles/10065434-use-dictation-on-claude-mobile)
+- [Share and unshare chats](https://support.claude.com/en/articles/10593882-share-and-unshare-chats)
+- [Enable and use web search](https://support.claude.com/en/articles/10684626-enable-and-use-web-search)
+- [Use voice mode](https://support.claude.com/en/articles/11101966-use-voice-mode)
+- [Claude Code model configuration](https://support.claude.com/en/articles/11940350-claude-code-model-configuration)
+- [Import and export your memory from Claude](https://support.claude.com/en/articles/12123587-import-and-export-your-memory-from-claude)
 - [How to create custom skills](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills)
+- [Enterprise configuration for Claude Desktop](https://support.claude.com/en/articles/12622667-enterprise-configuration-for-claude-desktop)
+- [Use quick entry with Claude Desktop on Mac](https://support.claude.com/en/articles/12626668-use-quick-entry-with-claude-desktop-on-mac)
+- [Find and join a Team or Enterprise organization](https://support.claude.com/en/articles/13566435-find-and-join-a-team-or-enterprise-organization)
 - [Manage plugins for your organization](https://support.claude.com/en/articles/13837433-manage-plugins-for-your-organization)
 - [Manage custom roles on Enterprise plans](https://support.claude.com/en/articles/13930452-manage-custom-roles-on-enterprise-plans)
-- [Set a default model for your organization](https://support.claude.com/en/articles/15330088-set-a-default-model-for-your-organization)
-- [Manage model access for your organization](https://support.claude.com/en/articles/15694740-manage-model-access-for-your-organization)
-- [Set up and manage the new unified Claude experience for your Enterprise organization](https://support.claude.com/en/articles/17444462-set-up-and-manage-the-new-unified-claude-experience-for-your-enterprise-organization)
-- [Run your endpoint detection and response (EDR) sensor in Claude Cowork on Claude Desktop](https://support.claude.com/en/articles/17828685-run-your-endpoint-detection-and-response-edr-sensor-in-claude-cowork-on-claude-desktop)
-- [Set up separate workspaces to offer zero data retention to your customers](https://support.claude.com/en/articles/18938217-set-up-separate-workspaces-to-offer-zero-data-retention-to-your-customers)
-- [Share and unshare chats](https://support.claude.com/en/articles/10593882-share-and-unshare-chats)
-- [Get started with custom connectors using remote MCP](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp)
-- [Use connectors to extend Claude's capabilities](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities)
-- [Set up the Microsoft 365 connector](https://support.claude.com/en/articles/12542951-set-up-the-microsoft-365-connector)
-- [Enterprise configuration for Claude Desktop](https://support.claude.com/en/articles/12622667-enterprise-configuration-for-claude-desktop)
-- [Manage your active sessions](https://support.claude.com/en/articles/13124001-manage-your-active-sessions)
-- [Log in to your Claude account](https://support.claude.com/en/articles/13189465-log-in-to-your-claude-account)
-- [Use plugins in Claude](https://support.claude.com/en/articles/13837440-use-plugins-in-claude)
-- [Google Workspace SSO/SCIM email mismatch](https://support.claude.com/en/articles/13917817-google-workspace-sso-scim-email-mismatch)
-- [Google Workspace SSO setup](https://support.claude.com/en/articles/13917884-google-workspace-sso-setup)
+- [Set up role-based permissions on Enterprise plans](https://support.claude.com/en/articles/13930458-set-up-role-based-permissions-on-enterprise-plans)
+- [Let Claude use your computer in Cowork](https://support.claude.com/en/articles/14128542-let-claude-use-your-computer-in-cowork)
+- [Buy usage bundles](https://support.claude.com/en/articles/14246112-buy-usage-bundles)
 - [Available beta and research preview features](https://support.claude.com/en/articles/14503520-available-beta-and-research-preview-features)
+- [Claude Code power user tips](https://support.claude.com/en/articles/14554000-claude-code-power-user-tips)
+- [Cyber Verification Program](https://support.claude.com/en/articles/14604842-cyber-verification-program)
+- [Respond to an Enterprise domain claim on your Claude account](https://support.claude.com/en/articles/14625626-respond-to-an-enterprise-domain-claim-on-your-claude-account)
+- [Use Claude Security](https://support.claude.com/en/articles/14661296-use-claude-security)
+- [Use analytics chat to ask Claude about usage](https://support.claude.com/en/articles/14729354-use-analytics-chat-to-ask-claude-about-usage)
 - [Claude Enterprise consumption guide](https://support.claude.com/en/articles/14782391-claude-enterprise-consumption-guide)
-- [Get started with claude compliance api integrations](https://support.claude.com/en/articles/15167101-get-started-with-claude-compliance-api-integrations)
+- [Set a default model for your organization](https://support.claude.com/en/articles/15330088-set-a-default-model-for-your-organization)
+- [Covered Models](https://support.claude.com/en/articles/15425695-covered-models)
+- [Covered Models under a Business Associate Agreement (BAA)](https://support.claude.com/en/articles/15455031-covered-models-under-a-business-associate-agreement-baa)
+- [Auto-connect your organization’s apps to Claude](https://support.claude.com/en/articles/15537633-auto-connect-your-organization-s-apps-to-claude)
+- [Manage model access for your organization](https://support.claude.com/en/articles/15694740-manage-model-access-for-your-organization)
+- [Get started with skill and plugin scanning](https://support.claude.com/en/articles/15927065-get-started-with-skill-and-plugin-scanning)
+- [Set up browser use in Claude Cowork for Team and Enterprise plans](https://support.claude.com/en/articles/16635803-set-up-browser-use-in-claude-cowork-for-team-and-enterprise-plans)
+- [Turn on data retention for a Workspace in a zero data retention organization](https://support.claude.com/en/articles/16824617-turn-on-data-retention-for-a-workspace-in-a-zero-data-retention-organization)
+- [Get started with smart reports](https://support.claude.com/en/articles/16893491-get-started-with-smart-reports)
+- [Let team members run smart reports for specific groups](https://support.claude.com/en/articles/16948886-let-team-members-run-smart-reports-for-specific-groups)
 - [Artifacts admin guide for Team and Enterprise plans](https://support.claude.com/en/articles/16994751-artifacts-admin-guide-for-team-and-enterprise-plans)
 - [What are artifacts and how do I use them?](https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them)
-- [Unified Claude Coverage for HIPAA customers](https://support.claude.com/en/articles/17318731-unified-claude-coverage-for-hipaa-customers)
-- [Get started with Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)
+- [Set up and manage the new unified Claude experience for your Enterprise organization](https://support.claude.com/en/articles/17444462-set-up-and-manage-the-new-unified-claude-experience-for-your-enterprise-organization)
+- [Get started with Claude Data](https://support.claude.com/en/articles/17454700-get-started-with-claude-data)
+- [Get started with Claude Motion](https://support.claude.com/en/articles/17454997-get-started-with-claude-motion)
+- [Run your endpoint detection and response (EDR) sensor in Claude Cowork on Claude Desktop](https://support.claude.com/en/articles/17828685-run-your-endpoint-detection-and-response-edr-sensor-in-claude-cowork-on-claude-desktop)
+- [Get started with Claude Sheets](https://support.claude.com/en/articles/18324300-get-started-with-claude-sheets)
 - [Get started with Claude Whiteboards](https://support.claude.com/en/articles/18324319-get-started-with-claude-whiteboards)
-- [Use your Claude account to sign in to other apps](https://support.claude.com/en/articles/19079089-use-your-claude-account-to-sign-in-to-other-apps)
-- [Sign in to other apps with Claude on Team and Enterprise plans](https://support.claude.com/en/articles/19079163-sign-in-to-other-apps-with-claude-on-team-and-enterprise-plans)
-- [Let people sign in to your app with Claude](https://support.claude.com/en/articles/19079180-let-people-sign-in-to-your-app-with-claude)
-- [How do I change the email address associated with my account?](https://support.claude.com/en/articles/8452276-how-do-i-change-the-email-address-associated-with-my-account)
-- [Delete your Claude account](https://support.claude.com/en/articles/9028421-delete-your-claude-account)
+- [Use Claude Meetings](https://support.claude.com/en/articles/18325154-use-claude-meetings)
+- [Use your Claude Platform account in a third-party app](https://support.claude.com/en/articles/18467148-use-your-claude-platform-account-in-a-third-party-app)
+- [Set up computer use for Team and Enterprise plans](https://support.claude.com/en/articles/18483812-set-up-computer-use-for-team-and-enterprise-plans)
+- [Set up separate workspaces to offer zero data retention to your customers on Covered Models](https://support.claude.com/en/articles/18938217-set-up-separate-workspaces-to-offer-zero-data-retention-to-your-customers)
+- [User profiles for platforms FAQ](https://support.claude.com/en/articles/18938226-user-profiles-for-platforms-faq)
+- [Make your own Home Screen widgets with Claude for iOS](https://support.claude.com/en/articles/18999074-make-your-own-home-screen-widgets-with-claude-for-ios)
+- [Business Associate Agreements (BAA) for Commercial Customers](https://support.claude.com/en/articles/8114513-business-associate-agreements-baa-for-commercial-customers)
+- [How large is the context window on paid Claude plans?](https://support.claude.com/en/articles/8606394-how-large-is-the-context-window-on-paid-claude-plans)
+- [Roles and permissions](https://support.claude.com/en/articles/9267276-roles-and-permissions) — Roles and permissions that can be set for members of your plan
 - [Move your personal Claude account to a Team or Enterprise organization](https://support.claude.com/en/articles/9267400-move-your-personal-claude-account-to-a-team-or-enterprise-organization)
-- [Export your Claude data](https://support.claude.com/en/articles/9450526-export-your-claude-data)
 - [Share artifacts](https://support.claude.com/en/articles/9547008-share-artifacts)
-- [Install Claude Desktop](https://support.claude.com/en/articles/10065433-install-claude-desktop)
-- [Use Google Workspace connectors](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors)
-- [What is the Max plan?](https://support.claude.com/en/articles/11049741-what-is-the-max-plan)
-- [When to use desktop and web connectors](https://support.claude.com/en/articles/11725091-when-to-use-desktop-and-web-connectors)
-- [Use Claude’s chat search and memory to build on previous context](https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context)
-- [Get started with Claude in Chrome](https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome)
-- [What happens to a user's data when they are removed from a Team or Enterprise organization?](https://support.claude.com/en/articles/12053672-what-happens-to-a-user-s-data-when-they-are-removed-from-a-team-or-enterprise-organization)
-- [Import and export your memory from Claude](https://support.claude.com/en/articles/12123587-import-and-export-your-memory-from-claude)
-- [What are skills?](https://support.claude.com/en/articles/12512176-what-are-skills)
-- [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
-- [Use quick entry with Claude Desktop on Mac](https://support.claude.com/en/articles/12626668-use-quick-entry-with-claude-desktop-on-mac)
-- [Microsoft 365 connector security guide](https://support.claude.com/en/articles/12684923-microsoft-365-connector-security-guide)
-- [Provision and manage skills for your organization](https://support.claude.com/en/articles/13119606-provision-and-manage-skills-for-your-organization)
-- [Get started with Claude Cowork](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork)
-- [Export your organization's data](https://support.claude.com/en/articles/13346720-export-your-organization-s-data)
-- [Use interactive connectors in Claude](https://support.claude.com/en/articles/13454812-use-interactive-connectors-in-claude)
-- [Manage groups and group spend limits on Enterprise plans](https://support.claude.com/en/articles/13799932-manage-groups-and-group-spend-limits-on-enterprise-plans)
-- [Schedule recurring tasks in Claude Cowork](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork)
-- [Set up role-based permissions on Enterprise plans](https://support.claude.com/en/articles/13930458-set-up-role-based-permissions-on-enterprise-plans)
-- [Organize your tasks with projects in Claude Cowork](https://support.claude.com/en/articles/14116274-organize-your-tasks-with-projects-in-claude-cowork)
-- [Set up Code Review for Claude Code](https://support.claude.com/en/articles/14233555-set-up-code-review-for-claude-code)
-- [MCP tunnels](https://support.claude.com/en/articles/14290952-mcp-tunnels)
-- [Browse skills, connectors, and plugins in one directory](https://support.claude.com/en/articles/14328846-browse-skills-connectors-and-plugins-in-one-directory)
-- [Set up your design system in Claude Design](https://support.claude.com/en/articles/14604397-set-up-your-design-system-in-claude-design)
-- [Get started with Claude Design](https://support.claude.com/en/articles/14604416-get-started-with-claude-design)
-- [Cyber Verification Program](https://support.claude.com/en/articles/14604842-cyber-verification-program)
 
 ## anthropic.com (4 pages en anglais)
 

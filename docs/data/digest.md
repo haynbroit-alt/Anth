@@ -1,4 +1,4 @@
-# Résumé du 2026-12-18
+# Résumé du 2026-12-19
 
 ## Ce qui a changé
 - **Allen AI (AI2)** : 337 nouvelles pages ; notables : allenai.org/dmca-policy, allenai.org/dmca-policy/2024-10-14, allenai.org/olmo/release-notes
@@ -25,10 +25,10 @@
 - LangChain / évaluation : CONFIRMÉ (site, emploi)
 - Meta IA / agents : CONFIRMÉ (site, github)
 - Meta IA / multimodal : CONFIRMÉ (github, modèles_hf)
-- Microsoft IA / agents : CONFIRMÉ (articles, github)
+- Meta IA / code : CONFIRMÉ (github, modèles_hf)
 
 ## Fiabilité
 - Thèmes : 68 % de précision mesurée.
-- Test sur le passé (site seul) : signal 26 % contre témoin 28 % (n=47).
+- Test sur le passé (site seul) : signal 27 % contre témoin 25 % (n=44).
 
 Mon erreur la plus probable : lire un changement de pages comme un changement de stratégie.

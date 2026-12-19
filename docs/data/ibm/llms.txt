@@ -1,6 +1,6 @@
 # Atlas IBM Research — index machine-lisible de tout ce qui existe publiquement chez IBM Research
 
-> Généré le 2026-12-18 — 2431 URL (dont 2431 en anglais) sur 1 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-19 — 2431 URL (dont 2431 en anglais) sur 1 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -223,10 +223,10 @@
 
 ## research.ibm.com (2431 pages en anglais)
 
-- [Making 3D nanostack transistors the future of chip scaling](https://research.ibm.com/blog/making-3-d-nanostack-transistors-the-future-of-chip-scaling) — IBM’s nanostack transistor architecture builds chips up, not out. We and our strategic partners are circumventing Moore’s law for next-gen silicon.
-- [What if sharing memory could make AI smarter?](https://research.ibm.com/blog/what-if-sharing-memory-could-make-ai-smarter) — As memory becomes a bottleneck in AI, IBM researchers have developed architecture to reduce memory usage in looped transformers while improving performance.
 - [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](https://research.ibm.com/blog/granite-switch-412-augmenting-frontier-models-with-granite-switch) — IBM Research delivers the future of computing by driving breakthroughs in quantum, AI, semiconductors, algorithms, and sensing platforms.
+- [Making 3D nanostack transistors the future of chip scaling](https://research.ibm.com/blog/making-3-d-nanostack-transistors-the-future-of-chip-scaling) — IBM’s nanostack transistor architecture builds chips up, not out. We and our strategic partners are circumventing Moore’s law for next-gen silicon.
 - [Programmatic inference: compiling requests into self-verifying programs](https://research.ibm.com/blog/programmatic-inference-compiling-requests-into-self-verifying-programs)
+- [What if sharing memory could make AI smarter?](https://research.ibm.com/blog/what-if-sharing-memory-could-make-ai-smarter) — As memory becomes a bottleneck in AI, IBM researchers have developed architecture to reduce memory usage in looped transformers while improving performance.
 - [World models and the rise of physical AI for industry](https://research.ibm.com/blog/world-models-and-the-rise-of-physical-ai-for-industry) — IBM researchers are teaching AI to reason about the machines that keep industry running.
 - [Benevolent AI agent swarms can bend a rogue agent’s behavior](https://research.ibm.com/blog/ai-peer-pressure-swarms-of-benevolent-agents-can-bend-a-rogue-agents-behavior) — IBM researchers are investigating how AI agents themselves can help govern multi-agent systems.
 - [NeurIPS 2026 - Sydney, Australia](https://research.ibm.com/events/neurips-2026) — Neural Information Processing Systems (NeurIPS) is one of the world’s leading conferences for advances in artificial intelligence, machine learning, and…

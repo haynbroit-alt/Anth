@@ -1,5 +1,5 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "changements": [
   {
    "org": "Allen AI (AI2)",
@@ -337,21 +337,21 @@
    ]
   },
   {
-   "org": "Microsoft IA",
-   "thème": "agents",
+   "org": "Meta IA",
+   "thème": "code",
    "type": "CONFIRMÉ",
    "canaux": [
-    "articles",
-    "github"
+    "github",
+    "modèles_hf"
    ]
   }
  ],
  "fiabilité": {
   "précision_thèmes": 0.675,
   "test_passé": {
-   "signal": 0.26,
-   "témoin": 0.28,
-   "n": 47
+   "signal": 0.27,
+   "témoin": 0.25,
+   "n": 44
   }
  },
  "décisions_pour_le_fondateur": [

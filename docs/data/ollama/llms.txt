@@ -1,12 +1,14 @@
 # Atlas Ollama — index machine-lisible de tout ce qui existe publiquement chez Ollama
 
-> Généré le 2026-12-18 — 366 URL (dont 366 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-19 — 367 URL (dont 367 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## ollama.com (363 pages en anglais)
+## ollama.com (364 pages en anglais)
 
+- [inkling-2-small](https://ollama.com/library/inkling-2-small) — 594B Mixture-of-Experts model (17B active) with image input and up to 1M tokens of context, built for agentic coding and knowledge work.
+- [muse-glimmer-1.5](https://ollama.com/library/muse-glimmer-1.5) — Meta's open model for coding and agents that runs on a single 24 GB GPU or a 32 GB Mac, with image input and a 1M-token context.
 - [clef-2](https://ollama.com/library/clef-2) — Cloudflare's multimodal decision model that turns text, JSON and images into choices, yes/no probabilities and scores.
 - [d3.1-nano](https://ollama.com/library/d3.1-nano) — A 2.2B decision model from Semantic Router Labs that answers multiple-choice, yes-or-no and rating questions about text and images.
 - [embeddinggemma-biomed](https://ollama.com/library/embeddinggemma-biomed) — Google DeepMind’s open embedding model for medical text and images, built on EmbeddingGemma 2 and designed to run on hardware you control.
@@ -25,7 +27,6 @@
 - [hy4](https://ollama.com/library/hy4) — Tencent's flagship 770B open-weight model for coding, office work and research, with a 1M-token context and image and video understanding.
 - [beam](https://ollama.com/library/beam) — Beam is an open model by Reflection designed to deliver strong performance for areas such as agentic tool use, coding and general reasoning with an emphasis on token efficient usage.
 - [Making open models work for long-horizon agentic workloads · Ollama Blog](https://ollama.com/blog/open-models-long-horizon-agents) — Prefix caching helps coding agents stay fast as conversations grow. Prompts, tool calls, and inference routing determine how much work the model can reuse.
-- [inkling-2-small](https://ollama.com/library/inkling-2-small) — 594B Mixture-of-Experts model (17B active) with image input and up to 1M tokens of context, built for agentic coding and knowledge work.
 - [qwen3.8-flash-next](https://ollama.com/library/qwen3.8-flash-next) — This experimental preview of the architecture that will underpin Qwen4.
 - [ripple-preview](https://ollama.com/library/ripple-preview) — 65B dense model built for agentic coding, with up to 1M tokens of context.
 - [autotrust-jev](https://ollama.com/library/autotrust-jev) — AutoTrust’s decision models return choices, yes/no probabilities, and ratings for the questions you supply
@@ -66,7 +67,6 @@
 - [clef-flash](https://ollama.com/library/clef-flash) — Clef-Flash is a 9B multimodal model that turns a state and a schema of typed questions into decisions.
 - [gemma3n](https://ollama.com/library/gemma3n) — Gemma 3n models are designed for efficient execution on everyday devices such as laptops, tablets or phones.
 - [glm-ocr](https://ollama.com/library/glm-ocr) — GLM-OCR is a multimodal OCR model for complex document understanding, built on the GLM-V encoder–decoder architecture.
-- [nimble](https://ollama.com/library/nimble) — A 9B decision model from Bespoke Labs for fast, typed classification.
 
 ## docs.ollama.com (1 pages en anglais)
 

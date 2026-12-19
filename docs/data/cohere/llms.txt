@@ -1,6 +1,6 @@
 # Atlas Cohere — index machine-lisible de tout ce qui existe publiquement chez Cohere
 
-> Généré le 2026-12-18 — 2179 URL (dont 1059 en anglais) sur 10 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-19 — 2179 URL (dont 1059 en anglais) sur 10 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -12,24 +12,24 @@
 
 ## cohere.com (735 pages en anglais)
 
-- [Research Grant Program Application - Cohere Labs](https://cohere.com/research/grants/application) — Cohere Lab’s Research Grants enable researchers to access Cohere’s models through the Cohere API.
 - [How AI Amplifies Human Creativity](https://cohere.com/blog/how-ai-amplifies-what-makes-us-unique) — Learn why human uniqueness—curiosity, adaptability, and wonder—remains irreplaceable in the age of artificial intelligence.
-- [AMD and Cohere Partnership | Cohere](https://cohere.com/blog/video-interview-amd-cohere) — AMD delivers accelerated computing and open software that powers Cohere Compass's search and retrieval. Watch our video with Chris Smith (AMD) to learn more.
 - [Introducing North Code | Cohere](https://cohere.com/blog/introducing-north-code) — North Code: our sovereign AI coding platform for enterprises. Build and maintain code under a central governance layer and deploy on infrastructure you control.
+- [AMD and Cohere Partnership | Cohere](https://cohere.com/blog/video-interview-amd-cohere) — AMD delivers accelerated computing and open software that powers Cohere Compass's search and retrieval. Watch our video with Chris Smith (AMD) to learn more.
+- [Research Grant Program Application - Cohere Labs](https://cohere.com/research/grants/application) — Cohere Lab’s Research Grants enable researchers to access Cohere’s models through the Cohere API.
+- [Finding Time Savings in AI Workflow Exceptions | Cohere](https://cohere.com/blog/ai-workflow-exceptions) — Even with AI, some cases still need human involvement. Focusing on these exceptions helps you identify new ways to free up time for your team.
+- [Parse 5.1 Accurate Document Parsing for Enterprise | Cohere](https://cohere.com/blog/parse-5-1) — Cohere Parse 5.1 delivers leading document parsing accuracy, support for 80 languages, and higher throughput for $1.00 per 1,000 pages.
 - [Enterprise Open Source AI Models | Cohere](https://cohere.com/models-overview) — Explore Cohere’s enterprise AI models, from frontier generative models to multilingual and search solutions built for scalable AI applications.
 - [Parse](https://cohere.com/parse)
 - [Pricing](https://cohere.com/pricing)
 - [Cohere Transcribe 2.0: robust speech recognition with timestamps](https://cohere.com/research/papers/cohere-transcribe-2-0-robust-speech-recognition-with-timestamps-2026-12-07) — We introduce cohere-transcribe-2.0, a family of two open automatic speech recognition (ASR) models with 2B and 0.5B parameters, supporting 14 languages and
 - [Safety is Contextual, LLM-Judges Are Not: Navigating the Rigid Priors of Evaluators](https://cohere.com/research/papers/safety-is-contextual-llm-judges-are-not-navigating-the-rigid-priors-of-evaluators-2026-10-04) — LLMs-as-judges are the primary way to evaluate safety at scale. Despite their importance, LLM-judges themselves are rarely evaluated beyond human agreement
-- [Parse 5.1 Accurate Document Parsing for Enterprise | Cohere](https://cohere.com/blog/parse-5-1) — Cohere Parse 5.1 delivers leading document parsing accuracy, support for 80 languages, and higher throughput for $1.00 per 1,000 pages.
-- [Finding Time Savings in AI Workflow Exceptions | Cohere](https://cohere.com/blog/ai-workflow-exceptions) — Even with AI, some cases still need human involvement. Focusing on these exceptions helps you identify new ways to free up time for your team.
-- [Transcribe | Cohere](https://cohere.com/transcribe) — Transcribe converts your business audio data into precise text for search, analytics, and automation.
 - [Air-Gapped AI | Cohere](https://cohere.com/blog/air-gapped-ai) — Air-gapped AI runs on systems physically isolated from external networks. See which workloads justify that isolation and what it takes to run them.
+- [Transcribe | Cohere](https://cohere.com/transcribe) — Transcribe converts your business audio data into precise text for search, analytics, and automation.
 - [The Agentic Task Ecosystem (ATE)](https://cohere.com/research/agentic-task-ecosystem) — Explore the Agentic Task Ecosystem or ATE, a dataset of nearly 700,000 automation tools that can help us pinpoint what parts of jobs are being automated.
 - [The Agentic Task Ecosystem: A Supply-Side Record of Agentic Automation](https://cohere.com/research/papers/the-agentic-task-ecosystem-a-supply-side-record-of-agentic-automation-2026-10-08) — Large language models increasingly use external tools to act on digital systems, but there is little systematic evidence about which kinds of work develope
 - [Careers | Cohere](https://cohere.com/careers) — Join our talented team to help enterprises adopt AI and realize its full potential through powerful, secure, and scalable solutions.
-- [What Makes a Good Rubric Reward? Reinforcement Learning for Coding Agents Beyond Correctness](https://cohere.com/research/papers/what-makes-a-good-rubric-reward-reinforcement-learning-for-coding-agents-beyond-correctness-2026-12-10) — During reinforcement learning, a judge is often used to evaluate the policy solutions against explicit criteria to improve reward design beyond functional
 - [On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models](https://cohere.com/research/papers/on-policy-self-distillation-as-automatisation-when-and-why-thinking-collapses-in-reasoning-models-2026-12-10) — On-policy self-distillation (OPSD) is a promising post-training technique in which a model teaches itself by distilling from a copy which is granted privil
+- [What Makes a Good Rubric Reward? Reinforcement Learning for Coding Agents Beyond Correctness](https://cohere.com/research/papers/what-makes-a-good-rubric-reward-reinforcement-learning-for-coding-agents-beyond-correctness-2026-12-10) — During reinforcement learning, a judge is often used to evaluate the policy solutions against explicit criteria to improve reward design beyond functional
 - [How coheres ai helps lemy support frontline workers](https://cohere.com/blog/how-coheres-ai-helps-lemy-support-frontline-workers)
 - [Recovery, Transfer and Forgetting with On-Policy Distillation](https://cohere.com/research/papers/recovery-transfer-and-forgetting-with-on-policy-distillation-2026-12-08) — On-policy distillation (OPD) is a crucial part of modern language model post-training, allowing practitioners to combine multiple experts into a single mod
 - [Transcribe 2](https://cohere.com/blog/transcribe-2)
@@ -76,6 +76,7 @@
 ## docs.cohere.com (316 pages en anglais)
 
 - [Cohere Documentation](https://docs.cohere.com/changelog) — Cohere's API documentation helps developers easily integrate natural language processing and generation into their products.
+- [Cohere Documentation](https://docs.cohere.com/docs/usage-policy) — Cohere's Usage Policy sets out universal requirements, prohibited activities, and specific requirements for customer applications and agentic AI platforms.
 - [Cohere Documentation](https://docs.cohere.com/changelog/parse-v5-1) — Announcement for Parse 5.1, an upgrade to Cohere's document parsing model with higher accuracy, 80 languages, and higher throughput.
 - [Cohere Documentation](https://docs.cohere.com/docs/cohere-on-microsoft-azure) — This page describes how to work with Cohere models on Microsoft Azure.
 - [Cohere Documentation](https://docs.cohere.com/docs/deprecations) — Learn about Cohere's deprecation policies and recommended replacements
@@ -134,7 +135,6 @@
 - [Cohere Documentation](https://docs.cohere.com/docs/compatibility-api) — The document serves as a guide for Cohere's Compatibility API, which allows developers to seamlessly use Cohere's models using OpenAI's SDK.
 - [Cohere Documentation](https://docs.cohere.com/docs/model-vault/encrypted/supported-models) — Which Cohere models and open models are available in Model Vault Encrypted, the supported confidential-computing GPUs, and the isolating architecture.
 - [Cohere Documentation](https://docs.cohere.com/docs/model-vault/standard/supported-models) — Cohere models and third-party open models available in a Standard Vault.
-- [Cohere Documentation](https://docs.cohere.com/docs/model-vault/text-watermarking) — Vaults hosted in the EU serve watermarked versions of in-scope Cohere models, to support marking of AI-generated text under Article 50(2) of the EU AI Act.
 
 ## dashboard.cohere.com (1 pages en anglais)
 

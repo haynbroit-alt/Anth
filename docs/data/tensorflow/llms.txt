@@ -1,12 +1,13 @@
 # Atlas TensorFlow — index machine-lisible de tout ce qui existe publiquement chez TensorFlow
 
-> Généré le 2026-12-18 — 415 URL (dont 415 en anglais) sur 2 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-19 — 416 URL (dont 416 en anglais) sur 2 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## blog.tensorflow.org (413 pages en anglais)
+## blog.tensorflow.org (414 pages en anglais)
 
+- [Upgrading from tensorflow lite to](https://blog.tensorflow.org/2026/12/upgrading-from-tensorflow-lite-to.html)
 - [What's new in TensorFlow 2.21 — The TensorFlow Blog](https://blog.tensorflow.org/2026/03/whats-new-in-tensorflow-221.html)
 - [What's new in TensorFlow 2.22 — The TensorFlow Blog](https://blog.tensorflow.org/2026/12/whats-new-in-tensorflow-222.html)
 - [What's new in TensorFlow 2.17 — The TensorFlow Blog](https://blog.tensorflow.org/2024/07/whats-new-in-tensorflow-217.html)
@@ -66,7 +67,6 @@
 - [Introducing Simple ML for Sheets: A No-code Machine Learning Add-on for Google Sheets — The TensorFlow Blog](https://blog.tensorflow.org/2022/12/introducing-simple-ml-for-sheets.html)
 - [Building best-in-class recommendation systems with the TensorFlow ecosystem — The TensorFlow Blog](https://blog.tensorflow.org/2022/12/building-best-in-class-recommendation-systems-with-tensorflow-ecosystem.html)
 - [Unfolding the Universe using TensorFlow — The TensorFlow Blog](https://blog.tensorflow.org/2022/12/unfolding-universe-using-tensorflow.html)
-- [Building a TensorFlow Lite based computer vision emoji input device with OpenMV — The TensorFlow Blog](https://blog.tensorflow.org/2022/11/building-tensorflow-lite-based-computer-vision-emoji-input-device-openmv.html)
 
 ## github.com (2 pages en anglais)
 
