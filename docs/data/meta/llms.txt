@@ -1,6 +1,6 @@
 # Atlas Meta IA — index machine-lisible de tout ce qui existe publiquement chez Meta IA
 
-> Généré le 2026-12-19 — 4133 URL (dont 4128 en anglais) sur 20 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-20 — 4131 URL (dont 4126 en anglais) sur 20 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -14,13 +14,14 @@
 - [Reimagining Independence: How Meta’s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics](https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino)
 - [Meta ai](https://ai.meta.com/meta-ai)
 
-## www.llama.com (55 pages en anglais)
+## www.llama.com (53 pages en anglais)
 
 - [www.llama.com](https://www.llama.com/)
 - [Login](https://www.llama.com/api/auth/login)
 - [Community stories](https://www.llama.com/community-stories)
 - [Contact sales](https://www.llama.com/contact-sales)
 - [Docs](https://www.llama.com/docs)
+- [Api reference](https://www.llama.com/docs/api-reference)
 - [Community support and resources](https://www.llama.com/docs/community-support-and-resources)
 - [Cookbook](https://www.llama.com/docs/cookbook)
 - [Computer use](https://www.llama.com/docs/cookbook/computer-use)
@@ -30,16 +31,19 @@
 - [Subagent fanout](https://www.llama.com/docs/cookbook/subagent-fanout)
 - [Muse glimmer](https://www.llama.com/docs/muse-glimmer)
 - [Overview](https://www.llama.com/docs/overview)
+- [Quickstart](https://www.llama.com/docs/quickstart)
+- [Reasoning](https://www.llama.com/docs/reasoning)
+- [Sdks](https://www.llama.com/docs/sdks)
 - [Help](https://www.llama.com/help)
 - [Acceptable use policy](https://www.llama.com/legal/acceptable-use-policy)
 - [Llama](https://www.llama.com/llama)
 - [1026](https://www.llama.com/media/1026)
 - [1455](https://www.llama.com/media/1455)
-- [63](https://www.llama.com/media/63)
 - [80](https://www.llama.com/media/80)
 - [Muse ember](https://www.llama.com/models/muse-ember)
 - [Muse ember 1 0](https://www.llama.com/models/muse-ember-1-0)
 - [Muse glimmer](https://www.llama.com/models/muse-glimmer)
+- [Muse glimmer 1 0](https://www.llama.com/models/muse-glimmer-1-0)
 - [Muse image](https://www.llama.com/models/muse-image)
 - [Muse image 1](https://www.llama.com/models/muse-image-1)
 - [Muse realtime voice](https://www.llama.com/models/muse-realtime-voice)
@@ -56,7 +60,6 @@
 - [Meta model api](https://www.llama.com/products/meta-model-api)
 - [Muse code](https://www.llama.com/products/muse-code)
 - [Blog](https://www.llama.com/resources/blog)
-- [Build 3d models with muse code](https://www.llama.com/resources/blog/build-3d-models-with-muse-code)
 - [Build with muse ember 1 1](https://www.llama.com/resources/blog/build-with-muse-ember-1-1)
 - [Build with muse image 2 and muse video 2](https://www.llama.com/resources/blog/build-with-muse-image-2-and-muse-video-2)
 - [Introducing muse realtime voice](https://www.llama.com/resources/blog/introducing-muse-realtime-voice)
@@ -66,11 +69,6 @@
 - [Status](https://www.llama.com/status)
 - [Subscribe](https://www.llama.com/subscribe)
 - [Support](https://www.llama.com/support)
-- [Api reference](https://www.llama.com/docs/api-reference)
-- [Quickstart](https://www.llama.com/docs/quickstart)
-- [Reasoning](https://www.llama.com/docs/reasoning)
-- [Sdks](https://www.llama.com/docs/sdks)
-- [Muse glimmer 1 0](https://www.llama.com/models/muse-glimmer-1-0)
 
 ## about.fb.com (1023 pages en anglais)
 

@@ -1,6 +1,6 @@
 # Atlas Google IA — index machine-lisible de tout ce qui existe publiquement chez Google IA
 
-> Généré le 2026-12-19 — 22855 URL (dont 22855 en anglais) sur 16 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-20 — 22848 URL (dont 22848 en anglais) sur 16 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -93,7 +93,7 @@
 - [Prompts](https://ai.google/prompts)
 - [Our AI journey and milestones — Google AI](https://ai.google/our-ai-journey)
 
-## research.google (20976 pages en anglais)
+## research.google (20970 pages en anglais)
 
 - [Latest News from Google Research Blog - Google Research](https://research.google/blog)
 - [Beyond the bottleneck: Rapid AI prototyping with Model Specializer](https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer)
@@ -244,7 +244,7 @@
 - [Personal intelligence](https://gemini.google/overview/personal-intelligence)
 - [Subscriptions](https://gemini.google/subscriptions)
 
-## developers.googleblog.com (29 pages en anglais)
+## developers.googleblog.com (28 pages en anglais)
 
 - [developers.googleblog.com](https://developers.googleblog.com/)
 - [A2ui 10 build delightful fast reliable agentic experiences](https://developers.googleblog.com/a2ui-10-build-delightful-fast-reliable-agentic-experiences)
@@ -259,22 +259,21 @@
 - [Connecting the agentic web with ard and ai catalog](https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog)
 - [Evaluating sandbox agents with harbor on gemini platform](https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform)
 - [From prompt to app build with google maps in ai studio](https://developers.googleblog.com/from-prompt-to-app-build-with-google-maps-in-ai-studio)
+- [Go agentic across robotics domains with gemini helium and google antigravity](https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity)
 - [How payermax lifted checkout conversion by 63 and payment success rate by 38 with the dynamic google pay button](https://developers.googleblog.com/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button)
 - [How to handle user connector and agent auth in gemini enterprise with a custom ui](https://developers.googleblog.com/how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise-with-a-custom-ui)
 - [On device speech recognition and text to speech in google ai edge gallery](https://developers.googleblog.com/on-device-speech-recognition-and-text-to-speech-in-google-ai-edge-gallery)
 - [On device structured decisions in google ai edge gallery](https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery)
-- [Optimizing splash attention with jax and xla on ironwood tpu v7x](https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x)
 - [Publish more apps google ai studio](https://developers.googleblog.com/publish-more-apps-google-ai-studio)
 - [Run ai agents on kubernetes with ax](https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax)
 - [Run gemma 4 faster on desktop with new litert accelerators](https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators)
 - [Search](https://developers.googleblog.com/search)
-- [Smaller apps and faster gpu inference with litert in google play services](https://developers.googleblog.com/smaller-apps-and-faster-gpu-inference-with-litert-in-google-play-services)
-- [Tuning evaluation metrics to your agents domain](https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain)
-- [Whats new in tensorflow 222](https://developers.googleblog.com/whats-new-in-tensorflow-222)
-- [Go agentic across robotics domains with gemini helium and google antigravity](https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity)
 - [Self evolving ai in practice six emerging enterprise patterns](https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns)
+- [Smaller apps and faster gpu inference with litert in google play services](https://developers.googleblog.com/smaller-apps-and-faster-gpu-inference-with-litert-in-google-play-services)
 - [Thinking less answering faster rl fine tuning gemma 4 for bigquery conversational analytics with tunix on tpus](https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus)
+- [Tuning evaluation metrics to your agents domain](https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain)
 - [Upgrading from tensorflow lite to litert for faster smaller more capable apps](https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps)
+- [Whats new in tensorflow 222](https://developers.googleblog.com/whats-new-in-tensorflow-222)
 
 ## aistudio.google.com (3 pages en anglais)
 

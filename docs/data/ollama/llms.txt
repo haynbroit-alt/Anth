@@ -1,14 +1,16 @@
 # Atlas Ollama — index machine-lisible de tout ce qui existe publiquement chez Ollama
 
-> Généré le 2026-12-19 — 367 URL (dont 367 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-20 — 369 URL (dont 369 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## ollama.com (364 pages en anglais)
+## ollama.com (366 pages en anglais)
 
 - [inkling-2-small](https://ollama.com/library/inkling-2-small) — 594B Mixture-of-Experts model (17B active) with image input and up to 1M tokens of context, built for agentic coding and knowledge work.
 - [muse-glimmer-1.5](https://ollama.com/library/muse-glimmer-1.5) — Meta's open model for coding and agents that runs on a single 24 GB GPU or a 32 GB Mac, with image input and a 1M-token context.
+- [mistral-5-flash](https://ollama.com/library/mistral-5-flash) — Mistral's 422B open-weight model for agentic and coding work, with 24.1B active parameters, a 1M-token context and text and image input.
+- [mistral-5-nano](https://ollama.com/library/mistral-5-nano) — Mistral's 95B open-weight model with 6.7B active parameters, a 1M-token context and text and image input.
 - [clef-2](https://ollama.com/library/clef-2) — Cloudflare's multimodal decision model that turns text, JSON and images into choices, yes/no probabilities and scores.
 - [d3.1-nano](https://ollama.com/library/d3.1-nano) — A 2.2B decision model from Semantic Router Labs that answers multiple-choice, yes-or-no and rating questions about text and images.
 - [embeddinggemma-biomed](https://ollama.com/library/embeddinggemma-biomed) — Google DeepMind’s open embedding model for medical text and images, built on EmbeddingGemma 2 and designed to run on hardware you control.
@@ -65,8 +67,6 @@
 - [muse-spark-open](https://ollama.com/library/muse-spark-open) — Muse Spark Open is a natively multimodal model with 816B total parameters (42B active) and a 1M-token context window. Built for coding and agentic work, it excels at long-horizon tasks, complex software engineering, and multi-step reasoning
 - [nemotron-3.5-super](https://ollama.com/library/nemotron-3.5-super) — Nemotron 3.5 Super is NVIDIA’s vision-language model for coding, reasoning, tool use, and document understanding
 - [clef-flash](https://ollama.com/library/clef-flash) — Clef-Flash is a 9B multimodal model that turns a state and a schema of typed questions into decisions.
-- [gemma3n](https://ollama.com/library/gemma3n) — Gemma 3n models are designed for efficient execution on everyday devices such as laptops, tablets or phones.
-- [glm-ocr](https://ollama.com/library/glm-ocr) — GLM-OCR is a multimodal OCR model for complex document understanding, built on the GLM-V encoder–decoder architecture.
 
 ## docs.ollama.com (1 pages en anglais)
 

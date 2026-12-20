@@ -1,16 +1,11 @@
 # Atlas Cohere — index machine-lisible de tout ce qui existe publiquement chez Cohere
 
-> Généré le 2026-12-19 — 2179 URL (dont 1059 en anglais) sur 10 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-20 — 2173 URL (dont 1057 en anglais) sur 10 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
-- [Neurips 2026](https://cohere.com/de/events/neurips-2026) — date inconnue
-- [NeurIPS 2026](https://cohere.com/events/neurips-2026) — date inconnue — Cohere will be at NeurIPS, a major conference where people share the latest research and developments in AI and machine learning.
-- [Neurips 2026](https://cohere.com/fr/events/neurips-2026) — date inconnue
-- [Neurips 2026](https://cohere.com/ja/events/neurips-2026) — date inconnue
-- [Neurips 2026](https://cohere.com/ko/events/neurips-2026) — date inconnue
 
-## cohere.com (735 pages en anglais)
+## cohere.com (733 pages en anglais)
 
 - [How AI Amplifies Human Creativity](https://cohere.com/blog/how-ai-amplifies-what-makes-us-unique) — Learn why human uniqueness—curiosity, adaptability, and wonder—remains irreplaceable in the age of artificial intelligence.
 - [Introducing North Code | Cohere](https://cohere.com/blog/introducing-north-code) — North Code: our sovereign AI coding platform for enterprises. Build and maintain code under a central governance layer and deploy on infrastructure you control.
@@ -33,7 +28,6 @@
 - [How coheres ai helps lemy support frontline workers](https://cohere.com/blog/how-coheres-ai-helps-lemy-support-frontline-workers)
 - [Recovery, Transfer and Forgetting with On-Policy Distillation](https://cohere.com/research/papers/recovery-transfer-and-forgetting-with-on-policy-distillation-2026-12-08) — On-policy distillation (OPD) is a crucial part of modern language model post-training, allowing practitioners to combine multiple experts into a single mod
 - [Transcribe 2](https://cohere.com/blog/transcribe-2)
-- [NeurIPS 2026](https://cohere.com/events/neurips-2026) — Cohere will be at NeurIPS, a major conference where people share the latest research and developments in AI and machine learning.
 - [CREF: Forecasting Benchmarks for the Age of Agents](https://cohere.com/research/papers//research/papers/cref-forecasting-benchmarks-for-the-age-of-agents-2026-12-04) — Traditional forecasting evaluations relying on static historical data are fundamentally incompatible with modern AI advances. Even for standard time series
 - [10 Ways C4AI Is Making an Impact, Two Years After Launching](https://cohere.com/blog/10-ways-c4ai-is-making-an-impact-two-years-after-launching) — Enterprise AI company Cohere celebrates the two-year anniversary of Cohere For AI, its non-profit research lab, and highlights its many accomplishments.
 - [Advantage of AI in Business: How Enterprises Win | Cohere](https://cohere.com/blog/advantage-of-ai-in-business) — Discover the key advantages of AI in business for enterprise leaders—from boosting productivity to driving competitive growth. A guide for the C-suite.
@@ -72,6 +66,7 @@
 - [Cohere Joins New U.S. AI Safety Institute Consortium](https://cohere.com/blog/cohere-joins-us-ai-safety-consortium) — Explore the commitment Cohere makes to AI safety and responsible innovation by joining the US AI Safety Consortium.
 - [Cohere Opens New York Office](https://cohere.com/blog/cohere-new-york-office) — Enterprise AI company Cohere opens an office in New York City to serve as a hub where the team can connect with its many partners on the US east coast.
 - [Cohere Signs Chess Champion Magnus Carlsen | Cohere](https://cohere.com/blog/cohere-signs-world-chess-champion-magnus-carlsen) — World chess champion Magnus Carlsen joins Cohere as brand ambassador, lending his strategic thinking to the company's brand and mission.
+- [Cohere Advances Sovereign AI with NVIDIA | Cohere](https://cohere.com/blog/cohere-sovereign-ai-nvidia) — NVIDIA ecosystem-native model and local North instance will meet growing market demand for secure, privately run AI systems
 
 ## docs.cohere.com (316 pages en anglais)
 

@@ -1,11 +1,11 @@
 # Atlas NVIDIA — index machine-lisible de tout ce qui existe publiquement chez NVIDIA
 
-> Généré le 2026-12-19 — 9370 URL (dont 9370 en anglais) sur 2 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-20 — 9369 URL (dont 9369 en anglais) sur 2 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## blogs.nvidia.com (2374 pages en anglais)
+## blogs.nvidia.com (2373 pages en anglais)
 
 - [NVIDIA Blog](https://blogs.nvidia.com/) — Keep up to date with the latest news from the world leader in accelerated computing.
 - [Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents](https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents) — See how developers are combining AI agents with NVIDIA Omniverse libraries to build simulation applications, test physical behavior and guide improvements.

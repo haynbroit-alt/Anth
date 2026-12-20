@@ -1,15 +1,15 @@
 # Atlas Amazon IA — index machine-lisible de tout ce qui existe publiquement chez Amazon IA
 
-> Généré le 2026-12-19 — 7596 URL (dont 7596 en anglais) sur 8 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-20 — 7596 URL (dont 7596 en anglais) sur 8 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
 ## www.amazon.science (7589 pages en anglais)
 
+- [Personalizing Seller Forum discussions for over a million sellers across five stores](https://www.amazon.science/blog/personalizing-seller-forum-discussions-for-over-a-million-sellers-across-five-stores) — Gradient-boosted trees handle missing values and mixed feature types natively, while using large language models for content selection ensures that each model has clarity of purpose.
 - [Finding communities in a token graph speeds up long-context LLM inference](https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference) — Grouping tokens by how they attend to one another lets a model read only the relevant parts of its memory without retraining, speeding up long-context generation by as much as 71%.
 - [MATCHFIXAGENT: Language-agnostic autonomous repository-level code translation validation and repair](https://www.amazon.science/publications/matchfixagent-language-agnostic-autonomous-repository-level-code-translation-validation-and-repair) — Code translation transforms source code from one programming language (PL) to another. Validating the functional equivalence of translation and repairing, if necessary, are critical steps in code translation. Existing automated validation a
-- [Personalizing Seller Forum discussions for over a million sellers across five stores](https://www.amazon.science/blog/personalizing-seller-forum-discussions-for-over-a-million-sellers-across-five-stores) — Gradient-boosted trees handle missing values and mixed feature types natively, while using large language models for content selection ensures that each model has clarity of purpose.
 - [Trusting the bytes: Automated formal verification at the machine code level](https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level) — LLMs are transforming formal verification into a tool that can validate code quickly and at scale, at both programming-language and machine level.
 - [Agent-guided reinforcement learning for robot policy improvement](https://www.amazon.science/publications/agent-guided-reinforcement-learning-for-robot-policy-improvement) — Reinforcement learning (RL) over generalist robot policies is a promising path to advance robotic manipulation, but it is bottlenecked by low sample efficiency: the RL learner must discover how to correct its own suboptimal behaviors throug
 - [EAGating: Structured event conditioning for time-series foundation models](https://www.amazon.science/publications/eagating-structured-event-conditioning-for-time-series-foundation-models) — Rare calendar, commercial, and weather events drive disproportionate forecasting error, yet time-series foundation models incorporate them only as input-level covariates that share a representation with target dynamics. We present EAGating,

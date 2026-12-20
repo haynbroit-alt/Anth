@@ -1,6 +1,6 @@
 # Atlas xAI / Grok — index machine-lisible de tout ce qui existe publiquement chez xAI / Grok
 
-> Généré le 2026-12-19 — 1203 URL (dont 1203 en anglais) sur 5 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-20 — 1205 URL (dont 1205 en anglais) sur 5 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -30,9 +30,10 @@
 - [Welcome to Grok | SpaceXSI Docs](https://docs.x.ai/grok/overview) — A quick overview of Grok on grok.com and the iOS and Android apps — what you can do and where to go next.
 - [Grok API documentation | SpaceXSI Docs](https://docs.x.ai/overview) — Official Grok API documentation from SpaceXSI. Build with Grok: chat, image and video generation, voice, tool calling, and structured outputs. Quickstarts, guides, and API reference.
 
-## grok.com (518 pages en anglais)
+## grok.com (520 pages en anglais)
 
 - [Salesforce in grok bot](https://grok.com/news/salesforce-in-grok-bot)
+- [Grok bot vs dots](https://grok.com/compare/grok-bot-vs-dots)
 - [Grok Build adds Mac VMs and Android emulator support](https://grok.com/news/grok-build-adds-mac-vms) — Build for any mobile platform with Cloud Agents.
 - [Prepare for Sales Calls with Confidence Using Grok Bot · Grok Bot](https://grok.com/guides/bot/ai-agent-meeting-prep) — An AI agent for sales meeting prep that briefs you on why you're meeting, who’s in the room and what’s still open.
 - [How to Catch Runaway Ad Spend Early with Grok Bot · Grok Bot](https://grok.com/guides/bot/ai-agent-paid-media-management) — An AI agent for paid media that checks spend on Google, Meta and LinkedIn daily and flags runaway budgets for your approval.
@@ -91,7 +92,6 @@
 - [Building an accounting team with Grok Bot](https://grok.com/news/grok-bot-accounting) — Five Grok Bots at SpaceXSI each own an accounting job end to end, from provisioning a customer account to collecting payment. They only involve a person when the work needs judgment.
 - [Introducing Grok Bot 1.0](https://grok.com/news/grok-bot-1-0) — Bots now work with your whole team, take on work without being asked, and get more done, faster.
 - [Director Bot · Bot Marketplace | Grok](https://grok.com/marketplace/bots/video-director) — Your video director: turn briefs into short films, ads, explainers, music videos, micro-dramas, and more — plan, shoot, cut, and deliver.
-- [Product · Bot Marketplace | Grok](https://grok.com/marketplace/product) — Public Grok Bot templates in Product.
 
 ## x.ai (2 pages en anglais)
 
@@ -109,6 +109,7 @@
 
 ## docs.grok.com (655 pages en anglais)
 
+- [macOS Cloud Agents | SpaceXSI Docs](https://docs.grok.com/build/agents-window/cloud-agent/macos) — Run Cloud Agents on macOS virtual machines to build, test, and debug Mac and iOS software.
 - [Agent SDK | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk) — Build, test, and deploy bots and agents as code with the Agent SDK.
 - [Build with a coding agent (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/building-with-agents) — Delegate Agent SDK creation, capability work, verification, and measured improvement to a coding agent.
 - [Changelog (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/changelog) — Changelog for @grok/agent-sdk releases.
@@ -122,6 +123,7 @@
 - [GitLab (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/guides/gitlab) — Review merge requests, answer notes, and triage failed pipelines on GitLab.com or self-managed GitLab.
 - [Self-improvement (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/guides/improve) — Let an agent propose a change to its own source through a branch and pull request, with review and deployment kept separate.
 - [Jev (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/guides/jev) — Use typed Jev decisions to filter findings, route pull requests, and gate review actions.
+- [Linear (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/guides/linear) — Start a turn for each new Linear issue, so your agent can triage a ticket as soon as someone files it.
 - [Host MCP OAuth (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/guides/mcp-oauth) — Authorize a private MCP server locally, constrain its tools, and choose where its credentials live.
 - [Migrate an early-alpha project (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/guides/migrate) — Move a hosted Agent SDK architecture v1 project to v2 through a reviewed pull request.
 - [OpenTelemetry (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/guides/opentelemetry) — Export traces, metrics, and logs to an OTLP collector and tag them per turn.
@@ -163,9 +165,7 @@
 - [Custom roles | SpaceXSI Docs](https://docs.grok.com/build/agents-window/enterprise/custom-roles) — Create team-level and organization-level custom roles in Grok Build Enterprise, choose their scopes, and assign them to one member or many.
 - [Model and integration management | SpaceXSI Docs](https://docs.grok.com/build/agents-window/enterprise/model-and-integration-management) — Control available AI models, manage MCP servers, and configure integrations.
 - [How do I use Grok Build for iOS? | SpaceXSI Docs](https://docs.grok.com/build/agents-window/help/ai-features/mobile-app) — Direct and review cloud and local agents from your iPhone or iPad with Grok Build for iOS: supported devices, setup, and fixes for common issues.
-- [Rules | SpaceXSI Docs](https://docs.grok.com/build/agents-window/rules) — Configure persistent instructions with Project, Team, and User Rules, plus AGENTS.md. Learn best practices for effective coding guidelines.
-- [AGENTS.md | SpaceXSI Docs](https://docs.grok.com/build/features/project-rules) — Teach the Grok Build TUI your project conventions with AGENTS.md files.
-- [Refer friends to Grok Bot | SpaceXSI Docs](https://docs.grok.com/x-subscription/referral-program) — Invite friends to try Grok Bot with a 2-week free trial of Premium, and earn $25 in usage credits for each friend who connects an email account we can confirm or becomes a paid subscriber.
-- [Linear (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/guides/linear) — Start a turn for each new Linear issue, so your agent can triage a ticket as soon as someone files it.
-- [macOS Cloud Agents | SpaceXSI Docs](https://docs.grok.com/build/agents-window/cloud-agent/macos) — Run Cloud Agents on macOS virtual machines to build, test, and debug Mac and iOS software.
+- [Origin CI | SpaceXSI Docs](https://docs.grok.com/build/agents-window/origin/ci) — Run checks for Origin repositories from an origin.ci.ts file: jobs run in a Linux sandbox when a pull request or push touches the files they read.
 - [Inside a job | SpaceXSI Docs](https://docs.grok.com/build/agents-window/origin/ci/job-environment) — Images and pinning, the git checkout, step shell semantics, resources, and timeouts for an Origin CI job.
+- [Limits | SpaceXSI Docs](https://docs.grok.com/build/agents-window/origin/ci/limits) — Which jobs Origin CI refuses, how to use Docker, the size and time limits for runs and jobs.
+- [Results, logs, and reruns | SpaceXSI Docs](https://docs.grok.com/build/agents-window/origin/ci/results-and-reruns) — Read Origin CI checks, logs, and the CI pages, add custom spans, debug failures, re-run a check, and cancel a run or job.
