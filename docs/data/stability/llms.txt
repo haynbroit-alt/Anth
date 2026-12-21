@@ -1,6 +1,6 @@
 # Atlas Stability AI — index machine-lisible de tout ce qui existe publiquement chez Stability AI
 
-> Généré le 2026-12-20 — 276 URL (dont 276 en anglais) sur 7 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-21 — 276 URL (dont 276 en anglais) sur 7 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -9,6 +9,8 @@
 
 ## stability.ai (269 pages en anglais)
 
+- [Events — Stability AI](https://stability.ai/events)
+- [ADE Lab Hackathon 2026: Stable Audio projects and winners — Stability AI](https://stability.ai/events/ade-lab-hackathon-2026-stable-audio-projects-winners) — See what teams built with Stable Audio 3.0 at the Music Hackspace ADE Lab Hackathon in Amsterdam, from an AI-scored art gallery to a sample-sculpting app.
 - [Guides — Stability AI](https://stability.ai/guides) — Reference Stable Diffusion prompt guides
 - [Stable Audio 3.0 Model Comparison: Large, Medium, and Small — Stability AI](https://stability.ai/guides/stable-audio-3-model-comparison-guide) — Stable Audio 3.0 includes four music and sound effects models. Compare Large, Medium, Small Music, and Small SFX to find the best fit for your use case.
 - [Stable Audio 3 Prompt Guide — Stability AI](https://stability.ai/guides/stable-audio-3-prompt-guide) — Stable Audio 3.0 is built for the iterative nature of audio production. So our models give you several different ways to work with audio.
@@ -19,10 +21,8 @@
 - [Explainers, FAQs & Industry Answers — Stability AI](https://stability.ai/explainers) — Get clear explainers on Stability AI's models, answers to frequently asked questions, and insights into industry queries, from Stable Audio 3.0 and beyond.
 - [How to use AI to generate song ideas with Stable Audio — Stability AI](https://stability.ai/explainers/how-to-use-ai-to-generate-song-ideas) — Use AI to generate song ideas. Stable Audio turns a written brief, a style reference, or a voice memo into instrumental takes you can audition in minutes.
 - [How to write songs with AI: a step-by-step guide — Stability AI](https://stability.ai/explainers/how-to-write-songs-with-ai) — AI can write the music, not the words. See how to use Stable Audio to sketch song ideas, build arrangements, and export stems, plus where lyrics come from.
-- [Events — Stability AI](https://stability.ai/events)
 - [Montreal hackathon 2026: Stable Audio projects and winners — Stability AI](https://stability.ai/events/montreal-hackathon-stable-audio-projects-winners) — See what teams built with Stable Audio 3.0 at the Music Hackspace Montreal hackathon, from a real-time AI drum machine to a hum-to-song DAW and a jam partner.
 - [Best AI song maker apps: vocals, export rights, and offline use — Stability AI](https://stability.ai/explainers/best-ai-song-maker-apps-vocals-export-rights-offline-use) — Compare the best AI song maker apps, from Stable Audio for instrumentals you own to apps that generate vocals, with download limits and pricing.
-- [ADE Lab Hackathon 2026: Stable Audio projects and winners — Stability AI](https://stability.ai/events/ade-lab-hackathon-2026-stable-audio-projects-winners) — See what teams built with Stable Audio 3.0 at the Music Hackspace ADE Lab Hackathon in Amsterdam, from an AI-scored art gallery to a sample-sculpting app.
 - [Research Blog — Stability AI](https://stability.ai/research)
 - [Generating loops, stems, and samples with Stable Audio — Stability AI](https://stability.ai/explainers/generate-loops-stems-samples-stable-audio) — Generate loops, stems, and one-shot samples with Stable Audio 3.0, then build them into a track. Covers prompt tags, tempo, bar-length loops, and licensing.
 - [Make music online with AI: Stable Audio in your browser — Stability AI](https://stability.ai/explainers/make-music-online-with-ai-stable-audio-in-browser) — Generate instrumental tracks, loops, stems, and sound effects from a text prompt with Stable Audio, right in your browser. See how it works, step by step.

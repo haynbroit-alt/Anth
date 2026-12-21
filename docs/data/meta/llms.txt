@@ -1,6 +1,6 @@
 # Atlas Meta IA — index machine-lisible de tout ce qui existe publiquement chez Meta IA
 
-> Généré le 2026-12-20 — 4131 URL (dont 4126 en anglais) sur 20 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-21 — 4122 URL (dont 4117 en anglais) sur 20 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -14,7 +14,7 @@
 - [Reimagining Independence: How Meta’s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics](https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino)
 - [Meta ai](https://ai.meta.com/meta-ai)
 
-## www.llama.com (53 pages en anglais)
+## www.llama.com (45 pages en anglais)
 
 - [www.llama.com](https://www.llama.com/)
 - [Login](https://www.llama.com/api/auth/login)
@@ -24,11 +24,6 @@
 - [Api reference](https://www.llama.com/docs/api-reference)
 - [Community support and resources](https://www.llama.com/docs/community-support-and-resources)
 - [Cookbook](https://www.llama.com/docs/cookbook)
-- [Computer use](https://www.llama.com/docs/cookbook/computer-use)
-- [Github agent](https://www.llama.com/docs/cookbook/github-agent)
-- [Multi agent orchestration](https://www.llama.com/docs/cookbook/multi-agent-orchestration)
-- [Search grounding](https://www.llama.com/docs/cookbook/search-grounding)
-- [Subagent fanout](https://www.llama.com/docs/cookbook/subagent-fanout)
 - [Muse glimmer](https://www.llama.com/docs/muse-glimmer)
 - [Overview](https://www.llama.com/docs/overview)
 - [Quickstart](https://www.llama.com/docs/quickstart)
@@ -37,9 +32,6 @@
 - [Help](https://www.llama.com/help)
 - [Acceptable use policy](https://www.llama.com/legal/acceptable-use-policy)
 - [Llama](https://www.llama.com/llama)
-- [1026](https://www.llama.com/media/1026)
-- [1455](https://www.llama.com/media/1455)
-- [80](https://www.llama.com/media/80)
 - [Muse ember](https://www.llama.com/models/muse-ember)
 - [Muse ember 1 0](https://www.llama.com/models/muse-ember-1-0)
 - [Muse glimmer](https://www.llama.com/models/muse-glimmer)
@@ -70,7 +62,7 @@
 - [Subscribe](https://www.llama.com/subscribe)
 - [Support](https://www.llama.com/support)
 
-## about.fb.com (1023 pages en anglais)
+## about.fb.com (1022 pages en anglais)
 
 - [Newsroom | Meta Newsroom](https://about.fb.com/news) — View the latest news, announcements and media resources from Meta.
 - [Introducing muse spark meta superintelligence labs](https://about.fb.com/news/2026/04/introducing-muse-spark-meta-superintelligence-labs)

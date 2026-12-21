@@ -1,14 +1,18 @@
 # Atlas Perplexity — index machine-lisible de tout ce qui existe publiquement chez Perplexity
 
-> Généré le 2026-12-20 — 31715 URL (dont 2088 en anglais) sur 13 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-21 — 31746 URL (dont 2090 en anglais) sur 13 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## www.perplexity.ai (1829 pages en anglais)
+## www.perplexity.ai (1831 pages en anglais)
 
 - [Како је QSL Management уз Perplexity уштедио 2.000 сати рада](https://www.perplexity.ai/sr-Cyrl-ME/hub/customers/qsl-management) — Сазнајте како је компанија која управља заједницама за старије скратила процјену ризика са 44 сата на два и израдила 180 правила за пословање у новој савезној држави.
+- [Perplexity Computer за професионалце са стране куповине | Perplexity](https://www.perplexity.ai/sr-Cyrl-ME/hub/workshops/perplexity-computer-for-buyside-professionals) — Погледајте демо уживо о томе како професионалци са стране куповине користе Perplexity Computer
 - [Kako je QSL Management uz Perplexity uštedeo 2.000 sati rada](https://www.perplexity.ai/sr-Latn/hub/customers/qsl-management) — Saznajte kako je kompanija koja upravlja zajednicama za starije skratila procenu rizika sa 44 sata na dva i izradila 180 pravila za poslovanje u novoj saveznoj državi.
+- [Perplexity Computer za stručnjake sa strane kupovine | Perplexity](https://www.perplexity.ai/sr-Latn/hub/workshops/perplexity-computer-for-buyside-professionals) — Pogledajte živu demonstraciju načina na koji stručnjaci sa strane kupovine koriste sistem Perplexity Computer
+- [AI колега у улози правног аналитичара за преглед уговора о повјерљивости | Perplexity](https://www.perplexity.ai/sr-Cyrl-ME/hub/use-cases/create-a-legal-analyst-teammate) — Колега у улози правног аналитичара пореди уговоре о повјерљивости из Outlook са стандардним одредбама у SharePoint и припрема нацрте са означеним измјенама за одобрење.
+- [Kolege za inženjerske timove preuzimaju svakodnevne zadatke](https://www.perplexity.ai/sr-Latn/hub/blog/engineering-teammates-take-on-everyday-work) — Unapred pripremljene kolege pregledaju pull requestove, prate produkciju i pripremaju testirane ispravke u alatima koje tim već koristi.
 - [How QSL Management saved 2,000 hours of work with Perplexity](https://www.perplexity.ai/hub/customers/qsl-management) — Learn how the senior living operator cut risk assessments from 44 hours to two and created 180 policies for a new state.
 - [11 Best Search APIs For AI Agents: Features and Pricing](https://www.perplexity.ai/hub/blog/best-search-api) — Compare the 11 best search APIs for AI agents by features, return formats, MCP support, and pricing.
 - [Engineering Teammates take on everyday work](https://www.perplexity.ai/hub/blog/engineering-teammates-take-on-everyday-work) — Pre-built Teammates review pull requests, watch production, and prepare tested fixes in a team's existing tools.
@@ -63,10 +67,6 @@
 - [Perplexity Enterprise za obrazovanje](https://www.perplexity.ai/sr-Latn/hub/solutions/education) — Omogućite studentima i nastavnom osoblju pristup platformi Perplexity u celom kampusu. Studenti razvijaju istraživačke veštine koje će koristiti i dugo nakon diplomiranja, a nastavnici mogu da prate svaki odgovor do njegovog izvora.
 - [Perplexity za tehnologiju](https://www.perplexity.ai/sr-Latn/hub/solutions/tech) — Tim agenata za svaki tim
 - [Computer for Pro subscribers, Computer for Slack](https://www.perplexity.ai/changelog/what-we-shipped---march-13-2026) — This week we shipped Perplexity Computer to all Pro users, Computer for Enterprise, Computer in Slack, and Comet Enterprise.
-- [GPT-4.1, Perplexity Travel on mobile, and Trending Discover](https://www.perplexity.ai/changelog/what-we-shipped-april-18th) — Better answers, smoother travel, and faster ways to stay informed. From GPT-4.1 and hotel booking on mobile, to live NBA playoff coverage and fresh Discover…
-- [Improved Research, voice mode speed adjustment, and tasks](https://www.perplexity.ai/changelog/what-we-shipped-june-13th) — This week, Perplexity empowers users with richer, more actionable research—making it easier to visualize data, automate recurring tasks, explore financial…
-- [Comet now available for everyone, background assistants](https://www.perplexity.ai/changelog/what-we-shipped-october-3rd) — This week Perplexity launched Comet for everyone, introduced Background Assistants in Comet, added a Slack connector, released Claude Sonnet 4.5 and 4.5…
-- [iOS redesign, Back-to-School, and Comet shortcuts](https://www.perplexity.ai/changelog/what-we-shipped-september-5th) — This week Perplexity launched a redesign of our iOS app, announced early access to Comet for students along with a new study mode, enhanced a number of core…
 
 ## docs.perplexity.ai (224 pages en anglais)
 

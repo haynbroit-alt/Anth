@@ -1,19 +1,19 @@
 # Atlas Google IA — index machine-lisible de tout ce qui existe publiquement chez Google IA
 
-> Généré le 2026-12-20 — 22848 URL (dont 22848 en anglais) sur 16 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-21 — 22843 URL (dont 22843 en anglais) sur 16 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
 ## deepmind.google (774 pages en anglais)
 
+- [Gemini — Google DeepMind](https://deepmind.google/models/gemini)
+- [Gemini Helium - Model Card — Google DeepMind](https://deepmind.google/models/model-cards/gemini-helium)
 - [The Fairwind Program: Gemini Cyber Models for Defenders — Google DeepMind](https://deepmind.google/fairwind-program)
 - [Model cards — Google DeepMind](https://deepmind.google/models/model-cards)
-- [Gemini Helium - Model Card — Google DeepMind](https://deepmind.google/models/model-cards/gemini-helium)
 - [Google DeepMind](https://deepmind.google/)
 - [News — Google DeepMind](https://deepmind.google/blog)
 - [Models — Google DeepMind](https://deepmind.google/models)
-- [Gemini — Google DeepMind](https://deepmind.google/models/gemini)
 - [AlphaFold — Google DeepMind](https://deepmind.google/science/alphafold)
 - [Introducing AlphaProof Code: a breakthrough in verifying complex software at depth — Google DeepMind](https://deepmind.google/blog/introducing-alphaproof-code)
 - [Gemini Audio – Live dialogue — Google DeepMind](https://deepmind.google/models/gemini-audio/live-dialogue)
@@ -93,7 +93,7 @@
 - [Prompts](https://ai.google/prompts)
 - [Our AI journey and milestones — Google AI](https://ai.google/our-ai-journey)
 
-## research.google (20970 pages en anglais)
+## research.google (20969 pages en anglais)
 
 - [Latest News from Google Research Blog - Google Research](https://research.google/blog)
 - [Beyond the bottleneck: Rapid AI prototyping with Model Specializer](https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer)
@@ -174,7 +174,7 @@
 - [Eloquent](https://ai.google.dev/edge/eloquent)
 - [Docs](https://ai.google.dev/gemini-api/docs)
 
-## blog.google (985 pages en anglais)
+## blog.google (984 pages en anglais)
 
 - [Google year in review](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review)
 - [Ai creativity artists lessons 2026](https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026)
@@ -244,18 +244,16 @@
 - [Personal intelligence](https://gemini.google/overview/personal-intelligence)
 - [Subscriptions](https://gemini.google/subscriptions)
 
-## developers.googleblog.com (28 pages en anglais)
+## developers.googleblog.com (25 pages en anglais)
 
 - [developers.googleblog.com](https://developers.googleblog.com/)
 - [A2ui 10 build delightful fast reliable agentic experiences](https://developers.googleblog.com/a2ui-10-build-delightful-fast-reliable-agentic-experiences)
 - [Accelerating development for massive git repositories](https://developers.googleblog.com/accelerating-development-for-massive-git-repositories)
 - [Announcing adk for java 20 graph based workflows for production jvm agents](https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents)
-- [Announcing adk for kotlin 20 graph based workflows and production ready agents for the jvm](https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm)
 - [Beyond the chat window calling gemini enterprise agents with a2a](https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a)
 - [Bringing health ai to the edge with medgemma 2](https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2)
 - [Build full stack android apps with gemini in google ai studio](https://developers.googleblog.com/build-full-stack-android-apps-with-gemini-in-google-ai-studio)
 - [Build generative ui apps with a2ui copilotkit agents](https://developers.googleblog.com/build-generative-ui-apps-with-a2ui-copilotkit-agents)
-- [Building conversational commerce with multi agent swarms on gcp a working prototype](https://developers.googleblog.com/building-conversational-commerce-with-multi-agent-swarms-on-gcp-a-working-prototype)
 - [Connecting the agentic web with ard and ai catalog](https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog)
 - [Evaluating sandbox agents with harbor on gemini platform](https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform)
 - [From prompt to app build with google maps in ai studio](https://developers.googleblog.com/from-prompt-to-app-build-with-google-maps-in-ai-studio)
@@ -273,7 +271,6 @@
 - [Thinking less answering faster rl fine tuning gemma 4 for bigquery conversational analytics with tunix on tpus](https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus)
 - [Tuning evaluation metrics to your agents domain](https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain)
 - [Upgrading from tensorflow lite to litert for faster smaller more capable apps](https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps)
-- [Whats new in tensorflow 222](https://developers.googleblog.com/whats-new-in-tensorflow-222)
 
 ## aistudio.google.com (3 pages en anglais)
 

@@ -1,13 +1,13 @@
 # Atlas TensorFlow — index machine-lisible de tout ce qui existe publiquement chez TensorFlow
 
-> Généré le 2026-12-20 — 416 URL (dont 416 en anglais) sur 2 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-21 — 416 URL (dont 416 en anglais) sur 2 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
 ## blog.tensorflow.org (414 pages en anglais)
 
-- [Upgrading from tensorflow lite to](https://blog.tensorflow.org/2026/12/upgrading-from-tensorflow-lite-to.html)
+- [Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps — The TensorFlow Blog](https://blog.tensorflow.org/2026/12/upgrading-from-tensorflow-lite-to.html)
 - [What's new in TensorFlow 2.21 — The TensorFlow Blog](https://blog.tensorflow.org/2026/03/whats-new-in-tensorflow-221.html)
 - [What's new in TensorFlow 2.22 — The TensorFlow Blog](https://blog.tensorflow.org/2026/12/whats-new-in-tensorflow-222.html)
 - [What's new in TensorFlow 2.17 — The TensorFlow Blog](https://blog.tensorflow.org/2024/07/whats-new-in-tensorflow-217.html)

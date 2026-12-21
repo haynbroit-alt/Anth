@@ -1,5 +1,5 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "changements": [
   {
    "org": "Allen AI (AI2)",
@@ -338,20 +338,20 @@
   },
   {
    "org": "Meta IA",
-   "thème": "code",
+   "thème": "infra-calcul",
    "type": "CONFIRMÉ",
    "canaux": [
-    "github",
-    "modèles_hf"
+    "site",
+    "github"
    ]
   }
  ],
  "fiabilité": {
   "précision_thèmes": 0.675,
   "test_passé": {
-   "signal": 0.3,
-   "témoin": 0.25,
-   "n": 44
+   "signal": 0.27,
+   "témoin": 0.27,
+   "n": 41
   }
  },
  "décisions_pour_le_fondateur": [

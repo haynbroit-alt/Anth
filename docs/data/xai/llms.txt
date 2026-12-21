@@ -1,6 +1,6 @@
 # Atlas xAI / Grok — index machine-lisible de tout ce qui existe publiquement chez xAI / Grok
 
-> Généré le 2026-12-20 — 1205 URL (dont 1205 en anglais) sur 5 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-21 — 1206 URL (dont 1206 en anglais) sur 5 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -30,10 +30,10 @@
 - [Welcome to Grok | SpaceXSI Docs](https://docs.x.ai/grok/overview) — A quick overview of Grok on grok.com and the iOS and Android apps — what you can do and where to go next.
 - [Grok API documentation | SpaceXSI Docs](https://docs.x.ai/overview) — Official Grok API documentation from SpaceXSI. Build with Grok: chat, image and video generation, voice, tool calling, and structured outputs. Quickstarts, guides, and API reference.
 
-## grok.com (520 pages en anglais)
+## grok.com (521 pages en anglais)
 
+- [Grok Bot vs OpenAI Dots](https://grok.com/compare/grok-bot-vs-dots) — Grok Bot is an AI teammate your whole team directs: one shared Team Bot, plus specialist Bots it hands work to. OpenAI Dots gives each person a private assistant inside ChatGPT that only its owner can direct.
 - [Salesforce in grok bot](https://grok.com/news/salesforce-in-grok-bot)
-- [Grok bot vs dots](https://grok.com/compare/grok-bot-vs-dots)
 - [Grok Build adds Mac VMs and Android emulator support](https://grok.com/news/grok-build-adds-mac-vms) — Build for any mobile platform with Cloud Agents.
 - [Prepare for Sales Calls with Confidence Using Grok Bot · Grok Bot](https://grok.com/guides/bot/ai-agent-meeting-prep) — An AI agent for sales meeting prep that briefs you on why you're meeting, who’s in the room and what’s still open.
 - [How to Catch Runaway Ad Spend Early with Grok Bot · Grok Bot](https://grok.com/guides/bot/ai-agent-paid-media-management) — An AI agent for paid media that checks spend on Google, Meta and LinkedIn daily and flags runaway budgets for your approval.

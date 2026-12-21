@@ -1,4 +1,4 @@
-{"meta":{"generated":"2026-12-20","run":16,"total":4849,"live":4844,"hosts":["www.databricks.com","twitter.com","www.facebook.com","www.linkedin.com","www.youtube.com"],"profile":"databricks","name":"Databricks","root":"Databricks","labels":{"www.databricks.com":"www.databricks.com"},"per_host_all_langs":{"twitter.com":1,"www.databricks.com":4840,"www.facebook.com":1,"www.linkedin.com":1,"www.youtube.com":1},"langs":{"en":4840,"de":1,"es":1,"fr":1,"it":1},"sources":{"blog":4737,"home":107},"enriched":4839},"cols":["p","h","k","s","t","x","d","ev","g","f","cf","src"],"rows":[
+{"meta":{"generated":"2026-12-21","run":17,"total":4849,"live":4841,"hosts":["www.databricks.com","twitter.com","www.facebook.com","www.linkedin.com","www.youtube.com"],"profile":"databricks","name":"Databricks","root":"Databricks","labels":{"www.databricks.com":"www.databricks.com"},"per_host_all_langs":{"twitter.com":1,"www.databricks.com":4837,"www.facebook.com":1,"www.linkedin.com":1,"www.youtube.com":1},"langs":{"en":4837,"de":1,"es":1,"fr":1,"it":1},"sources":{"blog":4737,"home":107},"enriched":4839},"cols":["p","h","k","s","t","x","d","ev","g","f","cf","src"],"rows":[
 ["/",0,"home","(accueil)","www.databricks.com","","","","","2026-12-06","","home"],
 ["/500",0,"500","500","500","","","","","2026-12-06","","blog"],
 ["/500.html",0,"500.html","500.html","500","","","","","2026-12-06","","blog"],
@@ -435,7 +435,6 @@
 ["/blog/author/ali-sezer",0,"blog","blog","Ali sezer","","","","","2026-12-06","","blog"],
 ["/blog/author/alice-li",0,"blog","blog","Alice li","","","","","2026-12-06","","blog"],
 ["/blog/author/alicja-luszczak",0,"blog","blog","Alicja luszczak","","","","","2026-12-06","","blog"],
-["/blog/author/alina-dats",0,"blog","blog","Alina dats","","","","","2026-12-16","","blog"],
 ["/blog/author/alina-kamal",0,"blog","blog","Alina kamal","","","","","2026-12-06","","blog"],
 ["/blog/author/alina-lozovskaia",0,"blog","blog","Alina lozovskaia","","","","","2026-12-18","","blog"],
 ["/blog/author/alireza-s",0,"blog","blog","Alireza s","","","","","2026-12-06","","blog"],
@@ -1348,7 +1347,6 @@
 ["/blog/author/huey-han",0,"blog","blog","Huey han","","","","","2026-12-06","","blog"],
 ["/blog/author/hugh-march",0,"blog","blog","Hugh march","","","","","2026-12-06","","blog"],
 ["/blog/author/huntting-buckley",0,"blog","blog","Huntting buckley","","","","","2026-12-06","","blog"],
-["/blog/author/husam-kokash",0,"blog","blog","Husam kokash","","","","","2026-12-16","","blog"],
 ["/blog/author/hussain-vahanvaty",0,"blog","blog","Hussain vahanvaty","","","","","2026-12-06","","blog"],
 ["/blog/author/hyukjin-kwon",0,"blog","blog","Hyukjin kwon","","","","","2026-12-06","","blog"],
 ["/blog/author/ian-ackerman",0,"blog","blog","Ian ackerman","","","","","2026-12-06","","blog"],
@@ -3753,7 +3751,6 @@
 ["/blog/how-english-office-students-leverages-databricks-enhance-higher-education-standards-and-drive",0,"blog","blog","How english office students leverages databricks enhance higher education standards and drive","","","","éducation","2026-12-06","","blog"],
 ["/blog/how-enterprise-leaders-are-scaling-ai-agents-across-their-organization",0,"blog","blog","How enterprise leaders are scaling ai agents across their organization","","","","agents,entreprise","2026-12-06","","blog"],
 ["/blog/how-enterprises-are-preparing-agentic-ai",0,"blog","blog","How enterprises are preparing agentic ai","","","","agents,entreprise","2026-12-06","","blog"],
-["/blog/how-eos-built-ai-agent-field-service",0,"blog","blog","How eos built ai agent field service","","","","agents","2026-12-16","","blog"],
 ["/blog/how-equinor-optimized-seismic-data-pipeline-databricks",0,"blog","blog","How equinor optimized seismic data pipeline databricks","","","","","2026-12-06","","blog"],
 ["/blog/how-ergo-hestia-reduced-time-market-databricks-lakebase-and-model-serving",0,"blog","blog","How ergo hestia reduced time market databricks lakebase and model serving","","","","modèles","2026-12-06","","blog"],
 ["/blog/how-factset-cut-model-training-and-deployment-days-hours-databricks-ai-runtime",0,"blog","blog","How factset cut model training and deployment days hours databricks ai runtime","","","","modèles","2026-12-06","","blog"],

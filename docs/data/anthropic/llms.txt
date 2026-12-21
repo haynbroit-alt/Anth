@@ -1,6 +1,6 @@
 # Atlas Anthropic — index machine-lisible de tout ce qui existe publiquement chez Anthropic
 
-> Généré le 2026-12-20 — 28955 URL (dont 7918 en anglais) sur 20 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-21 — 28954 URL (dont 7978 en anglais) sur 20 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -355,7 +355,7 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [Interpretability team priorities update](https://transformer-circuits.pub/2026/priorities-update/index.html) — We describe our team's current research directions, which are now geared toward present-day safety applications. We're focusing on monitoring unverbalized misalignment and root-causing unwanted behaviors, alongside basic science of model co
 - [Workspace](https://transformer-circuits.pub/2026/workspace/index.html)
 
-## claude.com (3835 pages en anglais)
+## claude.com (3852 pages en anglais)
 
 - [claude.com](https://claude.com/)
 - [Changelog](https://claude.com/changelog)
@@ -367,6 +367,7 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [Admin api in cli and sdks](https://claude.com/changelog/admin-api-in-cli-and-sdks)
 - [Admins can now audit connectors](https://claude.com/changelog/admins-can-now-audit-connectors)
 - [Agent skills agentic ai foundation](https://claude.com/changelog/agent-skills-agentic-ai-foundation)
+- [Also shipped december 14 2026](https://claude.com/changelog/also-shipped-december-14-2026)
 - [Also shipped december 7 2026](https://claude.com/changelog/also-shipped-december-7-2026)
 - [Analytics api cost beta](https://claude.com/changelog/analytics-api-cost-beta)
 - [Analytics api session counting](https://claude.com/changelog/analytics-api-session-counting)
@@ -416,17 +417,35 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [Claude code goal command](https://claude.com/changelog/claude-code-goal-command)
 - [Claude code idle compaction](https://claude.com/changelog/claude-code-idle-compaction)
 - [Claude code managed mcp servers](https://claude.com/changelog/claude-code-managed-mcp-servers)
-- [Claude code max effort level](https://claude.com/changelog/claude-code-max-effort-level)
 
 ## code.claude.com (236 pages en anglais)
 
+- [Best practices](https://code.claude.com/docs/en/best-practices)
+- [Use Claude Code with Chrome](https://code.claude.com/docs/en/chrome) — Connect Claude Code to your Chrome browser to test web apps, debug with console logs, automate form filling, and extract data from web pages.
+- [Claude directory](https://code.claude.com/docs/en/claude-directory)
+- [Claude projects](https://code.claude.com/docs/en/claude-projects)
+- [Explore the context window](https://code.claude.com/docs/en/context-window) — An interactive simulation of how Claude Code's context window fills during a session. See what loads automatically, what each file read costs, and when rules and hooks fire.
+- [Errors](https://code.claude.com/docs/en/errors)
+- [Glossary](https://code.claude.com/docs/en/glossary) — Definitions for Claude Code terminology. Learn what agentic loop, compaction, CLAUDE.md, hooks, subagents, MCP, and other core concepts mean.
+- [Headless](https://code.claude.com/docs/en/headless)
+- [Hooks](https://code.claude.com/docs/en/hooks)
+- [Large codebases](https://code.claude.com/docs/en/large-codebases)
+- [Mcp](https://code.claude.com/docs/en/mcp)
+- [Memory](https://code.claude.com/docs/en/memory)
+- [Model config](https://code.claude.com/docs/en/model-config)
+- [Plugin evals](https://code.claude.com/docs/en/plugin-evals)
+- [Loading](https://code.claude.com/docs/en/plugins/loading)
+- [Troubleshooting](https://code.claude.com/docs/en/plugins/troubleshooting)
+- [Remote control](https://code.claude.com/docs/en/remote-control)
+- [Self hosted environments configuration](https://code.claude.com/docs/en/self-hosted-environments-configuration)
+- [Self hosted environments reference](https://code.claude.com/docs/en/self-hosted-environments-reference)
+- [Troubleshoot install](https://code.claude.com/docs/en/troubleshoot-install)
 - [Escalate hard decisions with the advisor tool](https://code.claude.com/docs/en/advisor) — Pair your main model with a stronger advisor model that Claude consults at key moments during a task.
 - [Permissions](https://code.claude.com/docs/en/agent-sdk/permissions)
 - [Typescript](https://code.claude.com/docs/en/agent-sdk/typescript)
 - [Claude Approvals classifiers](https://code.claude.com/docs/en/approvals-classifiers) — Let a Claude Approvals rule depend on Code Review's answer or on a question you define. Add a classifier, read its answer, and limit what a run costs.
 - [Auto mode classifier request charges](https://code.claude.com/docs/en/auto-mode-classifier-billing) — Resolve Claude Code's auto mode notice saying this session isn't eligible: what it means, why it appears, and what to do.
 - [Changelog](https://code.claude.com/docs/en/changelog)
-- [Claude projects](https://code.claude.com/docs/en/claude-projects)
 - [Claude security](https://code.claude.com/docs/en/claude-security)
 - [Cli reference](https://code.claude.com/docs/en/cli-reference)
 - [Customize Code Review](https://code.claude.com/docs/en/code-review-customize) — Tune what Code Review flags on your pull requests with REVIEW.md and CLAUDE.md: recalibrate severity, skip paths, add checks, and see which copy applies.
@@ -435,12 +454,8 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [SSH sessions in Claude Desktop](https://code.claude.com/docs/en/desktop-ssh) — Run Claude Code on a remote machine over SSH from Claude Desktop, and leave a task running there.
 - [Desktop ssh admin](https://code.claude.com/docs/en/desktop-ssh-admin)
 - [Env vars](https://code.claude.com/docs/en/env-vars)
-- [Errors](https://code.claude.com/docs/en/errors)
 - [Feature availability](https://code.claude.com/docs/en/feature-availability) — Compare which Claude Code features work on each Anthropic subscription plan, the Anthropic Console, and cloud providers such as Amazon Bedrock and Google Cloud.
-- [Glossary](https://code.claude.com/docs/en/glossary) — Definitions for Claude Code terminology. Learn what agentic loop, compaction, CLAUDE.md, hooks, subagents, MCP, and other core concepts mean.
 - [Claude Code on Google Cloud's Agent Platform](https://code.claude.com/docs/en/google-vertex-ai) — Learn about configuring Claude Code through Google Cloud's Agent Platform, formerly Vertex AI, including setup, IAM configuration, and troubleshooting.
-- [Mcp](https://code.claude.com/docs/en/mcp)
-- [Model config](https://code.claude.com/docs/en/model-config)
 - [Permission modes](https://code.claude.com/docs/en/permission-modes)
 - [Set up PR Steward](https://code.claude.com/docs/en/pr-steward-setup) — Turn on PR Steward for your Claude organization: require reviews, add a repository, set spend limits, and choose when it starts and for which authors
 - [Self-hosted Agent Proxy](https://code.claude.com/docs/en/self-hosted-agent-proxy) — Understand the self-hosted Agent Proxy for self-hosted sessions: how requests flow through it, where credentials come from, and its main limits.
@@ -465,23 +480,8 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [Claude Code on Claude Platform on AWS](https://code.claude.com/docs/en/claude-platform-on-aws) — Configure Claude Code to use the Anthropic-operated Claude API with AWS authentication, IAM access control, and AWS Marketplace billing.
 - [Claude Ship](https://code.claude.com/docs/en/claude-ship) — Meet the Claude Ship agents for GitHub pull requests: Code Review, PR Steward, and Claude Approvals
 - [Cloud environments](https://code.claude.com/docs/en/cloud-environments)
-- [Code Review](https://code.claude.com/docs/en/code-review) — Catch bugs in GitHub pull requests with Code Review: Claude reviews each change, verifies its findings, and comments inline. For Team and Enterprise plans
-- [Review locally with /code-review](https://code.claude.com/docs/en/code-review-local) — Run /code-review in a Claude Code session to find bugs in your branch's changes, point the review at a pull request or path, and have Claude apply the fixes.
-- [Read and request reviews on a pull request](https://code.claude.com/docs/en/code-review-pull-requests) — Read Code Review findings on your GitHub pull request, respond to or dismiss them, and request a review with @claude review.
-- [Set up Code Review](https://code.claude.com/docs/en/code-review-setup) — Turn on Code Review for your Claude organization: connect GitHub, install the Claude GitHub App, choose repositories, and set when reviews run
-- [Troubleshoot Code Review](https://code.claude.com/docs/en/code-review-troubleshooting) — Fix a Code Review that didn't start, failed, or was skipped for budget, find missing findings, and resolve setup and REVIEW.md problems.
-- [Let Claude use your computer from the CLI](https://code.claude.com/docs/en/computer-use) — Enable computer use in the Claude Code CLI so Claude can open apps, click, type, and see your screen on macOS. Test native apps, debug visual issues, and automate GUI-only tools without leaving your terminal.
-- [Costs](https://code.claude.com/docs/en/costs)
-- [Test iOS apps in the simulator](https://code.claude.com/docs/en/desktop-ios-simulator) — Claude Code Desktop opens your app in the iOS Simulator pane when Claude builds, runs, or checks it.
-- [Development containers](https://code.claude.com/docs/en/devcontainer) — Run Claude Code inside a dev container for consistent, isolated environments across your team.
-- [Claude Code with GitHub Enterprise Server](https://code.claude.com/docs/en/github-enterprise-server) — Connect Claude Code to your self-hosted GitHub Enterprise Server instance for cloud sessions, code review, and plugin marketplaces.
-- [Set up Claude Code (local mode) for a HIPAA-ready organization](https://code.claude.com/docs/en/hipaa-setup) — Prepare developers' computers to run Claude Code (local mode) under the HIPAA configuration. Covers versions, network access, managed settings, and local data.
-- [Llm gateway protocol](https://code.claude.com/docs/en/llm-gateway-protocol)
-- [Managed settings](https://code.claude.com/docs/en/managed-settings)
-- [Permissions](https://code.claude.com/docs/en/permissions)
-- [Platforms and integrations](https://code.claude.com/docs/en/platforms) — Choose where to run Claude Code and what to connect it to. Compare the CLI, Desktop, VS Code, JetBrains, web, mobile, and integrations like Chrome, Slack, and CI/CD.
 
-## platform.claude.com (1297 pages en anglais)
+## platform.claude.com (1342 pages en anglais)
 
 - [Claude Platform](https://platform.claude.com/) — Build on the Claude Platform
 - [Agent quickstart](https://platform.claude.com/agent-quickstart)
@@ -670,7 +670,7 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [AI capabilities and limitations · AI Fluency for pK–12 educators · Claude Academy](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/ai-capabilities-and-limitations) — AI capabilities and limitations — AI Fluency for pK–12 educators on Claude Academy
 - [AI's constitution, pedagogy, and you · AI Fluency for pK–12 educators · Claude Academy](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/ai-s-constitution-pedagogy-and-you) — AI's constitution, pedagogy, and you — AI Fluency for pK–12 educators on Claude Academy
 
-## support.claude.com (438 pages en anglais)
+## support.claude.com (436 pages en anglais)
 
 - [Use Google Workspace connectors](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors)
 - [Important considerations before enabling single sign-on (SSO) and JIT/SCIM provisioning](https://support.claude.com/en/articles/10276682-important-considerations-before-enabling-single-sign-on-sso-and-jit-scim-provisioning)
