@@ -1,12 +1,12 @@
 # Atlas vLLM — index machine-lisible de tout ce qui existe publiquement chez vLLM
 
-> Généré le 2026-12-21 — 333 URL (dont 333 en anglais) sur 10 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-22 — 335 URL (dont 335 en anglais) sur 10 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 - [First vLLM Conference at Ray Summit](https://vllm.ai/events/vllm-conference/2026) — date inconnue — Meet the speakers for the first vLLM Conference at Ray Summit, hosted by Inferact.
 
-## vllm.ai (300 pages en anglais)
+## vllm.ai (302 pages en anglais)
 
 - [vLLM — Fast, Memory-Efficient LLM Inference & Serving](https://vllm.ai/) — High-throughput and memory-efficient inference and serving engine for Large Language Models. Deploy AI faster with state-of-the-art performance.
 - [Contact vLLM - Get in Touch](https://vllm.ai/contact) — Contact the vLLM team for collaborations, talent pool opportunities, social media partnerships, or website feedback.
@@ -15,8 +15,6 @@
 - [vLLM Office Hours](https://vllm.ai/office-hours) — A bi-weekly livestream with vLLM committers: project updates, guest talks, and open Q&A. Includes recordings and slides from past sessions.
 - [vLLM Releases - All Versions](https://vllm.ai/releases) — Browse all vLLM releases with installation commands and release notes.
 - [Blog](https://vllm.ai/blog)
-- [Don't Let One NPU Stall Your MoE Cluster: Inside vLLM Ascend's Async EPLB](https://vllm.ai/blog/2026-12-18-vllm-ascend-eplb) — How vLLM Ascend tackles MoE load imbalance with STAIR scheduling, HIXL native FRACTAL_NZ transfers, ACL Graph fusion, and Atlas A3 / 8× A5 benchmarks.
-- [Toward Zero-Mismatch RL on Any Mix of NVIDIA GPUs](https://vllm.ai/blog/2026-12-18-zero-mismatch-gb200-h200-deepseek-v41) — We map Tensor Core (8 GPUs, 7 SM archs) and SFU (8 SM archs) bitwise parity, evaluate GB200 ↔ H200 and H20-3e ↔ H200 on 552B DeepSeek-V4.1-Flash, and test 6.33×
 - [vLLM Blog](https://vllm.ai/blog/archive) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
 - [vLLM Blog](https://vllm.ai/blog/tags) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
 - [vLLM Blog](https://vllm.ai/blog/tags/NVIDIA) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
@@ -68,6 +66,8 @@
 - [vLLM Blog](https://vllm.ai/blog/tags/kinference) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
 - [vLLM Blog](https://vllm.ai/blog/tags/kv-cache) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
 - [vLLM Blog](https://vllm.ai/blog/tags/kv_cache) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/large-scale-serving) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/learning) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
 
 ## discuss.vllm.ai (1 pages en anglais)
 

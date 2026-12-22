@@ -1,6 +1,6 @@
 # Atlas xAI / Grok — index machine-lisible de tout ce qui existe publiquement chez xAI / Grok
 
-> Généré le 2026-12-21 — 1206 URL (dont 1206 en anglais) sur 5 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-22 — 1211 URL (dont 1211 en anglais) sur 5 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -30,7 +30,7 @@
 - [Welcome to Grok | SpaceXSI Docs](https://docs.x.ai/grok/overview) — A quick overview of Grok on grok.com and the iOS and Android apps — what you can do and where to go next.
 - [Grok API documentation | SpaceXSI Docs](https://docs.x.ai/overview) — Official Grok API documentation from SpaceXSI. Build with Grok: chat, image and video generation, voice, tool calling, and structured outputs. Quickstarts, guides, and API reference.
 
-## grok.com (521 pages en anglais)
+## grok.com (522 pages en anglais)
 
 - [Grok Bot vs OpenAI Dots](https://grok.com/compare/grok-bot-vs-dots) — Grok Bot is an AI teammate your whole team directs: one shared Team Bot, plus specialist Bots it hands work to. OpenAI Dots gives each person a private assistant inside ChatGPT that only its owner can direct.
 - [Salesforce in grok bot](https://grok.com/news/salesforce-in-grok-bot)
@@ -107,9 +107,10 @@
 - [Chat](https://console.x.ai/team/default/chat)
 - [Image](https://console.x.ai/team/default/image)
 
-## docs.grok.com (655 pages en anglais)
+## docs.grok.com (659 pages en anglais)
 
-- [macOS Cloud Agents | SpaceXSI Docs](https://docs.grok.com/build/agents-window/cloud-agent/macos) — Run Cloud Agents on macOS virtual machines to build, test, and debug Mac and iOS software.
+- [mTLS authentication | SpaceXSI Docs](https://docs.grok.com/developers/advanced-api-usage/mtls) — Secure your Grok API integration with mutual TLS (mTLS) client certificate authentication
+- [Admin api](https://docs.grok.com/build/agents-window/account/teams/admin-api)
 - [Agent SDK | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk) — Build, test, and deploy bots and agents as code with the Agent SDK.
 - [Build with a coding agent (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/building-with-agents) — Delegate Agent SDK creation, capability work, verification, and measured improvement to a coding agent.
 - [Changelog (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/changelog) — Changelog for @grok/agent-sdk releases.
@@ -149,7 +150,7 @@
 - [HTTP API (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/reference/http-api) — Public session, discovery, and channel routes callers use.
 - [Instructions (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/reference/instructions) — The always-on system prompt: authoring forms, how a local turn and a turn in the cloud receive it, and what makes instructions hold up.
 - [Limits (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/reference/limits) — How many deployments and deploys a team can have on Grok Build-managed hosting, and the error a deploy returns at the cap.
-- [Memory (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/reference/memory) — Journal every turn so later sessions can read what earlier ones did.
+- [Memory (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/reference/memory) — Save every turn so later sessions can recall it, per user, per channel, or in one shared journal.
 - [Playground (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/reference/playground) — The built-in web UI: chat with streaming, Try buttons and slash commands, session replay, and dev-mode dispatch.
 - [Project layout (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/reference/project-layout) — The canonical bot/ folder layout and its path-derived naming rules.
 - [Schedules & reminders (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/reference/schedules) — Cron-driven runs defined at deploy time, and per-session durable wakes created at runtime.
@@ -160,12 +161,11 @@
 - [Review pull requests with owners policies (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/templates/agentic-owners) — Scaffold the agent, commit .agentic-owners policies, and let it risk-tier PRs, request the owners, and approve what the policy allows.
 - [Review and triage templates (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/templates/reviews) — Scaffold a pull request reviewer or an issue triager, try it locally, and deploy it.
 - [Fix common agent problems (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/troubleshooting) — Match the symptom to one corrective action, then inspect the session trace when the first fix is not enough.
-- [Windows Cloud Agents | SpaceXSI Docs](https://docs.grok.com/build/agents-window/cloud-agent/windows) — Run Cloud Agents on Windows virtual machines to build, test, and debug Windows software.
-- [Compliance and monitoring | SpaceXSI Docs](https://docs.grok.com/build/agents-window/enterprise/compliance-and-monitoring) — Track administrative actions with audit logs and meet regulatory requirements.
+- [Origin](https://docs.grok.com/build/agents-window/api/origin)
+- [Origin MCP | SpaceXSI Docs](https://docs.grok.com/build/agents-window/api/origin/mcp) — Connect agents to Origin repositories and pull requests through the Origin MCP server: endpoints, transport, permissions, confirmation, and errors.
 - [Custom roles | SpaceXSI Docs](https://docs.grok.com/build/agents-window/enterprise/custom-roles) — Create team-level and organization-level custom roles in Grok Build Enterprise, choose their scopes, and assign them to one member or many.
-- [Model and integration management | SpaceXSI Docs](https://docs.grok.com/build/agents-window/enterprise/model-and-integration-management) — Control available AI models, manage MCP servers, and configure integrations.
-- [How do I use Grok Build for iOS? | SpaceXSI Docs](https://docs.grok.com/build/agents-window/help/ai-features/mobile-app) — Direct and review cloud and local agents from your iPhone or iPad with Grok Build for iOS: supported devices, setup, and fixes for common issues.
-- [Origin CI | SpaceXSI Docs](https://docs.grok.com/build/agents-window/origin/ci) — Run checks for Origin repositories from an origin.ci.ts file: jobs run in a Linux sandbox when a pull request or push touches the files they read.
-- [Inside a job | SpaceXSI Docs](https://docs.grok.com/build/agents-window/origin/ci/job-environment) — Images and pinning, the git checkout, step shell semantics, resources, and timeouts for an Origin CI job.
-- [Limits | SpaceXSI Docs](https://docs.grok.com/build/agents-window/origin/ci/limits) — Which jobs Origin CI refuses, how to use Docker, the size and time limits for runs and jobs.
-- [Results, logs, and reruns | SpaceXSI Docs](https://docs.grok.com/build/agents-window/origin/ci/results-and-reruns) — Read Origin CI checks, logs, and the CI pages, add custom spans, debug failures, re-run a check, and cancel a run or job.
+- [Claude Opus 4.8 | SpaceXSI Docs](https://docs.grok.com/build/agents-window/models/claude-opus-4-8) — Claude Opus 4.8 in the Agents Window: Anthropic's previous Opus model, a step up from Opus 4.7 on long autonomous sessions, with its tools and pricing.
+- [Claude Opus 5 | SpaceXSI Docs](https://docs.grok.com/build/agents-window/models/claude-opus-5) — Previous Claude Opus model with frontier intelligence for autonomous coding
+- [Claude Opus 5.5 | SpaceXSI Docs](https://docs.grok.com/build/agents-window/models/claude-opus-5-5) — Previous Claude Opus model with frontier intelligence for autonomous coding at a lower price than Opus 5
+- [Claude Sonnet 5 | SpaceXSI Docs](https://docs.grok.com/build/agents-window/models/claude-sonnet-5) — Frontier-level intelligence at Sonnet pricing
+- [Claude Sonnet 5.5 | SpaceXSI Docs](https://docs.grok.com/build/agents-window/models/claude-sonnet-5-5) — Previous Claude Sonnet model with frontier coding performance at Sonnet pricing and cheaper cache reads

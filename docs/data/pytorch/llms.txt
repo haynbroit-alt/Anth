@@ -1,15 +1,16 @@
 # Atlas PyTorch (Linux Foundation) — index machine-lisible de tout ce qui existe publiquement chez PyTorch (Linux Foundation)
 
-> Généré le 2026-12-21 — 626 URL (dont 626 en anglais) sur 9 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-22 — 627 URL (dont 627 en anglais) sur 9 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## pytorch.org (618 pages en anglais)
+## pytorch.org (619 pages en anglais)
 
 - [Blog - PyTorch](https://pytorch.org/blog)
-- [Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service - PyTorch](https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service) — TL;DR torch.cuda.graph is simple to use in an isolated benchmark. Our harder lesson came when we moved a captured graph into a service where other work runs on other threads....
 - [PyTorch Archives - PyTorch](https://pytorch.org/blog/project/pytorch)
+- [Customizing PyTorch Linux Wheels for Managed Software Stacks - PyTorch](https://pytorch.org/blog/customizing-pytorch-linux-wheels-for-managed-software-stacks) — TL;DR PyTorch now supports customizing runtime dependency packaging for downstream Linux wheels through a user-provided hook. For deployments with independently managed accelerator software stacks, distributors can bundle selected libraries
+- [Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service - PyTorch](https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service) — TL;DR torch.cuda.graph is simple to use in an isolated benchmark. Our harder lesson came when we moved a captured graph into a service where other work runs on other threads....
 - [vLLM Archives - PyTorch](https://pytorch.org/blog/project/vllm)
 - [PyTorch and vLLM partner with Hugging Face on Xet-optimized container images - PyTorch](https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images) — TL;DR PyTorch and vLLM are partnering with Hugging Face on the release of the Hugging Face Xet-optimized container registry, cr.hf.co, which is now available to all. PyTorch’s nightly, CI and...
 - [Ambassadors](https://pytorch.org/programs/ambassadors)
@@ -66,7 +67,6 @@
 - [Alibaba Cloud, Ant Group, Cambricon and Huawei Come Together in Shanghai to Advance the Open Source AI Stack at PyTorch Conference China - PyTorch](https://pytorch.org/blog/alibaba-cloud-ant-group-cambricon-and-huawei-come-together-in-shanghai-to-advance-the-open-source-ai-stack-at-pytorch-conference-china) — China’s leading AI technology companies Alibaba Cloud, Cambricon and Ant Group join the PyTorch Foundation as members Summary Alibaba Cloud and Cambricon joined the PyTorch Foundation as Platinum members, and...
 - [From ktir to spyrecode an mlir dataflow backend for ibm spyre](https://pytorch.org/blog/from-ktir-to-spyrecode-an-mlir-dataflow-backend-for-ibm-spyre)
 - [Nebius Joins the PyTorch Foundation as a Platinum Member - PyTorch](https://pytorch.org/blog/nebius-joins-the-pytorch-foundation-as-a-platinum-member) — The PyTorch Foundation, the vendor-neutral home for the open source intelligence layer, is announcing today that Nebius has joined as a Platinum member. Nebius, the AI cloud company, is building...
-- [Nscale Joins the PyTorch Foundation as a Platinum Member - PyTorch](https://pytorch.org/blog/nscale-joins-the-pytorch-foundation-as-a-platinum-member) — London, U. K., 20 October 2026 – The PyTorch Foundation, the vendor-neutral home for the open source intelligence layer, is announcing today that Nscale has joined as a Platinum member....
 
 ## discuss.pytorch.org (1 pages en anglais)
 

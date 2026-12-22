@@ -1,15 +1,20 @@
 # Atlas Cohere — index machine-lisible de tout ce qui existe publiquement chez Cohere
 
-> Généré le 2026-12-21 — 2173 URL (dont 1057 en anglais) sur 10 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-22 — 2183 URL (dont 1058 en anglais) sur 10 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## cohere.com (733 pages en anglais)
+## cohere.com (734 pages en anglais)
 
+- [Compass: Intelligent Search and Discovery | Cohere](https://cohere.com/compass) — Transform scattered enterprise data into useful business insights with our secure end-to-end search system. Minimal configuration required.
+- [Enterprise AI Case Studies & Success Stories | Cohere](https://cohere.com/customer-stories) — Explore Cohere’s enterprise AI case studies and success stories. See how leading organizations deploy secure, scalable AI to drive real business impact.
+- [How Noon Uses Cohere Rerank 5 Pro to Organize Candidate Shortlists | Cohere](https://cohere.com/customer-stories/noon) — Noon, a leading AI sourcing platform, uses Cohere Rerank 5 Pro to order candidate shortlists for customers who report saving about a full day a week.
+- [cohere.com](https://cohere.com/)
 - [How AI Amplifies Human Creativity](https://cohere.com/blog/how-ai-amplifies-what-makes-us-unique) — Learn why human uniqueness—curiosity, adaptability, and wonder—remains irreplaceable in the age of artificial intelligence.
 - [Introducing North Code | Cohere](https://cohere.com/blog/introducing-north-code) — North Code: our sovereign AI coding platform for enterprises. Build and maintain code under a central governance layer and deploy on infrastructure you control.
 - [AMD and Cohere Partnership | Cohere](https://cohere.com/blog/video-interview-amd-cohere) — AMD delivers accelerated computing and open software that powers Cohere Compass's search and retrieval. Watch our video with Chris Smith (AMD) to learn more.
+- [Cohere Labs - Catalyst Grants](https://cohere.com/research/grants) — Cohere Labs Catalyst Grants support academics, civic institutions & impact-driven organizations using AI and research to create real-world change.
 - [Research Grant Program Application - Cohere Labs](https://cohere.com/research/grants/application) — Cohere Lab’s Research Grants enable researchers to access Cohere’s models through the Cohere API.
 - [Finding Time Savings in AI Workflow Exceptions | Cohere](https://cohere.com/blog/ai-workflow-exceptions) — Even with AI, some cases still need human involvement. Focusing on these exceptions helps you identify new ways to free up time for your team.
 - [Parse 5.1 Accurate Document Parsing for Enterprise | Cohere](https://cohere.com/blog/parse-5-1) — Cohere Parse 5.1 delivers leading document parsing accuracy, support for 80 languages, and higher throughput for $1.00 per 1,000 pages.
@@ -62,11 +67,6 @@
 - [Cohere Expands Canadian Footprint with New Ottawa Office](https://cohere.com/blog/cohere-expands-canadian-footprint-with-new-ottawa-office) — New space deepens Cohere’s commitment to Canada’s capital and growing AI ecosystem Today, we’re announcing Cohere’s first office in Ottawa, expanding our…
 - [Cohere Expands SAP Partnership for Sovereign AI | Cohere](https://cohere.com/blog/cohere-expands-partnership-with-sap) — SAP brings North to its Sovereign Cloud, bringing European enterprises and governments efficient, secure and powerful agentic AI.
 - [Cohere Outlines Enhanced Intellectual Property Protections for Customers](https://cohere.com/blog/cohere-intellectual-property) — Learn about Cohere's commitment to protecting intellectual property rights and protecting their customers against infringement claims.
-- [Cohere Now Available on Google Cloud Marketplace](https://cohere.com/blog/cohere-is-available-on-the-google-cloud-marketplace) — Cohere's partnership with Google gives developers and businesses who are building applications on Google Cloud easy access to NLP-driven generative AI.
-- [Cohere Joins New U.S. AI Safety Institute Consortium](https://cohere.com/blog/cohere-joins-us-ai-safety-consortium) — Explore the commitment Cohere makes to AI safety and responsible innovation by joining the US AI Safety Consortium.
-- [Cohere Opens New York Office](https://cohere.com/blog/cohere-new-york-office) — Enterprise AI company Cohere opens an office in New York City to serve as a hub where the team can connect with its many partners on the US east coast.
-- [Cohere Signs Chess Champion Magnus Carlsen | Cohere](https://cohere.com/blog/cohere-signs-world-chess-champion-magnus-carlsen) — World chess champion Magnus Carlsen joins Cohere as brand ambassador, lending his strategic thinking to the company's brand and mission.
-- [Cohere Advances Sovereign AI with NVIDIA | Cohere](https://cohere.com/blog/cohere-sovereign-ai-nvidia) — NVIDIA ecosystem-native model and local North instance will meet growing market demand for secure, privately run AI systems
 
 ## docs.cohere.com (316 pages en anglais)
 

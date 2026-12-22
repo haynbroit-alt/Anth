@@ -1,6 +1,6 @@
 # Atlas Google IA — index machine-lisible de tout ce qui existe publiquement chez Google IA
 
-> Généré le 2026-12-21 — 22843 URL (dont 22843 en anglais) sur 16 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-22 — 22846 URL (dont 22846 en anglais) sur 16 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -93,13 +93,13 @@
 - [Prompts](https://ai.google/prompts)
 - [Our AI journey and milestones — Google AI](https://ai.google/our-ai-journey)
 
-## research.google (20969 pages en anglais)
+## research.google (20970 pages en anglais)
 
+- [Google Research 2026: Asking bold questions, accelerating breakthroughs](https://research.google/blog/asking-bold-questions-accelerating-breakthroughs)
+- [Mathematical proof discovery with Gemini](https://research.google/blog/mathematical-proof-discovery-with-gemini)
 - [Latest News from Google Research Blog - Google Research](https://research.google/blog)
 - [Beyond the bottleneck: Rapid AI prototyping with Model Specializer](https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer)
-- [Mathematical proof discovery with Gemini](https://research.google/blog/mathematical-proof-discovery-with-gemini)
 - [Why Europe’s search data sharing mandate puts users’ privacy at risk](https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk)
-- [Google Research 2026: Asking bold questions, accelerating breakthroughs](https://research.google/blog/asking-bold-questions-accelerating-breakthroughs)
 - [Building planetary resilience against disease outbreaks](https://research.google/blog/building-planetary-resilience-against-disease-outbreaks)
 - [Google Earth AI](https://research.google/research-areas/google-earth-ai) — Explore Google Earth AI research. Discover how our geospatial foundation models and Gemini-powered reasoning agents transform planetary data into actionable intelligence.
 - [Sustainability & crisis resilience](https://research.google/research-areas/sustainability-crisis-resilience) — Explore how Google Research leverages AI for climate sustainability and crisis resilience. Discover models for flood forecasting, wildfire tracking, and weather.
@@ -158,24 +158,25 @@
 
 ## ai.google.dev (15 pages en anglais)
 
-- [Fine tuning embeddinggemma with sentence transformers](https://ai.google.dev/gemma/docs/embeddinggemma/fine-tuning-embeddinggemma-with-sentence-transformers)
-- [Inference embeddinggemma with sentence transformers](https://ai.google.dev/gemma/docs/embeddinggemma/inference-embeddinggemma-with-sentence-transformers)
-- [Omni](https://ai.google.dev/gemini-api/docs/eap/omni/omni)
-- [Lyria 3.5 pro preview](https://ai.google.dev/gemini-api/docs/models/lyria-3.5-pro-preview)
-- [Lyria 3.5 clip preview](https://ai.google.dev/gemini-api/docs/models/lyria-3.5-clip-preview)
-- [Quickstart](https://ai.google.dev/gemini-api/docs/interactions/quickstart)
+- [Fine-tune EmbeddingGemma 2 - Gemma Docs](https://ai.google.dev/gemma/docs/embeddinggemma/fine-tuning-embeddinggemma-with-sentence-transformers) — Adapt EmbeddingGemma 2 to specialized domain terminology using contrastive triplet fine-tuning with Sentence Transformers.
+- [Generate embeddings with EmbeddingGemma 2 - Gemma Docs](https://ai.google.dev/gemma/docs/embeddinggemma/inference-embeddinggemma-with-sentence-transformers) — Generate text embeddings, compute semantic similarity, apply task prompts, and build RAG and zero-shot classifiers with Em...
+- [Google AI Studio](https://ai.google.dev/gemini-api/docs/eap/omni/omni) — The fastest path from prompt to production with Gemini
+- [Google AI Studio](https://ai.google.dev/gemini-api/docs/models/lyria-3.5-clip-preview) — The fastest path from prompt to production with Gemini
+- [Google AI Studio](https://ai.google.dev/gemini-api/docs/models/lyria-3.5-pro-preview) — The fastest path from prompt to production with Gemini
+- [Google AI Studio](https://ai.google.dev/gemini-api/docs/interactions/quickstart) — The fastest path from prompt to production with Gemini
 - [Android](https://ai.google.dev/edge/mediapipe/solutions/genai/rag/android)
 - [Deprecation](https://ai.google.dev/palm_docs/deprecation)
-- [Harvey](https://ai.google.dev/showcase/harvey)
-- [Nanobanana](https://ai.google.dev/gemini-api/docs/nanobanana)
-- [Batch mode](https://ai.google.dev/api/batch-mode)
+- [Google AI Studio](https://ai.google.dev/showcase/harvey) — The fastest path from prompt to production with Gemini
+- [Google AI Studio](https://ai.google.dev/gemini-api/docs/nanobanana) — The fastest path from prompt to production with Gemini
+- [Google AI Studio](https://ai.google.dev/api/batch-mode) — The fastest path from prompt to production with Gemini
 - [Google658eac16c11deb38](https://ai.google.dev/google658eac16c11deb38)
-- [ai.google.dev](https://ai.google.dev/)
-- [Eloquent](https://ai.google.dev/edge/eloquent)
-- [Docs](https://ai.google.dev/gemini-api/docs)
+- [Google AI - How we're making AI helpful for everyone](https://ai.google.dev/)
+- [Google AI Edge Eloquent | Google for Developers](https://ai.google.dev/edge/eloquent) — Speak naturally and express effectively with Google AI Edge Eloquent: private, offline AI voice dictation powered by on-device Gemma models for iOS, macOS, and Windows.
+- [Google AI Studio](https://ai.google.dev/gemini-api/docs) — The fastest path from prompt to production with Gemini
 
-## blog.google (984 pages en anglais)
+## blog.google (985 pages en anglais)
 
+- [Google ai tips 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026)
 - [Google year in review](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review)
 - [Ai creativity artists lessons 2026](https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026)
 - [Google finance ios app](https://blog.google/products-and-platforms/products/search/google-finance-ios-app)
@@ -235,7 +236,6 @@
 - [Dialogues christina koch](https://blog.google/innovation-and-ai/technology/ai/dialogues-christina-koch)
 - [Running race training tips](https://blog.google/products-and-platforms/products/search/running-race-training-tips)
 - [Love rendered film](https://blog.google/innovation-and-ai/technology/ai/love-rendered-film)
-- [Ai navigate bureaucracy](https://blog.google/products-and-platforms/products/gemini/ai-navigate-bureaucracy)
 
 ## gemini.google (4 pages en anglais)
 
@@ -244,7 +244,7 @@
 - [Personal intelligence](https://gemini.google/overview/personal-intelligence)
 - [Subscriptions](https://gemini.google/subscriptions)
 
-## developers.googleblog.com (25 pages en anglais)
+## developers.googleblog.com (26 pages en anglais)
 
 - [developers.googleblog.com](https://developers.googleblog.com/)
 - [A2ui 10 build delightful fast reliable agentic experiences](https://developers.googleblog.com/a2ui-10-build-delightful-fast-reliable-agentic-experiences)
@@ -271,6 +271,7 @@
 - [Thinking less answering faster rl fine tuning gemma 4 for bigquery conversational analytics with tunix on tpus](https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus)
 - [Tuning evaluation metrics to your agents domain](https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain)
 - [Upgrading from tensorflow lite to litert for faster smaller more capable apps](https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps)
+- [Using decision models with a2ui](https://developers.googleblog.com/using-decision-models-with-a2ui)
 
 ## aistudio.google.com (3 pages en anglais)
 

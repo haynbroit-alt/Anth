@@ -1,6 +1,6 @@
 # Atlas IBM Research — index machine-lisible de tout ce qui existe publiquement chez IBM Research
 
-> Généré le 2026-12-21 — 2430 URL (dont 2430 en anglais) sur 1 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-22 — 2431 URL (dont 2431 en anglais) sur 1 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -221,8 +221,10 @@
 - [IBM at 2025 Symposium on VLSI Technology and Circuits - Kyoto, Japan](https://research.ibm.com/events/vlsi-tc-2025) — date inconnue — The VLSI Symposium is a premier international conference on semiconductor technology and circuits, held from June 8th to 12th, 2025 in Kyoto, Japan. It brings…
 - [IBM TechXchange 2025 Pre-conference watsonx Hackathon - Virtual](https://research.ibm.com/events/watsonx-hackathon-2025) — date inconnue — Hack your way to the IBM TechXchange 2025 conference! Join us for an exciting virtual event where innovators like YOU will dive into the power of AI agents to…
 
-## research.ibm.com (2430 pages en anglais)
+## research.ibm.com (2431 pages en anglais)
 
+- [Zurich](https://research.ibm.com/labs/zurich) — IBM Research – Zurich advances algorithms, data, quantum, AI, and security research.
+- [How a new hypernetwork enables LLMs to get answers by voting](https://research.ibm.com/blog/how-a-new-hypernetwork-enables-llms-to-get-answers-by-voting) — The “distributional hypernetwork” allows models to temporarily create different versions of themselves to answer an input on the fly, without retraining.
 - [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](https://research.ibm.com/blog/granite-switch-412-augmenting-frontier-models-with-granite-switch) — IBM Research delivers the future of computing by driving breakthroughs in quantum, AI, semiconductors, algorithms, and sensing platforms.
 - [Making 3D nanostack transistors the future of chip scaling](https://research.ibm.com/blog/making-3-d-nanostack-transistors-the-future-of-chip-scaling) — IBM’s nanostack transistor architecture builds chips up, not out. We and our strategic partners are circumventing Moore’s law for next-gen silicon.
 - [Programmatic inference: compiling requests into self-verifying programs](https://research.ibm.com/blog/programmatic-inference-compiling-requests-into-self-verifying-programs)
@@ -252,7 +254,6 @@
 - [Silicon Valley](https://research.ibm.com/labs/silicon-valley) — IBM Research – Silicon Valley pioneers breakthroughs in AI and machine learning, hybrid cloud, quantum computing, security, and storage.
 - [United Kingdom](https://research.ibm.com/labs/uk) — IBM Research – UK at Hursley advances AI and quantum computing applications, working with strategic partners on UK and global challenges.
 - [Yorktown Heights](https://research.ibm.com/labs/yorktown-heights) — The Thomas J. Watson Research Center in Yorktown Heights, NY, is the global headquarters of IBM Research.
-- [Zurich](https://research.ibm.com/labs/zurich) — IBM Research – Zurich advances algorithms, data, quantum, AI, and security research.
 - [Quantum](https://research.ibm.com/quantum-computing) — The operating system of the universe. IBM Research is driving breakthroughs in quantum.
 - [Semiconductors](https://research.ibm.com/semiconductors) — We’re inventing what’s next in semiconductor research. Explore our recent work, access unique toolkits, and discover the breadth of topics that matter to us.
 - [Sensing](https://research.ibm.com/sensing) — The world perceived with computing
@@ -282,4 +283,3 @@
 - [How llm-d makes the most of the hardware you already have](https://research.ibm.com/blog/running-open-models-on-h100-gpus-with-llmd) — IBM Research and Red Hat deployed a 753B open model on H100 GPUs, serving thousands of concurrent coding agents at 5-10x lower cost than commercial APIs.
 - [Why are silicon wafers round?](https://research.ibm.com/blog/why-are-silicon-wafers-round) — It’s a result of metallurgy, but circular silicon wafers are also the best shape to ensure uniformity in the chip production process.
 - [First light brings High NA EUV research to Albany](https://research.ibm.com/blog/first-light-brings-high-na-euv-research-to-albany) — The next generation of semiconductor lithography has reached a major milestone in Albany.
-- [How low-SWaP radar is making sophisticated sensing smarter](https://research.ibm.com/blog/how-low-sWaP-radar-is-making-sensing-smarter) — Rethinking radar as an integrated system to greatly reduce cost

@@ -1,6 +1,6 @@
 # Atlas Together AI — index machine-lisible de tout ce qui existe publiquement chez Together AI
 
-> Généré le 2026-12-21 — 729 URL (dont 729 en anglais) sur 3 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-22 — 731 URL (dont 731 en anglais) sur 3 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -16,7 +16,7 @@
 - [HumanX | Together AI](https://www.together.ai/events/humanx-2026) — date inconnue — Join Together AI at HumanX — April 6-9, in San Francisco. Come meet us at booth #819 to learn more about accelerated compute, production inference, model shaping, and AI-native infrastructure.
 - [ICML 2026 | Together AI](https://www.together.ai/events/icml-2026) — date inconnue — Join Together AI at ICML 2026, July 6-11, 2026 in Seoul, South Korea. Meet our research team and learn about the papers we’re presenting.
 - [MLSys 2026 | Together AI](https://www.together.ai/events/mlsys-2026) — date inconnue — Join Together AI at MLSys 2026, May 18-22 in Bellevue, WA. Meet our research team and learn about the papers we’re presenting.
-- [NeurIPS Sydney | Together AI](https://www.together.ai/events/neurips-2026) — date inconnue — Join Together AI at NeurIPS 2026, starting December 6 in Sydney, Australia. Meet our research team and see what we are building in open-source AI.
+- [NeurIPS Sydney | Together AI](https://www.together.ai/events/neurips-2026) — date inconnue — Together AI was a diamond sponsor at NeurIPS Sydney, December 6–12, 2026. Watch booth talks, featured videos and session recordings on demand.
 - [NVIDIA GTC 2026 | Together AI](https://www.together.ai/events/nvidia-gtc-2026) — date inconnue — Together AI is a diamond sponsor at NVIDIA GTC 2026. Find us at booth #1213, March 16–19 in San Jose — live demos, side events, and talks from our researchers.
 - [OpenAI’s GPT-OSS: Deep Dive Into How It Works | Together AI](https://www.together.ai/events/openais-gpt-oss-deep-dive-into-how-it-works) — date inconnue — Join Dominik Kundel from OpenAI and Zain Hasan from Together AI for a deep dive into gpt-oss: learn how this open source model works and how to best use it.
 - [RAISE Summit | Together AI](https://www.together.ai/events/raise-2026) — date inconnue — Watch Together AI’s sessions from RAISE Summit 2026 in Paris. Keynote fireside chat, open-source panel, and customer conversations, all on demand.
@@ -27,14 +27,18 @@
 - [Together Table: AI Leaders | Together AI](https://www.together.ai/events/together-table-ai-natives) — date inconnue — Join an invite-only dinner for engineering leaders on Sep 1, 2026 at Sorrel, San Francisco. Connect with AI Leaders and Together AI’s leadership team.
 - [Together Table: Digital natives | Together AI](https://www.together.ai/events/together-table-digital-natives) — date inconnue — An invite-only dinner for engineering leaders at digital-native companies moving to open-weight models. Aug 25, San Francisco. No panels, no pitches.
 
-## www.together.ai (727 pages en anglais)
+## www.together.ai (729 pages en anglais)
 
+- [www.together.ai](https://www.together.ai/)
+- [NeurIPS Sydney | Together AI](https://www.together.ai/events/neurips-2026) — Together AI was a diamond sponsor at NeurIPS Sydney, December 6–12, 2026. Watch booth talks, featured videos and session recordings on demand.
 - [Gpu clusters](https://www.together.ai/gpu-clusters)
+- [Cohere](https://www.together.ai/models-providers/cohere)
 - [Bytedance seedance 1 0 lite](https://www.together.ai/models/bytedance-seedance-1-0-lite)
 - [Bytedance seedance 1 0 pro](https://www.together.ai/models/bytedance-seedance-1-0-pro)
 - [Bytedance seedream 3 0](https://www.together.ai/models/bytedance-seedream-3-0)
 - [Bytedance seedream 4 0](https://www.together.ai/models/bytedance-seedream-4-0)
 - [Cartesia sonic 3](https://www.together.ai/models/cartesia-sonic-3)
+- [Cohere transcribe 2](https://www.together.ai/models/cohere-transcribe-2)
 - [Deepseek v4 1 flash](https://www.together.ai/models/deepseek-v4-1-flash)
 - [Deepseek v4 1 flash 1017](https://www.together.ai/models/deepseek-v4-1-flash-1017)
 - [Deepseek v4 1 flash 1214](https://www.together.ai/models/deepseek-v4-1-flash-1214)
@@ -48,6 +52,8 @@
 - [Gemini 31 flash image](https://www.together.ai/models/gemini-31-flash-image)
 - [Gemini 31 flash lite image](https://www.together.ai/models/gemini-31-flash-lite-image)
 - [Gemini flash image 2 5](https://www.together.ai/models/gemini-flash-image-2-5)
+- [Gemma 4 26b a4b it](https://www.together.ai/models/gemma-4-26b-a4b-it)
+- [Gemma 4 e4b it](https://www.together.ai/models/gemma-4-e4b-it)
 - [Glm 5 3](https://www.together.ai/models/glm-5-3)
 - [Glm 5 3 flash](https://www.together.ai/models/glm-5-3-flash)
 - [Google veo 3 1](https://www.together.ai/models/google-veo-3-1)
@@ -81,14 +87,8 @@
 - [Qwen image](https://www.together.ai/models/qwen-image)
 - [Qwen image 20](https://www.together.ai/models/qwen-image-20)
 - [Qwen image 20 pro](https://www.together.ai/models/qwen-image-20-pro)
-- [Qwen3 6 35b a3b fp8](https://www.together.ai/models/qwen3-6-35b-a3b-fp8)
-- [Qwen3 8 27b](https://www.together.ai/models/qwen3-8-27b)
-- [Qwen3 8 flash](https://www.together.ai/models/qwen3-8-flash)
-- [Qwen36 plus](https://www.together.ai/models/qwen36-plus)
-- [Qwen37 max](https://www.together.ai/models/qwen37-max)
-- [Qwen37 plus](https://www.together.ai/models/qwen37-plus)
-- [Qwen4 35b a3b](https://www.together.ai/models/qwen4-35b-a3b)
-- [Qwen4 max](https://www.together.ai/models/qwen4-max)
+- [Qwen3 5 122b a10b](https://www.together.ai/models/qwen3-5-122b-a10b)
+- [Qwen3 5 27b](https://www.together.ai/models/qwen3-5-27b)
 
 ## www.linkedin.com (1 pages en anglais)
 

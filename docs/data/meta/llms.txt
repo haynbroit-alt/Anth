@@ -1,6 +1,6 @@
 # Atlas Meta IA — index machine-lisible de tout ce qui existe publiquement chez Meta IA
 
-> Généré le 2026-12-21 — 4122 URL (dont 4117 en anglais) sur 20 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-22 — 4125 URL (dont 4120 en anglais) sur 20 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -14,7 +14,7 @@
 - [Reimagining Independence: How Meta’s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics](https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino)
 - [Meta ai](https://ai.meta.com/meta-ai)
 
-## www.llama.com (45 pages en anglais)
+## www.llama.com (46 pages en anglais)
 
 - [www.llama.com](https://www.llama.com/)
 - [Login](https://www.llama.com/api/auth/login)
@@ -61,10 +61,12 @@
 - [Status](https://www.llama.com/status)
 - [Subscribe](https://www.llama.com/subscribe)
 - [Support](https://www.llama.com/support)
+- [Terms of service](https://www.llama.com/legal/terms-of-service)
 
-## about.fb.com (1022 pages en anglais)
+## about.fb.com (1023 pages en anglais)
 
 - [Newsroom | Meta Newsroom](https://about.fb.com/news) — View the latest news, announcements and media resources from Meta.
+- [Muse network connect your muses and get more done together](https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together)
 - [Introducing muse spark meta superintelligence labs](https://about.fb.com/news/2026/04/introducing-muse-spark-meta-superintelligence-labs)
 - [Introducing muse image meta ai](https://about.fb.com/news/2026/07/introducing-muse-image-meta-ai)
 - [Introducing muse personal ai agent](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent)
@@ -123,10 +125,10 @@
 - [New meta alerts let parents know if teen may need support](https://about.fb.com/news/2026/02/new-meta-alerts-let-parents-know-if-teen-may-need-support)
 - [Keeping parents informed teens distress conversations meta ai](https://about.fb.com/news/2026/07/keeping-parents-informed-teens-distress-conversations-meta-ai)
 - [Lavenir appartient a tous meta et inca sassocient pour soutenir les personnes aveugles sourdes et aveugles ou ayant une basse vision au canada](https://about.fb.com/news/2026/10/lavenir-appartient-a-tous-meta-et-inca-sassocient-pour-soutenir-les-personnes-aveugles-sourdes-et-aveugles-ou-ayant-une-basse-vision-au-canada)
-- [The future is for everyone meta and cnib partner to support canadians who are blind deafblind or have low vision](https://about.fb.com/news/2026/10/the-future-is-for-everyone-meta-and-cnib-partner-to-support-canadians-who-are-blind-deafblind-or-have-low-vision)
 
-## engineering.fb.com (2972 pages en anglais)
+## engineering.fb.com (2973 pages en anglais)
 
+- [Accelerating Meta’s Migration to Post-Quantum Cryptography](https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography) — We are accelerating our transition from classical-only public-key cryptography to vetted post-quantum protection. Recent AI-assisted cryptanalysis has made progress on the estimated security margin…
 - [A Framework for Anonymizing Unstructured Data](https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data) — Anonymization of unstructured data is a hard problem for the industry to solve. At Meta, we’ve developed a set of data transformation techniques that reduce identifiability rates of unstructured te…
 - [Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling](https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search) — Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertis…
 - [From Batch to Streaming: Reusing a Migration Methodology at Meta Scale](https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale) — We’re sharing how we applied the methodology we recently used to migrate Meta’s data ingestion system to the migration of our ads ranking data pipelines. This post covers what we reused, what we ha…
@@ -186,7 +188,6 @@
 - [Open sourcing Winterfell: A STARK prover and verifier](https://engineering.fb.com/2021/08/04/open-source/winterfell) — We are releasing Winterfell, our implementation of a STARK prover/verifier to Crates.io  Winterfell is an easy to use open source implementation of STARKs for security and privacy applications. One…
 - [Open-sourcing homomorphic hashing to secure update propagation](https://engineering.fb.com/2019/03/01/security/homomorphic-hashing) — Maintaining scalability and infrastructure reliability are important considerations for any large-scale network. Ensuring consistency when propagating updates across a large network of peers is a p…
 - [Reel Friends: Building Social Discovery that Scales to Billions](https://engineering.fb.com/2026/05/13/ml-applications/reel-friends-building-social-discovery-that-scales-to-billions) — On its face the new Friend Bubbles feature looks simple enough. It highlights Reels your friends have watched and reacted to. But sometimes the features that seem the most straightforward require t…
-- [Migrating Data Ingestion Systems at Meta Scale](https://engineering.fb.com/2026/05/12/data-infrastructure/migrating-data-ingestion-systems-at-meta-scale) — Meta’s data ingestion system, which our engineering teams leverage for up-to-date snapshots of the social graph, has recently undergone a significant revamp to enhance its reliability at scale.  Mo…
 
 ## developers.meta.com (30 pages en anglais)
 

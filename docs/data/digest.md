@@ -1,4 +1,4 @@
-# Résumé du 2026-12-21
+# Résumé du 2026-12-22
 
 ## Ce qui a changé
 - **Allen AI (AI2)** : 337 nouvelles pages ; notables : allenai.org/dmca-policy, allenai.org/dmca-policy/2024-10-14, allenai.org/olmo/release-notes
@@ -22,13 +22,13 @@
 - Amazon IA / infra-calcul : CONFIRMÉ (site, github)
 - Anthropic / sécurité-ia : CONFIRMÉ (site, emploi)
 - Cohere / agents : CONFIRMÉ (site, emploi)
+- Hugging Face / agents : CONFIRMÉ (site, github)
 - LangChain / évaluation : CONFIRMÉ (site, emploi)
 - Meta IA / agents : CONFIRMÉ (site, github)
 - Meta IA / multimodal : CONFIRMÉ (github, modèles_hf)
-- Meta IA / infra-calcul : CONFIRMÉ (site, github)
 
 ## Fiabilité
 - Thèmes : 68 % de précision mesurée.
-- Test sur le passé (site seul) : signal 27 % contre témoin 27 % (n=41).
+- Test sur le passé (site seul) : signal 28 % contre témoin 26 % (n=39).
 
 Mon erreur la plus probable : lire un changement de pages comme un changement de stratégie.
