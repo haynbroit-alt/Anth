@@ -1,6 +1,6 @@
 # Atlas IBM Research — index machine-lisible de tout ce qui existe publiquement chez IBM Research
 
-> Généré le 2026-12-22 — 2431 URL (dont 2431 en anglais) sur 1 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-23 — 2431 URL (dont 2431 en anglais) sur 1 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -223,8 +223,8 @@
 
 ## research.ibm.com (2431 pages en anglais)
 
-- [Zurich](https://research.ibm.com/labs/zurich) — IBM Research – Zurich advances algorithms, data, quantum, AI, and security research.
 - [How a new hypernetwork enables LLMs to get answers by voting](https://research.ibm.com/blog/how-a-new-hypernetwork-enables-llms-to-get-answers-by-voting) — The “distributional hypernetwork” allows models to temporarily create different versions of themselves to answer an input on the fly, without retraining.
+- [Zurich](https://research.ibm.com/labs/zurich) — IBM Research – Zurich advances algorithms, data, quantum, AI, and security research.
 - [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](https://research.ibm.com/blog/granite-switch-412-augmenting-frontier-models-with-granite-switch) — IBM Research delivers the future of computing by driving breakthroughs in quantum, AI, semiconductors, algorithms, and sensing platforms.
 - [Making 3D nanostack transistors the future of chip scaling](https://research.ibm.com/blog/making-3-d-nanostack-transistors-the-future-of-chip-scaling) — IBM’s nanostack transistor architecture builds chips up, not out. We and our strategic partners are circumventing Moore’s law for next-gen silicon.
 - [Programmatic inference: compiling requests into self-verifying programs](https://research.ibm.com/blog/programmatic-inference-compiling-requests-into-self-verifying-programs)

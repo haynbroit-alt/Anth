@@ -1,4 +1,4 @@
-{"meta":{"generated":"2026-12-22","run":18,"total":735,"live":731,"hosts":["www.together.ai","www.linkedin.com","x.com"],"profile":"together","name":"Together AI","root":"Together AI","labels":{"www.together.ai":"www.together.ai"},"per_host_all_langs":{"www.linkedin.com":1,"www.together.ai":729,"x.com":1},"langs":{"en":731},"sources":{"main":727,"home":163},"enriched":733},"cols":["p","h","k","s","t","x","d","ev","g","f","cf","src"],"rows":[
+{"meta":{"generated":"2026-12-23","run":19,"total":735,"live":730,"hosts":["www.together.ai","www.linkedin.com","x.com"],"profile":"together","name":"Together AI","root":"Together AI","labels":{"www.together.ai":"www.together.ai"},"per_host_all_langs":{"www.linkedin.com":1,"www.together.ai":728,"x.com":1},"langs":{"en":730},"sources":{"main":727,"home":163},"enriched":733},"cols":["p","h","k","s","t","x","d","ev","g","f","cf","src"],"rows":[
 ["/",0,"home","(accueil)","www.together.ai","","2026-12-21","","","2026-12-06","","main"],
 ["/about-us",0,"about-us","about-us","About Us | Together AI","Meet the team building the AI Native Cloud. Together AI is the full-stack platform for production AI, powered by cutting-edge systems research.","2026-12-15","","","2026-12-06","","main"],
 ["/accelerated-compute",0,"accelerated-compute","accelerated-compute","Accelerated compute","","2026-12-15","","infra-calcul","2026-12-06","","main"],
@@ -413,7 +413,6 @@
 ["/models/aura-2",0,"models","models","Aura 2","","2026-11-24","","modèles","2026-12-06","","main"],
 ["/models/bge-base-en-v1-5",0,"models","models","Bge base en v1 5","","2026-09-10","","modèles","2026-12-06","","main"],
 ["/models/bge-large-en-v1-5",0,"models","models","Bge large en v1 5","","2026-09-10","","modèles","2026-12-06","","main"],
-["/models/boreal-h3",0,"models","models","Boreal h3","","2026-12-15","","modèles","2026-12-06","","main"],
 ["/models/bytedance-seedance-1-0-lite",0,"models","models","Bytedance seedance 1 0 lite","","2026-12-21","","modèles","2026-12-06","","main"],
 ["/models/bytedance-seedance-1-0-pro",0,"models","models","Bytedance seedance 1 0 pro","","2026-12-21","","modèles","2026-12-06","","main"],
 ["/models/bytedance-seededit",0,"models","models","Bytedance seededit","","2026-09-10","","modèles","2026-12-06","","main"],

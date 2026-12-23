@@ -1,19 +1,14 @@
 # Atlas vLLM — index machine-lisible de tout ce qui existe publiquement chez vLLM
 
-> Généré le 2026-12-22 — 335 URL (dont 335 en anglais) sur 10 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-23 — 337 URL (dont 337 en anglais) sur 10 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 - [First vLLM Conference at Ray Summit](https://vllm.ai/events/vllm-conference/2026) — date inconnue — Meet the speakers for the first vLLM Conference at Ray Summit, hosted by Inferact.
 
-## vllm.ai (302 pages en anglais)
+## vllm.ai (304 pages en anglais)
 
 - [vLLM — Fast, Memory-Efficient LLM Inference & Serving](https://vllm.ai/) — High-throughput and memory-efficient inference and serving engine for Large Language Models. Deploy AI faster with state-of-the-art performance.
-- [Contact vLLM - Get in Touch](https://vllm.ai/contact) — Contact the vLLM team for collaborations, talent pool opportunities, social media partnerships, or website feedback.
-- [vLLM Events - Meetups & Conferences](https://vllm.ai/events) — Join vLLM community events. Connect with developers, learn about the latest features, and stay engaged with the LLM inference community.
-- [First vLLM Conference at Ray Summit](https://vllm.ai/events/vllm-conference/2026) — Meet the speakers for the first vLLM Conference at Ray Summit, hosted by Inferact.
-- [vLLM Office Hours](https://vllm.ai/office-hours) — A bi-weekly livestream with vLLM committers: project updates, guest talks, and open Q&A. Includes recordings and slides from past sessions.
-- [vLLM Releases - All Versions](https://vllm.ai/releases) — Browse all vLLM releases with installation commands and release notes.
 - [Blog](https://vllm.ai/blog)
 - [vLLM Blog](https://vllm.ai/blog/archive) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
 - [vLLM Blog](https://vllm.ai/blog/tags) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
@@ -68,6 +63,11 @@
 - [vLLM Blog](https://vllm.ai/blog/tags/kv_cache) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
 - [vLLM Blog](https://vllm.ai/blog/tags/large-scale-serving) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
 - [vLLM Blog](https://vllm.ai/blog/tags/learning) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/llm-compressor) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/long-context) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/mamba) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/minimax) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
+- [vLLM Blog](https://vllm.ai/blog/tags/mixture-of-models) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
 
 ## discuss.vllm.ai (1 pages en anglais)
 

@@ -1,5 +1,5 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "changements": [
   {
    "org": "Allen AI (AI2)",
@@ -274,6 +274,16 @@
  "silencieuses": [],
  "signaux_à_suivre": [
   {
+   "org": "Meta IA",
+   "thème": "infra-calcul",
+   "type": "CONFIRMÉ",
+   "canaux": [
+    "site",
+    "github",
+    "modèles_hf"
+   ]
+  },
+  {
    "org": "Amazon IA",
    "thème": "agents",
    "type": "CONFIRMÉ",
@@ -310,6 +320,15 @@
    ]
   },
   {
+   "org": "Google IA",
+   "thème": "code",
+   "type": "CONFIRMÉ",
+   "canaux": [
+    "site",
+    "github"
+   ]
+  },
+  {
    "org": "Hugging Face",
    "thème": "agents",
    "type": "CONFIRMÉ",
@@ -326,32 +345,14 @@
     "site",
     "emploi"
    ]
-  },
-  {
-   "org": "Meta IA",
-   "thème": "agents",
-   "type": "CONFIRMÉ",
-   "canaux": [
-    "site",
-    "github"
-   ]
-  },
-  {
-   "org": "Meta IA",
-   "thème": "multimodal",
-   "type": "CONFIRMÉ",
-   "canaux": [
-    "github",
-    "modèles_hf"
-   ]
   }
  ],
  "fiabilité": {
   "précision_thèmes": 0.675,
   "test_passé": {
-   "signal": 0.28,
-   "témoin": 0.26,
-   "n": 39
+   "signal": 0.29,
+   "témoin": 0.27,
+   "n": 38
   }
  },
  "décisions_pour_le_fondateur": [

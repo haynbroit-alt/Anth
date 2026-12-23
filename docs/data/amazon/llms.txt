@@ -1,72 +1,72 @@
 # Atlas Amazon IA — index machine-lisible de tout ce qui existe publiquement chez Amazon IA
 
-> Généré le 2026-12-22 — 7637 URL (dont 7637 en anglais) sur 8 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-23 — 7642 URL (dont 7642 en anglais) sur 8 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## www.amazon.science (7630 pages en anglais)
+## www.amazon.science (7635 pages en anglais)
 
+- [Automated reasoning](https://www.amazon.science/research-areas/automated-reasoning) — Focusing on the automation of formal logical reasoning to raise the bar on the security, durability, availability, and quality of Amazon’s products and services.
+- [Bulk package handling jam reduction in an automated warehouse through physics-enabled simulation and control logic refinement](https://www.amazon.science/publications/bulk-package-handling-jam-reduction-in-an-automated-warehouse-through-physics-enabled-simulation-and-control-logic-refinement) — Automated e-commerce warehouses increasingly rely on bulk conveyance to meet throughput requirements for handling mixed parcel types and to optimize real-estate footprint. During peak operations, surges in parcel volume cause recurrent jams
+- [RedInject: A self-evolving harness for indirect prompt-injection evaluation in agentic gyms](https://www.amazon.science/publications/redinject-a-self-evolving-harness-for-indirect-prompt-injection-evaluation-in-agentic-gyms) — As tool-using agents are deployed across diverse domains, indirect prompt injections, where adversarial instructions embedded in environment content redirect an agent during a benign task, pose a growing safety risk that evaluations must ke
+- [Amazon Ergo 1.0: Frontier Model Safety Evaluation Report](https://www.amazon.science/publications/amazon-ergo-1-0-frontier-model-safety-evaluation-report) — This report documents pre-deployment evaluations of Ergo pursuant to Amazon’s Frontier Model Safety Framework (FMSF). The FMSF was updated in September 2026, before the release of Ergo, and now defines four Critical Risk Domains, each with 
+- [Toward living surveys: A typed relation graph for generating and updating literature reviews](https://www.amazon.science/publications/toward-living-surveys-a-typed-relation-graph-for-generating-and-updating-literature-reviews) — Automatic survey generation is typically cast as multi-document summarization: each paper is compressed into a summary before writing, the relations between papers are never represented, and the survey must be regenerated from scratch whene
+- [MATEL: Multi-arm treatment effect learner for e-commerce packaging optimization](https://www.amazon.science/publications/matel-multi-arm-treatment-effect-learner-for-e-commerce-packaging-optimization) — Automated packaging selection at e-commerce scale assigns a pack type to every customer order, yet these decisions remain largely heuristic and cannot reason jointly about competing objectives: damage protection, material waste, labor, and 
+- [Extremely sparse supervision in LLM post-training](https://www.amazon.science/blog/extremely-sparse-supervision-in-llm-post-training) — In on-policy distillation of reasoning models, keeping the teacher's feedback on just one or two tokens per trajectory can match or beat feedback on every token.
+- [Spring 2026 Amazon Research Awards recipients announced](https://www.amazon.science/research-awards/latest-news/spring-2026-amazon-research-awards-recipients-announced) — Awardees represent 33 universities in 5 countries. Recipients have access to Amazon public datasets, along with AWS AI/ML services and tools.
+- [Ahmed Qureshi](https://www.amazon.science/research-awards/recipients/ahmed-qureshi) — Amazon Research Award recipient
+- [Ali Anwar](https://www.amazon.science/research-awards/recipients/ali-anwar) — Amazon Research Award recipient
+- [Ali Baheri](https://www.amazon.science/research-awards/recipients/ali-baheri) — Amazon Research Award recipient
+- [Ali Emami](https://www.amazon.science/research-awards/recipients/ali-emami) — Amazon Research Award recipient
+- [Amin Kharraz](https://www.amazon.science/research-awards/recipients/amin-kharraz) — Amazon Research Award recipient
 - [Andreea Bobu](https://www.amazon.science/research-awards/recipients/andreea-bobu) — Amazon Research Award recipient
-- [Chris Amato](https://www.amazon.science/research-awards/recipients/chris-amato) — Amazon Research Award recipient
-- [Dawn Song](https://www.amazon.science/research-awards/recipients/dawn-song) — Amazon Research Award recipient
-- [Hui Liu](https://www.amazon.science/research-awards/recipients/hui-liu) — Amazon Research Award recipient
-- [Jiliang Tang](https://www.amazon.science/research-awards/recipients/jiliang-tang) — Amazon Research Award recipient
-- [Marine Carpuat](https://www.amazon.science/research-awards/recipients/marine-carpuat) — Amazon Research Award recipient
-- [Saurabh Gupta](https://www.amazon.science/research-awards/recipients/saurabh-gupta) — Amazon Research Award recipient
-- [Sylvia Herbert](https://www.amazon.science/research-awards/recipients/sylvia-herbert) — Amazon Research Award recipient
-- [Dylan Losey](https://www.amazon.science/research-awards/recipients/dylan-losey) — Amazon Research Award recipient
-- [Xianyi Cheng](https://www.amazon.science/research-awards/recipients/xianyi-cheng) — Amazon Research Award recipient
-- [Ramviyas Nattanmai Parasuraman](https://www.amazon.science/research-awards/recipients/ramviyas-nattanmai-parasuraman) — Amazon Research Award recipient
-- [Ruohan Gao](https://www.amazon.science/research-awards/recipients/ruohan-gao) — Amazon Research Award recipient
-- [Erdem Biyik](https://www.amazon.science/research-awards/recipients/erdem-biyik) — Amazon Research Award recipient
 - [Antonio Loquercio](https://www.amazon.science/research-awards/recipients/antonio-loquercio) — Amazon Research Award recipient
+- [Aran Nayebi](https://www.amazon.science/research-awards/recipients/aran-nayebi) — Amazon Research Award recipient
+- [Benedikt Bünz](https://www.amazon.science/research-awards/recipients/benedikt-bunz) — Amazon Research Award recipient
+- [Brandon Reagen](https://www.amazon.science/research-awards/recipients/brandon-reagen) — Amazon Research Award recipient
+- [Chris Amato](https://www.amazon.science/research-awards/recipients/chris-amato) — Amazon Research Award recipient
+- [David Jurgens](https://www.amazon.science/research-awards/recipients/david-jurgens) — Amazon Research Award recipient
 - [David Porfirio](https://www.amazon.science/research-awards/recipients/david-porfirio) — Amazon Research Award recipient
-- [Qianqian Wang](https://www.amazon.science/research-awards/recipients/qianqian-wang) — Amazon Research Award recipient
+- [Dawn Song](https://www.amazon.science/research-awards/recipients/dawn-song) — Amazon Research Award recipient
+- [Dongjin Song](https://www.amazon.science/research-awards/recipients/dongjin-song) — Amazon Research Award recipient
+- [Dylan Losey](https://www.amazon.science/research-awards/recipients/dylan-losey) — Amazon Research Award recipient
+- [Erdem Biyik](https://www.amazon.science/research-awards/recipients/erdem-biyik) — Amazon Research Award recipient
+- [Flavien Solt](https://www.amazon.science/research-awards/recipients/flavien-solt) — Amazon Research Award recipient
+- [Ge Gao](https://www.amazon.science/research-awards/recipients/ge-gao) — Amazon Research Award recipient
+- [Hakjoo Oh](https://www.amazon.science/research-awards/recipients/hakjoo-oh) — Amazon Research Award recipient
+- [Hui Liu](https://www.amazon.science/research-awards/recipients/hui-liu) — Amazon Research Award recipient
+- [Jason Mars](https://www.amazon.science/research-awards/recipients/jason-mars) — Amazon Research Award recipient
+- [Jiliang Tang](https://www.amazon.science/research-awards/recipients/jiliang-tang) — Amazon Research Award recipient
+- [Jingchao Ni](https://www.amazon.science/research-awards/recipients/jingchao-ni) — Amazon Research Award recipient
+- [Jinwoo Shin](https://www.amazon.science/research-awards/recipients/jinwoo-shin) — Amazon Research Award recipient
+- [Lin Ma](https://www.amazon.science/research-awards/recipients/lin-ma) — Amazon Research Award recipient
+- [Lingjia Tang](https://www.amazon.science/research-awards/recipients/lingjia-tang) — Amazon Research Award recipient
+- [Maksym Andriushchenko](https://www.amazon.science/research-awards/recipients/maksym-andriushchenko) — Amazon Research Award recipient
+- [Marine Carpuat](https://www.amazon.science/research-awards/recipients/marine-carpuat) — Amazon Research Award recipient
+- [Ning Zhang](https://www.amazon.science/research-awards/recipients/ning-zhang) — Amazon Research Award recipient
+- [Nuno Vasconcelos](https://www.amazon.science/research-awards/recipients/nuno-vasconcelos) — Amazon Research Award recipient
 - [Pan Li](https://www.amazon.science/research-awards/recipients/pan-li) — Amazon Research Award recipient
 - [Pepa Atanasova](https://www.amazon.science/research-awards/recipients/pepa-atanasova) — Amazon Research Award recipient
-- [Hakjoo Oh](https://www.amazon.science/research-awards/recipients/hakjoo-oh) — Amazon Research Award recipient
-- [Sebastian Angel](https://www.amazon.science/research-awards/recipients/sebastian-angel) — Amazon Research Award recipient
-- [Flavien Solt](https://www.amazon.science/research-awards/recipients/flavien-solt) — Amazon Research Award recipient
-- [Amin Kharraz](https://www.amazon.science/research-awards/recipients/amin-kharraz) — Amazon Research Award recipient
-- [Benedikt Bünz](https://www.amazon.science/research-awards/recipients/benedikt-bunz) — Amazon Research Award recipient
-- [Ning Zhang](https://www.amazon.science/research-awards/recipients/ning-zhang) — Amazon Research Award recipient
-- [Aran Nayebi](https://www.amazon.science/research-awards/recipients/aran-nayebi) — Amazon Research Award recipient
-- [Ali Baheri](https://www.amazon.science/research-awards/recipients/ali-baheri) — Amazon Research Award recipient
-- [Ahmed Qureshi](https://www.amazon.science/research-awards/recipients/ahmed-qureshi) — Amazon Research Award recipient
-- [Ryan Huang](https://www.amazon.science/research-awards/recipients/ryan-huang) — Amazon Research Award recipient
-- [Nuno Vasconcelos](https://www.amazon.science/research-awards/recipients/nuno-vasconcelos) — Amazon Research Award recipient
-- [Ali Emami](https://www.amazon.science/research-awards/recipients/ali-emami) — Amazon Research Award recipient
-- [David Jurgens](https://www.amazon.science/research-awards/recipients/david-jurgens) — Amazon Research Award recipient
-- [Maksym Andriushchenko](https://www.amazon.science/research-awards/recipients/maksym-andriushchenko) — Amazon Research Award recipient
-- [Ali Anwar](https://www.amazon.science/research-awards/recipients/ali-anwar) — Amazon Research Award recipient
-- [Dongjin Song](https://www.amazon.science/research-awards/recipients/dongjin-song) — Amazon Research Award recipient
-- [Lingjia Tang](https://www.amazon.science/research-awards/recipients/lingjia-tang) — Amazon Research Award recipient
-- [Tina Lasisi](https://www.amazon.science/research-awards/recipients/tina-lasisi) — Amazon Research Award recipient
+- [Qianqian Wang](https://www.amazon.science/research-awards/recipients/qianqian-wang) — Amazon Research Award recipient
+- [Ramviyas Nattanmai Parasuraman](https://www.amazon.science/research-awards/recipients/ramviyas-nattanmai-parasuraman) — Amazon Research Award recipient
 - [Ruixiang Tang](https://www.amazon.science/research-awards/recipients/ruixiang-tang) — Amazon Research Award recipient
-- [Jinwoo Shin](https://www.amazon.science/research-awards/recipients/jinwoo-shin) — Amazon Research Award recipient
+- [Ruohan Gao](https://www.amazon.science/research-awards/recipients/ruohan-gao) — Amazon Research Award recipient
+- [Ryan Huang](https://www.amazon.science/research-awards/recipients/ryan-huang) — Amazon Research Award recipient
+- [Saurabh Gupta](https://www.amazon.science/research-awards/recipients/saurabh-gupta) — Amazon Research Award recipient
+- [Sebastian Angel](https://www.amazon.science/research-awards/recipients/sebastian-angel) — Amazon Research Award recipient
 - [Sundong Kim](https://www.amazon.science/research-awards/recipients/sundong-kim) — Amazon Research Award recipient
-- [Jingchao Ni](https://www.amazon.science/research-awards/recipients/jingchao-ni) — Amazon Research Award recipient
-- [Brandon Reagen](https://www.amazon.science/research-awards/recipients/brandon-reagen) — Amazon Research Award recipient
-- [Ge Gao](https://www.amazon.science/research-awards/recipients/ge-gao) — Amazon Research Award recipient
-- [Lin Ma](https://www.amazon.science/research-awards/recipients/lin-ma) — Amazon Research Award recipient
+- [Sylvia Herbert](https://www.amazon.science/research-awards/recipients/sylvia-herbert) — Amazon Research Award recipient
 - [Thomas LaToza](https://www.amazon.science/research-awards/recipients/thomas-latoza) — Amazon Research Award recipient
+- [Tina Lasisi](https://www.amazon.science/research-awards/recipients/tina-lasisi) — Amazon Research Award recipient
+- [Xianyi Cheng](https://www.amazon.science/research-awards/recipients/xianyi-cheng) — Amazon Research Award recipient
 - [Yilun Du](https://www.amazon.science/research-awards/recipients/yilun-du) — Amazon Research Award recipient
-- [Jason Mars](https://www.amazon.science/research-awards/recipients/jason-mars) — Amazon Research Award recipient
-- [Spring 2026 Amazon Research Awards recipients announced](https://www.amazon.science/research-awards/latest-news/spring-2026-amazon-research-awards-recipients-announced) — Awardees represent 33 universities in 5 countries. Recipients have access to Amazon public datasets, along with AWS AI/ML services and tools.
-- [Extremely sparse supervision in LLM post-training](https://www.amazon.science/blog/extremely-sparse-supervision-in-llm-post-training) — In on-policy distillation of reasoning models, keeping the teacher's feedback on just one or two tokens per trajectory can match or beat feedback on every token.
 - [Personalizing Seller Forum discussions for over a million sellers across five stores](https://www.amazon.science/blog/personalizing-seller-forum-discussions-for-over-a-million-sellers-across-five-stores) — Gradient-boosted trees handle missing values and mixed feature types natively, while using large language models for content selection ensures that each model has clarity of purpose.
 - [Finding communities in a token graph speeds up long-context LLM inference](https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference) — Grouping tokens by how they attend to one another lets a model read only the relevant parts of its memory without retraining, speeding up long-context generation by as much as 71%.
 - [MATCHFIXAGENT: Language-agnostic autonomous repository-level code translation validation and repair](https://www.amazon.science/publications/matchfixagent-language-agnostic-autonomous-repository-level-code-translation-validation-and-repair) — Code translation transforms source code from one programming language (PL) to another. Validating the functional equivalence of translation and repairing, if necessary, are critical steps in code translation. Existing automated validation a
 - [Trusting the bytes: Automated formal verification at the machine code level](https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level) — LLMs are transforming formal verification into a tool that can validate code quickly and at scale, at both programming-language and machine level.
 - [Agent-guided reinforcement learning for robot policy improvement](https://www.amazon.science/publications/agent-guided-reinforcement-learning-for-robot-policy-improvement) — Reinforcement learning (RL) over generalist robot policies is a promising path to advance robotic manipulation, but it is bottlenecked by low sample efficiency: the RL learner must discover how to correct its own suboptimal behaviors throug
 - [EAGating: Structured event conditioning for time-series foundation models](https://www.amazon.science/publications/eagating-structured-event-conditioning-for-time-series-foundation-models) — Rare calendar, commercial, and weather events drive disproportionate forecasting error, yet time-series foundation models incorporate them only as input-level covariates that share a representation with target dynamics. We present EAGating,
-- [HotelQuEST: Balancing quality and efficiency in agentic search](https://www.amazon.science/publications/hotelquest-balancing-quality-and-efficiency-in-agentic-search) — Agentic search has emerged as a promising paradigm for adaptive retrieval systems powered by large language models (LLMs). However, existing benchmarks primarily focus on quality, overlooking efficiency factors that are critical for real-wo
-- [MAPLE (Multi-Agent Prediction for Lift Estimation): Designing multi-agent systems for automated machine learning](https://www.amazon.science/publications/maple-multi-agent-prediction-for-lift-estimation-designing-multi-agent-systems-for-automated-machine-learning) — LLM agents are increasingly used to automate supervised ML development, but the value of repeated attempts depends on what later builders learn from earlier ones. We study a setting in which test labels remain hidden while aggregate test me
-- [Multi-horizon causal effect estimation in dynamic e-commerce systems](https://www.amazon.science/publications/multi-horizon-causal-effect-estimation-in-dynamic-e-commerce-systems) — E-commerce websites face a key challenge in understanding the long-term impact of seller interventions such as pricing, advertising, and inventory decisions. Existing solutions are largely diagnostic, focusing on contemporaneous effects whi
-- [Reachability analysis for AWS-based networks](https://www.amazon.science/publications/reachability-analysis-for-aws-based-networks) — Cloud services provide the ability to provision virtual networked infrastructure on demand over the Internet. The rapid growth of these virtually provisioned cloud networks has increased the demand for automated reasoning tools capable of i
-- [TCA-Pay: Deploying time-aware cross-attention for payment-method recommendation over private wallets at e-commerce checkout](https://www.amazon.science/publications/tca-pay-deploying-time-aware-cross-attention-for-payment-method-recommendation-over-private-wallets-at-e-commerce-checkout) — We describe the development, deployment, and measured impact of TCA-Pay (Time-aware Cross-Attention for Payments), a payment-method recommendation system serving live checkout traffic at a large online retail service. The domain breaks the 
-- [Verifying the rust standard library](https://www.amazon.science/publications/verifying-the-rust-standard-library) — Rust's type system prevents many classes of memory errors, yet its standard library relies heavily on unsafe code whose correctness is validated through testing, including dynamic checks under Miri, but lacks static verification. We present
 
 ## bsky.app (1 pages en anglais)
 

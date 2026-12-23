@@ -1,6 +1,6 @@
 # Atlas Together AI — index machine-lisible de tout ce qui existe publiquement chez Together AI
 
-> Généré le 2026-12-22 — 731 URL (dont 731 en anglais) sur 3 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-23 — 730 URL (dont 730 en anglais) sur 3 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -27,9 +27,10 @@
 - [Together Table: AI Leaders | Together AI](https://www.together.ai/events/together-table-ai-natives) — date inconnue — Join an invite-only dinner for engineering leaders on Sep 1, 2026 at Sorrel, San Francisco. Connect with AI Leaders and Together AI’s leadership team.
 - [Together Table: Digital natives | Together AI](https://www.together.ai/events/together-table-digital-natives) — date inconnue — An invite-only dinner for engineering leaders at digital-native companies moving to open-weight models. Aug 25, San Francisco. No panels, no pitches.
 
-## www.together.ai (729 pages en anglais)
+## www.together.ai (728 pages en anglais)
 
 - [www.together.ai](https://www.together.ai/)
+- [Zero data retention](https://www.together.ai/blog/zero-data-retention)
 - [NeurIPS Sydney | Together AI](https://www.together.ai/events/neurips-2026) — Together AI was a diamond sponsor at NeurIPS Sydney, December 6–12, 2026. Watch booth talks, featured videos and session recordings on demand.
 - [Gpu clusters](https://www.together.ai/gpu-clusters)
 - [Cohere](https://www.together.ai/models-providers/cohere)
@@ -88,7 +89,6 @@
 - [Qwen image 20](https://www.together.ai/models/qwen-image-20)
 - [Qwen image 20 pro](https://www.together.ai/models/qwen-image-20-pro)
 - [Qwen3 5 122b a10b](https://www.together.ai/models/qwen3-5-122b-a10b)
-- [Qwen3 5 27b](https://www.together.ai/models/qwen3-5-27b)
 
 ## www.linkedin.com (1 pages en anglais)
 

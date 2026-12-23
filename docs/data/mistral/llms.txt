@@ -1,21 +1,23 @@
 # Atlas Mistral AI — index machine-lisible de tout ce qui existe publiquement chez Mistral AI
 
-> Généré le 2026-12-22 — 2715 URL (dont 1243 en anglais) sur 11 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-23 — 2722 URL (dont 1246 en anglais) sur 11 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## mistral.ai (196 pages en anglais)
+## mistral.ai (197 pages en anglais)
 
+- [Brand](https://mistral.ai/brand)
 - [Mistral named a Market Shaper in the Emerging Market Quadrant for Open-Weight Language Models — Established Vendors, December 2026](https://mistral.ai/mistral-emq-market-shaper) — Mistral is named a Market Shaper in Gartner's EMQ for Open-Weight Language Models with a focus on Sovereign AI and models you can customize and own.
 - [News](https://mistral.ai/news)
+- [Mistral Pricing | Vibe Plans and Enterprise](https://mistral.ai/pricing) — Free, Pro ($14.99/mo), Max ($74.99/mo), Team ($24.99/user/mo) and Enterprise Vibe plans with custom models and SSO.
+- [Pricing | Mistral](https://mistral.ai/pricing/enterprise-deployments) — Explore pricing for Mistral Vibe and APIs.
+- [Research](https://mistral.ai/research)
+- [Mistral Discovery: Open Science Research Team | Mistral](https://mistral.ai/news/mistral-discovery) — Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.
 - [Mistral 5. Nano and Flash](https://mistral.ai/news/mistral-5) — The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
 - [Mistral | #1 in Sovereign AI: Frontier Open Models You Own](https://mistral.ai/) — Mistral AI builds frontier open-weight models you own. Customize with Forge, deploy agents with Studio, run on-prem, your VPC, or our European sovereign cloud.
 - [Inference API: Frontier & Open Models by Region | Mistral](https://mistral.ai/cloud/inference) — Run Mistral and leading open models on one API, tuned for production and served in the region you choose. 99.5% uptime SLA, EU or US data residency.
-- [Research](https://mistral.ai/research)
 - [Mistral Crash Dynamics (Crashtral): physics foundation model](https://mistral.ai/news/mistral-crash-dynamics) — Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.
-- [Mistral Pricing | Vibe Plans, API Rates and Enterprise](https://mistral.ai/pricing) — Free, Pro ($14.99/mo), Team ($24.99/user/mo) and Enterprise Vibe plans with custom models and SSO, plus pay-as-you-go API pricing for every Mistral model.
-- [Pricing | Mistral](https://mistral.ai/pricing/enterprise-deployments) — Explore pricing for Mistral Vibe and APIs.
 - [Bringing open AI models to the frontier](https://mistral.ai/news/about-mistral-ai) — Why we're building Mistral AI.
 - [Customers](https://mistral.ai/customers)
 - [DSO National Laboratories and Mistral | Mistral AI](https://mistral.ai/customers/dso) — DSO National Laboratories partnered with Mistral to build a custom large language model (LLM) using Forge, Mistral’s end-to-end training system.
@@ -65,10 +67,8 @@
 - [The all new le Chat: Your AI assistant for life and work | Mistral AI](https://mistral.ai/news/all-new-le-chat) — The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
 - [Mistral 7B](https://mistral.ai/news/announcing-mistral-7b) — The best 7B model to date, Apache 2.0
 - [Mistral batch API](https://mistral.ai/news/batch-api) — Lower cost API for AI builders.
-- [Build, tweak, repeat | Mistral AI](https://mistral.ai/news/build-tweak-repeat) — The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
-- [Codestral | Mistral AI](https://mistral.ai/news/codestral) — The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
 
-## docs.mistral.ai (983 pages en anglais)
+## docs.mistral.ai (985 pages en anglais)
 
 - [docs.mistral.ai](https://docs.mistral.ai/)
 - [Admin overview | Mistral documentation](https://docs.mistral.ai/admin) — Understand how the Admin Panel organizes your Organization, Workspaces, and members, and where to manage access, usage, and policies.
@@ -133,6 +133,7 @@
 
 ## help.mistral.ai (50 pages en anglais)
 
+- [As an admin on Team plan or Enterprise, do I have company-wide controls? | Mistral Help Center](https://help.mistral.ai/en/articles/455796-as-an-admin-on-team-plan-or-enterprise-do-i-have-company-wide-controls)
 - [How do I contact support? | Mistral Help Center](https://help.mistral.ai/en/articles/347458-how-do-i-contact-support)
 - [How can I quickly test your AI models? | Mistral Help Center](https://help.mistral.ai/en/articles/347391-how-can-i-quickly-test-your-ai-models)
 - [Can I activate Zero Data Retention (ZDR)? | Mistral Help Center](https://help.mistral.ai/en/articles/347612-can-i-activate-zero-data-retention-zdr)
@@ -156,7 +157,6 @@
 - [How can I upgrade or cancel my subscription? | Mistral Help Center](https://help.mistral.ai/en/articles/455205-how-can-i-upgrade-or-cancel-my-subscription)
 - [Can I opt out of my input or output data being used for training? | Mistral Help Center](https://help.mistral.ai/en/articles/455207-can-i-opt-out-of-my-input-or-output-data-being-used-for-training)
 - [Who are your subprocessors, and how can I stay updated on changes? | Mistral Help Center](https://help.mistral.ai/en/articles/455208-who-are-your-subprocessors-and-how-can-i-stay-updated-on-changes)
-- [As an admin on Team plan or Enterprise, do I have company-wide controls? | Mistral Help Center](https://help.mistral.ai/en/articles/455796-as-an-admin-on-team-plan-or-enterprise-do-i-have-company-wide-controls)
 - [How does Mistral comply with the EU’s Digital Services Act (DSA)? | Mistral Help Center](https://help.mistral.ai/en/articles/567956-how-does-mistral-comply-with-the-eu-s-digital-services-act-dsa)
 - [Refund policy: eligibility, timing, and how it works | Mistral Help Center](https://help.mistral.ai/en/articles/568728-refund-policy-eligibility-timing-and-how-it-works) — Learn when refunds are available for subscriptions and API credits, and how to request one.
 - [How can I control or delete data connected to third-party tools? | Mistral Help Center](https://help.mistral.ai/en/articles/661571-how-can-i-control-or-delete-data-connected-to-third-party-tools)

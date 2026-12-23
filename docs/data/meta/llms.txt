@@ -1,6 +1,6 @@
 # Atlas Meta IA — index machine-lisible de tout ce qui existe publiquement chez Meta IA
 
-> Généré le 2026-12-22 — 4125 URL (dont 4120 en anglais) sur 20 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-23 — 4125 URL (dont 4120 en anglais) sur 20 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -31,6 +31,7 @@
 - [Sdks](https://www.llama.com/docs/sdks)
 - [Help](https://www.llama.com/help)
 - [Acceptable use policy](https://www.llama.com/legal/acceptable-use-policy)
+- [Terms of service](https://www.llama.com/legal/terms-of-service)
 - [Llama](https://www.llama.com/llama)
 - [Muse ember](https://www.llama.com/models/muse-ember)
 - [Muse ember 1 0](https://www.llama.com/models/muse-ember-1-0)
@@ -61,10 +62,11 @@
 - [Status](https://www.llama.com/status)
 - [Subscribe](https://www.llama.com/subscribe)
 - [Support](https://www.llama.com/support)
-- [Terms of service](https://www.llama.com/legal/terms-of-service)
 
 ## about.fb.com (1023 pages en anglais)
 
+- [Our approach to updating our commercial terms of service](https://about.fb.com/news/2026/11/our-approach-to-updating-our-commercial-terms-of-service)
+- [Meta 2026 highlights ai glasses data centers muse youth well being](https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being)
 - [Newsroom | Meta Newsroom](https://about.fb.com/news) — View the latest news, announcements and media resources from Meta.
 - [Muse network connect your muses and get more done together](https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together)
 - [Introducing muse spark meta superintelligence labs](https://about.fb.com/news/2026/04/introducing-muse-spark-meta-superintelligence-labs)
@@ -75,7 +77,6 @@
 - [Introducing muse ai voice expressive avatars](https://about.fb.com/news/2026/11/introducing-muse-ai-voice-expressive-avatars)
 - [Introducing spaces customize muse app](https://about.fb.com/news/2026/11/introducing-spaces-customize-muse-app)
 - [Meet muse charm the on the go device made just for your muse](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse)
-- [Meta 2026 highlights ai glasses data centers muse youth well being](https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being)
 - [Introducing muse image 2 muse video 2 new ai features](https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features)
 - [Disrupting the connectivity behind myanmar based scam center](https://about.fb.com/news/2026/12/disrupting-the-connectivity-behind-myanmar-based-scam-center)
 - [Muse is now available in india the worlds first personal ai agent built for everyone](https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone)
@@ -114,7 +115,6 @@
 - [94 of singapore small business owners surveyed say more ai guidance is needed](https://about.fb.com/news/2026/11/94-of-singapore-small-business-owners-surveyed-say-more-ai-guidance-is-needed)
 - [Meta welcomes loblaw as first canadian retail partner to muse](https://about.fb.com/news/2026/11/meta-welcomes-loblaw-as-first-canadian-retail-partner-to-muse)
 - [Muse is now available in australia](https://about.fb.com/news/2026/11/muse-is-now-available-in-australia)
-- [Our approach to updating our commercial terms of service](https://about.fb.com/news/2026/11/our-approach-to-updating-our-commercial-terms-of-service)
 - [An update on the content we recommend on instagram in india](https://about.fb.com/news/2026/11/an-update-on-the-content-we-recommend-on-instagram-in-india)
 - [Introducing direct an app just for messaging](https://about.fb.com/news/2026/11/introducing-direct-an-app-just-for-messaging)
 - [Creator fast track grow your audience earn money on facebook](https://about.fb.com/news/2026/03/creator-fast-track-grow-your-audience-earn-money-on-facebook)
