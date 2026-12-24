@@ -1,6 +1,6 @@
 # Atlas xAI / Grok — index machine-lisible de tout ce qui existe publiquement chez xAI / Grok
 
-> Généré le 2026-12-23 — 1229 URL (dont 1229 en anglais) sur 5 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-24 — 1228 URL (dont 1228 en anglais) sur 5 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -30,26 +30,25 @@
 - [Welcome to Grok | SpaceXSI Docs](https://docs.x.ai/grok/overview) — A quick overview of Grok on grok.com and the iOS and Android apps — what you can do and where to go next.
 - [Grok API documentation | SpaceXSI Docs](https://docs.x.ai/overview) — Official Grok API documentation from SpaceXSI. Build with Grok: chat, image and video generation, voice, tool calling, and structured outputs. Quickstarts, guides, and API reference.
 
-## grok.com (539 pages en anglais)
+## grok.com (538 pages en anglais)
 
-- [SpaceXSI named a Leader in the Forrester Wave™ for Agentic Development Platforms](https://grok.com/news/forrester-wave-agentic-development-platforms-2026) — The Forrester Wave™ evaluates 11 vendors on the strength of their current offering, their strategy, and customer feedback.
-- [How we built grok android](https://grok.com/news/how-we-built-grok-android)
-- [How to Use AI to Create a Sales Slide Deck for Every Deal Stage · Grok Bot](https://grok.com/guides/bot/ai-sales-slide-deck-for-every-deal-stage) — Learn how a data-connected AI slide deck builder pulls from your CRM, call history, and product analytics to keep sales decks current for every stage.
-- [How to Automate Sales Follow-Up with AI After Every Call · Grok Bot](https://grok.com/guides/bot/automate-sales-follow-up-with-ai) — Automate post-call sales follow-up with AI using call transcripts to draft voice-matched emails and CRM updates while staying in control of sends.
+- [AI Account Management After the Sale: An Assistant That Keeps Your Book Growing · Grok Bot](https://grok.com/guides/bot/ai-agent-account-management) — An AI agent for account management that flags which customer accounts need attention this week, with drafts you approve.
+- [Update Decks and Proposals After Every Customer Call With AI · Grok Bot](https://grok.com/guides/bot/ai-agent-deck-updates) — An AI agent that updates decks and proposals after each customer call, in your template, for you to review before sharing.
+- [AI Sales Forecasting With Grok Bot: A Monday Pipeline Scoreboard You Can Trust · Grok Bot](https://grok.com/guides/bot/ai-agent-sales-forecasting) — An AI agent for sales pipeline reporting that builds a Monday scoreboard where every forecast number traces to a source.
+- [How Sales Teams Use AI for Deal Intelligence and Scoring · Grok Bot](https://grok.com/guides/bot/ai-deal-intelligence) — Stop basing Monday forecast calls on rep memory. Learn how AI deal intelligence verifies Discovery, Demo, and Proposal criteria using buyer call transcripts.
 - [How to Use AI for Event Follow-Up Emails That Drive Sales · Grok Bot](https://grok.com/guides/bot/ai-event-follow-up-emails) — Turn conference badge scans and booth notes into booked meetings with AI event follow-up workflows that score, route, and personalize every send.
 - [How to Use AI for Performance Marketing Across Bidding, Creative, and Reporting · Grok Bot](https://grok.com/guides/bot/ai-for-performance-marketing) — Learn how to use AI for performance marketing across bidding, creative, and reporting with human approval gates and hallucination-free paid media loops.
+- [How to Use AI to Create a Sales Slide Deck for Every Deal Stage · Grok Bot](https://grok.com/guides/bot/ai-sales-slide-deck-for-every-deal-stage) — Learn how a data-connected AI slide deck builder pulls from your CRM, call history, and product analytics to keep sales decks current for every stage.
 - [How to Use AI for Writing Content That Sounds Like Your Team · Grok Bot](https://grok.com/guides/bot/ai-writing-content-brand-voice) — Train an AI writing partner on your team's brand voice, positioning, and style rules to draft on-brand emails and landing pages without rewrites.
-- [How Sales Teams Use AI for Deal Intelligence and Scoring · Grok Bot](https://grok.com/guides/bot/ai-deal-intelligence) — Stop basing Monday forecast calls on rep memory. Learn how AI deal intelligence verifies Discovery, Demo, and Proposal criteria using buyer call transcripts.
-- [Update Decks and Proposals After Every Customer Call With AI · Grok Bot](https://grok.com/guides/bot/ai-agent-deck-updates) — An AI agent that updates decks and proposals after each customer call, in your template, for you to review before sharing.
-- [AI Account Management After the Sale: An Assistant That Keeps Your Book Growing · Grok Bot](https://grok.com/guides/bot/ai-agent-account-management) — An AI agent for account management that flags which customer accounts need attention this week, with drafts you approve.
-- [AI Sales Forecasting With Grok Bot: A Monday Pipeline Scoreboard You Can Trust · Grok Bot](https://grok.com/guides/bot/ai-agent-sales-forecasting) — An AI agent for sales pipeline reporting that builds a Monday scoreboard where every forecast number traces to a source.
-- [How to Automate Account Research With AI for Sales Teams · Grok Bot](https://grok.com/guides/bot/how-to-automate-account-research-with-ai) — Learn how to automate account research with AI by connecting internal sales tools and deal history with live web research for source-cited pre-call briefs and ongoing account monitoring.
+- [How to Automate Sales Follow-Up with AI After Every Call · Grok Bot](https://grok.com/guides/bot/automate-sales-follow-up-with-ai) — Automate post-call sales follow-up with AI using call transcripts to draft voice-matched emails and CRM updates while staying in control of sends.
+- [SpaceXSI named a Leader in the Forrester Wave™ for Agentic Development Platforms](https://grok.com/news/forrester-wave-agentic-development-platforms-2026) — The Forrester Wave™ evaluates 11 vendors on the strength of their current offering, their strategy, and customer feedback.
+- [How we built grok android](https://grok.com/news/how-we-built-grok-android)
 - [How to Use an AI Sales Bot for Outbound and Account Growth · Grok Bot](https://grok.com/guides/bot/ai-sales-bot-for-outbound-and-account-growth) — Learn how a full-lifecycle AI sales bot connects to your sales tools, billing data, and customer conversations to prep calls, monitor account health, and draft your next move.
-- [How to Use AI to Track B2B Intent Signals and Prioritize Sales Outreach · Grok Bot](https://grok.com/guides/bot/how-to-use-ai-to-track-b2b-intent-signals) — Learn how to use AI to track first-party CRM, product analytics, and public B2B intent signals, map them across your GTM motions, and prioritize sales outreach with Grok Bot Signal Prospector.
-- [How to Use AI for Social Media Marketing in 2027 · Grok Bot](https://grok.com/guides/bot/how-to-use-ai-for-social-media-marketing) — Learn how to use AI for social media marketing with a draft-first workflow. Train AI on your voice, turn internal updates into posts, and stay in control.
+- [How to Automate Account Research With AI for Sales Teams · Grok Bot](https://grok.com/guides/bot/how-to-automate-account-research-with-ai) — Learn how to automate account research with AI by connecting internal sales tools and deal history with live web research for source-cited pre-call briefs and ongoing account monitoring.
 - [How to Build a Team of AI Agents That Work Together Effectively · Grok Bot](https://grok.com/guides/bot/how-to-build-a-team-of-ai-agents) — More AI agents won't fix overlapping work or missed handoffs. Learn how to build a team of AI agents where each bot has one job, limits, and an owner.
+- [How to Use AI for Social Media Marketing in 2027 · Grok Bot](https://grok.com/guides/bot/how-to-use-ai-for-social-media-marketing) — Learn how to use AI for social media marketing with a draft-first workflow. Train AI on your voice, turn internal updates into posts, and stay in control.
+- [How to Use AI to Track B2B Intent Signals and Prioritize Sales Outreach · Grok Bot](https://grok.com/guides/bot/how-to-use-ai-to-track-b2b-intent-signals) — Learn how to use AI to track first-party CRM, product analytics, and public B2B intent signals, map them across your GTM motions, and prioritize sales outreach with Grok Bot Signal Prospector.
 - [Grok Bot vs OpenAI Dots](https://grok.com/compare/grok-bot-vs-dots) — Grok Bot is an AI teammate your whole team directs: one shared Team Bot, plus specialist Bots it hands work to. OpenAI Dots gives each person a private assistant inside ChatGPT that only its owner can direct.
-- [Salesforce in grok bot](https://grok.com/news/salesforce-in-grok-bot)
 - [Grok Build adds Mac VMs and Android emulator support](https://grok.com/news/grok-build-adds-mac-vms) — Build for any mobile platform with Cloud Agents.
 - [Prepare for Sales Calls with Confidence Using Grok Bot · Grok Bot](https://grok.com/guides/bot/ai-agent-meeting-prep) — An AI agent for sales meeting prep that briefs you on why you're meeting, who’s in the room and what’s still open.
 - [How to Catch Runaway Ad Spend Early with Grok Bot · Grok Bot](https://grok.com/guides/bot/ai-agent-paid-media-management) — An AI agent for paid media that checks spend on Google, Meta and LinkedIn daily and flags runaway budgets for your approval.
@@ -92,6 +91,7 @@
 - [Hiring Team Bots for Marketing · Grok Bot](https://grok.com/guides/bot/hiring-team-bots-for-marketing) — Marketing Leaders aren’t asking for more people. They’re asking for better decisions. Team Bots take the recurring work, and your team keeps the calls.
 - [How to Use AI for Sales Prospecting to Scale GTM Outbound · Grok Bot](https://grok.com/guides/bot/how-to-use-ai-for-sales-prospecting-to-scale-gtm-outbound) — An AI prospecting workflow turns your ICP, CRM, and live research into a prioritized account list and first-touch drafts.
 - [Email Inbox Manager · Bot Marketplace | Grok](https://grok.com/marketplace/bots/email-inbox-manager) — Sorts your email into what needs you, what can wait, and what to archive, drafts replies in your voice with the right context, and tracks follow-ups.
+- [Represent Grok on Campus | Grok](https://grok.com/campus-leads) — An exclusive ambassador program for top community leaders and builders.
 
 ## x.ai (2 pages en anglais)
 
@@ -112,9 +112,17 @@
 - [Service accounts | SpaceXSI Docs](https://docs.grok.com/build/agents-window/account/enterprise/service-accounts) — Automate Grok Build-powered workflows at scale with non-human accounts for APIs and cloud agents.
 - [Admin api](https://docs.grok.com/build/agents-window/account/teams/admin-api)
 - [Grok Build API overview | SpaceXSI Docs](https://docs.grok.com/build/agents-window/api) — Learn about authentication, rate limiting, and best practices for the Grok Build API: the Admin, Analytics, Cloud Agents, and Origin APIs.
+- [Cloud Agents | SpaceXSI Docs](https://docs.grok.com/build/agents-window/cloud-agent) — Run Agent in the cloud for continuous coding assistance.
 - [Endpoints](https://docs.grok.com/build/agents-window/cloud-agent/api/endpoints)
+- [Automations | SpaceXSI Docs](https://docs.grok.com/build/agents-window/cloud-agent/automations) — Run cloud agents automatically on a schedule or in response to events.
 - [Pool](https://docs.grok.com/build/agents-window/cloud-agent/self-hosted/pool)
+- [Custom roles | SpaceXSI Docs](https://docs.grok.com/build/agents-window/enterprise/custom-roles) — Create team-level and organization-level custom roles in Grok Build Enterprise, choose their scopes, and assign them to one member or many.
+- [Pooled usage | SpaceXSI Docs](https://docs.grok.com/build/agents-window/enterprise/pooled-usage) — How the Enterprise usage pool works with additional usage, team and per-member spend limits, and spend alerts.
+- [Teams vs Enterprise | SpaceXSI Docs](https://docs.grok.com/build/agents-window/enterprise/teams-vs-enterprise) — Compare the Grok Build Teams and Enterprise plans: price, usage, billing, support, and admin controls, with links to the details.
+- [How do automations work? | SpaceXSI Docs](https://docs.grok.com/build/agents-window/help/ai-features/automations) — Run cloud agents on a schedule or in response to events from GitHub, GitLab, Slack, webhooks, Linear, and more.
+- [Typescript](https://docs.grok.com/build/agents-window/sdk/typescript)
 - [API keys and service tokens | SpaceXSI Docs](https://docs.grok.com/build/agents-window/security/api-keys) — Create Grok Build API keys with only the permissions they need, set an expiry, rotate them, and revoke them. Service tokens are the same kind of credential, issued automatically and short-lived.
+- [Spending caps: monthly extra-usage caps and alerts | SpaceXSI Docs](https://docs.grok.com/x-subscription/spending-caps) — How the monthly additional usage limit, prepaid balance, Auto Top-up, and spend alerts work together on The X Subscription.
 - [Agent SDK | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk) — Build, test, and deploy bots and agents as code with the Agent SDK.
 - [Build with a coding agent (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/building-with-agents) — Delegate Agent SDK creation, capability work, verification, and measured improvement to a coding agent.
 - [Changelog (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/changelog) — Changelog for @grok/agent-sdk releases.
@@ -161,11 +169,3 @@
 - [Schedules & reminders (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/reference/schedules) — Cron-driven runs defined at deploy time, and per-session durable wakes created at runtime.
 - [Sessions, events, and streaming (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/reference/sessions) — Understand how conversations continue, how events stream, and where session data lives.
 - [Skills (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/reference/skills) — On-demand procedures the model loads only when relevant, in three authoring forms.
-- [Subagents (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/reference/subagents) — Specialist child agents the model delegates to mid-turn, each its own directory under bot/subagents/.
-- [Tools (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/reference/tools) — Define typed actions the model can call, control their dry-run effects, and call any server tool without a model turn.
-- [Review pull requests with owners policies (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/templates/agentic-owners) — Scaffold the agent, commit .agentic-owners policies, and let it risk-tier PRs, request the owners, and approve what the policy allows.
-- [Review and triage templates (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/templates/reviews) — Scaffold a pull request reviewer or an issue triager, try it locally, and deploy it.
-- [Fix common agent problems (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/troubleshooting) — Match the symptom to one corrective action, then inspect the session trace when the first fix is not enough.
-- [Compliance and monitoring | SpaceXSI Docs](https://docs.grok.com/build/agents-window/enterprise/compliance-and-monitoring) — Track administrative actions with audit logs and meet regulatory requirements.
-- [Python](https://docs.grok.com/build/agents-window/sdk/python)
-- [Typescript](https://docs.grok.com/build/agents-window/sdk/typescript)

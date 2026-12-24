@@ -1,5 +1,5 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "changements": [
   {
    "org": "Allen AI (AI2)",
@@ -329,15 +329,6 @@
    ]
   },
   {
-   "org": "Hugging Face",
-   "thème": "agents",
-   "type": "CONFIRMÉ",
-   "canaux": [
-    "site",
-    "github"
-   ]
-  },
-  {
    "org": "LangChain",
    "thème": "évaluation",
    "type": "CONFIRMÉ",
@@ -345,14 +336,23 @@
     "site",
     "emploi"
    ]
+  },
+  {
+   "org": "Meta IA",
+   "thème": "agents",
+   "type": "CONFIRMÉ",
+   "canaux": [
+    "site",
+    "github"
+   ]
   }
  ],
  "fiabilité": {
   "précision_thèmes": 0.675,
   "test_passé": {
-   "signal": 0.29,
+   "signal": 0.28,
    "témoin": 0.27,
-   "n": 38
+   "n": 40
   }
  },
  "décisions_pour_le_fondateur": [

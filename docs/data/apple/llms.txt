@@ -1,6 +1,6 @@
 # Atlas Apple ML — index machine-lisible de tout ce qui existe publiquement chez Apple ML
 
-> Généré le 2026-12-23 — 1439 URL (dont 1439 en anglais) sur 1 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-24 — 1439 URL (dont 1439 en anglais) sur 1 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -9,9 +9,9 @@
 
 - [Overview](https://machinelearning.apple.com/) — Apple machine learning teams are engaged in state of the art research in machine learning and artificial intelligence. Learn about the latest advancements.
 - [Research](https://machinelearning.apple.com/research)
+- [It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning](https://machinelearning.apple.com/research/co-evolving-generative-retriever) — Retrieval is the first stage of modern search and advertising systems, selecting a candidate set from a large item universe for downstream…
 - [Metric-Dependent Annotation Saturation for Learning from Label Distributions](https://machinelearning.apple.com/research/metric-dependent-annotation-saturation) — This paper was accepted at the Pandora Workshop at EMNLP 2026.
 When annotators disagree on a label, the disagreement itself carries…
-- [It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning](https://machinelearning.apple.com/research/co-evolving-generative-retriever) — Retrieval is the first stage of modern search and advertising systems, selecting a candidate set from a large item universe for downstream…
 - [Scaling Laws for Speech-Only Language Models](https://machinelearning.apple.com/research/scaling-laws-speech-models) — Recent unified speech tokenisers are designed to capture paralinguistic and acoustic cues alongside linguistic content, allowing speech-only…
 - [Events](https://machinelearning.apple.com/updates) — Read updates about machine learning research, events, and programs from Apple.
 - [The 2027 AIML Residency Program Application is Now Open](https://machinelearning.apple.com/updates/aiml-residency-program-application-2027) — The Apple AIML Residency is a one-year program for graduates with advanced degrees, designed to spur interdisciplinary collaboration and…

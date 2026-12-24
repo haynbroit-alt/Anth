@@ -1,11 +1,11 @@
 # Atlas PyTorch (Linux Foundation) — index machine-lisible de tout ce qui existe publiquement chez PyTorch (Linux Foundation)
 
-> Généré le 2026-12-23 — 627 URL (dont 627 en anglais) sur 9 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-24 — 626 URL (dont 626 en anglais) sur 9 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## pytorch.org (619 pages en anglais)
+## pytorch.org (618 pages en anglais)
 
 - [Blog - PyTorch](https://pytorch.org/blog)
 - [Customizing PyTorch Linux Wheels for Managed Software Stacks - PyTorch](https://pytorch.org/blog/customizing-pytorch-linux-wheels-for-managed-software-stacks) — TL;DR PyTorch now supports customizing runtime dependency packaging for downstream Linux wheels through a user-provided hook. For deployments with independently managed accelerator software stacks, distributors can bundle selected libraries

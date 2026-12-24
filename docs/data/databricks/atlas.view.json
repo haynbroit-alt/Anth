@@ -1,4 +1,4 @@
-{"meta":{"generated":"2026-12-23","run":19,"total":4858,"live":4850,"hosts":["www.databricks.com","twitter.com","www.facebook.com","www.linkedin.com","www.youtube.com"],"profile":"databricks","name":"Databricks","root":"Databricks","labels":{"www.databricks.com":"www.databricks.com"},"per_host_all_langs":{"twitter.com":1,"www.databricks.com":4846,"www.facebook.com":1,"www.linkedin.com":1,"www.youtube.com":1},"langs":{"en":4846,"de":1,"es":1,"fr":1,"it":1},"sources":{"blog":4740,"home":108},"enriched":4848},"cols":["p","h","k","s","t","x","d","ev","g","f","cf","src"],"rows":[
+{"meta":{"generated":"2026-12-24","run":20,"total":4859,"live":4850,"hosts":["www.databricks.com","twitter.com","www.facebook.com","www.linkedin.com","www.youtube.com"],"profile":"databricks","name":"Databricks","root":"Databricks","labels":{"www.databricks.com":"www.databricks.com"},"per_host_all_langs":{"twitter.com":1,"www.databricks.com":4846,"www.facebook.com":1,"www.linkedin.com":1,"www.youtube.com":1},"langs":{"en":4846,"de":1,"es":1,"fr":1,"it":1},"sources":{"blog":4741,"home":108},"enriched":4849},"cols":["p","h","k","s","t","x","d","ev","g","f","cf","src"],"rows":[
 ["/",0,"home","(accueil)","www.databricks.com","","","","","2026-12-06","","home"],
 ["/500",0,"500","500","500","","","","","2026-12-06","","blog"],
 ["/500.html",0,"500.html","500.html","500","","","","","2026-12-06","","blog"],
@@ -4053,6 +4053,7 @@
 ["/blog/meta-ads-mcp-databricks",0,"blog","blog","Meta ads mcp databricks","","","","mcp","2026-12-06","","blog"],
 ["/blog/metas-spark-muse-11-now-available-databricks-fully-governed-unity-ai-gateway",0,"blog","blog","Metas spark muse 11 now available databricks fully governed unity ai gateway","","","","","2026-12-06","","blog"],
 ["/blog/migrating-redshift-databricks-field-guide-data-teams",0,"blog","blog","Migrating redshift databricks field guide data teams","","","","","2026-12-06","","blog"],
+["/blog/mind-gap-between-rocket-ships-and-reality",0,"blog","blog","Mind gap between rocket ships and reality","","","","","2026-12-24","","blog"],
 ["/blog/mitigating-risk-prompt-injection-ai-agents-databricks",0,"blog","blog","Mitigating risk prompt injection ai agents databricks","","","","agents","2026-12-06","","blog"],
 ["/blog/mixattention",0,"blog","blog","Mixattention","","","","","2026-12-06","","blog"],
 ["/blog/mlflow-30-unified-ai-experimentation-observability-and-governance",0,"blog","blog","Mlflow 30 unified ai experimentation observability and governance","","","","","2026-12-06","","blog"],
@@ -4815,7 +4816,6 @@
 ["/resources",0,"resources","resources","Resources","","","","","2026-12-06","","home"],
 ["/resources/architectures",0,"resources","resources","Architectures","","","","","2026-12-06","","home"],
 ["/resources/demos",0,"resources","resources","Demos","","","","","2026-12-06","","home"],
-["/resources/demos/tours/appdev/databricks-lakebase",0,"resources","resources","Databricks lakebase","","","","","2026-12-06","","home"],
 ["/resources/demos/tours/appdev/databricks-one",0,"resources","resources","Databricks one","","","","","2026-12-22","","home"],
 ["/resources/ebook/big-book-of-ai-governance",0,"resources","resources","Big book of ai governance","","","","","2026-12-06","","home"],
 ["/resources/webinar/emerging-blueprint-agentic-apps",0,"resources","resources","Emerging blueprint agentic apps","","","","agents","2026-12-06","","home"],

@@ -1,6 +1,6 @@
 # Atlas IBM Research — index machine-lisible de tout ce qui existe publiquement chez IBM Research
 
-> Généré le 2026-12-23 — 2431 URL (dont 2431 en anglais) sur 1 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-24 — 2432 URL (dont 2432 en anglais) sur 1 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -221,7 +221,7 @@
 - [IBM at 2025 Symposium on VLSI Technology and Circuits - Kyoto, Japan](https://research.ibm.com/events/vlsi-tc-2025) — date inconnue — The VLSI Symposium is a premier international conference on semiconductor technology and circuits, held from June 8th to 12th, 2025 in Kyoto, Japan. It brings…
 - [IBM TechXchange 2025 Pre-conference watsonx Hackathon - Virtual](https://research.ibm.com/events/watsonx-hackathon-2025) — date inconnue — Hack your way to the IBM TechXchange 2025 conference! Join us for an exciting virtual event where innovators like YOU will dive into the power of AI agents to…
 
-## research.ibm.com (2431 pages en anglais)
+## research.ibm.com (2432 pages en anglais)
 
 - [How a new hypernetwork enables LLMs to get answers by voting](https://research.ibm.com/blog/how-a-new-hypernetwork-enables-llms-to-get-answers-by-voting) — The “distributional hypernetwork” allows models to temporarily create different versions of themselves to answer an input on the fly, without retraining.
 - [Zurich](https://research.ibm.com/labs/zurich) — IBM Research – Zurich advances algorithms, data, quantum, AI, and security research.

@@ -1,6 +1,6 @@
 # Atlas Google IA — index machine-lisible de tout ce qui existe publiquement chez Google IA
 
-> Généré le 2026-12-23 — 22853 URL (dont 22853 en anglais) sur 16 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-24 — 22856 URL (dont 22856 en anglais) sur 16 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -93,8 +93,9 @@
 - [Prompts](https://ai.google/prompts)
 - [Our AI journey and milestones — Google AI](https://ai.google/our-ai-journey)
 
-## research.google (20974 pages en anglais)
+## research.google (20979 pages en anglais)
 
+- [Transforming raw NMR spectra into precise molecular structures](https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures)
 - [Embedding-free topic discovery in Google Shopping](https://research.google/blog/embedding-free-topic-discovery-in-google-shopping)
 - [Google Research 2026: Asking bold questions, accelerating breakthroughs](https://research.google/blog/asking-bold-questions-accelerating-breakthroughs)
 - [Mathematical proof discovery with Gemini](https://research.google/blog/mathematical-proof-discovery-with-gemini)
@@ -154,15 +155,14 @@
 - [The sleep framework: A new way for LLMs to retain knowledge in continual learning](https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning)
 - [Google at EMNLP 2026](https://research.google/conferences-and-events/google-at-emnlp-2026)
 - [Bringing foundational models to the front lines of TB screening](https://research.google/blog/bringing-foundational-models-to-the-front-lines-of-tb-screening)
-- [The anatomy of a personal health agent](https://research.google/blog/the-anatomy-of-a-personal-health-agent)
 
 ## ai.google.dev (15 pages en anglais)
 
 - [Fine-tune EmbeddingGemma 2 - Gemma Docs](https://ai.google.dev/gemma/docs/embeddinggemma/fine-tuning-embeddinggemma-with-sentence-transformers) — Adapt EmbeddingGemma 2 to specialized domain terminology using contrastive triplet fine-tuning with Sentence Transformers.
 - [Generate embeddings with EmbeddingGemma 2 - Gemma Docs](https://ai.google.dev/gemma/docs/embeddinggemma/inference-embeddinggemma-with-sentence-transformers) — Generate text embeddings, compute semantic similarity, apply task prompts, and build RAG and zero-shot classifiers with Em...
 - [Google AI Studio](https://ai.google.dev/gemini-api/docs/eap/omni/omni) — The fastest path from prompt to production with Gemini
-- [Google AI Studio](https://ai.google.dev/gemini-api/docs/models/lyria-3.5-pro-preview) — The fastest path from prompt to production with Gemini
 - [Google AI Studio](https://ai.google.dev/gemini-api/docs/models/lyria-3.5-clip-preview) — The fastest path from prompt to production with Gemini
+- [Google AI Studio](https://ai.google.dev/gemini-api/docs/models/lyria-3.5-pro-preview) — The fastest path from prompt to production with Gemini
 - [Google AI Studio](https://ai.google.dev/gemini-api/docs/interactions/quickstart) — The fastest path from prompt to production with Gemini
 - [Android](https://ai.google.dev/edge/mediapipe/solutions/genai/rag/android)
 - [Deprecation](https://ai.google.dev/palm_docs/deprecation)
@@ -244,7 +244,7 @@
 - [Personal Intelligence from Gemini – AI help just for you](https://gemini.google/overview/personal-intelligence) — Get AI help made just for you. Gemini connects your Google apps like Gmail and Photos to provide suggestions for trips, projects and more.
 - [Google AI Pro & Ultra — get access to Gemini 4 Neon & more](https://gemini.google/subscriptions) — Get access to the best of Google AI, including Gemini 4 Neon, video generation, Deep Research and much more. Choose the right plan for you.
 
-## developers.googleblog.com (28 pages en anglais)
+## developers.googleblog.com (26 pages en anglais)
 
 - [Home- Google Developers Blog](https://developers.googleblog.com/)
 - [A2UI 1.0: Build delightful, fast, reliable, agentic experiences- Google Developers Blog](https://developers.googleblog.com/a2ui-10-build-delightful-fast-reliable-agentic-experiences) — Discover A2UI 1.0, an open protocol for generative UI enabling AI agents to respond with rich, interactive, and native screens across web, mobile, and desktop platforms.
@@ -255,25 +255,23 @@
 - [Build full-stack Android apps with Gemini in Google AI Studio- Google Developers Blog](https://developers.googleblog.com/build-full-stack-android-apps-with-gemini-in-google-ai-studio) — Build full-stack Kotlin Android apps in minutes with Google AI Studio. Automatically provision Firestore, Auth, and Firebase AI Logic, test in an HD emulator, and publish to your personal Google Play library.
 - [Build Generative UI Apps with A2UI & CopilotKit Agents- Google Developers Blog](https://developers.googleblog.com/build-generative-ui-apps-with-a2ui-copilotkit-agents) — Learn how to build generative UI apps using Google's A2UI open standard and CopilotKit, enabling agents to render rich, interactive interfaces across popular frameworks.
 - [Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog- Google Developers Blog](https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog) — Learn how to use ARD and AI Catalog to federate agent discovery with verifiable trust across domains.
+- [Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU- Google Developers Blog](https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu) — Explore disaggregated serving for GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU, optimizing kernels, P/D ratios, and prefill/decode topologies for peak throughput.
 - [Evaluating sandbox agents with Harbor on Gemini platform- Google Developers Blog](https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform) — Run Harbor sandbox agent evaluations in your Google Cloud project with Gemini platform's evaluation service, pairing outcome checks with trajectory metrics.
 - [From prompt to app: Build with Google Maps in AI Studio- Google Developers Blog](https://developers.googleblog.com/from-prompt-to-app-build-with-google-maps-in-ai-studio) — Build geospatial apps using Google Maps Platform in Google AI Studio with one-click demo keys and no credit card required.
 - [Go agentic across robotics domains with Gemini Helium and Google Antigravity- Google Developers Blog](https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity) — Go agentic across robotics domains in Google Antigravity with plugins for interactive control, calibration, SysID, simulation, hardware design, and HRI gesture curations.
+- [How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP- Google Developers Blog](https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp) — How Google built a governed data center supply chain AI platform using ADK, Gemini, Spanner, BigQuery, and Remote MCP for operators and IDE builders.
 - [How PayerMax lifted checkout conversion by 6.3% and Payment Success Rate by 3.8% with the dynamic Google Pay button- Google Developers Blog](https://developers.googleblog.com/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button) — Learn how PayerMax boosted checkout conversion by 6.3% and Payment Success Rate by 3.8% using the dynamic Google Pay button with card previews, and see how to implement it on Android and Web.
 - [How to handle user, connector, and agent auth in Gemini Enterprise with a custom UI- Google Developers Blog](https://developers.googleblog.com/how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise-with-a-custom-ui) — Learn how to handle user & workload SSO, Federated Connector 3LO, and custom ADK agent tool-level OAuth when connecting a custom enterprise UI to Gemini Enterprise (:streamAssist).
 - [On-Device Speech Recognition and Text-to-Speech in Google AI Edge Gallery- Google Developers Blog](https://developers.googleblog.com/on-device-speech-recognition-and-text-to-speech-in-google-ai-edge-gallery) — Discover how to add offline, on-device speech recognition and text-to-speech to your mobile and cross-platform apps using ML Kit, MediaPipe Tasks, and LiteRT.
 - [On-device structured decisions in Google AI Edge Gallery- Google Developers Blog](https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery) — Explore on-device structured decisions with ML Kit GenAI Decisions API and MediaPipe Tasks in Google AI Edge Gallery.
 - [Google AI Studio: Publish more, see your data, track usage- Google Developers Blog](https://developers.googleblog.com/publish-more-apps-google-ai-studio) — Ship and operate more live apps in Google AI Studio with up to 10 published apps at no cost, a built-in Firestore Database Viewer, and automatic Published App Analytics.
-- [Declare AI agent workloads once and run them from your laptop to Kubernetes with AX- Google Developers Blog](https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax) — Declare an AI coding agent once with AX, run it on a local Kubernetes cluster with the model key outside the sandbox, and copy it to GKE unchanged.
 - [Run Gemma 4 faster on desktop with new LiteRT accelerators- Google Developers Blog](https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators) — Accelerating Gemma 4 on desktop with NVIDIA TensorRT RTX, Apple Core AI and OpenVINO™
 - [- Google Developers Blog](https://developers.googleblog.com/search)
 - [Self evolving AI in practice: Six emerging enterprise patterns- Google Developers Blog](https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns) — Explore six real-world enterprise patterns for self-evolving AI, from harness optimization and cybersecurity to capacity planning and automated workflows.
-- [Smaller apps and faster GPU inference with LiteRT in Google Play services- Google Developers Blog](https://developers.googleblog.com/smaller-apps-and-faster-gpu-inference-with-litert-in-google-play-services) — Learn how LiteRT in Google Play services enables smaller Android app sizes and ~1.4x faster GPU inference powered by ML Drift and the CompiledModel API.
 - [Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs- Google Developers Blog](https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus) — Learn how RL fine-tuning Gemma with Tunix on Cloud TPUs reduces thinking tokens and cuts latency for BigQuery conversational analytics.
 - [Tuning evaluation metrics to your agent's domain- Google Developers Blog](https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain) — Learn how to build, calibrate, and register domain-tuned custom agent metrics using Python checks and StepBasedLLMMetric in Gemini platform Evaluation Service.
 - [Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps- Google Developers Blog](https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps) — Discover how upgrading from TensorFlow Lite to LiteRT accelerates on-device machine learning with faster GPU inference, NPU support, and streamlined cross-platform model deployment.
 - [Using decision models with A2UI- Google Developers Blog](https://developers.googleblog.com/using-decision-models-with-a2ui) — A2UI is an open protocol that lets an AI agent show a user interface instead of only text. The agent...
-- [Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU- Google Developers Blog](https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu) — Explore disaggregated serving for GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU, optimizing kernels, P/D ratios, and prefill/decode topologies for peak throughput.
-- [How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP- Google Developers Blog](https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp) — How Google built a governed data center supply chain AI platform using ADK, Gemini, Spanner, BigQuery, and Remote MCP for operators and IDE builders.
 
 ## aistudio.google.com (3 pages en anglais)
 
