@@ -1,6 +1,6 @@
 # Atlas PyTorch (Linux Foundation) — index machine-lisible de tout ce qui existe publiquement chez PyTorch (Linux Foundation)
 
-> Généré le 2026-12-24 — 626 URL (dont 626 en anglais) sur 9 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-25 — 626 URL (dont 626 en anglais) sur 9 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 

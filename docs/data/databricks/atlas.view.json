@@ -1,4 +1,4 @@
-{"meta":{"generated":"2026-12-24","run":20,"total":4859,"live":4850,"hosts":["www.databricks.com","twitter.com","www.facebook.com","www.linkedin.com","www.youtube.com"],"profile":"databricks","name":"Databricks","root":"Databricks","labels":{"www.databricks.com":"www.databricks.com"},"per_host_all_langs":{"twitter.com":1,"www.databricks.com":4846,"www.facebook.com":1,"www.linkedin.com":1,"www.youtube.com":1},"langs":{"en":4846,"de":1,"es":1,"fr":1,"it":1},"sources":{"blog":4741,"home":108},"enriched":4849},"cols":["p","h","k","s","t","x","d","ev","g","f","cf","src"],"rows":[
+{"meta":{"generated":"2026-12-25","run":21,"total":4859,"live":4846,"hosts":["www.databricks.com","twitter.com","www.facebook.com","www.linkedin.com","www.youtube.com"],"profile":"databricks","name":"Databricks","root":"Databricks","labels":{"www.databricks.com":"www.databricks.com"},"per_host_all_langs":{"twitter.com":1,"www.databricks.com":4842,"www.facebook.com":1,"www.linkedin.com":1,"www.youtube.com":1},"langs":{"en":4842,"de":1,"es":1,"fr":1,"it":1},"sources":{"blog":4741,"home":108},"enriched":4849},"cols":["p","h","k","s","t","x","d","ev","g","f","cf","src"],"rows":[
 ["/",0,"home","(accueil)","www.databricks.com","","","","","2026-12-06","","home"],
 ["/500",0,"500","500","500","","","","","2026-12-06","","blog"],
 ["/500.html",0,"500.html","500.html","500","","","","","2026-12-06","","blog"],
@@ -963,7 +963,6 @@
 ["/blog/author/dave_wang",0,"blog","blog","Dave wang","","","","","2026-12-06","","blog"],
 ["/blog/author/david-boyd",0,"blog","blog","David boyd","","","","","2026-12-06","","blog"],
 ["/blog/author/david-cashman",0,"blog","blog","David cashman","","","","","2026-12-06","","blog"],
-["/blog/author/david-chen",0,"blog","blog","David chen","","","","","2026-12-18","","blog"],
 ["/blog/author/david-cook",0,"blog","blog","David cook","","","","","2026-12-06","","blog"],
 ["/blog/author/david-crescence",0,"blog","blog","David crescence","","","","","2026-12-06","","blog"],
 ["/blog/author/david-fodor",0,"blog","blog","David fodor","","","","","2026-12-06","","blog"],
@@ -2566,7 +2565,6 @@
 ["/blog/author/samir-patel",0,"blog","blog","Samir patel","","","","","2026-12-06","","blog"],
 ["/blog/author/samraj-moorjani",0,"blog","blog","Samraj moorjani","","","","","2026-12-06","","blog"],
 ["/blog/author/samrat-ray",0,"blog","blog","Samrat ray","","","","","2026-12-06","","blog"],
-["/blog/author/samrudh-shenoy",0,"blog","blog","Samrudh shenoy","","","","","2026-12-18","","blog"],
 ["/blog/author/samwel-emmanuel",0,"blog","blog","Samwel emmanuel","","","","","2026-12-06","","blog"],
 ["/blog/author/sandeep-krishnamurthy",0,"blog","blog","Sandeep krishnamurthy","","","","","2026-12-06","","blog"],
 ["/blog/author/sander-goos",0,"blog","blog","Sander goos","","","","","2026-12-06","","blog"],
@@ -3066,7 +3064,6 @@
 ["/blog/author/yandong-mao",0,"blog","blog","Yandong mao","","","","","2026-12-06","","blog"],
 ["/blog/author/yang-wang",0,"blog","blog","Yang wang","","","","","2026-12-06","","blog"],
 ["/blog/author/yang-yang",0,"blog","blog","Yang yang","","","","","2026-12-06","","blog"],
-["/blog/author/yanhan-zhang",0,"blog","blog","Yanhan zhang","","","","","2026-12-18","","blog"],
 ["/blog/author/yanir-tsarimi",0,"blog","blog","Yanir tsarimi","","","","","2026-12-06","","blog"],
 ["/blog/author/yankai-zhang",0,"blog","blog","Yankai zhang","","","","","2026-12-06","","blog"],
 ["/blog/author/yannick-burluraux",0,"blog","blog","Yannick burluraux","","","","","2026-12-06","","blog"],
@@ -3831,7 +3828,6 @@
 ["/blog/how-we-raised-databricks-cluster-rate-limits-75",0,"blog","blog","How we raised databricks cluster rate limits 75","","","","prix-quotas","2026-12-06","","blog"],
 ["/blog/how-we-ship-terabyte-llm-models-50x-faster",0,"blog","blog","How we ship terabyte llm models 50x faster","","","","modèles","2026-12-06","","blog"],
 ["/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit",0,"blog","blog","How we swap paxos quorum behind every lakebase postgres commit","","","","","2026-12-18","","blog"],
-["/blog/how-we-upgraded-thousands-databases-mysql-84-databricks",0,"blog","blog","How we upgraded thousands databases mysql 84 databricks","","","","","2026-12-18","","blog"],
 ["/blog/how-world-bank-group-uses-databricks-eradicate-poverty-through-shared-knowledge",0,"blog","blog","How world bank group uses databricks eradicate poverty through shared knowledge","","","","entreprise","2026-12-06","","blog"],
 ["/blog/how-zalando-built-unified-data-foundation-ai-and-analytics-databricks",0,"blog","blog","How zalando built unified data foundation ai and analytics databricks","","","","","2026-12-06","","blog"],
 ["/blog/hp-ai-ready-cdp-databricks-customerlake",0,"blog","blog","Hp ai ready cdp databricks customerlake","","","","entreprise","2026-12-06","","blog"],

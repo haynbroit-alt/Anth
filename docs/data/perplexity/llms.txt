@@ -1,24 +1,27 @@
 # Atlas Perplexity — index machine-lisible de tout ce qui existe publiquement chez Perplexity
 
-> Généré le 2026-12-24 — 32375 URL (dont 2137 en anglais) sur 13 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-25 — 32374 URL (dont 2136 en anglais) sur 13 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## www.perplexity.ai (1875 pages en anglais)
+## www.perplexity.ai (1874 pages en anglais)
 
 - [How to set up a Teammate | Perplexity Academy](https://www.perplexity.ai/hub/academy/how-to-set-up-a-teammate) — Create a Teammate, describe its role, connect tools like Slack and Gmail, and add it to a Project with shared context.
+- [Advancing Search-Augmented Language Models](https://www.perplexity.ai/hub/blog/advancing-search-augmented-language-models) — How we post-train open models into search agents that answer more accurately with fewer tool calls.
 - [Како да подесите колегу | Perplexity Academy](https://www.perplexity.ai/sr-Cyrl-ME/hub/academy/how-to-set-up-a-teammate) — Креирајте колегу, опишите његову улогу, повежите алате као што су Slack и Gmail и додајте га у пројекат са заједничким контекстом.
+- [Унапређење језичких модела проширених претрагом](https://www.perplexity.ai/sr-Cyrl-ME/hub/blog/advancing-search-augmented-language-models) — Како вршимо накнадну обуку отворених модела у претраживач агенте који прецизније одговарају уз мање позива алата.
 - [Како је Perplexity убрзао сесије](https://www.perplexity.ai/sr-Cyrl-ME/hub/blog/how-perplexity-made-sessions-faster) — Инжењери и колеге у Perplexity-ју скратили су вријеме учитавања сесија у веб апликацији ефикаснијим преузимањем података и исцртавањем с мање обраде
 - [Latham & Watkins: студија случаја о примјени вјештачке интелигенције у правним пословима | Perplexity](https://www.perplexity.ai/sr-Cyrl-ME/hub/guides/latham-watkins-case-study) — Сазнајте како тим за истраживање тржишта у канцеларији Latham & Watkins користи Perplexity Enterprise за истраживање са наведеним изворима и прочитајте три савјета из њиховог тока рада.
 - [Стратегија увођења вјештачке интелигенције у компанији PayPal | Perplexity Enterprise](https://www.perplexity.ai/sr-Cyrl-ME/hub/guides/paypal-case-study) — Сазнајте како је PayPal омогућио запосленима да сами изаберу алате вјештачке интелигенције и тиме постигао да више од 3.700 њих сваке седмице користи Perplexity Enterprise.
 - [Kako da podesite kolegu | Perplexity Academy](https://www.perplexity.ai/sr-Latn/hub/academy/how-to-set-up-a-teammate) — Napravite kolegu, opišite njegovu ulogu, povežite alatke kao što su Slack i Gmail i dodajte ga u projekat sa zajedničkim kontekstom.
+- [Unapređenje jezičkih modela proširenih pretragom](https://www.perplexity.ai/sr-Latn/hub/blog/advancing-search-augmented-language-models) — Kako naknadno obučavamo otvorene modele u agente pretrage koji tačnije odgovaraju uz manje poziva alata.
 - [Latham & Watkins: studija slučaja o primeni AI u pravu | Perplexity](https://www.perplexity.ai/sr-Latn/hub/guides/latham-watkins-case-study) — Saznajte kako tim za istraživanje tržišta u kancelariji Latham & Watkins koristi Perplexity Enterprise za istraživanje s navedenim izvorima i pročitajte tri saveta iz njegovog radnog toka.
 - [Strategija uvođenja AI alata u kompaniji PayPal | Perplexity Enterprise](https://www.perplexity.ai/sr-Latn/hub/guides/paypal-case-study) — Saznajte kako je PayPal, prepustivši zaposlenima izbor AI alata, postigao da više od 3.700 njih svake nedelje koristi Perplexity Enterprise.
-- [alice builds landing pages 8x faster with Perplexity](https://www.perplexity.ai/hub/customers/alice) — The mushroom chocolate brand saw subscription opt-in about 15 points higher on the first page it built with Computer.
 - [Orchestrator API: One API for Frontier and Open-Weight Models | Perplexity](https://www.perplexity.ai/api-platform/orchestrator-api) — Perplexity’s Orchestrator API gives you one API for frontier and open-weight models, with OpenAI and Anthropic compatibility, failover across providers, and one bill.
 - [How Perplexity made sessions faster](https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster) — Perplexity engineers and Teammates cut in-app session loads on web with smarter data fetching and leaner rendering
 - [Types of RAG: Architectures, Use Cases, and Examples](https://www.perplexity.ai/hub/blog/types-of-rag) — Explore the main types of RAG—basic, advanced, modular, agentic, and hybrid—with architecture breakdowns and use cases.
+- [alice builds landing pages 8x faster with Perplexity](https://www.perplexity.ai/hub/customers/alice) — The mushroom chocolate brand saw subscription opt-in about 15 points higher on the first page it built with Computer.
 - [Gunderson Dettmer Legal AI Case Study | Perplexity](https://www.perplexity.ai/hub/guides/gunderson-dettmer-case-study) — See why Gunderson Dettmer added Perplexity Enterprise alongside its own AI, and how 80% of its lawyers now use it to advise clients.
 - [Latham & Watkins Legal AI Case Study | Perplexity](https://www.perplexity.ai/hub/guides/latham-watkins-case-study) — See how Latham & Watkins' market research team uses Perplexity Enterprise for cited research, plus three tips from its workflow.
 - [PayPal AI Adoption Strategy | Perplexity Enterprise](https://www.perplexity.ai/hub/guides/paypal-case-study) — See how PayPal got 3,700+ employees using Perplexity Enterprise every week by letting them pick their AI tools.
@@ -64,9 +67,6 @@
 - [Како користити конекторе | Perplexity Academy](https://www.perplexity.ai/sr-Cyrl-ME/hub/academy/how-to-use-connectors) — Сазнајте како да повежете свој стек са Computer-у како би могао претраживати, анализирати и дјеловати кроз више од 400 алата са унапријед учитаним контекстом.
 - [Како користити Model Council | Perplexity Academy](https://www.perplexity.ai/sr-Cyrl-ME/hub/academy/how-to-use-model-council) — Уз Model Council покрените један упит на неколико најнапреднијих модела и упоредите гдје се њихови одговори слажу, а гдје се разилазе.
 - [Управљање кредитима за Computer | Perplexity Academy](https://www.perplexity.ai/sr-Cyrl-ME/hub/academy/managing-computer-credits) — Сазнајте како кредити за Computer финансирају рад који Computer обавља за организацију и како администратори управљају заједничким басеном и лимитима.
-- [Computer u Microsoft Teams-u | Perplexity Academy](https://www.perplexity.ai/sr-Cyrl-ME/hub/academy/perplexity-computer-in-microsoft-teams) — Computer radi direktno unutar Teams-a, tako da možete započeti zadatke tamo gdje se komunikacija već odvija.
-- [Perplexity Computer у Slack-у | Perplexity Computer](https://www.perplexity.ai/sr-Cyrl-ME/hub/academy/perplexity-computer-in-slack) — Научите како да користите Computer у Slack-у како бисте претворили дискусије са канала у завршен рад, уз мање мијењања алата и брже резултате.
-- [Најбоље праксе за упите у Computer-у | Perplexity Academy](https://www.perplexity.ai/sr-Cyrl-ME/hub/academy/perplexity-computer-query-best-practices) — Сазнајте како да Computer-у дате контекст, циљеве и заштитне мјере за висококвалитетне извјештаје, контролне табле, документе и друго.
 
 ## docs.perplexity.ai (228 pages en anglais)
 
@@ -76,6 +76,8 @@
 - [API Reference - Perplexity](https://docs.perplexity.ai/api-reference) — Every endpoint in the API reference with its HTTP method, full URL, and purpose: Orchestrator, Agent, Search, Monitor, Context, Embeddings, Decisions, authentication, analytics, and audit.
 - [Create Message - Perplexity](https://docs.perplexity.ai/api-reference/gateway-messages-post) — Send a conversation to any Orchestrator API model using the Anthropic Messages schema. Set stream: true to receive server-sent events. Authenticate with your Perplexity API key in Authorization: Bearer or in the Anthropic SDK's default x-ap
 - [List Models - Perplexity](https://docs.perplexity.ai/api-reference/gateway-models-get) — List the models available through the Orchestrator API, sorted by id. Each model includes its base token prices in pricing (USD per 1M tokens).
+- [Search images - Perplexity](https://docs.perplexity.ai/api-reference/search-images-post) — POST /v1/search/images returns ranked image results for one query, with a title, URL, source, preview image, and size for each hit.
+- [Search videos - Perplexity](https://docs.perplexity.ai/api-reference/search-videos-post) — POST /v1/search/videos returns ranked video results for one query, with a title, URL, source, text extract, channel, and length for each hit.
 - [Rate Limits & Usage Tiers - Perplexity](https://docs.perplexity.ai/docs/admin/rate-limits-usage-tiers) — Compare API request and token limits by usage tier.
 - [Batch API - Perplexity](https://docs.perplexity.ai/docs/agent-api/batch) — Run large sets of Agent API requests asynchronously from a JSONL file, then download the results.
 - [Working with Files - Perplexity](https://docs.perplexity.ai/docs/agent-api/working-with-files) — Send documents to the Agent API, continue a conversation about them, and download files produced by the agent.
@@ -84,8 +86,6 @@
 - [Perplexity Orchestrator API - Perplexity](https://docs.perplexity.ai/docs/orchestrator/quickstart) — Call Anthropic, OpenAI, Google, xAI, Amazon, Perplexity, and open-weight models through one Perplexity API key, in the OpenAI or Anthropic request format. Google Gemini models also accept the Google Gemini request format.
 - [Video Generation - Perplexity](https://docs.perplexity.ai/docs/orchestrator/video-generation) — Generate videos from a text prompt or a starting image with Seedance through the Orchestrator API, as a single JSON response or a stream.
 - [Frequently Asked Questions - Perplexity](https://docs.perplexity.ai/docs/resources/faq) — Answers to common questions about the Perplexity API, covering models, output and capabilities, search behavior, billing and limits, errors, data privacy, and support.
-- [Search images - Perplexity](https://docs.perplexity.ai/api-reference/search-images-post) — POST /v1/search/images returns ranked image results for one query, with a title, URL, source, preview image, and size for each hit.
-- [Search videos - Perplexity](https://docs.perplexity.ai/api-reference/search-videos-post) — POST /v1/search/videos returns ranked video results for one query, with a title, URL, source, text extract, channel, and length for each hit.
 - [Create Browser Live View Link - Perplexity](https://docs.perplexity.ai/api-reference/agent-browser-live-view-post) — Returns a link to a viewer page. The viewer page shows the browser of response {id} while the request runs. Send your API key and no body. Each call returns a new link. The viewer page needs no API key, so a person who has the link can watc
 - [Retrieve Agent Response - Perplexity](https://docs.perplexity.ai/api-reference/agent-get) — Retrieve a response created earlier. Returns a JSON snapshot of the response. Only responses created with store omitted or true can be retrieved; store: false responses return a 404. With stream=true and a valid starting_after, the API retu
 - [Create Chat Completion - Perplexity](https://docs.perplexity.ai/api-reference/gateway-chat-completions-post) — Send a conversation to any Orchestrator API model using the OpenAI Chat Completions schema. Set stream: true to receive server-sent events; add stream_options: {"include_usage": true} to get token usage in the final chunk.

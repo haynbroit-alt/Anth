@@ -1,6 +1,6 @@
 # Atlas Anthropic — index machine-lisible de tout ce qui existe publiquement chez Anthropic
 
-> Généré le 2026-12-24 — 30177 URL (dont 8204 en anglais) sur 21 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-25 — 29861 URL (dont 8189 en anglais) sur 21 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -42,8 +42,8 @@
 
 - [Claude opus 5 6 and sonnet 5 6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
 - [OSS Scanner: Early results and updates](https://www.anthropic.com/research/oss-scanner-dec-2026) — OSS Scanner is our free, opt-in tool for finding vulnerabilities in open-source projects and suggesting patches. We share early results on patch rates, accuracy, and patch quality, and introduce new features, including GitHub Security Advis
-- [Will Claude discover dark matter? No, but it can help (a lot)](https://www.anthropic.com/research/will-claude-discover-dark-matter) — In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of dis
 - [Tools for a golden library](https://www.anthropic.com/research/tools-for-a-golden-library)
+- [Will Claude discover dark matter? No, but it can help (a lot)](https://www.anthropic.com/research/will-claude-discover-dark-matter) — In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of dis
 - [Piloting a speed limit on AI self-improvement](https://www.anthropic.com/news/piloting-a-speed-limit) — What we learned from holding a new frontier model back from capabilities research for 14 days.
 - [Ai changing ai research](https://www.anthropic.com/research/ai-changing-ai-research)
 - [Contextual retrieval in AI systems](https://www.anthropic.com/research/contextual-retrieval) — Contextual retrieval improves how AI systems access and use information, reducing retrieval failures in large knowledge bases.
@@ -233,7 +233,7 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [Reports – Alignment Blog](https://alignment.anthropic.com/reports)
 - [Training process](https://alignment.anthropic.com/training) — At Anthropic, alignment is deeply integrated into the model training process. Here, we share information and updates on our alignment training process.
 
-## red.anthropic.com (37 pages en anglais)
+## red.anthropic.com (36 pages en anglais)
 
 - [Frontier Red Team](https://red.anthropic.com/) — Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.
 - [Anthropic's coordinated vulnerability disclosure dashboard](https://red.anthropic.com/2026/cvd)
@@ -247,7 +247,6 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [red.anthropic.com](https://red.anthropic.com/research/discovering-cryptographic-weaknesses)
 - [red.anthropic.com](https://red.anthropic.com/research/discovering-vulnerabilities-with-claude)
 - [red.anthropic.com](https://red.anthropic.com/research/ecdsa-curve-origins)
-- [red.anthropic.com](https://red.anthropic.com/research/exploit)
 - [red.anthropic.com](https://red.anthropic.com/research/exploit-evals)
 - [red.anthropic.com](https://red.anthropic.com/research/finding-logic-bugs)
 - [red.anthropic.com](https://red.anthropic.com/research/formal-verification)
@@ -333,7 +332,7 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [Interpretability team priorities update](https://transformer-circuits.pub/2026/priorities-update/index.html) — We describe our team's current research directions, which are now geared toward present-day safety applications. We're focusing on monitoring unverbalized misalignment and root-causing unwanted behaviors, alongside basic science of model co
 - [Workspace](https://transformer-circuits.pub/2026/workspace/index.html)
 
-## claude.com (4019 pages en anglais)
+## claude.com (4038 pages en anglais)
 
 - [claude.com](https://claude.com/)
 - [Changelog](https://claude.com/changelog)
@@ -400,6 +399,7 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 
 - [Changelog](https://code.claude.com/docs/en/changelog)
 - [Test iOS apps in the simulator](https://code.claude.com/docs/en/desktop-ios-simulator) — Claude Code Desktop opens your app in the iOS Simulator pane when Claude builds, runs, or checks it.
+- [Remote control](https://code.claude.com/docs/en/remote-control)
 - [Agent loop](https://code.claude.com/docs/en/agent-sdk/agent-loop)
 - [Cost tracking](https://code.claude.com/docs/en/agent-sdk/cost-tracking)
 - [Hosting](https://code.claude.com/docs/en/agent-sdk/hosting)
@@ -433,7 +433,6 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [Work with PR Steward on a pull request](https://code.claude.com/docs/en/pr-steward-pull-requests) — See what PR Steward adds to your GitHub pull request, give it instructions, start or stop it with a comment or a label, and limit what it does for you
 - [Prompt caching](https://code.claude.com/docs/en/prompt-caching)
 - [Prompt library](https://code.claude.com/docs/en/prompt-library) — Copy-paste prompts for Claude Code, tagged by task and role.
-- [Remote control](https://code.claude.com/docs/en/remote-control)
 - [Routines](https://code.claude.com/docs/en/routines)
 - [Self-hosted Agent Proxy](https://code.claude.com/docs/en/self-hosted-agent-proxy) — Understand the self-hosted Agent Proxy for self-hosted sessions: how requests flow through it, where credentials come from, and its main limits.
 - [What the self-hosted Agent Proxy sends to Anthropic](https://code.claude.com/docs/en/self-hosted-agent-proxy-data) — See what a self-hosted Agent Proxy sends to Anthropic: request checks, API calls, and relayed GitHub traffic, and how to keep values out.
@@ -459,7 +458,7 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [Troubleshoot Code Review](https://code.claude.com/docs/en/code-review-troubleshooting) — Fix a Code Review that didn't start, failed, or was skipped for budget, find missing findings, and resolve setup and REVIEW.md problems.
 - [Commands](https://code.claude.com/docs/en/commands)
 
-## platform.claude.com (1389 pages en anglais)
+## platform.claude.com (1386 pages en anglais)
 
 - [Claude Platform](https://platform.claude.com/) — Build on the Claude Platform
 - [Agent quickstart](https://platform.claude.com/agent-quickstart)
@@ -524,11 +523,11 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 
 ## modelcontextprotocol.io (366 pages en anglais)
 
+- [Build server](https://modelcontextprotocol.io/docs/2026-07-28/develop/build-server)
+- [Build server](https://modelcontextprotocol.io/docs/draft/develop/build-server)
 - [Extension Support Matrix - Model Context Protocol](https://modelcontextprotocol.io/extensions/client-matrix) — Which MCP clients implement which official extensions
 - [Build client](https://modelcontextprotocol.io/docs/2026-07-28/develop/build-client)
-- [Build server](https://modelcontextprotocol.io/docs/2026-07-28/develop/build-server)
 - [Build client](https://modelcontextprotocol.io/docs/draft/develop/build-client)
-- [Build server](https://modelcontextprotocol.io/docs/draft/develop/build-server)
 - [Schema](https://modelcontextprotocol.io/specification/draft/schema)
 - [Tool Annotations Charter - Model Context Protocol](https://modelcontextprotocol.io/community/interest-groups/tool-annotations) — Charter for the MCP Tool Annotations Interest Group.
 - [SDKs - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/sdk) — Official SDKs for building with Model Context Protocol
@@ -585,7 +584,7 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [Specification - Model Context Protocol](https://modelcontextprotocol.io/specification/2026-07-28)
 - [Authorization - Model Context Protocol](https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization)
 
-## academy.claude.com (917 pages en anglais)
+## academy.claude.com (889 pages en anglais)
 
 - [Claude Academy · Learn to work and build with Claude](https://academy.claude.com/) — Free AI education from Anthropic. Learn how AI works, how to use it with intention, and how to get more from Claude, organized around the problems you actually face.
 - [All](https://academy.claude.com/all)
@@ -648,7 +647,7 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [AI capabilities and limitations · AI Fluency for pK–12 educators · Claude Academy](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/ai-capabilities-and-limitations) — AI capabilities and limitations — AI Fluency for pK–12 educators on Claude Academy
 - [AI's constitution, pedagogy, and you · AI Fluency for pK–12 educators · Claude Academy](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/ai-s-constitution-pedagogy-and-you) — AI's constitution, pedagogy, and you — AI Fluency for pK–12 educators on Claude Academy
 
-## support.claude.com (441 pages en anglais)
+## support.claude.com (439 pages en anglais)
 
 - [Important considerations before enabling single sign-on (SSO) and JIT/SCIM provisioning](https://support.claude.com/en/articles/10276682-important-considerations-before-enabling-single-sign-on-sso-and-jit-scim-provisioning)
 - [Use Claude Code with your Pro, Max, or Ultra plan](https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-max-or-ultra-plan)
@@ -690,6 +689,7 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [How to redeem a Claude gift subscription](https://support.claude.com/en/articles/12938695-how-to-redeem-a-claude-gift-subscription)
 - [Claude in Chrome admin controls](https://support.claude.com/en/articles/13065128-claude-in-chrome-admin-controls)
 - [Provision and manage skills for your organization](https://support.claude.com/en/articles/13119606-provision-and-manage-skills-for-your-organization)
+- [Configure session security settings](https://support.claude.com/en/articles/13163631-configure-session-security-settings)
 - [HIPAA-ready Enterprise plans](https://support.claude.com/en/articles/13296973-hipaa-ready-enterprise-plans)
 - [Use Claude Cowork safely](https://support.claude.com/en/articles/13364135-use-claude-cowork-safely)
 - [Visual and interactive content](https://support.claude.com/en/articles/13641943-visual-and-interactive-content)
@@ -709,7 +709,6 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [Get started with Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)
 - [Run your endpoint detection and response (EDR) sensor in Claude Cowork on Claude Desktop](https://support.claude.com/en/articles/17828685-run-your-endpoint-detection-and-response-edr-sensor-in-claude-cowork-on-claude-desktop)
 - [Move from claude enterprise to claude desktop on a cloud provider](https://support.claude.com/en/articles/18426225-move-from-claude-enterprise-to-claude-desktop-on-a-cloud-provider)
-- [Use the cloud browser in Claude](https://support.claude.com/en/articles/18442783-use-the-cloud-browser-in-claude)
 
 ## anthropic.com (4 pages en anglais)
 

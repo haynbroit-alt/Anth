@@ -1,6 +1,6 @@
 # Atlas Google IA — index machine-lisible de tout ce qui existe publiquement chez Google IA
 
-> Généré le 2026-12-24 — 22856 URL (dont 22856 en anglais) sur 16 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-25 — 22855 URL (dont 22855 en anglais) sur 16 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -161,8 +161,8 @@
 - [Fine-tune EmbeddingGemma 2 - Gemma Docs](https://ai.google.dev/gemma/docs/embeddinggemma/fine-tuning-embeddinggemma-with-sentence-transformers) — Adapt EmbeddingGemma 2 to specialized domain terminology using contrastive triplet fine-tuning with Sentence Transformers.
 - [Generate embeddings with EmbeddingGemma 2 - Gemma Docs](https://ai.google.dev/gemma/docs/embeddinggemma/inference-embeddinggemma-with-sentence-transformers) — Generate text embeddings, compute semantic similarity, apply task prompts, and build RAG and zero-shot classifiers with Em...
 - [Google AI Studio](https://ai.google.dev/gemini-api/docs/eap/omni/omni) — The fastest path from prompt to production with Gemini
-- [Google AI Studio](https://ai.google.dev/gemini-api/docs/models/lyria-3.5-clip-preview) — The fastest path from prompt to production with Gemini
 - [Google AI Studio](https://ai.google.dev/gemini-api/docs/models/lyria-3.5-pro-preview) — The fastest path from prompt to production with Gemini
+- [Google AI Studio](https://ai.google.dev/gemini-api/docs/models/lyria-3.5-clip-preview) — The fastest path from prompt to production with Gemini
 - [Google AI Studio](https://ai.google.dev/gemini-api/docs/interactions/quickstart) — The fastest path from prompt to production with Gemini
 - [Android](https://ai.google.dev/edge/mediapipe/solutions/genai/rag/android)
 - [Deprecation](https://ai.google.dev/palm_docs/deprecation)
@@ -244,7 +244,7 @@
 - [Personal Intelligence from Gemini – AI help just for you](https://gemini.google/overview/personal-intelligence) — Get AI help made just for you. Gemini connects your Google apps like Gmail and Photos to provide suggestions for trips, projects and more.
 - [Google AI Pro & Ultra — get access to Gemini 4 Neon & more](https://gemini.google/subscriptions) — Get access to the best of Google AI, including Gemini 4 Neon, video generation, Deep Research and much more. Choose the right plan for you.
 
-## developers.googleblog.com (26 pages en anglais)
+## developers.googleblog.com (25 pages en anglais)
 
 - [Home- Google Developers Blog](https://developers.googleblog.com/)
 - [A2UI 1.0: Build delightful, fast, reliable, agentic experiences- Google Developers Blog](https://developers.googleblog.com/a2ui-10-build-delightful-fast-reliable-agentic-experiences) — Discover A2UI 1.0, an open protocol for generative UI enabling AI agents to respond with rich, interactive, and native screens across web, mobile, and desktop platforms.
@@ -254,7 +254,6 @@
 - [Bringing Health AI to the Edge with MedGemma 2- Google Developers Blog](https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2) — Learn how to bring MedGemma 2 E4B to the edge with Google AI Edge Gallery and LiteRT-LM. Explore on-device offline RAG, model fine-tuning, PTQ, and cross-platform benchmarks.
 - [Build full-stack Android apps with Gemini in Google AI Studio- Google Developers Blog](https://developers.googleblog.com/build-full-stack-android-apps-with-gemini-in-google-ai-studio) — Build full-stack Kotlin Android apps in minutes with Google AI Studio. Automatically provision Firestore, Auth, and Firebase AI Logic, test in an HD emulator, and publish to your personal Google Play library.
 - [Build Generative UI Apps with A2UI & CopilotKit Agents- Google Developers Blog](https://developers.googleblog.com/build-generative-ui-apps-with-a2ui-copilotkit-agents) — Learn how to build generative UI apps using Google's A2UI open standard and CopilotKit, enabling agents to render rich, interactive interfaces across popular frameworks.
-- [Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog- Google Developers Blog](https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog) — Learn how to use ARD and AI Catalog to federate agent discovery with verifiable trust across domains.
 - [Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU- Google Developers Blog](https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu) — Explore disaggregated serving for GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU, optimizing kernels, P/D ratios, and prefill/decode topologies for peak throughput.
 - [Evaluating sandbox agents with Harbor on Gemini platform- Google Developers Blog](https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform) — Run Harbor sandbox agent evaluations in your Google Cloud project with Gemini platform's evaluation service, pairing outcome checks with trajectory metrics.
 - [From prompt to app: Build with Google Maps in AI Studio- Google Developers Blog](https://developers.googleblog.com/from-prompt-to-app-build-with-google-maps-in-ai-studio) — Build geospatial apps using Google Maps Platform in Google AI Studio with one-click demo keys and no credit card required.

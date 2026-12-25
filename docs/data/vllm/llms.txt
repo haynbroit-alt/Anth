@@ -1,6 +1,6 @@
 # Atlas vLLM — index machine-lisible de tout ce qui existe publiquement chez vLLM
 
-> Généré le 2026-12-24 — 338 URL (dont 338 en anglais) sur 10 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-25 — 339 URL (dont 339 en anglais) sur 10 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -15,6 +15,7 @@
 - [vLLM Office Hours](https://vllm.ai/office-hours) — A bi-weekly livestream with vLLM committers: project updates, guest talks, and open Q&A. Includes recordings and slides from past sessions.
 - [vLLM Releases - All Versions](https://vllm.ai/releases) — Browse all vLLM releases with installation commands and release notes.
 - [Blog](https://vllm.ai/blog)
+- [GLM-5.4 on vLLM: Day-0 Support for Large Looped Model](https://vllm.ai/blog/2026-12-23-glm54-day0) — vLLM supports GLM-5.4 on day 0: a 754B looped MoE that runs its middle 28 layers twice. 465 tok/s per user for one agentic session and 65.6K tok/s per GPU at hi
 - [vLLM Blog](https://vllm.ai/blog/archive) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
 - [vLLM Blog](https://vllm.ai/blog/tags) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
 - [vLLM Blog](https://vllm.ai/blog/tags/NVIDIA) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
@@ -67,7 +68,6 @@
 - [vLLM Blog](https://vllm.ai/blog/tags/kv-cache) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
 - [vLLM Blog](https://vllm.ai/blog/tags/kv_cache) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
 - [vLLM Blog](https://vllm.ai/blog/tags/large-scale-serving) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
-- [vLLM Blog](https://vllm.ai/blog/tags/learning) — Technical articles, release announcements, model guides, and community updates from the vLLM project.
 
 ## discuss.vllm.ai (1 pages en anglais)
 
@@ -80,7 +80,7 @@
 - [Supported Models - vLLM](https://docs.vllm.ai/en/latest/models/supported_models.html)
 - [Overview - vLLM Hardware Plugin for Intel® Gaudi®](https://docs.vllm.ai/projects/gaudi)
 
-## github.com (22 pages en anglais)
+## github.com (23 pages en anglais)
 
 - [Vllm mlu](https://github.com/Cambricon/vllm-mlu)
 - [VLLM Kunlun](https://github.com/baidu/vLLM-Kunlun)
@@ -104,6 +104,7 @@
 - [Releases](https://github.com/vllm-project/vllm/releases)
 - [V0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0)
 - [Stargazers](https://github.com/vllm-project/vllm/stargazers)
+- [V0.36.0](https://github.com/vllm-project/vllm/releases/tag/v0.36.0)
 
 ## perf.vllm.ai (1 pages en anglais)
 

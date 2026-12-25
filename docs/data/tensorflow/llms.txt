@@ -1,6 +1,6 @@
 # Atlas TensorFlow — index machine-lisible de tout ce qui existe publiquement chez TensorFlow
 
-> Généré le 2026-12-24 — 416 URL (dont 416 en anglais) sur 2 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-25 — 416 URL (dont 416 en anglais) sur 2 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 

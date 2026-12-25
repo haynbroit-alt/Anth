@@ -1,6 +1,6 @@
 # Atlas Together AI — index machine-lisible de tout ce qui existe publiquement chez Together AI
 
-> Généré le 2026-12-24 — 731 URL (dont 731 en anglais) sur 3 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-25 — 731 URL (dont 731 en anglais) sur 3 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -38,9 +38,9 @@
 - [Reserve Your Dedicated Endpoint | Together AI](https://www.together.ai/monthly-reserved) — Reserve dedicated inference capacity on Together AI — high-performance GPU instances with guaranteed availability, starting from one month.
 - [Pricing](https://www.together.ai/pricing)
 - [Serverless inference](https://www.together.ai/serverless-inference)
+- [Skypilot gpu clusters](https://www.together.ai/blog/skypilot-gpu-clusters)
 - [Zero data retention](https://www.together.ai/blog/zero-data-retention)
 - [Kimi k3 2 flash](https://www.together.ai/models/kimi-k3-2-flash)
-- [Skypilot gpu clusters](https://www.together.ai/blog/skypilot-gpu-clusters)
 - [NeurIPS Sydney | Together AI](https://www.together.ai/events/neurips-2026) — Together AI was a diamond sponsor at NeurIPS Sydney, December 6–12, 2026. Watch booth talks, featured videos and session recordings on demand.
 - [Gpu clusters](https://www.together.ai/gpu-clusters)
 - [Cohere](https://www.together.ai/models-providers/cohere)
