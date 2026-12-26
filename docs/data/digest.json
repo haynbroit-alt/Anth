@@ -1,5 +1,5 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "changements": [
   {
    "org": "Allen AI (AI2)",
@@ -330,20 +330,20 @@
   },
   {
    "org": "LangChain",
-   "thème": "évaluation",
-   "type": "CONFIRMÉ",
-   "canaux": [
-    "site",
-    "emploi"
-   ]
-  },
-  {
-   "org": "Meta IA",
    "thème": "agents",
    "type": "CONFIRMÉ",
    "canaux": [
     "site",
     "github"
+   ]
+  },
+  {
+   "org": "LangChain",
+   "thème": "évaluation",
+   "type": "CONFIRMÉ",
+   "canaux": [
+    "site",
+    "emploi"
    ]
   }
  ],

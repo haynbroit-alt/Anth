@@ -1,4 +1,4 @@
-# Résumé du 2026-12-25
+# Résumé du 2026-12-26
 
 ## Ce qui a changé
 - **Allen AI (AI2)** : 337 nouvelles pages ; notables : allenai.org/dmca-policy, allenai.org/dmca-policy/2024-10-14, allenai.org/olmo/release-notes
@@ -24,8 +24,8 @@
 - Anthropic / sécurité-ia : CONFIRMÉ (site, emploi)
 - Cohere / agents : CONFIRMÉ (site, emploi)
 - Google IA / code : CONFIRMÉ (site, github)
+- LangChain / agents : CONFIRMÉ (site, github)
 - LangChain / évaluation : CONFIRMÉ (site, emploi)
-- Meta IA / agents : CONFIRMÉ (site, github)
 
 ## Fiabilité
 - Thèmes : 68 % de précision mesurée.

@@ -1,6 +1,6 @@
 # Atlas OpenAI — index machine-lisible de tout ce qui existe publiquement chez OpenAI
 
-> Généré le 2026-12-25 — 3769 URL (dont 3746 en anglais) sur 18 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-26 — 3767 URL (dont 3744 en anglais) sur 18 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -8,35 +8,36 @@
 
 ## openai.com (2543 pages en anglais)
 
-- [OpenAI Bug Bounty programs](https://openai.com/bug-bounty) — OpenAI’s bug bounty programs invite independent researchers to help us discover security vulnerabilities and safety risks we may have missed.
 - [Adobe Workfront plugin for ChatGPT](https://openai.com/business/plugins/adobe-workfront) — Manage work in Workfront
 - [awork plugin for ChatGPT](https://openai.com/business/plugins/awork) — Agency project management
-- [base.com plugin for ChatGPT](https://openai.com/business/plugins/base-com) — Integration with base.com
 - [Brex plugin for ChatGPT](https://openai.com/business/plugins/brex) — Automate expense workflows
+- [Front plugin for ChatGPT](https://openai.com/business/plugins/front) — Triage and reply to customers
+- [RingCentral Chat plugin for ChatGPT](https://openai.com/business/plugins/ringcentral-chat) — Team chat, tasks, and files
+- [Surprising agent behavior in eim1](https://openai.com/index/surprising-agent-behavior-in-eim1)
+- [OpenAI Bug Bounty programs](https://openai.com/bug-bounty) — OpenAI’s bug bounty programs invite independent researchers to help us discover security vulnerabilities and safety risks we may have missed.
+- [base.com plugin for ChatGPT](https://openai.com/business/plugins/base-com) — Integration with base.com
 - [Capsule CRM plugin for ChatGPT](https://openai.com/business/plugins/capsule-crm) — Get instant customer insights
 - [DeepL plugin for ChatGPT](https://openai.com/business/plugins/deepl) — Translate text and documents
 - [Fellow.ai plugin for ChatGPT](https://openai.com/business/plugins/fellow-ai) — Access your meeting knowledge
-- [Front plugin for ChatGPT](https://openai.com/business/plugins/front) — Triage and reply to customers
 - [Gorgias plugin for ChatGPT](https://openai.com/business/plugins/gorgias) — Manage your support helpdesk gorgias, customer support, helpdesk, tickets, analytics
 - [Jobber plugin for ChatGPT](https://openai.com/business/plugins/jobber) — Answers to action in Jobber
 - [Mural plugin for ChatGPT](https://openai.com/business/plugins/mural) — Read and write in Mural boards
 - [Respond.io plugin for ChatGPT](https://openai.com/business/plugins/respond-io) — Manage customer conversations
-- [RingCentral Chat plugin for ChatGPT](https://openai.com/business/plugins/ringcentral-chat) — Team chat, tasks, and files
 - [Todoist plugin for ChatGPT](https://openai.com/business/plugins/todoist) — Tasks, projects, and reminders todoist, tasks, projects, productivity, mcp
 - [Webex plugin for ChatGPT](https://openai.com/business/plugins/webex) — Meetings, Messaging & Vidcast
+- [AI for Financial Services](https://openai.com/business/solutions/financial-services) — Fast, secure, and scalable AI that transforms how financial institutions analyze data, manage risk, and serve clients.
 - [Project primrose](https://openai.com/compute-campus/project-primrose)
 - [Animating worlds](https://openai.com/index/animating-worlds)
+- [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates) — Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.
 - [Release notes](https://openai.com/products/release-notes)
 - [OpenAI | Research & Deployment](https://openai.com/) — We believe our research will eventually lead to artificial general intelligence, a system that can solve human-level problems.
 - [About](https://openai.com/about) — OpenAI is an AI research and deployment company. Our mission is to ensure that artificial general intelligence benefits all of humanity.
 - [Firmware Vulnerability Research With Codex](https://openai.com/business/learn/firmware-vulnerability-research-with-codex) — Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they’re authorized to test.
-- [AI for Financial Services](https://openai.com/business/solutions/financial-services) — Fast, secure, and scalable AI that transforms how financial institutions analyze data, manage risk, and serve clients.
 - [Startups](https://openai.com/business/why-openai/startups)
 - [Daybreak Red Team | AI Penetration Testing](https://openai.com/daybreak/red-team) — Test web applications with AI agents in Codex. Find new vulnerabilities, reproduce reported issues, and verify fixes with Daybreak Red Team.
 - [Introducing gpt 6 2 cyber](https://openai.com/index/introducing-gpt-6-2-cyber)
 - [Next generation game development](https://openai.com/index/next-generation-game-development)
 - [An update on OpenAI’s approach to safety cases](https://openai.com/index/openai-safety-cases-update) — OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.
-- [Surprising agent behavior in eim1](https://openai.com/index/surprising-agent-behavior-in-eim1)
 - [ChatGPT Business Content Sharing Terms](https://openai.com/policies/chatgpt-business-content-sharing-terms) — Read the terms for organizations that opt in to share ChatGPT Business content with OpenAI for model training and other development purposes.
 - [The UK Online Safety Act](https://openai.com/policies/uk-online-safety-act) — OpenAI is committed to complying with the UK Online Safety Act. The UK Online Safety Act imposes duties on relevant service providers relating to illegal content and content harmful to children. We work hard to promote responsible use of ou
 - [ChatGPT Business: Get up to $300 back with Amex](https://openai.com/business/amex-chatgpt-business-credit) — Eligible Amex Business Gold and Platinum Card Members can receive up to $300 per year in statement credits on ChatGPT Business. Join the waitlist today.
@@ -47,7 +48,6 @@
 - [Careers](https://openai.com/careers) — Developing safe and beneficial AI systems requires people from a wide range of disciplines and backgrounds. We’re always looking for curious minds to join our team.
 - [Cyber at the Frontier](https://openai.com/cyber-at-the-frontier) — Join for the next era of cyber defense.
 - [Using ChatGPT to accelerate a charity’s growth](https://openai.com/index/bloomsbury-football-foundation) — Bloomsbury Football uses ChatGPT to manage admin, support coaching and identify possible funders. Charlie and his team are planning the charity’s expansion across the UK.
-- [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates) — Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.
 - [GPT-Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics) — In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.
 - [How we built intelligent ui](https://openai.com/index/how-we-built-intelligent-ui)
 - [Market beyond your means](https://openai.com/index/market-beyond-your-means) — Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.
@@ -201,19 +201,17 @@
 - [Functions](https://cookbook.openai.com/api/docs/guides/agents-api/tools/functions)
 - [Mcp](https://cookbook.openai.com/api/docs/guides/agents-api/tools/mcp)
 
-## help.openai.com (17 pages en anglais)
+## help.openai.com (15 pages en anglais)
 
 - [OpenAI Help Center](https://help.openai.com/) — OpenAI Help Center
 - [Login](https://help.openai.com/auth/login)
 - [OpenAI Help Center](https://help.openai.com/en) — OpenAI Help Center
 - [SSO, SCIM, and User Management | OpenAI Help Center](https://help.openai.com/en/collections/11585137-sso-scim-and-user-management) — Guides for configuring SSO, SCIM, and User Management on Enterprise Accounts
 - [Secure sign in | OpenAI Help Center](https://help.openai.com/en/collections/13193904-secure-sign-in) — Signing into connected apps
-- [Open Models (gpt-oss) | OpenAI Help Center](https://help.openai.com/en/collections/14446186-open-models-gpt-oss) — Information regarding our open-weight models, gpt-oss
 - [Open-weight models (gpt-oss) | OpenAI Help Center](https://help.openai.com/en/collections/14446186-open-weight-models-gpt-oss) — Find gpt-oss downloads, setup guides, and community support.
 - [Codex | OpenAI Help Center](https://help.openai.com/en/collections/14937394-codex) — Learn more about Codex, our AI coding agent that helps you write, review, and ship code faster.
 - [ChatGPT Ads | OpenAI Help Center](https://help.openai.com/en/collections/20001223-chatgpt-ads) — Learn how to set up, launch, and manage campaigns for  ChatGPT Ads.
 - [Daybreak Trusted Access | OpenAI Help Center](https://help.openai.com/en/collections/20001260-daybreak-trusted-access) — Check eligibility for cybersecurity access, apply for Daybreak, or set it up for your team.
-- [ChatGPT Sites | OpenAI Help Center](https://help.openai.com/en/collections/20001370-chatgpt-sites) — Learn how to create, publish, and manage websites and apps with ChatGPT Sites.
 - [API | OpenAI Help Center](https://help.openai.com/en/collections/3675931-api) — Common questions related to our APIs and models
 - [ChatGPT | OpenAI Help Center](https://help.openai.com/en/collections/3742473-chatgpt) — All things about ChatGPT
 - [Account, login and billing | OpenAI Help Center](https://help.openai.com/en/collections/3943089-account-login-and-billing) — Refund requests, billing and login issues

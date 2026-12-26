@@ -1,6 +1,6 @@
 # Atlas vLLM — index machine-lisible de tout ce qui existe publiquement chez vLLM
 
-> Généré le 2026-12-25 — 339 URL (dont 339 en anglais) sur 10 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-26 — 339 URL (dont 339 en anglais) sur 10 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -103,8 +103,8 @@
 - [Issues](https://github.com/vllm-project/vllm/issues)
 - [Releases](https://github.com/vllm-project/vllm/releases)
 - [V0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0)
-- [Stargazers](https://github.com/vllm-project/vllm/stargazers)
 - [V0.36.0](https://github.com/vllm-project/vllm/releases/tag/v0.36.0)
+- [Stargazers](https://github.com/vllm-project/vllm/stargazers)
 
 ## perf.vllm.ai (1 pages en anglais)
 

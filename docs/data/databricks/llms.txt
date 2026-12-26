@@ -1,6 +1,6 @@
 # Atlas Databricks — index machine-lisible de tout ce qui existe publiquement chez Databricks
 
-> Généré le 2026-12-25 — 4846 URL (dont 4842 en anglais) sur 5 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-26 — 4846 URL (dont 4842 en anglais) sur 5 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 

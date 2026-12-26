@@ -1,6 +1,6 @@
 # Atlas Google IA — index machine-lisible de tout ce qui existe publiquement chez Google IA
 
-> Généré le 2026-12-25 — 22855 URL (dont 22855 en anglais) sur 16 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-26 — 22855 URL (dont 22855 en anglais) sur 16 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -161,8 +161,8 @@
 - [Fine-tune EmbeddingGemma 2 - Gemma Docs](https://ai.google.dev/gemma/docs/embeddinggemma/fine-tuning-embeddinggemma-with-sentence-transformers) — Adapt EmbeddingGemma 2 to specialized domain terminology using contrastive triplet fine-tuning with Sentence Transformers.
 - [Generate embeddings with EmbeddingGemma 2 - Gemma Docs](https://ai.google.dev/gemma/docs/embeddinggemma/inference-embeddinggemma-with-sentence-transformers) — Generate text embeddings, compute semantic similarity, apply task prompts, and build RAG and zero-shot classifiers with Em...
 - [Google AI Studio](https://ai.google.dev/gemini-api/docs/eap/omni/omni) — The fastest path from prompt to production with Gemini
-- [Google AI Studio](https://ai.google.dev/gemini-api/docs/models/lyria-3.5-pro-preview) — The fastest path from prompt to production with Gemini
 - [Google AI Studio](https://ai.google.dev/gemini-api/docs/models/lyria-3.5-clip-preview) — The fastest path from prompt to production with Gemini
+- [Google AI Studio](https://ai.google.dev/gemini-api/docs/models/lyria-3.5-pro-preview) — The fastest path from prompt to production with Gemini
 - [Google AI Studio](https://ai.google.dev/gemini-api/docs/interactions/quickstart) — The fastest path from prompt to production with Gemini
 - [Android](https://ai.google.dev/edge/mediapipe/solutions/genai/rag/android)
 - [Deprecation](https://ai.google.dev/palm_docs/deprecation)

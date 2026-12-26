@@ -1,6 +1,6 @@
 # Atlas DeepSeek — index machine-lisible de tout ce qui existe publiquement chez DeepSeek
 
-> Généré le 2026-12-25 — 131 URL (dont 128 en anglais) sur 8 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-26 — 132 URL (dont 129 en anglais) sur 8 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -54,7 +54,7 @@
 - [DeepSeek | Into the Unknown](https://www.deepseek.com/en/transparency) — DeepSeek is an AI research company focused on building world-leading general artificial intelligence. We develop and open-source frontier LLMs including DeepSeek-V4, DeepSeek-R1, and DeepSeek-Coder. Chat with DeepSeek AI or integrate via AP
 - [DeepSeek | 深度求索](https://www.deepseek.com/transparency) — 深度求索（DeepSeek），探索未至之境。专注于研究世界领先的通用人工智能底层模型与技术，开源 DeepSeek-V4、DeepSeek-R1 等前沿大模型。和 DeepSeek AI 对话，轻松接入 API。
 
-## api-docs.deepseek.com (73 pages en anglais)
+## api-docs.deepseek.com (74 pages en anglais)
 
 - [Your First API Call | DeepSeek API Docs](https://api-docs.deepseek.com/) — The DeepSeek API uses an API format compatible with OpenAI/Anthropic. By modifying the configuration, you can use the OpenAI/Anthropic SDK or softwares compatible with the OpenAI/Anthropic API to access the DeepSeek API.
 - [Speech to Text | DeepSeek API Docs](https://api-docs.deepseek.com/api/asr) — Transcribe an audio file into text. The whole file is sent in one request and the complete transcript is returned. See the [Speech to Text guide](/guides/asr) for the languages, limits, errors and billing.

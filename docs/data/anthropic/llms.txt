@@ -1,6 +1,6 @@
 # Atlas Anthropic — index machine-lisible de tout ce qui existe publiquement chez Anthropic
 
-> Généré le 2026-12-25 — 29861 URL (dont 8189 en anglais) sur 21 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-26 — 29810 URL (dont 8209 en anglais) sur 21 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -332,7 +332,7 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [Interpretability team priorities update](https://transformer-circuits.pub/2026/priorities-update/index.html) — We describe our team's current research directions, which are now geared toward present-day safety applications. We're focusing on monitoring unverbalized misalignment and root-causing unwanted behaviors, alongside basic science of model co
 - [Workspace](https://transformer-circuits.pub/2026/workspace/index.html)
 
-## claude.com (4038 pages en anglais)
+## claude.com (4058 pages en anglais)
 
 - [claude.com](https://claude.com/)
 - [Changelog](https://claude.com/changelog)
@@ -397,6 +397,15 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 
 ## code.claude.com (236 pages en anglais)
 
+- [Desktop](https://code.claude.com/docs/en/desktop)
+- [Managed mcp](https://code.claude.com/docs/en/managed-mcp)
+- [Managed settings](https://code.claude.com/docs/en/managed-settings)
+- [Mcp](https://code.claude.com/docs/en/mcp)
+- [Permissions](https://code.claude.com/docs/en/permissions)
+- [Loading](https://code.claude.com/docs/en/plugins/loading)
+- [Server managed settings](https://code.claude.com/docs/en/server-managed-settings)
+- [Worktrees](https://code.claude.com/docs/en/worktrees)
+- [Claude projects](https://code.claude.com/docs/en/claude-projects)
 - [Changelog](https://code.claude.com/docs/en/changelog)
 - [Test iOS apps in the simulator](https://code.claude.com/docs/en/desktop-ios-simulator) — Claude Code Desktop opens your app in the iOS Simulator pane when Claude builds, runs, or checks it.
 - [Remote control](https://code.claude.com/docs/en/remote-control)
@@ -410,7 +419,6 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [Claude apps gateway on aws](https://code.claude.com/docs/en/claude-apps-gateway-on-aws)
 - [Deploy Claude apps gateway on Google Cloud](https://code.claude.com/docs/en/claude-apps-gateway-on-gcp) — A worked example of running Claude apps gateway on Google Cloud: Cloud Run or GKE, Cloud SQL for PostgreSQL, Secret Manager, and service-account auth to Google Cloud's Agent Platform.
 - [Claude directory](https://code.claude.com/docs/en/claude-directory)
-- [Claude projects](https://code.claude.com/docs/en/claude-projects)
 - [Claude Ship](https://code.claude.com/docs/en/claude-ship) — Meet the Claude Ship agents for GitHub pull requests: Code Review, PR Steward, and Claude Approvals
 - [Cli reference](https://code.claude.com/docs/en/cli-reference)
 - [Code Review](https://code.claude.com/docs/en/code-review) — Catch bugs in GitHub pull requests with Code Review: Claude reviews each change, verifies its findings, and comments inline. For Team and Enterprise plans
@@ -423,8 +431,6 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [Headless](https://code.claude.com/docs/en/headless)
 - [Hooks](https://code.claude.com/docs/en/hooks)
 - [How Claude Code works](https://code.claude.com/docs/en/how-claude-code-works) — Understand the agentic loop, built-in tools, and how Claude Code interacts with your project.
-- [Managed mcp](https://code.claude.com/docs/en/managed-mcp)
-- [Managed settings](https://code.claude.com/docs/en/managed-settings)
 - [Memory](https://code.claude.com/docs/en/memory)
 - [Components](https://code.claude.com/docs/en/plugins/components)
 - [Interface](https://code.claude.com/docs/en/plugins/mods/interface)
@@ -451,12 +457,6 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [Agent view](https://code.claude.com/docs/en/agent-view)
 - [Claude apps gateway config](https://code.claude.com/docs/en/claude-apps-gateway-config)
 - [Claude apps gateway deploy](https://code.claude.com/docs/en/claude-apps-gateway-deploy)
-- [Claude code on the web](https://code.claude.com/docs/en/claude-code-on-the-web)
-- [Cloud environments](https://code.claude.com/docs/en/cloud-environments)
-- [Code Review costs and usage](https://code.claude.com/docs/en/code-review-costs) — Estimate and cap what your organization spends on Claude Code Review: how reviews are billed through usage credits, what drives cost, and where to track usage.
-- [Read and request reviews on a pull request](https://code.claude.com/docs/en/code-review-pull-requests) — Read Code Review findings on your GitHub pull request, respond to or dismiss them, and request a review with @claude review.
-- [Troubleshoot Code Review](https://code.claude.com/docs/en/code-review-troubleshooting) — Fix a Code Review that didn't start, failed, or was skipped for budget, find missing findings, and resolve setup and REVIEW.md problems.
-- [Commands](https://code.claude.com/docs/en/commands)
 
 ## platform.claude.com (1386 pages en anglais)
 
@@ -521,68 +521,68 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [Troubleshooting](https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/troubleshooting)
 - [Overview](https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-platform/overview)
 
-## modelcontextprotocol.io (366 pages en anglais)
+## modelcontextprotocol.io (367 pages en anglais)
 
+- [Group Charter Template - Model Context Protocol](https://modelcontextprotocol.io/community/charter-template) — How to submit a charter for an MCP working group or interest group, with a link to the template.
+- [Roadmap - Model Context Protocol](https://modelcontextprotocol.io/development/roadmap) — The Model Context Protocol roadmap, covering the priority areas Core Maintainers and Working Groups are driving for the next specification release and how they shape SEP review.
 - [Build server](https://modelcontextprotocol.io/docs/2026-07-28/develop/build-server)
+- [Debugging - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/tools/debugging) — A comprehensive guide to debugging Model Context Protocol (MCP) integrations
+- [Authorization - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/authorization) — How the MCP Inspector performs OAuth, re-authorizes mid-session, and shares tokens between its clients
+- [Recipes - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/recipes) — Practical guides for transports, importing configs, reviewing MCP Apps, Docker, network hosting, and persistent connections with mcpdo
 - [Build server](https://modelcontextprotocol.io/docs/draft/develop/build-server)
+- [Debugging - Model Context Protocol](https://modelcontextprotocol.io/docs/draft/tools/debugging) — A comprehensive guide to debugging Model Context Protocol (MCP) integrations
+- [Authorization - Model Context Protocol](https://modelcontextprotocol.io/docs/draft/tools/inspector/authorization) — How the MCP Inspector performs OAuth, re-authorizes mid-session, and shares tokens between its clients
+- [Recipes - Model Context Protocol](https://modelcontextprotocol.io/docs/draft/tools/inspector/recipes) — Practical guides for transports, importing configs, reviewing MCP Apps, Docker, network hosting, and persistent connections with mcpdo
+- [Build an MCP App - Model Context Protocol](https://modelcontextprotocol.io/extensions/apps/build) — Getting started guide for building interactive UI applications with MCP Apps
+- [MCP Apps - Model Context Protocol](https://modelcontextprotocol.io/extensions/apps/overview) — Interactive UI applications that render inside MCP hosts like Claude Desktop
+- [Enterprise-Managed Authorization - Model Context Protocol](https://modelcontextprotocol.io/extensions/auth/enterprise-managed-authorization) — Centralized access control for MCP in enterprise environments via identity providers
+- [OAuth Client Credentials - Model Context Protocol](https://modelcontextprotocol.io/extensions/auth/oauth-client-credentials) — Machine-to-machine authentication for MCP using the OAuth 2.0 client credentials flow
 - [Extension Support Matrix - Model Context Protocol](https://modelcontextprotocol.io/extensions/client-matrix) — Which MCP clients implement which official extensions
+- [Contributing to MCP - Model Context Protocol](https://modelcontextprotocol.io/community/contributing) — How to contribute to the Model Context Protocol specification, docs and SDKs.
+- [Project Policies - Model Context Protocol](https://modelcontextprotocol.io/community/policies) — The standing policies that apply to everyone who takes part in the MCP project, and where each one is defined.
+- [Governance Working Group Charter - Model Context Protocol](https://modelcontextprotocol.io/community/working-groups/governance) — Charter for the MCP Governance Working Group.
+- [Working Groups Overview - Model Context Protocol](https://modelcontextprotocol.io/community/working-groups/overview) — Current MCP working groups, their leads, channels, and focus.
+- [Transports Charter - Model Context Protocol](https://modelcontextprotocol.io/community/working-groups/transports) — Charter for the MCP Transports Working Group.
 - [Build client](https://modelcontextprotocol.io/docs/2026-07-28/develop/build-client)
+- [Understanding MCP clients - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/learn/client-concepts)
+- [Understanding MCP servers - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/learn/server-concepts)
 - [Build client](https://modelcontextprotocol.io/docs/draft/develop/build-client)
+- [Understanding MCP clients - Model Context Protocol](https://modelcontextprotocol.io/docs/draft/learn/client-concepts)
+- [Understanding MCP servers - Model Context Protocol](https://modelcontextprotocol.io/docs/draft/learn/server-concepts)
+- [SEP-991: Enable URL-based Client Registration using OAuth Client ID Metadata Documents - Model Context Protocol](https://modelcontextprotocol.io/seps/991-enable-url-based-client-registration-using-oauth-c) — Enable URL-based Client Registration using OAuth Client ID Metadata Documents
+- [Overview - Model Context Protocol](https://modelcontextprotocol.io/specification/2026-07-28/basic)
+- [Streamable HTTP - Model Context Protocol](https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/streamable-http)
+- [Elicitation - Model Context Protocol](https://modelcontextprotocol.io/specification/2026-07-28/client/elicitation)
+- [Schema](https://modelcontextprotocol.io/specification/2026-07-28/schema)
+- [Overview - Model Context Protocol](https://modelcontextprotocol.io/specification/draft/basic)
+- [Subscriptions - Model Context Protocol](https://modelcontextprotocol.io/specification/draft/basic/patterns/subscriptions)
+- [Streamable HTTP - Model Context Protocol](https://modelcontextprotocol.io/specification/draft/basic/transports/streamable-http)
+- [Changelog - Model Context Protocol](https://modelcontextprotocol.io/specification/draft/changelog)
+- [Elicitation - Model Context Protocol](https://modelcontextprotocol.io/specification/draft/client/elicitation)
 - [Schema](https://modelcontextprotocol.io/specification/draft/schema)
+- [Resources - Model Context Protocol](https://modelcontextprotocol.io/specification/draft/server/resources)
+- [Tools - Model Context Protocol](https://modelcontextprotocol.io/specification/draft/server/tools)
+- [AI Contribution Policy - Model Context Protocol](https://modelcontextprotocol.io/community/ai-policy) — How AI assistance must be disclosed in contributions to the MCP project, and which uses of AI are not allowed.
 - [Tool Annotations Charter - Model Context Protocol](https://modelcontextprotocol.io/community/interest-groups/tool-annotations) — Charter for the MCP Tool Annotations Interest Group.
 - [SDKs - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/sdk) — Official SDKs for building with Model Context Protocol
 - [MCP Inspector - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector) — Interactive developer tooling for testing and debugging MCP servers, in the browser, on the command line, and in the terminal
-- [Authorization - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/authorization) — How the MCP Inspector performs OAuth, re-authorizes mid-session, and shares tokens between its clients
 - [CLI client - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/cli) — Scripting the MCP Inspector: methods, output formats, exit codes, and CI recipes
 - [Configuration and flags - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/configuration) — Catalog vs. config files, which client owns which flag, and every environment variable
 - [Load testing](https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/load-testing)
 - [mcpdo connection client - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/mcpdo) — Connect to an MCP server once, then run many commands against that named connection
 - [Protocol eras - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/protocol-eras) — How the Inspector negotiates legacy vs. modern MCP, and how every feature is handled between protocol eras
-- [Recipes - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/recipes) — Practical guides for transports, importing configs, reviewing MCP Apps, Docker, network hosting, and persistent connections with mcpdo
 - [Security - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/security) — The Inspector's threat model in one place, covering the web backend, Docker, secret storage, stdio servers, and the mcpdo daemon
 - [TUI client - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/tui) — The terminal MCP Inspector: navigation, tabs, and keyboard reference
 - [Web client - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/web) — A tab-by-tab walkthrough of the graphical MCP Inspector
 - [SDKs - Model Context Protocol](https://modelcontextprotocol.io/docs/draft/sdk) — Official SDKs for building with Model Context Protocol
 - [MCP Inspector - Model Context Protocol](https://modelcontextprotocol.io/docs/draft/tools/inspector) — Interactive developer tooling for testing and debugging MCP servers, in the browser, on the command line, and in the terminal
-- [Authorization - Model Context Protocol](https://modelcontextprotocol.io/docs/draft/tools/inspector/authorization) — How the MCP Inspector performs OAuth, re-authorizes mid-session, and shares tokens between its clients
 - [CLI client - Model Context Protocol](https://modelcontextprotocol.io/docs/draft/tools/inspector/cli) — Scripting the MCP Inspector: methods, output formats, exit codes, and CI recipes
 - [Configuration and flags - Model Context Protocol](https://modelcontextprotocol.io/docs/draft/tools/inspector/configuration) — Catalog vs. config files, which client owns which flag, and every environment variable
 - [Load testing](https://modelcontextprotocol.io/docs/draft/tools/inspector/load-testing)
 - [mcpdo connection client - Model Context Protocol](https://modelcontextprotocol.io/docs/draft/tools/inspector/mcpdo) — Connect to an MCP server once, then run many commands against that named connection
 - [Protocol eras - Model Context Protocol](https://modelcontextprotocol.io/docs/draft/tools/inspector/protocol-eras) — How the Inspector negotiates legacy vs. modern MCP, and how every feature is handled between protocol eras
-- [Recipes - Model Context Protocol](https://modelcontextprotocol.io/docs/draft/tools/inspector/recipes) — Practical guides for transports, importing configs, reviewing MCP Apps, Docker, network hosting, and persistent connections with mcpdo
 - [Security - Model Context Protocol](https://modelcontextprotocol.io/docs/draft/tools/inspector/security) — The Inspector's threat model in one place, covering the web backend, Docker, secret storage, stdio servers, and the mcpdo daemon
 - [TUI client - Model Context Protocol](https://modelcontextprotocol.io/docs/draft/tools/inspector/tui) — The terminal MCP Inspector: navigation, tabs, and keyboard reference
-- [Web client - Model Context Protocol](https://modelcontextprotocol.io/docs/draft/tools/inspector/web) — A tab-by-tab walkthrough of the graphical MCP Inspector
-- [Multi Round-Trip Requests - Model Context Protocol](https://modelcontextprotocol.io/specification/draft/basic/patterns/mrtr)
-- [Elicitation - Model Context Protocol](https://modelcontextprotocol.io/specification/draft/client/elicitation)
-- [Sampling - Model Context Protocol](https://modelcontextprotocol.io/specification/draft/client/sampling)
-- [Authorization](https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/authorization)
-- [Authorization](https://modelcontextprotocol.io/docs/draft/tutorials/security/authorization)
-- [Financial Services Charter - Model Context Protocol](https://modelcontextprotocol.io/community/interest-groups/financial-services) — Charter for the MCP Financial Services Interest Group.
-- [Connect to local MCP servers - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/develop/connect-local-servers) — Learn how to extend Claude Desktop with local MCP servers to enable file system access and other powerful integrations
-- [Debugging - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/tools/debugging) — A comprehensive guide to debugging Model Context Protocol (MCP) integrations
-- [Connect to local MCP servers - Model Context Protocol](https://modelcontextprotocol.io/docs/draft/develop/connect-local-servers) — Learn how to extend Claude Desktop with local MCP servers to enable file system access and other powerful integrations
-- [Debugging - Model Context Protocol](https://modelcontextprotocol.io/docs/draft/tools/debugging) — A comprehensive guide to debugging Model Context Protocol (MCP) integrations
-- [Example Servers - Model Context Protocol](https://modelcontextprotocol.io/examples) — A list of example servers and implementations
-- [Roadmap - Model Context Protocol](https://modelcontextprotocol.io/development/roadmap) — The Model Context Protocol roadmap, covering the priority areas Core Maintainers and Working Groups are driving for the next specification release and how they shape SEP review.
-- [Contributor Ladder - Model Context Protocol](https://modelcontextprotocol.io/community/contributor-ladder) — The contributor roles in the MCP project, what each requires and grants, and how people move between them.
-- [Governance and Stewardship - Model Context Protocol](https://modelcontextprotocol.io/community/governance) — Learn about the Model Context Protocol's governance structure and how to participate in the community
-- [Release Cycle - Model Context Protocol](https://modelcontextprotocol.io/community/release-cycle) — Release milestones and deadlines for SEP authors and SDK maintainers.
-- [SEP Guidelines - Model Context Protocol](https://modelcontextprotocol.io/community/sep-guidelines) — When a Specification Enhancement Proposal is required and the procedure a proposal follows from pull request to Final.
-- [Authorization Charter - Model Context Protocol](https://modelcontextprotocol.io/community/interest-groups/auth) — Charter for the MCP Authorization Interest Group.
-- [Client Best Practices - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/develop/clients/client-best-practices) — Patterns for scaling MCP host applications across many servers and tools.
-- [Connect to remote MCP Servers - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/develop/connect-remote-servers) — Learn how to connect Claude to remote MCP servers and extend its capabilities with internet-hosted tools and data sources
-- [What is the Model Context Protocol (MCP)? - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro)
-- [Architecture overview - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture)
-- [Security Best Practices - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices) — Security considerations, attack vectors, and best practices for MCP implementations
-- [Client Best Practices - Model Context Protocol](https://modelcontextprotocol.io/docs/draft/develop/clients/client-best-practices) — Patterns for scaling MCP host applications across many servers and tools.
-- [Connect to remote MCP Servers - Model Context Protocol](https://modelcontextprotocol.io/docs/draft/develop/connect-remote-servers) — Learn how to connect Claude to remote MCP servers and extend its capabilities with internet-hosted tools and data sources
-- [What is the Model Context Protocol (MCP)? - Model Context Protocol](https://modelcontextprotocol.io/docs/draft/getting-started/intro)
-- [Architecture overview - Model Context Protocol](https://modelcontextprotocol.io/docs/draft/learn/architecture)
-- [Security Best Practices - Model Context Protocol](https://modelcontextprotocol.io/docs/draft/tutorials/security/security_best_practices) — Security considerations, attack vectors, and best practices for MCP implementations
-- [Specification - Model Context Protocol](https://modelcontextprotocol.io/specification/2026-07-28)
-- [Authorization - Model Context Protocol](https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization)
 
 ## academy.claude.com (889 pages en anglais)
 
@@ -647,7 +647,7 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [AI capabilities and limitations · AI Fluency for pK–12 educators · Claude Academy](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/ai-capabilities-and-limitations) — AI capabilities and limitations — AI Fluency for pK–12 educators on Claude Academy
 - [AI's constitution, pedagogy, and you · AI Fluency for pK–12 educators · Claude Academy](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/ai-s-constitution-pedagogy-and-you) — AI's constitution, pedagogy, and you — AI Fluency for pK–12 educators on Claude Academy
 
-## support.claude.com (439 pages en anglais)
+## support.claude.com (438 pages en anglais)
 
 - [Important considerations before enabling single sign-on (SSO) and JIT/SCIM provisioning](https://support.claude.com/en/articles/10276682-important-considerations-before-enabling-single-sign-on-sso-and-jit-scim-provisioning)
 - [Use Claude Code with your Pro, Max, or Ultra plan](https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-max-or-ultra-plan)

@@ -1,6 +1,6 @@
 # Atlas Together AI — index machine-lisible de tout ce qui existe publiquement chez Together AI
 
-> Généré le 2026-12-25 — 731 URL (dont 731 en anglais) sur 3 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-26 — 726 URL (dont 726 en anglais) sur 3 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -27,7 +27,7 @@
 - [Together Table: AI Leaders | Together AI](https://www.together.ai/events/together-table-ai-natives) — date inconnue — Join an invite-only dinner for engineering leaders on Sep 1, 2026 at Sorrel, San Francisco. Connect with AI Leaders and Together AI’s leadership team.
 - [Together Table: Digital natives | Together AI](https://www.together.ai/events/together-table-digital-natives) — date inconnue — An invite-only dinner for engineering leaders at digital-native companies moving to open-weight models. Aug 25, San Francisco. No panels, no pitches.
 
-## www.together.ai (729 pages en anglais)
+## www.together.ai (724 pages en anglais)
 
 - [www.together.ai](https://www.together.ai/)
 - [Contact Sales | Together AI](https://www.together.ai/contact-sales) — Ready to build on the AI Native Cloud? Talk to our team about GPU clusters, inference, fine-tuning, and production AI workloads.

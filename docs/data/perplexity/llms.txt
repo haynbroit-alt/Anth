@@ -1,6 +1,6 @@
 # Atlas Perplexity — index machine-lisible de tout ce qui existe publiquement chez Perplexity
 
-> Généré le 2026-12-25 — 32374 URL (dont 2136 en anglais) sur 13 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-26 — 32371 URL (dont 2133 en anglais) sur 13 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -70,9 +70,9 @@
 
 ## docs.perplexity.ai (228 pages en anglais)
 
-- [Models](https://docs.perplexity.ai/docs/agent-api/models)
 - [Models](https://docs.perplexity.ai/docs/orchestrator/models)
 - [Changelog](https://docs.perplexity.ai/docs/resources/changelog)
+- [Models](https://docs.perplexity.ai/docs/agent-api/models)
 - [API Reference - Perplexity](https://docs.perplexity.ai/api-reference) — Every endpoint in the API reference with its HTTP method, full URL, and purpose: Orchestrator, Agent, Search, Monitor, Context, Embeddings, Decisions, authentication, analytics, and audit.
 - [Create Message - Perplexity](https://docs.perplexity.ai/api-reference/gateway-messages-post) — Send a conversation to any Orchestrator API model using the Anthropic Messages schema. Set stream: true to receive server-sent events. Authenticate with your Perplexity API key in Authorization: Bearer or in the Anthropic SDK's default x-ap
 - [List Models - Perplexity](https://docs.perplexity.ai/api-reference/gateway-models-get) — List the models available through the Orchestrator API, sorted by id. Each model includes its base token prices in pricing (USD per 1M tokens).
@@ -168,19 +168,16 @@
 
 - [Perplexity ai](https://linkedin.com/company/perplexity-ai)
 
-## perplexity.ai (11 pages en anglais)
+## perplexity.ai (8 pages en anglais)
 
 - [Perplexity](https://perplexity.ai/) — Perplexity is a free AI-powered answer engine that provides accurate, trusted, and real-time answers to any question.
 - [Perplexity API Platform — AI Search & Grounded LLM APIs for Developers](https://perplexity.ai/api-platform) — Build with the best AI answer engine API, created by Perplexity. Power your products with the fastest, cheapest offering out there. Delivering unparalleled real-time, web-wide research and Q&A capabilities. Get started in minutes.
 - [Comet Browser: a Personal AI Assistant](https://perplexity.ai/comet) — Comet browser by Perplexity is the AI browser that acts as a personal assistant. Automate tasks, research the web, organize your email, and more with Comet.
-- [Perplexity Pricing: Plans for Individuals and Enterprise](https://perplexity.ai/enterprise/pricing) — Compare Perplexity plans for individuals and teams. Accurate answers and agentic workflows from top AI models.
 - [Perplexity Careers](https://perplexity.ai/hub/careers) — Curiosity wanted. Join the team building AI for people who expect more.
 - [Computer](https://perplexity.ai/hub/products/computer)
 - [Deep Research, Now in Computer | Perplexity](https://perplexity.ai/hub/products/deep-research) — Deep Research in Computer answers hard questions with trusted data, then delivers reports, dashboards, and decks.
 - [Perplexity Search | Accurate, Cited AI Answers for Every Question](https://perplexity.ai/hub/products/search) — Powered by 20+ leading models, Perplexity delivers accurate, cited answers from the web, your files, and apps.
 - [Security at Perplexity](https://perplexity.ai/hub/security) — Learn how Perplexity protects customer data through independent assurance, strict access controls, continuous monitoring, and responsible risk management.
-- [Perplexity Max](https://perplexity.ai/max) — Perplexity Max is our most advanced subscription tier yet, built for those who demand peak AI productivity and early access to the newest products.
-- [Perplexity Pro](https://perplexity.ai/pro) — Perplexity Pro unlocks more ways to learn and get work done. Upgrade your productivity and learning with access to the latest AI models, extended deep research, increased file uploads and deeper sourcing.
 
 ## pplx-next-static-public.perplexity.ai (1 pages en anglais)
 
