@@ -1,6 +1,6 @@
 # Atlas DeepSeek — index machine-lisible de tout ce qui existe publiquement chez DeepSeek
 
-> Généré le 2026-12-26 — 132 URL (dont 129 en anglais) sur 8 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-27 — 132 URL (dont 129 en anglais) sur 8 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -79,6 +79,7 @@
 - [Computer Use | DeepSeek API Docs](https://api-docs.deepseek.com/guides/computer_use) — Computer Use lets the model follow your instructions to complete tasks in desktop apps.
 - [Conversation Title | DeepSeek API Docs](https://api-docs.deepseek.com/guides/conversation_title) — Set "title" true} to have the response carry a short title for the conversation, for example to show in a conversation list. The model writes the title together with the answer, so no extra request is needed.
 - [File Parsing | DeepSeek API Docs](https://api-docs.deepseek.com/guides/document_parsing) — Have the model answer questions based on your files, like uploading files in DeepSeek Chat. There are two steps:
+- [Web Fetch | DeepSeek API Docs](https://api-docs.deepseek.com/guides/fetch) — The Fetch API retrieves a single web page and returns its title and content as Markdown.
 - [Files API | DeepSeek API Docs](https://api-docs.deepseek.com/guides/files_api) — The Files API lets you upload files and reference them later by file_id. You can upload two kinds of files:
 - [FIM Completion (Beta) | DeepSeek API Docs](https://api-docs.deepseek.com/guides/fim_completion) — In FIM (Fill In the Middle) completion, users can provide a prefix and a suffix (optional), and the model will complete the content in between. FIM is commonly used for content completion、code completion.
 - [JSON Output | DeepSeek API Docs](https://api-docs.deepseek.com/guides/json_mode) — In many scenarios, users need the model to output in strict JSON format to achieve structured output, facilitating subsequent parsing.
@@ -115,7 +116,6 @@
 - [DeepSeek-V4.1-Flash-1017: Wish-Driven Programming Made Real | DeepSeek API Docs](https://api-docs.deepseek.com/news/news261017) — 🚀 DeepSeek-V4.1-Flash-1017 is here!
 - [The full DeepSeek App experience, now via API | DeepSeek API Docs](https://api-docs.deepseek.com/news/news261113) — Search, files, links, safety, and voice. The capabilities behind the DeepSeek App are now available through the DeepSeek API.
 - [DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort | DeepSeek API Docs](https://api-docs.deepseek.com/news/news261214) — 🚀 DeepSeek-V4.1-Flash-1214 is here!
-- [Integrate with Claude Code | DeepSeek API Docs](https://api-docs.deepseek.com/quick_start/agent_integrations/claude_code) — Claude Code is an AI coding assistant that runs in the terminal.
 
 ## chat.deepseek.com (1 pages en anglais)
 

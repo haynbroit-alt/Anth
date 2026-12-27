@@ -1,12 +1,15 @@
 # Atlas Perplexity — index machine-lisible de tout ce qui existe publiquement chez Perplexity
 
-> Généré le 2026-12-26 — 32371 URL (dont 2133 en anglais) sur 13 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-27 — 32478 URL (dont 2136 en anglais) sur 13 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## www.perplexity.ai (1874 pages en anglais)
+## www.perplexity.ai (1877 pages en anglais)
 
+- [Успјешно завршите годину уз колегу Executive Assistant](https://www.perplexity.ai/sr-Cyrl-ME/hub/blog/give-the-executive-assistant-teammate-the-holiday-shift) — Наставите рад на пословима пред крај године, пратите одлуке о буџету и припремите се за јануар без провођења празника уз пријемно сандуче.
+- [Završite godinu uspešno uz kolegu Executive Assistant](https://www.perplexity.ai/sr-Latn/hub/blog/give-the-executive-assistant-teammate-the-holiday-shift) — Nastavite rad na poslovima pred kraj godine, pratite odluke o budžetu i pripremite se za januar bez provođenja praznika uz prijemno sanduče.
+- [Kako je Perplexity ubrzao sesije](https://www.perplexity.ai/sr-Latn/hub/blog/how-perplexity-made-sessions-faster) — Inženjeri kompanije Perplexity i kolege ubrzali su učitavanje sesija unutar veb aplikacije efikasnijim preuzimanjem podataka i iscrtavanjem uz manje opterećenje
 - [How to set up a Teammate | Perplexity Academy](https://www.perplexity.ai/hub/academy/how-to-set-up-a-teammate) — Create a Teammate, describe its role, connect tools like Slack and Gmail, and add it to a Project with shared context.
 - [Advancing Search-Augmented Language Models](https://www.perplexity.ai/hub/blog/advancing-search-augmented-language-models) — How we post-train open models into search agents that answer more accurately with fewer tool calls.
 - [Како да подесите колегу | Perplexity Academy](https://www.perplexity.ai/sr-Cyrl-ME/hub/academy/how-to-set-up-a-teammate) — Креирајте колегу, опишите његову улогу, повежите алате као што су Slack и Gmail и додајте га у пројекат са заједничким контекстом.
@@ -64,9 +67,6 @@
 - [Како користити аутоматизације | Perplexity Computer](https://www.perplexity.ai/sr-Cyrl-ME/hub/academy/how-to-use-automations) — Сазнајте како да аутоматизујете стални посао помоћу Computer-а. Закажите задатке, пратите ажурирања и надограђујте претходни рад помоћу аутоматизација.
 - [Како користити Computer аналитику | Perplexity Academy](https://www.perplexity.ai/sr-Cyrl-ME/hub/academy/how-to-use-computer-analytics) — Пратите како се Perplexity Computer користи: гдје посао завршава, куд кредити оду и ко су напредни корисници.
 - [Вјештине у производу Computer | Perplexity Academy](https://www.perplexity.ai/sr-Cyrl-ME/hub/academy/how-to-use-computer-skills) — Saznajte kako da koristite вјештиine da jednom sačuvate proces, omogućavajući da Computer primjenjuje iste korake, formatiranje i tok pregleda na svaki sličan zadatak
-- [Како користити конекторе | Perplexity Academy](https://www.perplexity.ai/sr-Cyrl-ME/hub/academy/how-to-use-connectors) — Сазнајте како да повежете свој стек са Computer-у како би могао претраживати, анализирати и дјеловати кроз више од 400 алата са унапријед учитаним контекстом.
-- [Како користити Model Council | Perplexity Academy](https://www.perplexity.ai/sr-Cyrl-ME/hub/academy/how-to-use-model-council) — Уз Model Council покрените један упит на неколико најнапреднијих модела и упоредите гдје се њихови одговори слажу, а гдје се разилазе.
-- [Управљање кредитима за Computer | Perplexity Academy](https://www.perplexity.ai/sr-Cyrl-ME/hub/academy/managing-computer-credits) — Сазнајте како кредити за Computer финансирају рад који Computer обавља за организацију и како администратори управљају заједничким басеном и лимитима.
 
 ## docs.perplexity.ai (228 pages en anglais)
 

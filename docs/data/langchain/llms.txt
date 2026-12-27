@@ -1,6 +1,6 @@
 # Atlas LangChain — index machine-lisible de tout ce qui existe publiquement chez LangChain
 
-> Généré le 2026-12-26 — 697 URL (dont 697 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-27 — 697 URL (dont 697 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -8,13 +8,13 @@
 ## www.langchain.com (694 pages en anglais)
 
 - [LangChain Blog](https://www.langchain.com/blog) — Explore tutorials, case studies, and technical insights on building AI agents with LangSmith, Deep Agents, LangGraph, and LangChain. Learn from experts.
-- [LangSmith Plans and Pricing](https://www.langchain.com/pricing) — Pricing for LangChain products for teams of any size. Choose the plan that suits your needs, whether you're an individual developer or enterprise.
 - [Everything You Need to Take an Agent to Production](https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production) — A pre-build checklist for serving agents in production, with seven design questions and the infrastructure each one calls for.
 - [How current models misbehave](https://www.langchain.com/blog/how-current-models-misbehave) — We ran 13 models through four realistic agent scenarios and recorded when they used a teammate's credentials or money, and when their reports left it out.
 - [What classic machine learning finds in your eval scores](https://www.langchain.com/blog/machine-learning-eval-scores) — Train a classic ML surrogate on your LangSmith eval scores to see what drives each evaluator, where evaluators need aligning, and which agent changes to test.
+- [LangSmith Plans and Pricing](https://www.langchain.com/pricing) — Pricing for LangChain products for teams of any size. Choose the plan that suits your needs, whether you're an individual developer or enterprise.
 - [Building Persistent Agents](https://www.langchain.com/blog/building-persistent-agents) — Persistent agents work toward goals, stay always on, improve over time, and span teams and tools. Learn how to design, observe, and govern their behavior.
-- [Support Plans](https://www.langchain.com/support-plans)
 - [How to Build a Company Coding Agent with LangSmith](https://www.langchain.com/blog/how-to-build-a-company-coding-agent) — A step-by-step guide to building a company coding agent with LangSmith Managed Agents that writes code in a sandbox and opens pull requests for human approval.
+- [Support Plans](https://www.langchain.com/support-plans)
 - [Patterns for building persistent agents](https://www.langchain.com/blog/patterns-for-building-persistent-agents) — Six patterns for building persistent agents with LangSmith Managed Agents, each with the code to set it up.
 - [Agents Are Going Async](https://www.langchain.com/blog/agents-are-going-async) — Async subagents let an agent stay responsive while background workers run long tasks. How the orchestrator, notifications and approvals work in Deep Agents.
 - [Agents that can pay: building Restock with Stripe's Link and Managed Agents](https://www.langchain.com/blog/agents-that-can-pay-with-stripe-link) — Build an agent that pays for real purchases. Restock runs in Slack on Managed Agents and pays with Stripe's Link over the Machine Payments Protocol.

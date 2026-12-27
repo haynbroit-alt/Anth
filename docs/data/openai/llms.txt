@@ -1,6 +1,6 @@
 # Atlas OpenAI — index machine-lisible de tout ce qui existe publiquement chez OpenAI
 
-> Généré le 2026-12-26 — 3767 URL (dont 3744 en anglais) sur 18 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-27 — 3767 URL (dont 3744 en anglais) sur 18 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -8,13 +8,17 @@
 
 ## openai.com (2543 pages en anglais)
 
-- [Adobe Workfront plugin for ChatGPT](https://openai.com/business/plugins/adobe-workfront) — Manage work in Workfront
 - [awork plugin for ChatGPT](https://openai.com/business/plugins/awork) — Agency project management
+- [Surprising agent behavior in eim1](https://openai.com/index/surprising-agent-behavior-in-eim1)
+- [Terms & policies](https://openai.com/policies) — Terms & policies at OpenAI
+- [OpenAI Bug Bounty programs](https://openai.com/bug-bounty) — OpenAI’s bug bounty programs invite independent researchers to help us discover security vulnerabilities and safety risks we may have missed.
+- [Adobe Workfront plugin for ChatGPT](https://openai.com/business/plugins/adobe-workfront) — Manage work in Workfront
 - [Brex plugin for ChatGPT](https://openai.com/business/plugins/brex) — Automate expense workflows
 - [Front plugin for ChatGPT](https://openai.com/business/plugins/front) — Triage and reply to customers
 - [RingCentral Chat plugin for ChatGPT](https://openai.com/business/plugins/ringcentral-chat) — Team chat, tasks, and files
-- [Surprising agent behavior in eim1](https://openai.com/index/surprising-agent-behavior-in-eim1)
-- [OpenAI Bug Bounty programs](https://openai.com/bug-bounty) — OpenAI’s bug bounty programs invite independent researchers to help us discover security vulnerabilities and safety risks we may have missed.
+- [Project primrose](https://openai.com/compute-campus/project-primrose)
+- [Animating worlds](https://openai.com/index/animating-worlds)
+- [An update on OpenAI’s approach to safety cases](https://openai.com/index/openai-safety-cases-update) — OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.
 - [base.com plugin for ChatGPT](https://openai.com/business/plugins/base-com) — Integration with base.com
 - [Capsule CRM plugin for ChatGPT](https://openai.com/business/plugins/capsule-crm) — Get instant customer insights
 - [DeepL plugin for ChatGPT](https://openai.com/business/plugins/deepl) — Translate text and documents
@@ -26,8 +30,6 @@
 - [Todoist plugin for ChatGPT](https://openai.com/business/plugins/todoist) — Tasks, projects, and reminders todoist, tasks, projects, productivity, mcp
 - [Webex plugin for ChatGPT](https://openai.com/business/plugins/webex) — Meetings, Messaging & Vidcast
 - [AI for Financial Services](https://openai.com/business/solutions/financial-services) — Fast, secure, and scalable AI that transforms how financial institutions analyze data, manage risk, and serve clients.
-- [Project primrose](https://openai.com/compute-campus/project-primrose)
-- [Animating worlds](https://openai.com/index/animating-worlds)
 - [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates) — Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.
 - [Release notes](https://openai.com/products/release-notes)
 - [OpenAI | Research & Deployment](https://openai.com/) — We believe our research will eventually lead to artificial general intelligence, a system that can solve human-level problems.
@@ -37,7 +39,6 @@
 - [Daybreak Red Team | AI Penetration Testing](https://openai.com/daybreak/red-team) — Test web applications with AI agents in Codex. Find new vulnerabilities, reproduce reported issues, and verify fixes with Daybreak Red Team.
 - [Introducing gpt 6 2 cyber](https://openai.com/index/introducing-gpt-6-2-cyber)
 - [Next generation game development](https://openai.com/index/next-generation-game-development)
-- [An update on OpenAI’s approach to safety cases](https://openai.com/index/openai-safety-cases-update) — OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.
 - [ChatGPT Business Content Sharing Terms](https://openai.com/policies/chatgpt-business-content-sharing-terms) — Read the terms for organizations that opt in to share ChatGPT Business content with OpenAI for model training and other development purposes.
 - [The UK Online Safety Act](https://openai.com/policies/uk-online-safety-act) — OpenAI is committed to complying with the UK Online Safety Act. The UK Online Safety Act imposes duties on relevant service providers relating to illegal content and content harmful to children. We work hard to promote responsible use of ou
 - [ChatGPT Business: Get up to $300 back with Amex](https://openai.com/business/amex-chatgpt-business-credit) — Eligible Amex Business Gold and Platinum Card Members can receive up to $300 per year in statement credits on ChatGPT Business. Join the waitlist today.
@@ -67,7 +68,6 @@
 - [AgencyAnalytics plugin for ChatGPT](https://openai.com/business/plugins/agencyanalytics) — Automate client reporting
 - [Amplemarket plugin for ChatGPT](https://openai.com/business/plugins/amplemarket) — Prospect, research and engage
 - [CompanyCam plugin for ChatGPT](https://openai.com/business/plugins/companycam) — Jobsite photos and projects
-- [Customer.io plugin for ChatGPT](https://openai.com/business/plugins/customer-io) — Optimize customer journeys
 
 ## developers.openai.com (574 pages en anglais)
 

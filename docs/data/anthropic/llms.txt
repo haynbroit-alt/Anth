@@ -1,6 +1,6 @@
 # Atlas Anthropic — index machine-lisible de tout ce qui existe publiquement chez Anthropic
 
-> Généré le 2026-12-26 — 29810 URL (dont 8209 en anglais) sur 21 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-27 — 29830 URL (dont 8229 en anglais) sur 21 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -40,9 +40,9 @@
 
 ## www.anthropic.com (682 pages en anglais)
 
+- [Tools for a golden library](https://www.anthropic.com/research/tools-for-a-golden-library)
 - [Claude opus 5 6 and sonnet 5 6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
 - [OSS Scanner: Early results and updates](https://www.anthropic.com/research/oss-scanner-dec-2026) — OSS Scanner is our free, opt-in tool for finding vulnerabilities in open-source projects and suggesting patches. We share early results on patch rates, accuracy, and patch quality, and introduce new features, including GitHub Security Advis
-- [Tools for a golden library](https://www.anthropic.com/research/tools-for-a-golden-library)
 - [Will Claude discover dark matter? No, but it can help (a lot)](https://www.anthropic.com/research/will-claude-discover-dark-matter) — In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of dis
 - [Piloting a speed limit on AI self-improvement](https://www.anthropic.com/news/piloting-a-speed-limit) — What we learned from holding a new frontier model back from capabilities research for 14 days.
 - [Ai changing ai research](https://www.anthropic.com/research/ai-changing-ai-research)
@@ -332,7 +332,7 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [Interpretability team priorities update](https://transformer-circuits.pub/2026/priorities-update/index.html) — We describe our team's current research directions, which are now geared toward present-day safety applications. We're focusing on monitoring unverbalized misalignment and root-causing unwanted behaviors, alongside basic science of model co
 - [Workspace](https://transformer-circuits.pub/2026/workspace/index.html)
 
-## claude.com (4058 pages en anglais)
+## claude.com (4078 pages en anglais)
 
 - [claude.com](https://claude.com/)
 - [Changelog](https://claude.com/changelog)
@@ -523,13 +523,13 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 
 ## modelcontextprotocol.io (367 pages en anglais)
 
+- [Build server](https://modelcontextprotocol.io/docs/2026-07-28/develop/build-server)
+- [Build server](https://modelcontextprotocol.io/docs/draft/develop/build-server)
 - [Group Charter Template - Model Context Protocol](https://modelcontextprotocol.io/community/charter-template) — How to submit a charter for an MCP working group or interest group, with a link to the template.
 - [Roadmap - Model Context Protocol](https://modelcontextprotocol.io/development/roadmap) — The Model Context Protocol roadmap, covering the priority areas Core Maintainers and Working Groups are driving for the next specification release and how they shape SEP review.
-- [Build server](https://modelcontextprotocol.io/docs/2026-07-28/develop/build-server)
 - [Debugging - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/tools/debugging) — A comprehensive guide to debugging Model Context Protocol (MCP) integrations
 - [Authorization - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/authorization) — How the MCP Inspector performs OAuth, re-authorizes mid-session, and shares tokens between its clients
 - [Recipes - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/recipes) — Practical guides for transports, importing configs, reviewing MCP Apps, Docker, network hosting, and persistent connections with mcpdo
-- [Build server](https://modelcontextprotocol.io/docs/draft/develop/build-server)
 - [Debugging - Model Context Protocol](https://modelcontextprotocol.io/docs/draft/tools/debugging) — A comprehensive guide to debugging Model Context Protocol (MCP) integrations
 - [Authorization - Model Context Protocol](https://modelcontextprotocol.io/docs/draft/tools/inspector/authorization) — How the MCP Inspector performs OAuth, re-authorizes mid-session, and shares tokens between its clients
 - [Recipes - Model Context Protocol](https://modelcontextprotocol.io/docs/draft/tools/inspector/recipes) — Practical guides for transports, importing configs, reviewing MCP Apps, Docker, network hosting, and persistent connections with mcpdo
@@ -538,6 +538,7 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [Enterprise-Managed Authorization - Model Context Protocol](https://modelcontextprotocol.io/extensions/auth/enterprise-managed-authorization) — Centralized access control for MCP in enterprise environments via identity providers
 - [OAuth Client Credentials - Model Context Protocol](https://modelcontextprotocol.io/extensions/auth/oauth-client-credentials) — Machine-to-machine authentication for MCP using the OAuth 2.0 client credentials flow
 - [Extension Support Matrix - Model Context Protocol](https://modelcontextprotocol.io/extensions/client-matrix) — Which MCP clients implement which official extensions
+- [AI Contribution Policy - Model Context Protocol](https://modelcontextprotocol.io/community/ai-policy) — How AI assistance must be disclosed in contributions to the MCP project, and which uses of AI are not allowed.
 - [Contributing to MCP - Model Context Protocol](https://modelcontextprotocol.io/community/contributing) — How to contribute to the Model Context Protocol specification, docs and SDKs.
 - [Project Policies - Model Context Protocol](https://modelcontextprotocol.io/community/policies) — The standing policies that apply to everyone who takes part in the MCP project, and where each one is defined.
 - [Governance Working Group Charter - Model Context Protocol](https://modelcontextprotocol.io/community/working-groups/governance) — Charter for the MCP Governance Working Group.
@@ -562,7 +563,6 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [Schema](https://modelcontextprotocol.io/specification/draft/schema)
 - [Resources - Model Context Protocol](https://modelcontextprotocol.io/specification/draft/server/resources)
 - [Tools - Model Context Protocol](https://modelcontextprotocol.io/specification/draft/server/tools)
-- [AI Contribution Policy - Model Context Protocol](https://modelcontextprotocol.io/community/ai-policy) — How AI assistance must be disclosed in contributions to the MCP project, and which uses of AI are not allowed.
 - [Tool Annotations Charter - Model Context Protocol](https://modelcontextprotocol.io/community/interest-groups/tool-annotations) — Charter for the MCP Tool Annotations Interest Group.
 - [SDKs - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/sdk) — Official SDKs for building with Model Context Protocol
 - [MCP Inspector - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector) — Interactive developer tooling for testing and debugging MCP servers, in the browser, on the command line, and in the terminal

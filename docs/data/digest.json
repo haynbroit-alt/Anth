@@ -1,5 +1,5 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "changements": [
   {
    "org": "Allen AI (AI2)",
@@ -284,6 +284,16 @@
    ]
   },
   {
+   "org": "Microsoft IA",
+   "thème": "agents",
+   "type": "CONFIRMÉ",
+   "canaux": [
+    "articles",
+    "github",
+    "modèles_hf"
+   ]
+  },
+  {
    "org": "Amazon IA",
    "thème": "agents",
    "type": "CONFIRMÉ",
@@ -336,21 +346,12 @@
     "site",
     "github"
    ]
-  },
-  {
-   "org": "LangChain",
-   "thème": "évaluation",
-   "type": "CONFIRMÉ",
-   "canaux": [
-    "site",
-    "emploi"
-   ]
   }
  ],
  "fiabilité": {
   "précision_thèmes": 0.675,
   "test_passé": {
-   "signal": 0.25,
+   "signal": 0.2,
    "témoin": 0.28,
    "n": 40
   }
