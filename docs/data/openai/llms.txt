@@ -1,6 +1,6 @@
 # Atlas OpenAI — index machine-lisible de tout ce qui existe publiquement chez OpenAI
 
-> Généré le 2026-12-27 — 3767 URL (dont 3744 en anglais) sur 18 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-28 — 3769 URL (dont 3746 en anglais) sur 18 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -8,15 +8,15 @@
 
 ## openai.com (2543 pages en anglais)
 
-- [awork plugin for ChatGPT](https://openai.com/business/plugins/awork) — Agency project management
+- [Project primrose](https://openai.com/compute-campus/project-primrose)
 - [Surprising agent behavior in eim1](https://openai.com/index/surprising-agent-behavior-in-eim1)
-- [Terms & policies](https://openai.com/policies) — Terms & policies at OpenAI
 - [OpenAI Bug Bounty programs](https://openai.com/bug-bounty) — OpenAI’s bug bounty programs invite independent researchers to help us discover security vulnerabilities and safety risks we may have missed.
+- [awork plugin for ChatGPT](https://openai.com/business/plugins/awork) — Agency project management
+- [Terms & policies](https://openai.com/policies) — Terms & policies at OpenAI
 - [Adobe Workfront plugin for ChatGPT](https://openai.com/business/plugins/adobe-workfront) — Manage work in Workfront
 - [Brex plugin for ChatGPT](https://openai.com/business/plugins/brex) — Automate expense workflows
 - [Front plugin for ChatGPT](https://openai.com/business/plugins/front) — Triage and reply to customers
 - [RingCentral Chat plugin for ChatGPT](https://openai.com/business/plugins/ringcentral-chat) — Team chat, tasks, and files
-- [Project primrose](https://openai.com/compute-campus/project-primrose)
 - [Animating worlds](https://openai.com/index/animating-worlds)
 - [An update on OpenAI’s approach to safety cases](https://openai.com/index/openai-safety-cases-update) — OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.
 - [base.com plugin for ChatGPT](https://openai.com/business/plugins/base-com) — Integration with base.com
@@ -138,7 +138,7 @@
 - [OpenAI Platform](https://platform.openai.com/login)
 - [OpenAI Platform](https://platform.openai.com/tokenizer)
 
-## cookbook.openai.com (588 pages en anglais)
+## cookbook.openai.com (590 pages en anglais)
 
 - [Cookbook](https://cookbook.openai.com/) — Cookbooks to help you build with OpenAI models.
 - [Ads](https://cookbook.openai.com/ads)

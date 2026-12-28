@@ -1,12 +1,13 @@
 # Atlas Google IA — index machine-lisible de tout ce qui existe publiquement chez Google IA
 
-> Généré le 2026-12-27 — 22855 URL (dont 22855 en anglais) sur 16 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-28 — 22858 URL (dont 22858 en anglais) sur 16 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## deepmind.google (775 pages en anglais)
+## deepmind.google (776 pages en anglais)
 
+- [Dedicated cryptanalysis safeguards for Gemini — Google DeepMind](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini)
 - [Real-time security oversight for autonomous AI agents — Google DeepMind](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents)
 - [Gemini — Google DeepMind](https://deepmind.google/models/gemini)
 - [Gemini Helium - Model Card — Google DeepMind](https://deepmind.google/models/model-cards/gemini-helium)
@@ -66,7 +67,6 @@
 - [PARDIG & SatWeave: Foundational Datasets for Earth Science — Google DeepMind](https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models)
 - [Gemini 4 Carbon - Model Card — Google DeepMind](https://deepmind.google/models/model-cards/gemini-4-carbon)
 - [Gemini Robotics 2.5: Accelerating Physical Intelligence — Google DeepMind](https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence)
-- [Gemini Robotics — Google DeepMind](https://deepmind.google/models/gemini-robotics)
 
 ## ai.google (22 pages en anglais)
 
@@ -93,7 +93,7 @@
 - [Prompts](https://ai.google/prompts)
 - [Our AI journey and milestones — Google AI](https://ai.google/our-ai-journey)
 
-## research.google (20979 pages en anglais)
+## research.google (20981 pages en anglais)
 
 - [Transforming raw NMR spectra into precise molecular structures](https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures)
 - [Embedding-free topic discovery in Google Shopping](https://research.google/blog/embedding-free-topic-discovery-in-google-shopping)
@@ -161,8 +161,8 @@
 - [Fine-tune EmbeddingGemma 2 - Gemma Docs](https://ai.google.dev/gemma/docs/embeddinggemma/fine-tuning-embeddinggemma-with-sentence-transformers) — Adapt EmbeddingGemma 2 to specialized domain terminology using contrastive triplet fine-tuning with Sentence Transformers.
 - [Generate embeddings with EmbeddingGemma 2 - Gemma Docs](https://ai.google.dev/gemma/docs/embeddinggemma/inference-embeddinggemma-with-sentence-transformers) — Generate text embeddings, compute semantic similarity, apply task prompts, and build RAG and zero-shot classifiers with Em...
 - [Google AI Studio](https://ai.google.dev/gemini-api/docs/eap/omni/omni) — The fastest path from prompt to production with Gemini
-- [Google AI Studio](https://ai.google.dev/gemini-api/docs/models/lyria-3.5-clip-preview) — The fastest path from prompt to production with Gemini
 - [Google AI Studio](https://ai.google.dev/gemini-api/docs/models/lyria-3.5-pro-preview) — The fastest path from prompt to production with Gemini
+- [Google AI Studio](https://ai.google.dev/gemini-api/docs/models/lyria-3.5-clip-preview) — The fastest path from prompt to production with Gemini
 - [Google AI Studio](https://ai.google.dev/gemini-api/docs/interactions/quickstart) — The fastest path from prompt to production with Gemini
 - [Android](https://ai.google.dev/edge/mediapipe/solutions/genai/rag/android)
 - [Deprecation](https://ai.google.dev/palm_docs/deprecation)
