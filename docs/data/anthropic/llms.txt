@@ -1,6 +1,6 @@
 # Atlas Anthropic — index machine-lisible de tout ce qui existe publiquement chez Anthropic
 
-> Généré le 2026-12-28 — 29852 URL (dont 8251 en anglais) sur 21 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-29 — 29911 URL (dont 8316 en anglais) sur 21 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -332,7 +332,7 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [Interpretability team priorities update](https://transformer-circuits.pub/2026/priorities-update/index.html) — We describe our team's current research directions, which are now geared toward present-day safety applications. We're focusing on monitoring unverbalized misalignment and root-causing unwanted behaviors, alongside basic science of model co
 - [Workspace](https://transformer-circuits.pub/2026/workspace/index.html)
 
-## claude.com (4100 pages en anglais)
+## claude.com (4165 pages en anglais)
 
 - [claude.com](https://claude.com/)
 - [Changelog](https://claude.com/changelog)
@@ -397,66 +397,66 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 
 ## code.claude.com (236 pages en anglais)
 
-- [Work with sessions](https://code.claude.com/docs/en/agent-sdk/sessions) — How sessions persist agent conversation history, and when to use continue, resume, and fork to return to a prior run.
-- [Typescript](https://code.claude.com/docs/en/agent-sdk/typescript)
-- [Agent teams](https://code.claude.com/docs/en/agent-teams)
-- [Checkpointing](https://code.claude.com/docs/en/checkpointing) — Track, rewind, and summarize Claude's edits and conversation to manage session state.
-- [Claude directory](https://code.claude.com/docs/en/claude-directory)
-- [Cli reference](https://code.claude.com/docs/en/cli-reference)
-- [Commands](https://code.claude.com/docs/en/commands)
-- [Speed up responses with fast mode](https://code.claude.com/docs/en/fast-mode) — Get faster Opus and Fable responses in Claude Code by toggling fast mode with /fast.
-- [Interactive mode](https://code.claude.com/docs/en/interactive-mode)
-- [Mcp](https://code.claude.com/docs/en/mcp)
-- [Cli reference](https://code.claude.com/docs/en/plugins/cli-reference)
-- [Plugin security and trust](https://code.claude.com/docs/en/plugins/security) — Decide whether to trust a plugin before you install it, from what a plugin can do on your machine to how to review one and remove it.
-- [Remote control](https://code.claude.com/docs/en/remote-control)
-- [Sessions](https://code.claude.com/docs/en/sessions)
-- [Sub agents](https://code.claude.com/docs/en/sub-agents)
-- [Troubleshoot install](https://code.claude.com/docs/en/troubleshoot-install)
-- [Set up Claude Code for your organization](https://code.claude.com/docs/en/admin-setup) — A decision map for administrators deploying Claude Code, covering API providers, managed settings, policy enforcement, usage monitoring, and data handling.
-- [Configure your agent](https://code.claude.com/docs/en/agent-sdk/configuration) — Configure Agent SDK sessions: compose the options object, set the model, environment, and limits, and find each feature option's page.
-- [Hooks](https://code.claude.com/docs/en/agent-sdk/hooks)
-- [Permissions](https://code.claude.com/docs/en/agent-sdk/permissions)
 - [Python](https://code.claude.com/docs/en/agent-sdk/python)
 - [User input](https://code.claude.com/docs/en/agent-sdk/user-input)
-- [Claude projects](https://code.claude.com/docs/en/claude-projects)
-- [Cloud environments](https://code.claude.com/docs/en/cloud-environments)
-- [Desktop](https://code.claude.com/docs/en/desktop)
-- [Hooks](https://code.claude.com/docs/en/hooks)
-- [Hooks guide](https://code.claude.com/docs/en/hooks-guide)
-- [Managed settings](https://code.claude.com/docs/en/managed-settings)
-- [Monitoring usage](https://code.claude.com/docs/en/monitoring-usage)
-- [Permission modes](https://code.claude.com/docs/en/permission-modes)
-- [Create](https://code.claude.com/docs/en/plugins/mods/create)
-- [Org](https://code.claude.com/docs/en/plugins/org)
-- [Publish and distribute a plugin](https://code.claude.com/docs/en/plugins/publish) — Publish a Claude Code plugin through your own marketplace or Anthropic's directory, with a pre-release checklist and how users get updates.
-- [Routines](https://code.claude.com/docs/en/routines)
-- [Tools reference](https://code.claude.com/docs/en/tools-reference)
-- [Managed mcp](https://code.claude.com/docs/en/managed-mcp)
-- [Permissions](https://code.claude.com/docs/en/permissions)
-- [Loading](https://code.claude.com/docs/en/plugins/loading)
-- [Server managed settings](https://code.claude.com/docs/en/server-managed-settings)
-- [Worktrees](https://code.claude.com/docs/en/worktrees)
-- [Changelog](https://code.claude.com/docs/en/changelog)
-- [Test iOS apps in the simulator](https://code.claude.com/docs/en/desktop-ios-simulator) — Claude Code Desktop opens your app in the iOS Simulator pane when Claude builds, runs, or checks it.
-- [Agent loop](https://code.claude.com/docs/en/agent-sdk/agent-loop)
-- [Cost tracking](https://code.claude.com/docs/en/agent-sdk/cost-tracking)
-- [Hosting](https://code.claude.com/docs/en/agent-sdk/hosting)
-- [Claude Approvals](https://code.claude.com/docs/en/approvals) — Set how many people a path in your GitHub repository needs, and where Claude may approve, with a policy file and a pull request check
+- [Agent view](https://code.claude.com/docs/en/agent-view)
+- [Amazon bedrock](https://code.claude.com/docs/en/amazon-bedrock)
+- [Claude Approvals classifiers](https://code.claude.com/docs/en/approvals-classifiers) — Let a Claude Approvals rule depend on Code Review's answer or on a question you define. Add a classifier, read its answer, and limit what a run costs.
+- [Approvals policy](https://code.claude.com/docs/en/approvals-policy)
 - [Auto mode config](https://code.claude.com/docs/en/auto-mode-config)
-- [Claude apps gateway](https://code.claude.com/docs/en/claude-apps-gateway)
-- [Claude apps gateway on aws](https://code.claude.com/docs/en/claude-apps-gateway-on-aws)
+- [Push events into a running session with channels](https://code.claude.com/docs/en/channels) — Use channels to push messages, alerts, and webhooks into your Claude Code session from an MCP server. Forward CI results, chat messages, and monitoring events so Claude can react while you're away.
+- [Claude code on the web](https://code.claude.com/docs/en/claude-code-on-the-web)
+- [Claude directory](https://code.claude.com/docs/en/claude-directory)
+- [Claude security](https://code.claude.com/docs/en/claude-security)
+- [Cloud environments](https://code.claude.com/docs/en/cloud-environments)
+- [Interactive mode](https://code.claude.com/docs/en/interactive-mode)
+- [Large codebases](https://code.claude.com/docs/en/large-codebases)
+- [Llm gateway connect](https://code.claude.com/docs/en/llm-gateway-connect)
+- [Llm gateway protocol](https://code.claude.com/docs/en/llm-gateway-protocol)
+- [Mcp](https://code.claude.com/docs/en/mcp)
+- [Monitoring usage](https://code.claude.com/docs/en/monitoring-usage)
+- [Network config](https://code.claude.com/docs/en/network-config)
+- [Permissions](https://code.claude.com/docs/en/permissions)
+- [Code intelligence plugins](https://code.claude.com/docs/en/plugins/code-intelligence) — Install a language server plugin so Claude sees type errors after edits and navigates code by symbol, and answer the LSP plugin recommendation dialog.
+- [Manifest reference](https://code.claude.com/docs/en/plugins/manifest-reference)
+- [Set up Bash sandboxing](https://code.claude.com/docs/en/sandbox-setup) — Choose a sandbox mode, turn on Bash sandboxing, check that it works, and change which folders, hosts, and credentials sandboxed commands can reach.
+- [Catch security issues as Claude writes code](https://code.claude.com/docs/en/security-guidance) — Install the security-guidance plugin to have Claude review its own code changes for vulnerabilities and fix them in the same session.
+- [Sessions](https://code.claude.com/docs/en/sessions)
+- [Settings reference](https://code.claude.com/docs/en/settings-reference)
+- [Statusline](https://code.claude.com/docs/en/statusline)
+- [Voice dictation](https://code.claude.com/docs/en/voice-dictation) — Speak your prompts in the Claude Code CLI with hold-to-record or tap-to-record voice dictation.
+- [Use Claude Code in VS Code](https://code.claude.com/docs/en/vs-code) — Install the Claude Code extension for VS Code or Cursor, sign in, and have your first conversation with Claude in a chat panel beside your files.
+- [Vs code guide](https://code.claude.com/docs/en/vs-code-guide)
+- [Agent loop](https://code.claude.com/docs/en/agent-sdk/agent-loop)
+- [Configure your agent](https://code.claude.com/docs/en/agent-sdk/configuration) — Configure Agent SDK sessions: compose the options object, set the model, environment, and limits, and find each feature option's page.
+- [Modifying system prompts](https://code.claude.com/docs/en/agent-sdk/modifying-system-prompts)
+- [Agent SDK overview](https://code.claude.com/docs/en/agent-sdk/overview) — Build production AI agents with Claude Code as a library
+- [Work with sessions](https://code.claude.com/docs/en/agent-sdk/sessions) — How sessions persist agent conversation history, and when to use continue, resume, and fork to return to a prior run.
+- [Subagents](https://code.claude.com/docs/en/agent-sdk/subagents)
+- [Typescript](https://code.claude.com/docs/en/agent-sdk/typescript)
+- [TypeScript SDK V2 session API (removed)](https://code.claude.com/docs/en/agent-sdk/typescript-v2-preview) — Reference for the removed V2 TypeScript Agent SDK session API, with session-based send/stream patterns for multi-turn conversations.
+- [Agent teams](https://code.claude.com/docs/en/agent-teams)
+- [Set up Claude Approvals](https://code.claude.com/docs/en/approvals-setup) — Turn on Claude Approvals in a GitHub repository: start in observe mode, enforce the policy, require the check, limit what it spends, and turn it off
+- [Artifacts](https://code.claude.com/docs/en/artifacts)
+- [Authentication](https://code.claude.com/docs/en/authentication)
+- [Best practices](https://code.claude.com/docs/en/best-practices)
+- [Channels reference](https://code.claude.com/docs/en/channels-reference)
+- [Checkpointing](https://code.claude.com/docs/en/checkpointing) — Track, rewind, and summarize Claude's edits and conversation to manage session state.
+- [Use Claude Code with Chrome](https://code.claude.com/docs/en/chrome) — Connect Claude Code to your Chrome browser to test web apps, debug with console logs, automate form filling, and extract data from web pages.
+- [Claude apps gateway deploy](https://code.claude.com/docs/en/claude-apps-gateway-deploy)
 - [Deploy Claude apps gateway on Google Cloud](https://code.claude.com/docs/en/claude-apps-gateway-on-gcp) — A worked example of running Claude apps gateway on Google Cloud: Cloud Run or GKE, Cloud SQL for PostgreSQL, Secret Manager, and service-account auth to Google Cloud's Agent Platform.
+- [Claude projects](https://code.claude.com/docs/en/claude-projects)
 - [Claude Ship](https://code.claude.com/docs/en/claude-ship) — Meet the Claude Ship agents for GitHub pull requests: Code Review, PR Steward, and Claude Approvals
-- [Code Review](https://code.claude.com/docs/en/code-review) — Catch bugs in GitHub pull requests with Code Review: Claude reviews each change, verifies its findings, and comments inline. For Team and Enterprise plans
+- [Cli reference](https://code.claude.com/docs/en/cli-reference)
+- [Code mode](https://code.claude.com/docs/en/code-mode)
+- [Code Review costs and usage](https://code.claude.com/docs/en/code-review-costs) — Estimate and cap what your organization spends on Claude Code Review: how reviews are billed through usage credits, what drives cost, and where to track usage.
+- [Review locally with /code-review](https://code.claude.com/docs/en/code-review-local) — Run /code-review in a Claude Code session to find bugs in your branch's changes, point the review at a pull request or path, and have Claude apply the fixes.
+- [Troubleshoot Code Review](https://code.claude.com/docs/en/code-review-troubleshooting) — Fix a Code Review that didn't start, failed, or was skipped for budget, find missing findings, and resolve setup and REVIEW.md problems.
+- [Commands](https://code.claude.com/docs/en/commands)
 - [Explore the context window](https://code.claude.com/docs/en/context-window) — An interactive simulation of how Claude Code's context window fills during a session. See what loads automatically, what each file read costs, and when rules and hooks fire.
-- [Data usage](https://code.claude.com/docs/en/data-usage) — Learn about Anthropic's data usage policies for Claude
-- [Development containers](https://code.claude.com/docs/en/devcontainer) — Run Claude Code inside a dev container for consistent, isolated environments across your team.
-- [Features overview](https://code.claude.com/docs/en/features-overview)
-- [Run Claude Code through a gateway](https://code.claude.com/docs/en/gateways) — Route Claude Code through a self-hosted gateway for centralized credentials, usage tracking, and cost controls. Covers the architecture, Anthropic's Claude apps gateway, and using other gateway products.
-- [Github actions](https://code.claude.com/docs/en/github-actions)
-- [Headless](https://code.claude.com/docs/en/headless)
-- [How Claude Code works](https://code.claude.com/docs/en/how-claude-code-works) — Understand the agentic loop, built-in tools, and how Claude Code interacts with your project.
+- [Debug your configuration](https://code.claude.com/docs/en/debug-your-config) — Diagnose why CLAUDE.md, settings, hooks, MCP servers, or skills aren't taking effect. Use /context, /doctor, /hooks, and /mcp to see what actually loaded.
+- [Env vars](https://code.claude.com/docs/en/env-vars)
+- [Errors](https://code.claude.com/docs/en/errors)
 
 ## platform.claude.com (1386 pages en anglais)
 
@@ -523,6 +523,8 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 
 ## modelcontextprotocol.io (367 pages en anglais)
 
+- [Build server](https://modelcontextprotocol.io/docs/2026-07-28/develop/build-server)
+- [Build server](https://modelcontextprotocol.io/docs/draft/develop/build-server)
 - [Build client](https://modelcontextprotocol.io/docs/2026-07-28/develop/build-client)
 - [Authorization](https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/authorization)
 - [Build client](https://modelcontextprotocol.io/docs/draft/develop/build-client)
@@ -537,8 +539,6 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [Elicitation - Model Context Protocol](https://modelcontextprotocol.io/specification/draft/client/elicitation)
 - [Deprecated Features - Model Context Protocol](https://modelcontextprotocol.io/specification/draft/deprecated)
 - [Tools - Model Context Protocol](https://modelcontextprotocol.io/specification/draft/server/tools)
-- [Build server](https://modelcontextprotocol.io/docs/2026-07-28/develop/build-server)
-- [Build server](https://modelcontextprotocol.io/docs/draft/develop/build-server)
 - [Group Charter Template - Model Context Protocol](https://modelcontextprotocol.io/community/charter-template) — How to submit a charter for an MCP working group or interest group, with a link to the template.
 - [Roadmap - Model Context Protocol](https://modelcontextprotocol.io/development/roadmap) — The Model Context Protocol roadmap, covering the priority areas Core Maintainers and Working Groups are driving for the next specification release and how they shape SEP review.
 - [Debugging - Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/tools/debugging) — A comprehensive guide to debugging Model Context Protocol (MCP) integrations

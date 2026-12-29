@@ -1,6 +1,6 @@
 # Atlas Perplexity — index machine-lisible de tout ce qui existe publiquement chez Perplexity
 
-> Généré le 2026-12-28 — 32478 URL (dont 2136 en anglais) sur 13 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-29 — 32478 URL (dont 2136 en anglais) sur 13 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -70,9 +70,18 @@
 
 ## docs.perplexity.ai (228 pages en anglais)
 
-- [Models](https://docs.perplexity.ai/docs/orchestrator/models)
-- [Changelog](https://docs.perplexity.ai/docs/resources/changelog)
+- [Answer questions - Perplexity](https://docs.perplexity.ai/api-reference/decisions-post) — Evaluate one or more named questions against the content in state. Mix noul, choice, score, and locate questions in one request; the response returns one answer per question under the same name, plus the model name and token usage. Set mode
 - [Models](https://docs.perplexity.ai/docs/agent-api/models)
+- [Multi-Agent Runs - Perplexity](https://docs.perplexity.ai/docs/agent-api/multi-agent) — Let an agent delegate to parallel child agents: enable multi_agent, define child agents, follow each child, and read the rolled-up cost.
+- [Browser - Perplexity](https://docs.perplexity.ai/docs/agent-api/tools/browser) — Let the model operate a web browser to open pages, read them, click, type, and download files.
+- [README](https://docs.perplexity.ai/docs/cookbook/examples/decisions-api-web-grounding/README)
+- [Decider for Mac - Perplexity](https://docs.perplexity.ai/docs/decisions/decider-for-mac) — Run pplx-decider-flash-v1.2 on your Mac from the menu bar and call the Decisions API at 127.0.0.1 with no API key.
+- [Decisions - Perplexity](https://docs.perplexity.ai/docs/decisions/decisions) — Decision models that answer questions about text and images with probabilities, and rerank search results.
+- [Pricing](https://docs.perplexity.ai/docs/getting-started/pricing)
+- [Models](https://docs.perplexity.ai/docs/orchestrator/models)
+- [Reasoning & Caching - Perplexity](https://docs.perplexity.ai/docs/orchestrator/reasoning-and-caching) — Set reasoning effort, carry reasoning across turns, cache prompts, and read reasoning and cached tokens in each Orchestrator API request format.
+- [Changelog](https://docs.perplexity.ai/docs/resources/changelog)
+- [Frequently Asked Questions - Perplexity](https://docs.perplexity.ai/docs/resources/faq) — Answers to common questions about the Perplexity API, covering models, output and capabilities, search behavior, billing and limits, errors, data privacy, and support.
 - [API Reference - Perplexity](https://docs.perplexity.ai/api-reference) — Every endpoint in the API reference with its HTTP method, full URL, and purpose: Orchestrator, Agent, Search, Monitor, Context, Embeddings, Decisions, authentication, analytics, and audit.
 - [Create Message - Perplexity](https://docs.perplexity.ai/api-reference/gateway-messages-post) — Send a conversation to any Orchestrator API model using the Anthropic Messages schema. Set stream: true to receive server-sent events. Authenticate with your Perplexity API key in Authorization: Bearer or in the Anthropic SDK's default x-ap
 - [List Models - Perplexity](https://docs.perplexity.ai/api-reference/gateway-models-get) — List the models available through the Orchestrator API, sorted by id. Each model includes its base token prices in pricing (USD per 1M tokens).
@@ -81,11 +90,9 @@
 - [Rate Limits & Usage Tiers - Perplexity](https://docs.perplexity.ai/docs/admin/rate-limits-usage-tiers) — Compare API request and token limits by usage tier.
 - [Batch API - Perplexity](https://docs.perplexity.ai/docs/agent-api/batch) — Run large sets of Agent API requests asynchronously from a JSONL file, then download the results.
 - [Working with Files - Perplexity](https://docs.perplexity.ai/docs/agent-api/working-with-files) — Send documents to the Agent API, continue a conversation about them, and download files produced by the agent.
-- [Pricing](https://docs.perplexity.ai/docs/getting-started/pricing)
 - [Orchestrator API FAQ - Perplexity](https://docs.perplexity.ai/docs/orchestrator/faq) — Answers to common questions about Orchestrator API keys, model access, reasoning output, and request errors.
 - [Perplexity Orchestrator API - Perplexity](https://docs.perplexity.ai/docs/orchestrator/quickstart) — Call Anthropic, OpenAI, Google, xAI, Amazon, Perplexity, and open-weight models through one Perplexity API key, in the OpenAI or Anthropic request format. Google Gemini models also accept the Google Gemini request format.
 - [Video Generation - Perplexity](https://docs.perplexity.ai/docs/orchestrator/video-generation) — Generate videos from a text prompt or a starting image with Seedance through the Orchestrator API, as a single JSON response or a stream.
-- [Frequently Asked Questions - Perplexity](https://docs.perplexity.ai/docs/resources/faq) — Answers to common questions about the Perplexity API, covering models, output and capabilities, search behavior, billing and limits, errors, data privacy, and support.
 - [Create Browser Live View Link - Perplexity](https://docs.perplexity.ai/api-reference/agent-browser-live-view-post) — Returns a link to a viewer page. The viewer page shows the browser of response {id} while the request runs. Send your API key and no body. Each call returns a new link. The viewer page needs no API key, so a person who has the link can watc
 - [Retrieve Agent Response - Perplexity](https://docs.perplexity.ai/api-reference/agent-get) — Retrieve a response created earlier. Returns a JSON snapshot of the response. Only responses created with store omitted or true can be retrieved; store: false responses return a 404. With stream=true and a valid starting_after, the API retu
 - [Create Chat Completion - Perplexity](https://docs.perplexity.ai/api-reference/gateway-chat-completions-post) — Send a conversation to any Orchestrator API model using the OpenAI Chat Completions schema. Set stream: true to receive server-sent events; add stream_options: {"include_usage": true} to get token usage in the final chunk.
@@ -96,12 +103,10 @@
 - [README](https://docs.perplexity.ai/docs/cookbook/examples/decisions-api-security-alert-triage/README)
 - [Agent - Perplexity](https://docs.perplexity.ai/docs/monitors/agent-monitoring) — Run an Agent API task on a schedule and read new, relevant updates through the API.
 - [Image Generation - Perplexity](https://docs.perplexity.ai/docs/orchestrator/image-generation) — Generate images with GPT Image, Seedream, and Nano Banana models through the Orchestrator API in the OpenAI Images API format.
-- [Reasoning & Caching - Perplexity](https://docs.perplexity.ai/docs/orchestrator/reasoning-and-caching) — Set reasoning effort, carry reasoning across turns, cache prompts, and read reasoning and cached tokens in each Orchestrator API request format.
 - [People Search - Perplexity](https://docs.perplexity.ai/docs/search/filters/people-search) — Set search_type to people on the Search API to search an index of professional profiles by name, role, company, and location.
 - [Background Mode - Perplexity](https://docs.perplexity.ai/docs/agent-api/background-mode) — Run long agentic tasks asynchronously — submit with background, poll by response id, stream, reconnect, and cancel.
 - [Conversation state - Perplexity](https://docs.perplexity.ai/docs/agent-api/conversation-state) — Continue an Agent API conversation across turns, either by replaying input yourself or by pointing at a completed prior response.
 - [Image Attachments - Perplexity](https://docs.perplexity.ai/docs/agent-api/image-attachments) — Learn how to upload and analyze images using base64 encoding or HTTPS URLs
-- [Multi-Agent Runs - Perplexity](https://docs.perplexity.ai/docs/agent-api/multi-agent) — Let an agent delegate to parallel child agents: enable multi_agent, define child agents, follow each child, and read the rolled-up cost.
 - [Output control](https://docs.perplexity.ai/docs/agent-api/output-control)
 - [Prompt guide](https://docs.perplexity.ai/docs/agent-api/prompt-guide)
 - [Skills - Perplexity](https://docs.perplexity.ai/docs/agent-api/skills) — Give the agent on-demand domain expertise with built-in, inline, and custom skills.
@@ -115,7 +120,6 @@
 - [Model Fallback - Perplexity](https://docs.perplexity.ai/docs/agent-api/model-fallback) — Specify multiple models in a fallback chain for higher availability and automatic failover.
 - [Openai compatibility](https://docs.perplexity.ai/docs/agent-api/openai-compatibility)
 - [Agent API - Perplexity](https://docs.perplexity.ai/docs/agent-api/quickstart) — The Agent API is a multi-provider, interoperable API specification for building LLM applications. Access models from multiple providers with integrated real-time web search, tool configuration, reasoning control, and token budgets—all throu
-- [Browser - Perplexity](https://docs.perplexity.ai/docs/agent-api/tools/browser) — Let the model operate a web browser to open pages, read them, click, type, and download files.
 - [Code Mode - Perplexity](https://docs.perplexity.ai/docs/agent-api/tools/code-mode) — Let the model write JavaScript programs that call your Agent API tools.
 - [Connectors - Perplexity](https://docs.perplexity.ai/docs/agent-api/tools/connectors) — Connect services or bring your own MCP server to your Project, then use them by connector ID in Agent API requests.
 - [Fetch URL Content - Perplexity](https://docs.perplexity.ai/docs/agent-api/tools/fetch-url-content) — Fetch and extract content from specific URLs in the Agent API.
@@ -126,10 +130,6 @@
 - [Web Search - Perplexity](https://docs.perplexity.ai/docs/agent-api/tools/web-search) — Search the web from the Agent API with filters, search configurations, pricing, parameters, and response fields.
 - [Formats and freshness](https://docs.perplexity.ai/docs/context/formats-and-freshness)
 - [Cookbook - Perplexity](https://docs.perplexity.ai/docs/cookbook) — Guides, runnable examples, and community projects for building with the Perplexity Agent, Search, and Embeddings APIs. Search or filter by product and category.
-- [README](https://docs.perplexity.ai/docs/cookbook/examples/agent-api-issue-triage-team/README)
-- [GitHub investigation agent using managed connectors - Perplexity](https://docs.perplexity.ai/docs/cookbook/examples/triage-bug-report-connectors/README) — Use managed Slack and GitHub connectors to investigate a linked bug report and reply in its Slack thread.
-- [Time Machine - Perplexity](https://docs.perplexity.ai/docs/search/time-machine) — Search the web as of a past time with snapshot_as_of on the Search API, then read the same pages at that time with the Context API.
-- [Image Search - Perplexity](https://docs.perplexity.ai/docs/agent-api/tools/image-search) — Search for web images from the Agent API with result limits, domain and format filters, typed results, streaming events, and per-invocation pricing.
 
 ## research.perplexity.ai (9 pages en anglais)
 

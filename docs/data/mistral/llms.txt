@@ -1,12 +1,13 @@
 # Atlas Mistral AI — index machine-lisible de tout ce qui existe publiquement chez Mistral AI
 
-> Généré le 2026-12-28 — 2722 URL (dont 1246 en anglais) sur 11 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-29 — 2733 URL (dont 1256 en anglais) sur 11 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
 ## mistral.ai (197 pages en anglais)
 
+- [Vibe](https://mistral.ai/products/vibe)
 - [News](https://mistral.ai/news)
 - [Mistral Discovery: Open Science Research Team | Mistral](https://mistral.ai/news/mistral-discovery) — Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.
 - [Brand](https://mistral.ai/brand)
@@ -43,7 +44,6 @@
 - [Speech intelligence for enterprises | Mistral](https://mistral.ai/solutions/speech) — Frontier transcription, voice synthesis, and voice agents for natural, expressive, nuanced interactions with voice AI.
 - [Mistral Studio | Enterprise AI Agent Platform and Console](https://mistral.ai/products/studio) — Build, deploy, and govern agentic AI systems with observability, an AI Registry, and enterprise privacy, security, and full ownership of your data.
 - [Timestral: Mistral's time-series foundation models | Mistral](https://mistral.ai/news/timestral) — State-of-the-art probabilistic forecasting in four sizes (5M–209M params), CPU-efficient, zero-shot ready.
-- [Vibe](https://mistral.ai/products/vibe)
 - [Mistral AI Fine-tuning Hackathon](https://mistral.ai/news/2024-ft-hackathon) — We are thrilled to announce the Mistral AI fine-tuning hackathon, a virtual experience taking place from June 5 - 30, 2024.
 - [Introducing Mistral AI Studio. | Mistral AI](https://mistral.ai/news/ai-studio) — The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
 - [Mistral AI - KI für Deutschland | Mistral AI](https://mistral.ai/news/ki-fur-deutschland) — The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
@@ -68,7 +68,7 @@
 - [Mistral 7B](https://mistral.ai/news/announcing-mistral-7b) — The best 7B model to date, Apache 2.0
 - [Mistral batch API](https://mistral.ai/news/batch-api) — Lower cost API for AI builders.
 
-## docs.mistral.ai (985 pages en anglais)
+## docs.mistral.ai (987 pages en anglais)
 
 - [docs.mistral.ai](https://docs.mistral.ai/)
 - [Admin overview | Mistral documentation](https://docs.mistral.ai/admin) — Understand how the Admin Panel organizes your Organization, Workspaces, and members, and where to manage access, usage, and policies.
@@ -184,17 +184,25 @@
 - [About our Models | Mistral Help Center](https://help.mistral.ai/en/collections/789601-about-our-models) — Discover general information about the AI models powering Vibe and Studio.
 - [Trust, Security, Compliance | Mistral Help Center](https://help.mistral.ai/en/collections/789666-trust-security-compliance) — Learn about our policies, stay informed and secure, and see how we manage your data.
 
-## chat.mistral.ai (5 pages en anglais)
+## chat.mistral.ai (7 pages en anglais)
 
 - [chat.mistral.ai](https://chat.mistral.ai/)
 - [Linux appimage](https://chat.mistral.ai/download/vibe-desktop/linux-appimage)
 - [Linux deb](https://chat.mistral.ai/download/vibe-desktop/linux-deb)
 - [Mac](https://chat.mistral.ai/download/vibe-desktop/mac)
 - [Windows](https://chat.mistral.ai/download/vibe-desktop/windows)
+- [Code](https://chat.mistral.ai/code)
+- [Work](https://chat.mistral.ai/work)
 
-## console.mistral.ai (1 pages en anglais)
+## console.mistral.ai (7 pages en anglais)
 
 - [Login - Mistral AI](https://console.mistral.ai/)
+- [Login - Mistral AI](https://console.mistral.ai/api-keys)
+- [Login - Mistral AI](https://console.mistral.ai/apps)
+- [Login - Mistral AI](https://console.mistral.ai/audio/speech-to-text)
+- [Login - Mistral AI](https://console.mistral.ai/document-ai/ocr-playground)
+- [Login - Mistral AI](https://console.mistral.ai/managed-agents)
+- [Login - Mistral AI](https://console.mistral.ai/workflows)
 
 ## discord.gg (1 pages en anglais)
 

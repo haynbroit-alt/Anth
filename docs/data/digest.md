@@ -1,4 +1,4 @@
-# Résumé du 2026-12-28
+# Résumé du 2026-12-29
 
 ## Ce qui a changé
 - **Allen AI (AI2)** : 337 nouvelles pages ; notables : allenai.org/dmca-policy, allenai.org/dmca-policy/2024-10-14, allenai.org/olmo/release-notes
