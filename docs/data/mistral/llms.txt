@@ -1,6 +1,6 @@
 # Atlas Mistral AI — index machine-lisible de tout ce qui existe publiquement chez Mistral AI
 
-> Généré le 2026-12-29 — 2733 URL (dont 1256 en anglais) sur 11 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-30 — 2735 URL (dont 1257 en anglais) sur 11 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -68,7 +68,7 @@
 - [Mistral 7B](https://mistral.ai/news/announcing-mistral-7b) — The best 7B model to date, Apache 2.0
 - [Mistral batch API](https://mistral.ai/news/batch-api) — Lower cost API for AI builders.
 
-## docs.mistral.ai (987 pages en anglais)
+## docs.mistral.ai (988 pages en anglais)
 
 - [docs.mistral.ai](https://docs.mistral.ai/)
 - [Admin overview | Mistral documentation](https://docs.mistral.ai/admin) — Understand how the Admin Panel organizes your Organization, Workspaces, and members, and where to manage access, usage, and policies.
@@ -133,6 +133,12 @@
 
 ## help.mistral.ai (50 pages en anglais)
 
+- [How can I delete my account? | Mistral Help Center](https://help.mistral.ai/en/articles/347619-how-can-i-delete-my-account)
+- [How do I export my data from Vibe? | Mistral Help Center](https://help.mistral.ai/en/articles/347623-how-do-i-export-my-data-from-vibe) — Export your personal data from Vibe as a single JSON file. The export includes your contact details, location, browser and operating system information, and activity history.
+
+Export your data
+- [How can I exercise my GDPR rights? | Mistral Help Center](https://help.mistral.ai/en/articles/347639-how-can-i-exercise-my-gdpr-rights)
+- [Who are your subprocessors, and how can I stay updated on changes? | Mistral Help Center](https://help.mistral.ai/en/articles/455208-who-are-your-subprocessors-and-how-can-i-stay-updated-on-changes)
 - [As an admin on Team plan or Enterprise, do I have company-wide controls? | Mistral Help Center](https://help.mistral.ai/en/articles/455796-as-an-admin-on-team-plan-or-enterprise-do-i-have-company-wide-controls)
 - [How do I contact support? | Mistral Help Center](https://help.mistral.ai/en/articles/347458-how-do-i-contact-support)
 - [How can I quickly test your AI models? | Mistral Help Center](https://help.mistral.ai/en/articles/347391-how-can-i-quickly-test-your-ai-models)
@@ -141,13 +147,10 @@
 - [Do you sell or share my data for marketing? | Mistral Help Center](https://help.mistral.ai/en/articles/347615-do-you-sell-or-share-my-data-for-marketing)
 - [Do you use cookies at Mistral and why? | Mistral Help Center](https://help.mistral.ai/en/articles/347616-do-you-use-cookies-at-mistral-and-why)
 - [Do you use my user data to train your Artificial Intelligence models? | Mistral Help Center](https://help.mistral.ai/en/articles/347617-do-you-use-my-user-data-to-train-your-artificial-intelligence-models)
-- [How can I delete my account? | Mistral Help Center](https://help.mistral.ai/en/articles/347619-how-can-i-delete-my-account)
 - [How can I manage my cookie settings? | Mistral Help Center](https://help.mistral.ai/en/articles/347621-how-can-i-manage-my-cookie-settings)
-- [How do I export my data from Vibe? | Mistral Help Center](https://help.mistral.ai/en/articles/347623-how-do-i-export-my-data-from-vibe)
 - [Where do you store my data or my Organization's data? | Mistral Help Center](https://help.mistral.ai/en/articles/347629-where-do-you-store-my-data-or-my-organization-s-data)
 - [Can other people view my conversations? | Mistral Help Center](https://help.mistral.ai/en/articles/347632-can-other-people-view-my-conversations)
 - [How can I report harmful or illegal content? | Mistral Help Center](https://help.mistral.ai/en/articles/347635-how-can-i-report-harmful-or-illegal-content)
-- [How can I exercise my GDPR rights? | Mistral Help Center](https://help.mistral.ai/en/articles/347639-how-can-i-exercise-my-gdpr-rights)
 - [Where can I find your DPA (Data Processing Agreement)? | Mistral Help Center](https://help.mistral.ai/en/articles/347641-where-can-i-find-your-dpa-data-processing-agreement)
 - [Where can I find your Terms of Service? | Mistral Help Center](https://help.mistral.ai/en/articles/347642-where-can-i-find-your-terms-of-service)
 - [How can I manage my subscription on mobile (iOS and Android)? | Mistral Help Center](https://help.mistral.ai/en/articles/392902-how-can-i-manage-my-subscription-on-mobile-ios-and-android)
@@ -156,7 +159,6 @@
 - [How do I update my account information (email, password, and 2FA)? | Mistral Help Center](https://help.mistral.ai/en/articles/448331-how-do-i-update-my-account-information-email-password-and-2fa)
 - [How can I upgrade or cancel my subscription? | Mistral Help Center](https://help.mistral.ai/en/articles/455205-how-can-i-upgrade-or-cancel-my-subscription)
 - [Can I opt out of my input or output data being used for training? | Mistral Help Center](https://help.mistral.ai/en/articles/455207-can-i-opt-out-of-my-input-or-output-data-being-used-for-training)
-- [Who are your subprocessors, and how can I stay updated on changes? | Mistral Help Center](https://help.mistral.ai/en/articles/455208-who-are-your-subprocessors-and-how-can-i-stay-updated-on-changes)
 - [How does Mistral comply with the EU’s Digital Services Act (DSA)? | Mistral Help Center](https://help.mistral.ai/en/articles/567956-how-does-mistral-comply-with-the-eu-s-digital-services-act-dsa)
 - [Refund policy: eligibility, timing, and how it works | Mistral Help Center](https://help.mistral.ai/en/articles/568728-refund-policy-eligibility-timing-and-how-it-works) — Learn when refunds are available for subscriptions and API credits, and how to request one.
 - [How can I control or delete data connected to third-party tools? | Mistral Help Center](https://help.mistral.ai/en/articles/661571-how-can-i-control-or-delete-data-connected-to-third-party-tools)
@@ -187,11 +189,11 @@
 ## chat.mistral.ai (7 pages en anglais)
 
 - [chat.mistral.ai](https://chat.mistral.ai/)
+- [Code](https://chat.mistral.ai/code)
 - [Linux appimage](https://chat.mistral.ai/download/vibe-desktop/linux-appimage)
 - [Linux deb](https://chat.mistral.ai/download/vibe-desktop/linux-deb)
 - [Mac](https://chat.mistral.ai/download/vibe-desktop/mac)
 - [Windows](https://chat.mistral.ai/download/vibe-desktop/windows)
-- [Code](https://chat.mistral.ai/code)
 - [Work](https://chat.mistral.ai/work)
 
 ## console.mistral.ai (7 pages en anglais)

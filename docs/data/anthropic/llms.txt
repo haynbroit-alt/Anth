@@ -1,6 +1,6 @@
 # Atlas Anthropic — index machine-lisible de tout ce qui existe publiquement chez Anthropic
 
-> Généré le 2026-12-29 — 29911 URL (dont 8316 en anglais) sur 21 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-30 — 29999 URL (dont 8393 en anglais) sur 21 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -332,7 +332,7 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [Interpretability team priorities update](https://transformer-circuits.pub/2026/priorities-update/index.html) — We describe our team's current research directions, which are now geared toward present-day safety applications. We're focusing on monitoring unverbalized misalignment and root-causing unwanted behaviors, alongside basic science of model co
 - [Workspace](https://transformer-circuits.pub/2026/workspace/index.html)
 
-## claude.com (4165 pages en anglais)
+## claude.com (4241 pages en anglais)
 
 - [claude.com](https://claude.com/)
 - [Changelog](https://claude.com/changelog)
@@ -409,6 +409,7 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [Claude directory](https://code.claude.com/docs/en/claude-directory)
 - [Claude security](https://code.claude.com/docs/en/claude-security)
 - [Cloud environments](https://code.claude.com/docs/en/cloud-environments)
+- [Test iOS apps in the simulator](https://code.claude.com/docs/en/desktop-ios-simulator) — Claude Code Desktop opens your app in the iOS Simulator pane when Claude builds, runs, or checks it.
 - [Interactive mode](https://code.claude.com/docs/en/interactive-mode)
 - [Large codebases](https://code.claude.com/docs/en/large-codebases)
 - [Llm gateway connect](https://code.claude.com/docs/en/llm-gateway-connect)
@@ -419,6 +420,7 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [Permissions](https://code.claude.com/docs/en/permissions)
 - [Code intelligence plugins](https://code.claude.com/docs/en/plugins/code-intelligence) — Install a language server plugin so Claude sees type errors after edits and navigates code by symbol, and answer the LSP plugin recommendation dialog.
 - [Manifest reference](https://code.claude.com/docs/en/plugins/manifest-reference)
+- [Require Bash sandboxing for your organization](https://code.claude.com/docs/en/sandbox-admin-config) — Require Bash sandboxing with managed settings, limit which settings developers can change, and test your policy.
 - [Set up Bash sandboxing](https://code.claude.com/docs/en/sandbox-setup) — Choose a sandbox mode, turn on Bash sandboxing, check that it works, and change which folders, hosts, and credentials sandboxed commands can reach.
 - [Catch security issues as Claude writes code](https://code.claude.com/docs/en/security-guidance) — Install the security-guidance plugin to have Claude review its own code changes for vulnerabilities and fix them in the same session.
 - [Sessions](https://code.claude.com/docs/en/sessions)
@@ -455,8 +457,6 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [Commands](https://code.claude.com/docs/en/commands)
 - [Explore the context window](https://code.claude.com/docs/en/context-window) — An interactive simulation of how Claude Code's context window fills during a session. See what loads automatically, what each file read costs, and when rules and hooks fire.
 - [Debug your configuration](https://code.claude.com/docs/en/debug-your-config) — Diagnose why CLAUDE.md, settings, hooks, MCP servers, or skills aren't taking effect. Use /context, /doctor, /hooks, and /mcp to see what actually loaded.
-- [Env vars](https://code.claude.com/docs/en/env-vars)
-- [Errors](https://code.claude.com/docs/en/errors)
 
 ## platform.claude.com (1386 pages en anglais)
 
@@ -647,8 +647,9 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [AI capabilities and limitations · AI Fluency for pK–12 educators · Claude Academy](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/ai-capabilities-and-limitations) — AI capabilities and limitations — AI Fluency for pK–12 educators on Claude Academy
 - [AI's constitution, pedagogy, and you · AI Fluency for pK–12 educators · Claude Academy](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/ai-s-constitution-pedagogy-and-you) — AI's constitution, pedagogy, and you — AI Fluency for pK–12 educators on Claude Academy
 
-## support.claude.com (438 pages en anglais)
+## support.claude.com (439 pages en anglais)
 
+- [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)
 - [Important considerations before enabling single sign-on (SSO) and JIT/SCIM provisioning](https://support.claude.com/en/articles/10276682-important-considerations-before-enabling-single-sign-on-sso-and-jit-scim-provisioning)
 - [Use Claude Code with your Pro, Max, or Ultra plan](https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-max-or-ultra-plan)
 - [How am I billed for my Enterprise plan?](https://support.claude.com/en/articles/11526368-how-am-i-billed-for-my-enterprise-plan)
@@ -708,7 +709,6 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [Unified Claude Coverage for HIPAA customers](https://support.claude.com/en/articles/17318731-unified-claude-coverage-for-hipaa-customers)
 - [Get started with Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)
 - [Run your endpoint detection and response (EDR) sensor in Claude Cowork on Claude Desktop](https://support.claude.com/en/articles/17828685-run-your-endpoint-detection-and-response-edr-sensor-in-claude-cowork-on-claude-desktop)
-- [Move from claude enterprise to claude desktop on a cloud provider](https://support.claude.com/en/articles/18426225-move-from-claude-enterprise-to-claude-desktop-on-a-cloud-provider)
 
 ## anthropic.com (4 pages en anglais)
 

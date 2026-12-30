@@ -1,4 +1,4 @@
-{"meta":{"generated":"2026-12-29","run":25,"total":4859,"live":4846,"hosts":["www.databricks.com","twitter.com","www.facebook.com","www.linkedin.com","www.youtube.com"],"profile":"databricks","name":"Databricks","root":"Databricks","labels":{"www.databricks.com":"www.databricks.com"},"per_host_all_langs":{"twitter.com":1,"www.databricks.com":4842,"www.facebook.com":1,"www.linkedin.com":1,"www.youtube.com":1},"langs":{"en":4842,"de":1,"es":1,"fr":1,"it":1},"sources":{"blog":4741,"home":108},"enriched":4849},"cols":["p","h","k","s","t","x","d","ev","g","f","cf","src"],"rows":[
+{"meta":{"generated":"2026-12-30","run":26,"total":4862,"live":4849,"hosts":["www.databricks.com","twitter.com","www.facebook.com","www.linkedin.com","www.youtube.com"],"profile":"databricks","name":"Databricks","root":"Databricks","labels":{"www.databricks.com":"www.databricks.com"},"per_host_all_langs":{"twitter.com":1,"www.databricks.com":4845,"www.facebook.com":1,"www.linkedin.com":1,"www.youtube.com":1},"langs":{"en":4845,"de":1,"es":1,"fr":1,"it":1},"sources":{"blog":4744,"home":108},"enriched":4852},"cols":["p","h","k","s","t","x","d","ev","g","f","cf","src"],"rows":[
 ["/",0,"home","(accueil)","www.databricks.com","","","","","2026-12-06","","home"],
 ["/500",0,"500","500","500","","","","","2026-12-06","","blog"],
 ["/500.html",0,"500.html","500.html","500","","","","","2026-12-06","","blog"],
@@ -3327,6 +3327,7 @@
 ["/blog/companies-winning-ai-built-data-layer-first",0,"blog","blog","Companies winning ai built data layer first","","","","","2026-12-06","","blog"],
 ["/blog/completing-lakehouse-vision-open-storage-open-access-unified-governance",0,"blog","blog","Completing lakehouse vision open storage open access unified governance","","","","multimodal","2026-12-06","","blog"],
 ["/blog/concurrency-control",0,"blog","blog","Concurrency control","","","","","2026-12-06","","blog"],
+["/blog/confidently-plan-your-migration-databricks-lakehouse-genie-migrate-assessment-now-generally",0,"blog","blog","Confidently plan your migration databricks lakehouse genie migrate assessment now generally","","","","","2026-12-30","","blog"],
 ["/blog/connect-amazon-s3-data-databricks-delegated-iam-permissions",0,"blog","blog","Connect amazon s3 data databricks delegated iam permissions","","","","","2026-12-06","","blog"],
 ["/blog/connecting-customer-context-measurable-roi-agentic-marketing",0,"blog","blog","Connecting customer context measurable roi agentic marketing","","","","agents,entreprise,mémoire-contexte","2026-12-06","","blog"],
 ["/blog/connecting-retail-demand-planning-campaign-and-store-execution",0,"blog","blog","Connecting retail demand planning campaign and store execution","","","","entreprise","2026-12-06","","blog"],
@@ -3507,6 +3508,7 @@
 ["/blog/debunking-8-data-layout-myths-why-liquid-clustering-outperforms-partitioning",0,"blog","blog","Debunking 8 data layout myths why liquid clustering outperforms partitioning","","","","","2026-12-06","","blog"],
 ["/blog/decision-framework-etl-migration-databricks",0,"blog","blog","Decision framework etl migration databricks","","","","","2026-12-06","","blog"],
 ["/blog/declare-and-optimize-unique-constraints-databricks",0,"blog","blog","Declare and optimize unique constraints databricks","","","","","2026-12-06","","blog"],
+["/blog/deconstructing-lakebase",0,"blog","blog","Deconstructing lakebase","","","","","2026-12-30","","blog"],
 ["/blog/decoupled-design-billion-scale-vector-search",0,"blog","blog","Decoupled design billion scale vector search","","","","recherche-web","2026-12-06","","blog"],
 ["/blog/deep-dive-how-row-level-concurrency-works-out-box",0,"blog","blog","Deep dive how row level concurrency works out box","","","","","2026-12-06","","blog"],
 ["/blog/deep-dive-latest-performance-improvements-stateful-pipelines-apache-spark-structured-streaming",0,"blog","blog","Deep dive latest performance improvements stateful pipelines apache spark structured streaming","","","","","2026-12-06","","blog"],
@@ -3763,6 +3765,7 @@
 ["/blog/how-genie-one-reshapes-work-finance-teams",0,"blog","blog","How genie one reshapes work finance teams","","","","entreprise,économie","2026-12-06","","blog"],
 ["/blog/how-genie-ontology-powers-product-development-databricks",0,"blog","blog","How genie ontology powers product development databricks","","","","","2026-12-06","","blog"],
 ["/blog/how-get-most-out-running-dbt-databricks",0,"blog","blog","How get most out running dbt databricks","","","","","2026-12-06","","blog"],
+["/blog/how-global-trading-firm-runs-real-time-dashboards-100x-more-data",0,"blog","blog","How global trading firm runs real time dashboards 100x more data","","","","","2026-12-30","","blog"],
 ["/blog/how-ground-genie-agents-both-structured-data-and-documents-without-losing-governance",0,"blog","blog","How ground genie agents both structured data and documents without losing governance","","","","agents","2026-12-06","","blog"],
 ["/blog/how-h6ai-builds-ai-powered-financial-automation-lakebase-postgres",0,"blog","blog","How h6ai builds ai powered financial automation lakebase postgres","","","","entreprise","2026-12-06","","blog"],
 ["/blog/how-hamlet-uses-databricks-lakebase-postgres-test-changes-against-production-data",0,"blog","blog","How hamlet uses databricks lakebase postgres test changes against production data","","","","","2026-12-06","","blog"],
