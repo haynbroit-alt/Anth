@@ -1,6 +1,6 @@
 # Atlas xAI / Grok — index machine-lisible de tout ce qui existe publiquement chez xAI / Grok
 
-> Généré le 2026-12-30 — 1229 URL (dont 1229 en anglais) sur 5 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-31 — 1242 URL (dont 1242 en anglais) sur 5 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -30,9 +30,22 @@
 - [Welcome to Grok | SpaceXSI Docs](https://docs.x.ai/grok/overview) — A quick overview of Grok on grok.com and the iOS and Android apps — what you can do and where to go next.
 - [Grok API documentation | SpaceXSI Docs](https://docs.x.ai/overview) — Official Grok API documentation from SpaceXSI. Build with Grok: chat, image and video generation, voice, tool calling, and structured outputs. Quickstarts, guides, and API reference.
 
-## grok.com (539 pages en anglais)
+## grok.com (552 pages en anglais)
 
 - [AI Creative Strategist With Grok Bot: Spot Winners and Write the Next Test · Grok Bot](https://grok.com/guides/bot/ai-agent-creative-strategy) — Use Grok Bot as an AI creative strategist. Find which ads win, learn why, and get your next one-variable test ready for review.
+- [Grok Bot vs Meta Muse: Team AI vs Personal AI | Grok](https://grok.com/compare/grok-bot-vs-muse) — Compare Grok Bot and Meta Muse. See if you need AI teammates for your team's recurring work or a personal agent for errands.
+- [Grok Bot vs Claude Duet: Team Bots vs One Agent | Grok](https://grok.com/compare/grok-bot-vs-claude-duet) — Compare Grok Bot and Claude Duet. See which fits when you want AI teammates that start work the moment a message lands.
+- [Grok Bot vs Gemini: Team AI vs Gemini Agent | Grok](https://grok.com/compare/grok-bot-vs-gemini) — Grok Bot vs the Gemini agent: AI teammates that own recurring work across your tools, or an agent built around Google Workspace.
+- [Grok Bot vs Microsoft Copilot: AI Teammates | Grok](https://grok.com/compare/grok-bot-vs-microsoft-copilot) — Grok Bot vs Microsoft Copilot: AI teammates that own your team's recurring work, or help for each person inside Microsoft 365.
+- [Grok Bot vs ChatGPT: Which Is Better for Teams? | Grok](https://grok.com/compare/grok-bot-vs-chatgpt) — Compare Grok Bot and ChatGPT. See which fits when you want AI teammates that own your team's recurring work.
+- [AI Deal Desk With Grok Bot: Get Deal Notes Drafted Fast From Your Emails, Calls, and Salesforce · Grok Bot](https://grok.com/guides/bot/ai-agent-deal-desk) — Grok Bot drafts deal desk notes from your calls, email, and CRM, so you can send approvers the evidence they need.
+- [Renewal Management with Grok Bot: Automate Renewal Prep and Focus on Your Customers · Grok Bot](https://grok.com/guides/bot/ai-agent-renewal-management) — Prep for each renewal with Grok Bot. You get a usage brief, a review deck, and a list of open promises to review before you send anything.
+- [Design Critique with Grok Bot: Get Ranked Fixes from a Screenshot, Figma Link, or URL · Grok Bot](https://grok.com/guides/bot/ai-design-critique) — Share a screenshot, Figma frame, or URL with Grok Bot and you get design issues ranked by severity, each with a suggested fix.
+- [Is Grok Bot different from Grok chat, and does it keep completing work when I close my laptop? · Grok Bot](https://grok.com/guides/bot/grok-bot-vs-grok-chat) — See how Grok Bot differs from Grok chat and why your Bots keep working after you close your laptop.
+- [What is the best AI agent for a lean marketing team? · Grok Bot](https://grok.com/guides/bot/ai-agent-for-lean-marketing-teams) — See what a lean marketing team should expect from an AI agent and how Grok Bot splits the work across AI teammates you control.
+- [Can an AI agent run marketing operations without constant prompting? · Grok Bot](https://grok.com/guides/bot/ai-agent-marketing-operations-without-prompting) — Yes, an AI agent can run recurring marketing operations. See how Grok Bot routines do the work while you keep approvals.
+- [How can an ecommerce brand use an AI agent to run its marketing? · Grok Bot](https://grok.com/guides/bot/ai-agent-for-ecommerce-marketing) — Learn how an ecommerce brand can use an AI agent for marketing and how Grok Bot works across your store, ads, and email as you approve.
+- [How can a local business use an AI agent for marketing? · Grok Bot](https://grok.com/guides/bot/ai-agent-for-local-business-marketing) — See how a local business can use an AI agent for marketing and how Grok Bot handles posts, ads, and follow-up you approve.
 - [AI Account Management After the Sale: An Assistant That Keeps Your Book Growing · Grok Bot](https://grok.com/guides/bot/ai-agent-account-management) — An AI agent for account management that flags which customer accounts need attention this week, with drafts you approve.
 - [Update Decks and Proposals After Every Customer Call With AI · Grok Bot](https://grok.com/guides/bot/ai-agent-deck-updates) — An AI agent that updates decks and proposals after each customer call, in your template, for you to review before sharing.
 - [AI Sales Forecasting With Grok Bot: A Monday Pipeline Scoreboard You Can Trust · Grok Bot](https://grok.com/guides/bot/ai-agent-sales-forecasting) — An AI agent for sales pipeline reporting that builds a Monday scoreboard where every forecast number traces to a source.
@@ -79,19 +92,6 @@
 - [AI SDR agent templates you can install, evaluate, and share · Grok Bot](https://grok.com/guides/bot/ai-sdr-agent-templates) — Install pre-built AI SDR agent templates from the Grok Bot Marketplace, or share your own with your team. Templates leave out your secrets.
 - [Scale outbound prospecting: Find more right-fit buyers per rep · Grok Bot](https://grok.com/guides/bot/scale-outbound-prospecting) — Help each SDR reach more right-fit buyers across email, LinkedIn, and warm intros with Grok Bot, with no new headcount. Every send waits for a rep.
 - [Merchants · Grok Bot | Grok](https://grok.com/bot-shopping-partner) — Let Grok Bot browse your site. People send Grok Bot to browse, compare and buy for them. Help Grok Bot use your site like any other customer.
-- [Grok Data | Grok](https://grok.com/data) — Data and reports from Grok on how AI is changing software development.
-- [Fall 2026](https://grok.com/data/developer-habits/fall-2026)
-- [The Total Economic Impact™ of Grok Build](https://grok.com/news/the-total-economic-impact-of-grok-build) — Cost Savings and business benefits enabled by Grok Build coding agents.
-- [Grok Bot vs Claude Cowork](https://grok.com/compare/grok-bot-vs-claude-cowork) — Grok Bot is an AI teammate that owns and improves recurring work over time. Claude Cowork works on the task in front of you.
-- [Migrate to Post-Quantum Cryptography with Grok Build](https://grok.com/news/post-quantum-migration-with-grok-build) — A new Post-Quantum Upgrade Project template, updated security agents, and forward-deployed engineers help teams move to post-quantum cryptography faster.
-- [SpaceXSI Community | Grok](https://grok.com/community) — Meetups, cafes, hackathons and workshops. Builders and Grok Bot users gathering in cities around the world to build, connect, and share.
-- [SpaceXSI Community Ambassadors | Grok](https://grok.com/community/ambassadors) — Represent Grok Build and Grok Bot in your city. Organize workshops, hackathons, cafes, and build nights.
-- [Best practices for building team Bots · Grok Bot](https://grok.com/guides/bot/best-practices-for-building-team-bots) — What I learned building what became the most popular team Bot at SpaceXSI, in five steps: MCP, onboarding, skills, dogfooding and a support channel.
-- [Grok Bot for Granola · Grok Bot](https://grok.com/guides/bot/grok-bot-for-granola) — Connect Granola and Grok Bot to prep for your day, follow up on every meeting, and turn what was said into docs, updates and code.
-- [Grok Bot for Managing a Medical Editing Portal · Grok Bot](https://grok.com/guides/bot/grok-bot-for-managing-a-medical-editing-portal) — How we use Grok Bots to manage a team of MDs that write medical YMYL content.
-- [Hiring Team Bots for Marketing · Grok Bot](https://grok.com/guides/bot/hiring-team-bots-for-marketing) — Marketing Leaders aren’t asking for more people. They’re asking for better decisions. Team Bots take the recurring work, and your team keeps the calls.
-- [How to Use AI for Sales Prospecting to Scale GTM Outbound · Grok Bot](https://grok.com/guides/bot/how-to-use-ai-for-sales-prospecting-to-scale-gtm-outbound) — An AI prospecting workflow turns your ICP, CRM, and live research into a prioritized account list and first-touch drafts.
-- [Email Inbox Manager · Bot Marketplace | Grok](https://grok.com/marketplace/bots/email-inbox-manager) — Sorts your email into what needs you, what can wait, and what to archive, drafts replies in your voice with the right context, and tracks follow-ups.
 
 ## x.ai (2 pages en anglais)
 
@@ -109,6 +109,11 @@
 
 ## docs.grok.com (660 pages en anglais)
 
+- [Agent troubleshooting | SpaceXSI Docs](https://docs.grok.com/build/agents-window/help/troubleshooting/agent-issues) — Fix common Agent issues with file access, rules, and terminal commands.
+- [Reporting a bug | SpaceXSI Docs](https://docs.grok.com/build/agents-window/help/troubleshooting/reporting-bugs) — How to file a bug report with the right information, including Request IDs.
+- [Admin api](https://docs.grok.com/build/agents-window/account/teams/admin-api)
+- [Origin](https://docs.grok.com/build/agents-window/api/origin)
+- [Origin Migration API | SpaceXSI Docs](https://docs.grok.com/build/agents-window/api/origin/migrations) — Reference for transitioning and detaching GitHub mirrors in Origin and reading their transition jobs.
 - [When should I use Grok 4.5? | SpaceXSI Docs](https://docs.grok.com/build/agents-window/help/models-and-usage/grok-4-5) — What Grok 4.5 is, which plans include it, and how it compares to Composer.
 - [When should I use Grok 4.6? | SpaceXSI Docs](https://docs.grok.com/build/agents-window/help/models-and-usage/grok-4-6) — What Grok 4.6 is, which plans include it, and how it compares to Composer.
 - [When should I use Grok 4.7? | SpaceXSI Docs](https://docs.grok.com/build/agents-window/help/models-and-usage/grok-4-7) — What Grok 4.7 is, which plans include it, and how it compares to Composer.
@@ -116,6 +121,7 @@
 - [Community integrations | SpaceXSI Docs](https://docs.grok.com/developers/community) — Integrations provided by the developer community that supports Grok API
 - [Google Cloud Vertex AI | SpaceXSI Docs](https://docs.grok.com/developers/community/google-cloud-vertex-ai) — Use Grok models on Google Cloud Vertex AI through the OpenAI-compatible API.
 - [Microsoft Foundry | SpaceXSI Docs](https://docs.grok.com/developers/community/microsoft-foundry) — Use Grok models through Azure AI Foundry with the OpenAI-compatible API.
+- [SIP phone calls | SpaceXSI Docs](https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech/sip) — Answer phone calls with the Speech to Speech API by connecting a SIP trunk, handling the incoming-call webhook, and controlling the call.
 - [Migrating to the Responses API | SpaceXSI Docs](https://docs.grok.com/developers/model-capabilities/text/comparison) — Compare the Responses API with the legacy Chat Completions API and migrate your code.
 - [Structured outputs](https://docs.grok.com/developers/model-capabilities/text/structured-outputs)
 - [Message and collaborate | SpaceXSI Docs](https://docs.grok.com/grok-bot/chat-and-collaboration) — Message Grok Bot like a teammate with clear outcomes and decision boundaries.
@@ -123,7 +129,6 @@
 - [Security overview | SpaceXSI Docs](https://docs.grok.com/grok-bot/security) — How Grok Bot is built and secured: isolation, inherited access, approvals, network controls, data privacy, auditing, and shared responsibility.
 - [Agentic settings | SpaceXSI Docs](https://docs.grok.com/build/agents-window/account/teams/agentic-settings) — Give Cloud Agents the ability to view and update your team's admin settings directly from chat, with web approval, org and team toggles, and audit logs.
 - [Dashboard | SpaceXSI Docs](https://docs.grok.com/build/agents-window/account/teams/dashboard) — Monitor team usage, manage billing, and configure organization settings from the Grok Dashboard.
-- [Origin](https://docs.grok.com/build/agents-window/api/origin)
 - [Origin MCP | SpaceXSI Docs](https://docs.grok.com/build/agents-window/api/origin/mcp) — Connect agents to Origin repositories and pull requests through the Origin MCP server: endpoints, transport, permissions, confirmation, and errors.
 - [Origin MCP tool reference | SpaceXSI Docs](https://docs.grok.com/build/agents-window/api/origin/mcp/tools) — Every tool the Origin MCP server lists, with its access level, required scopes, parameters, limits, and returned fields.
 - [Endpoints](https://docs.grok.com/build/agents-window/cloud-agent/api/endpoints)
@@ -164,8 +169,3 @@
 - [Build a PR reviewer (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/quickstart) — Create an Agent SDK bot or agent that reviews pull requests by complexity, approves safe changes, and handles GitHub webhook events.
 - [Access (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/reference/access) — Who can view, deploy, and manage a deployed bot.
 - [Agent config (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/reference/agent-config) — defineAgent at bot/agent.ts: the model, local workspace, and programmatic serving.
-- [Artifacts (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/reference/artifacts) — Declare, tag, list, stream, and download durable agent outputs.
-- [Channels (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/reference/channels) — Define custom channel routes, schemas, state, events, and authentication.
-- [CLI (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/reference/cli) — Look up Agent SDK commands, targets, flags, outputs, and exit status.
-- [MCP connections (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/reference/connections) — Pull in tools from MCP servers: remote, stdio, the signed-in Grok Build account's connectors, and peer agents.
-- [Egress IPs (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/reference/egress-ips) — The public IP addresses that hosted agents connect out from, for allowlists on services you run.

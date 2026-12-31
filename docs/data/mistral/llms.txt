@@ -1,6 +1,6 @@
 # Atlas Mistral AI — index machine-lisible de tout ce qui existe publiquement chez Mistral AI
 
-> Généré le 2026-12-30 — 2735 URL (dont 1257 en anglais) sur 11 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-31 — 2737 URL (dont 1258 en anglais) sur 11 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -131,9 +131,10 @@
 - [Scim](https://docs.mistral.ai/api/endpoint/beta/admin/scim)
 - [User groups](https://docs.mistral.ai/api/endpoint/beta/admin/user-groups)
 
-## help.mistral.ai (50 pages en anglais)
+## help.mistral.ai (51 pages en anglais)
 
 - [How can I delete my account? | Mistral Help Center](https://help.mistral.ai/en/articles/347619-how-can-i-delete-my-account)
+- [Export chat content from Vibe | Mistral Help Center](https://help.mistral.ai/en/articles/966145-export-chat-content-from-vibe) — This article explains how to share your Vibe chats. It's for any Vibe user who wants to send a conversation to someone or keep a copy of their chat content.
 - [How do I export my data from Vibe? | Mistral Help Center](https://help.mistral.ai/en/articles/347623-how-do-i-export-my-data-from-vibe) — Export your personal data from Vibe as a single JSON file. The export includes your contact details, location, browser and operating system information, and activity history.
 
 Export your data

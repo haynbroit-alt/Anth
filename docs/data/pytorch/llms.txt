@@ -1,14 +1,15 @@
 # Atlas PyTorch (Linux Foundation) — index machine-lisible de tout ce qui existe publiquement chez PyTorch (Linux Foundation)
 
-> Généré le 2026-12-30 — 627 URL (dont 627 en anglais) sur 9 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-31 — 628 URL (dont 628 en anglais) sur 9 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## pytorch.org (619 pages en anglais)
+## pytorch.org (620 pages en anglais)
 
 - [Blog - PyTorch](https://pytorch.org/blog)
 - [PyTorch Archives - PyTorch](https://pytorch.org/blog/project/pytorch)
+- [Faster Muse Spark Open decoding on AMD MI350X with TLX kernels - PyTorch](https://pytorch.org/blog/faster-muse-spark-open-decoding-on-amd-mi350x-with-tlx-kernels) — TL;DR TLX kernels improve time per output token (TPOT) of Muse Spark Open (MXFP4) on 8x AMD MI350X (TP8/EP8) by 19–61% at batch size 1–64 compared with stock SGLang 1.0.0...
 - [From Atomic Contention to 100x Speedups: Redesigning PyTorch's index_select Backward on AMD GPUs - PyTorch](https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus) — TL;DR To eliminate severe atomic-addition contention on duplicate-heavy recommendation model batches, Meta and AMD contributors redesigned PyTorch’s index_select backward path on AMD GPUs (AMD Instinct™ MI300X and MI350X) by replacing...
 - [Customizing PyTorch Linux Wheels for Managed Software Stacks - PyTorch](https://pytorch.org/blog/customizing-pytorch-linux-wheels-for-managed-software-stacks) — TL;DR PyTorch now supports customizing runtime dependency packaging for downstream Linux wheels through a user-provided hook. For deployments with independently managed accelerator software stacks, distributors can bundle selected libraries
 - [Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service - PyTorch](https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service) — TL;DR torch.cuda.graph is simple to use in an isolated benchmark. Our harder lesson came when we moved a captured graph into a service where other work runs on other threads....
@@ -66,7 +67,6 @@
 - [PyTorch Foundation Contributor Awards - PyTorch](https://pytorch.org/contributor-awards)
 - [A Ray-Focused Guide to PyTorch Conference North America - PyTorch](https://pytorch.org/blog/a-ray-focused-guide-to-pytorch-conference-north-america) — TL;DR In only a few weeks, PyTorch Conference North America 2026 will begin in San Jose, bringing together the open source AI community to share ideas and collaborate. If you’ve...
 - [Alibaba Cloud, Ant Group, Cambricon and Huawei Come Together in Shanghai to Advance the Open Source AI Stack at PyTorch Conference China - PyTorch](https://pytorch.org/blog/alibaba-cloud-ant-group-cambricon-and-huawei-come-together-in-shanghai-to-advance-the-open-source-ai-stack-at-pytorch-conference-china) — China’s leading AI technology companies Alibaba Cloud, Cambricon and Ant Group join the PyTorch Foundation as members Summary Alibaba Cloud and Cambricon joined the PyTorch Foundation as Platinum members, and...
-- [From ktir to spyrecode an mlir dataflow backend for ibm spyre](https://pytorch.org/blog/from-ktir-to-spyrecode-an-mlir-dataflow-backend-for-ibm-spyre)
 
 ## discuss.pytorch.org (1 pages en anglais)
 

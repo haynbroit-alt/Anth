@@ -1,6 +1,6 @@
 # Atlas Anthropic — index machine-lisible de tout ce qui existe publiquement chez Anthropic
 
-> Généré le 2026-12-30 — 29999 URL (dont 8393 en anglais) sur 21 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-31 — 30058 URL (dont 8452 en anglais) sur 21 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -332,7 +332,7 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [Interpretability team priorities update](https://transformer-circuits.pub/2026/priorities-update/index.html) — We describe our team's current research directions, which are now geared toward present-day safety applications. We're focusing on monitoring unverbalized misalignment and root-causing unwanted behaviors, alongside basic science of model co
 - [Workspace](https://transformer-circuits.pub/2026/workspace/index.html)
 
-## claude.com (4241 pages en anglais)
+## claude.com (4300 pages en anglais)
 
 - [claude.com](https://claude.com/)
 - [Changelog](https://claude.com/changelog)

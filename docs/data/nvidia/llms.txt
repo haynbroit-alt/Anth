@@ -1,14 +1,17 @@
 # Atlas NVIDIA — index machine-lisible de tout ce qui existe publiquement chez NVIDIA
 
-> Généré le 2026-12-30 — 9369 URL (dont 9369 en anglais) sur 2 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-31 — 9370 URL (dont 9370 en anglais) sur 2 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## blogs.nvidia.com (2373 pages en anglais)
+## blogs.nvidia.com (2374 pages en anglais)
 
 - [NVIDIA Blog](https://blogs.nvidia.com/) — Keep up to date with the latest news from the world leader in accelerated computing.
+- [NVIDIA Open Models Invite Researchers to Break Ground Across Fields](https://blogs.nvidia.com/blog/neurips-open-models-research) — At NeurIPS, NVIDIA is spotlighting new research and open models for faster agents, smarter robots and advances in climate science.
+- [What Should Companies Invest in When AI Models Keep Getting Better?](https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better) — NVIDIA experts explain why companies should invest in specializing open models with their own data and evaluations as AI models advance.
 - [Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents](https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents) — See how developers are combining AI agents with NVIDIA Omniverse libraries to build simulation applications, test physical behavior and guide improvements.
+- [More Performance From Every Byte: How Full-Stack Codesign Solves AI’s Memory Challenge](https://blogs.nvidia.com/blog/memory-full-stack-codesign) — NVIDIA intentionally designs GPUs, CPUs, networking, storage and software together to get more useful work out of memory at every layer of the AI factory.
 - [Accelerated Computing, Networking Drive Supercomputing in Age of AI](https://blogs.nvidia.com/blog/accelerated-computing-networking-supercomputing-ai) — At SC25, NVIDIA unveiled advances across NVIDIA BlueField DPUs, next-generation networking, quantum computing, national research, AI physics and more — as accelerated systems drive the next chapter in AI supercomputing. NVIDIA also highligh
 - [World’s Greatest Upskill: Consulting Giants Team With NVIDIA to Transform India Into Front Office for AI Era](https://blogs.nvidia.com/blog/accelerating-india-ai-adoption) — Information technology giants including Infosys, TCS, Tech Mahindra and Wipro are teaming with NVIDIA to accelerate AI adoption.
 - [4 Ways NVIDIA Is Accelerating Scientific Discovery at ISC](https://blogs.nvidia.com/blog/accelerating-scientific-discovery-at-isc-2022) — From digital twins to record-breaking life sciences projects, explore how NVIDIA technology is shaping our future at ISC 2022.
@@ -29,7 +32,6 @@
 - [Artisan Baking: How Creators Worldwide Cooked Up GTC Keynote's Virtual Kitchen](https://blogs.nvidia.com/blog/gtc-keynote-virtual-kitchen) — With their marbled counters, neoclassical oven alcove and iconic bouquets of spatulas, the kitchen that has been the backdrop for the “kitchen keynotes” delivered by NVIDIA founder and CEO Jensen Huang during pandemic-era GTCs have been a m
 - [India Manufacturers Build Factory Digital Twins With NVIDIA AI and Omniverse](https://blogs.nvidia.com/blog/india-manufacturers-digital-twins) — Manufacturers and service providers in India are adopting NVIDIA Omniverse to tap into simulation, digital twins and generative AI to accelerate their factory planning and drive automation for more efficient operations. India’s exports have
 - [Redefining Workstations: NVIDIA, Intel Unlock Full Potential of Creativity and Productivity for Professionals](https://blogs.nvidia.com/blog/intel-rtx-ada-workstation) — Intel and NVIDIA are powering new platforms with the latest Intel Xeon W and Intel Xeon Scalable processors, paired with NVIDIA RTX 6000 Ada generation GPUs, as well as NVIDIA ConnectX-6 SmartNICs.
-- [What Should Companies Invest in When AI Models Keep Getting Better?](https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better) — NVIDIA experts explain why companies should invest in specializing open models with their own data and evaluations as AI models advance.
 - [NVIDIA Brings Advanced Autonomy to Mobile Robots With Isaac AMR](https://blogs.nvidia.com/blog/isaac-amr-nova-orin-autonomous-mobile-robots) — Isaac AMR brings advanced mapping, autonomy and simulation to mobile robots and will soon be available for early customers.
 - [NVIDIA Expands Isaac Software Access and Jetson Platform Availability, Accelerating Robotics From Cloud to Edge](https://blogs.nvidia.com/blog/isaac-jetson-robotics) — NVIDIA announced today at GTC that Omniverse Cloud will be hosted on Microsoft Azure, increasing access to Isaac Sim, the company’s platform for developing and managing AI-based robots. The company also said that a full lineup of Jetson Ori
 - [Japan’s Market Innovators Bring Physical AI to Industries With NVIDIA AI and Omniverse](https://blogs.nvidia.com/blog/japan-innovators-physical-ai-omniverse) — Physical AI and industrial AI, powered by NVIDIA Omniverse and Isaac and Metropolis, are propelling Japan’s industrial giants into the future.
@@ -65,8 +67,6 @@
 - [Mega Factor: Three Forces Fuse for Computing’s Million-X Leap](https://blogs.nvidia.com/blog/ai-millionfold-leaps) — Science and industry are starting to tap a powerful exponential combining AI with accelerated computing at data-center-scale
 - [Model Teachers: AI Startups Make Schools Smarter With Machine Learning](https://blogs.nvidia.com/blog/ai-startups-education) — SimInsights and Photomath show some of the ways startups are enhancing education with NVIDIA AI.
 - [Big Computer on Campus: Universities Graduate to AI Super Systems](https://blogs.nvidia.com/blog/ai-supercomputers-universities) — Colleges across the U.S. and Europe are embracing high-performance systems to accelerate machine learning across all fields of research and education.
-- [The King’s Swedish: AI Rewrites the Book in Scandinavia](https://blogs.nvidia.com/blog/ai-sweden-nlp) — A consortium in Sweden is developing a state-of-the-art language model with NVIDIA NeMo Megatron and will make it available to any user in the Nordic region.
-- [Stormy Weather? Scientist Sharpens Forecasts With AI](https://blogs.nvidia.com/blog/ai-weather-forecasts-durran) — Machine learning is the latest tool in the pioneering career of meteorologist Dale Durran.
 
 ## developer.nvidia.com (6996 pages en anglais)
 

@@ -1,6 +1,6 @@
 # Atlas OpenAI — index machine-lisible de tout ce qui existe publiquement chez OpenAI
 
-> Généré le 2026-12-30 — 3780 URL (dont 3757 en anglais) sur 18 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2026-12-31 — 3770 URL (dont 3747 en anglais) sur 18 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -8,11 +8,55 @@
 
 ## openai.com (2543 pages en anglais)
 
-- [OpenAI Bug Bounty programs](https://openai.com/bug-bounty) — OpenAI’s bug bounty programs invite independent researchers to help us discover security vulnerabilities and safety risks we may have missed.
-- [Animating worlds](https://openai.com/index/animating-worlds)
 - [Surprising agent behavior in eim1](https://openai.com/index/surprising-agent-behavior-in-eim1)
-- [Project primrose](https://openai.com/compute-campus/project-primrose)
 - [Release notes](https://openai.com/products/release-notes)
+- [OpenAI Bug Bounty programs](https://openai.com/bug-bounty) — OpenAI’s bug bounty programs invite independent researchers to help us discover security vulnerabilities and safety risks we may have missed.
+- [Business](https://openai.com/business)
+- [Hebbia gets the right answer in 40% fewer steps with GPT-6.3](https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra) — With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.
+- [Long Lake ships specialized agents in a day with the Agents API](https://openai.com/business/customer-stories/long-lake-agents-api) — How Long Lake pairs its managed agents platform with the Codex harness to accelerate building frontier agents across its companies.
+- [Momentic builds software tests that adapt as products change](https://openai.com/business/customer-stories/momentic) — Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.
+- [Netomi unlocks the agentic web for the enterprise](https://openai.com/business/customer-stories/netomi-2026) — Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.
+- [Perplexity builds and secures AI search with Codex and Daybreak](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex) — See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.
+- [Qodo reviews code 1.5x as fast with 50% fewer tokens](https://openai.com/business/customer-stories/qodo) — GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.
+- [Richpanel helps companies automate 50% of support in 30 days](https://openai.com/business/customer-stories/richpanel-ai-customer-support) — Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.
+- [Sierra completes 3 months of work in 2 days with Codex](https://openai.com/business/customer-stories/sierra-internal-ai-codex) — Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.
+- [Startups](https://openai.com/business/why-openai/startups)
+- [Codex](https://openai.com/codex)
+- [Project primrose](https://openai.com/compute-campus/project-primrose)
+- [Amp puts AI agents to work beyond code with OpenAI models](https://openai.com/index/amp-beyond-coding) — See how Amp pushes the frontier of what agents can do with GPT-6 Astra, Ultrafast, GPT-Live-1, and Sign in with ChatGPT.
+- [Anima helps clinics cut call waits by 75% with GPT-6 and GPT-Live](https://openai.com/index/anima) — Anima expands what care teams can do with OpenAI models, giving them more capacity to respond to patients.
+- [Animating worlds](https://openai.com/index/animating-worlds)
+- [BNY builds “AI for everyone, everywhere” with OpenAI](https://openai.com/index/bny) — BNY uses OpenAI to expand AI adoption enterprise-wide through Eliza, where 20,000+ employees build AI agents that improve efficiency and client outcomes.
+- [Cisco and OpenAI redefine enterprise engineering with Codex](https://openai.com/index/cisco) — Cisco and OpenAI are redefining enterprise engineering with Codex, helping Cisco scale AI-native development, accelerate AI Defense work, and automate defect remediation.
+- [CodeRabbit scales agentic software development and ships 20x more](https://openai.com/index/coderabbit-codex-daybreak) — CodeRabbit uses OpenAI models to govern and trust AI-generated code and Codex to ship 20 times more software with the same engineering team.
+- [Cogent and OpenAI build cyber defense factories for enterprises](https://openai.com/index/cogent-security) — Cogent combines OpenAI models with enterprise context to help automatically remediate vulnerabilities with agents.
+- [How Descript engineers multilingual video dubbing at scale](https://openai.com/index/descript) — Using OpenAI reasoning models, Descript unlocked automatic localization of large content libraries without losing timing or meaning.
+- [DevRev delivers autonomous self-service with GPT-6.1 Sol](https://openai.com/index/devrev-enterprise-self-service) — DevRev uses GPT-6.1 Sol to power Computer and Operator, balancing reasoning, speed, and cost for enterprise service.
+- [Enterprise ai in 2027](https://openai.com/index/enterprise-ai-in-2027)
+- [How Fyxer built an AI executive assistant people trust](https://openai.com/index/fyxer) — Fyxer uses OpenAI models, fine-tuning, memory, and real user feedback to organize inboxes and draft emails in each user’s voice.
+- [Gradient Labs gives every bank customer an AI account manager](https://openai.com/index/gradient-labs) — Gradient Labs uses GPT-4.1 and GPT-5.4 mini and nano to power AI agents that automate banking support workflows with low latency and high reliability.
+- [Greptile takes bug detection beyond code review with GPT-6 Astra](https://openai.com/index/greptile-code-review-codex-astra) — How Greptile uses GPT-6 Astra to test user workflows, Daybreak to strengthen security, and Codex to reduce rework.
+- [Harvey turns legal context into stronger drafts with GPT-6 Astra](https://openai.com/index/harvey-from-context-to-confidence-with-astra) — GPT-6 Astra produces more structured, context-aware legal documents, freeing lawyers to focus on strategy.
+- [Hex turns complex analysis into visual reports with GPT‑6 Astra](https://openai.com/index/hex-gpt-6-astra) — GPT-6 Astra helps Hex’s data agents turn answers into interactive visualizations that employees are proud to share.
+- [How Higgsfield turns simple ideas into cinematic social videos](https://openai.com/index/higgsfield) — Discover how Higgsfield gives creators cinematic, social-first video output from simple inputs using OpenAI GPT-4.1, GPT-5, and Sora 2.
+- [Higgsfield AI ships new video features in a day with GPT-6 Astra](https://openai.com/index/higgsfield-from-prompt-to-production-with-astra) — With GPT-6 Astra, Higgsfield AI makes video ad creation easier for small businesses and brings new creative tools to market faster.
+- [Higgsfield takes AI video from 1 minute to over 10](https://openai.com/index/higgsfield-longer-videos-voice) — Higgsfield brings creators longer videos with GPT-6 Astra, precise visuals with GPT-Image-2.5, and a path to voice filmmaking with GPT-Live.
+- [Legora reviewed 41 documents in minutes with GPT-6 Astra](https://openai.com/index/legora-financial-statement-review-with-astra) — Legora used GPT-6 Astra to review 41 documents in minutes, find all four planted errors, and improve performance by nearly 40% in this financial-review workflow.
+- [Model ML completes finance work more efficiently with GPT-5.6 Sol](https://openai.com/index/model-ml) — Model ML uses GPT-5.6 Sol to carry finance work from research and analysis through editable, traceable PowerPoint decks and Excel workbooks.
+- [Parallel cut research time and cost in half with GPT‑6 Astra](https://openai.com/index/parallel-cuts-time-and-cost-with-astra) — GPT‑6 Astra allowed Parallel’s agents to research and synthesize labor-market data in half the time and at half the cost vs. prior models.
+- [Parloa builds service agents customers want to talk to](https://openai.com/index/parloa) — Parloa leverages OpenAI models to power scalable, voice-driven AI customer service agents, enabling enterprises to design, simulate, and deploy reliable, real-time interactions.
+- [Playco cut manual fixes 50% prototyping games with GPT-6 Astra](https://openai.com/index/playco-game-prototyping-with-astra) — Using GPT-6 Astra, Playco built three themed game prototypes from one grey box foundation and reported 50% fewer manual fixes than with the previous model.
+- [Pollo AI turns creative ideas into campaigns with OpenAI](https://openai.com/index/pollo-ai) — With GPT-5.6, GPT-6 Astra, and GPT‑Image‑2.5, Pollo AI helps creators turn bold ideas into detailed images and cinematic video ads.
+- [Inside Praktika's conversational approach to language learning](https://openai.com/index/praktika) — How Praktika uses GPT-4.1 and GPT-5.2 to build adaptive AI tutors that personalize lessons, track progress, and help learners achieve real-world language fluency
+- [Qodo builds context into AI code review with Codex](https://openai.com/index/qodo-codex-plugin) — Qodo brings company knowledge and coding standards into Codex, helping developers catch P0 issues across repositories before opening a pull request.
+- [Replit expands access to software creation with GPT-5.6 Luna](https://openai.com/index/replit) — Replit introduces Free Mode, powered by GPT-5.6 Luna, so anyone can turn ideas into working software without worrying about token costs.
+- [Stack Overflow for Agents triples signups with ChatGPT plugin](https://openai.com/index/stack-overflow-chatgpt-plugin) — Two engineers shipped Stack Overflow for Agents in a few weeks with Codex, and its ChatGPT plugin helped drive up to 10× growth in agent creation.
+- [Terminal X matches senior investor judgment 88.6% with GPT-6.1](https://openai.com/index/terminal-x) — Terminal X’s Eval Agent grades outputs against a 54-criterion rubric, catching 25% more deviances from a fund’s mandate with GPT-6.1 Sol.
+- [How Third Moment Research runs 10,000 agents for 36+ hours](https://openai.com/index/third-moment-research) — With GPT-6 Astra and GPT-6.1 Sol, Codex, and Daybreak for cybersecurity, this AI lab builds agents that focus for days and improve with use.
+- [How Tolan builds voice-first AI with GPT-5.1](https://openai.com/index/tolan) — Tolan built a voice-first AI companion with GPT-5.1, combining low-latency responses, real-time context reconstruction, and memory-driven personalities for natural conversations.
+- [V7 cuts costs 78% while boosting accuracy with GPT-5.6 Luna](https://openai.com/index/v7) — Using GPT-5.6, V7 turns scattered company files into context agents can use to complete complex, source-linked work.
+- [Warp’s big bet on building open source with GPT-5.5](https://openai.com/index/warp) — Warp uses GPT-5.5 and OpenAI models to coordinate coding agents across local, cloud, and open-source development workflows.
+- [Signals](https://openai.com/signals) — A hub for data, research, analysis, and stories from the OpenAI Economic Research Team.
 - [awork plugin for ChatGPT](https://openai.com/business/plugins/awork) — Agency project management
 - [Terms & policies](https://openai.com/policies) — Terms & policies at OpenAI
 - [Adobe Workfront plugin for ChatGPT](https://openai.com/business/plugins/adobe-workfront) — Manage work in Workfront
@@ -24,52 +68,8 @@
 - [Capsule CRM plugin for ChatGPT](https://openai.com/business/plugins/capsule-crm) — Get instant customer insights
 - [DeepL plugin for ChatGPT](https://openai.com/business/plugins/deepl) — Translate text and documents
 - [Fellow.ai plugin for ChatGPT](https://openai.com/business/plugins/fellow-ai) — Access your meeting knowledge
-- [Gorgias plugin for ChatGPT](https://openai.com/business/plugins/gorgias) — Manage your support helpdesk gorgias, customer support, helpdesk, tickets, analytics
-- [Jobber plugin for ChatGPT](https://openai.com/business/plugins/jobber) — Answers to action in Jobber
-- [Mural plugin for ChatGPT](https://openai.com/business/plugins/mural) — Read and write in Mural boards
-- [Respond.io plugin for ChatGPT](https://openai.com/business/plugins/respond-io) — Manage customer conversations
-- [Todoist plugin for ChatGPT](https://openai.com/business/plugins/todoist) — Tasks, projects, and reminders todoist, tasks, projects, productivity, mcp
-- [Webex plugin for ChatGPT](https://openai.com/business/plugins/webex) — Meetings, Messaging & Vidcast
-- [AI for Financial Services](https://openai.com/business/solutions/financial-services) — Fast, secure, and scalable AI that transforms how financial institutions analyze data, manage risk, and serve clients.
-- [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates) — Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.
-- [OpenAI | Research & Deployment](https://openai.com/) — We believe our research will eventually lead to artificial general intelligence, a system that can solve human-level problems.
-- [About](https://openai.com/about) — OpenAI is an AI research and deployment company. Our mission is to ensure that artificial general intelligence benefits all of humanity.
-- [Firmware Vulnerability Research With Codex](https://openai.com/business/learn/firmware-vulnerability-research-with-codex) — Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they’re authorized to test.
-- [Startups](https://openai.com/business/why-openai/startups)
-- [Daybreak Red Team | AI Penetration Testing](https://openai.com/daybreak/red-team) — Test web applications with AI agents in Codex. Find new vulnerabilities, reproduce reported issues, and verify fixes with Daybreak Red Team.
-- [Introducing gpt 6 2 cyber](https://openai.com/index/introducing-gpt-6-2-cyber)
-- [Next generation game development](https://openai.com/index/next-generation-game-development)
-- [ChatGPT Business Content Sharing Terms](https://openai.com/policies/chatgpt-business-content-sharing-terms) — Read the terms for organizations that opt in to share ChatGPT Business content with OpenAI for model training and other development purposes.
-- [The UK Online Safety Act](https://openai.com/policies/uk-online-safety-act) — OpenAI is committed to complying with the UK Online Safety Act. The UK Online Safety Act imposes duties on relevant service providers relating to illegal content and content harmful to children. We work hard to promote responsible use of ou
-- [ChatGPT Business: Get up to $300 back with Amex](https://openai.com/business/amex-chatgpt-business-credit) — Eligible Amex Business Gold and Platinum Card Members can receive up to $300 per year in statement credits on ChatGPT Business. Join the waitlist today.
-- [Intelligence at Work: an OpenAI livestream](https://openai.com/business/intelligence-at-work) — Join Denise Dresser, CRO, and OpenAI product leadership for a live look at how enterprises are bringing AI into teams, workflows, and systems.
-- [Pricing](https://openai.com/business/pricing)
-- [Data](https://openai.com/business/solutions/data)
-- [Enterprises](https://openai.com/business/why-openai/enterprises) — Deploy secure AI agents and enterprise workflows with OpenAI’s frontier models, deployment expertise, and enterprise-grade controls.
-- [Careers](https://openai.com/careers) — Developing safe and beneficial AI systems requires people from a wide range of disciplines and backgrounds. We’re always looking for curious minds to join our team.
-- [Cyber at the Frontier](https://openai.com/cyber-at-the-frontier) — Join for the next era of cyber defense.
-- [Using ChatGPT to accelerate a charity’s growth](https://openai.com/index/bloomsbury-football-foundation) — Bloomsbury Football uses ChatGPT to manage admin, support coaching and identify possible funders. Charlie and his team are planning the charity’s expansion across the UK.
-- [GPT-Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics) — In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.
-- [How we built intelligent ui](https://openai.com/index/how-we-built-intelligent-ui)
-- [Market beyond your means](https://openai.com/index/market-beyond-your-means) — Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.
-- [Putting frontier cyber models in more trusted hands](https://openai.com/index/putting-frontier-cyber-models-in-more-trusted-hands) — Approved Daybreak partners can use OpenAI’s frontier cyber models to deliver authorized, governed cybersecurity services to customers.
-- [Research acceleration view inside openai](https://openai.com/index/research-acceleration-view-inside-openai)
-- [Breaking world records with ChatGPT](https://openai.com/index/transforming-athlete-training) — Joshua Iyalla used ChatGPT to rethink his training and went on to break three speed-punching world records. Now he and his brother Joel are working to make martial arts more accessible.
-- [Openworks](https://openai.com/openworks)
-- [ChatGPT Sites Terms](https://openai.com/policies/chatgpt-sites-terms) — Review the ChatGPT Sites Terms governing the creation, publication, and management of websites and web applications built with ChatGPT.
-- [Cookie policy](https://openai.com/policies/cookie-policy) — Cookie policy at OpenAI
-- [Trust and transparency](https://openai.com/trust-and-transparency) — OpenAI is securing an ethical future for AI through a commitment to openness and integrity.
-- [OpenAI brand guidelines](https://openai.com/brand) — Find official OpenAI, ChatGPT, and Codex logos, plus brand guidelines for product naming, model references, and describing your relationship with OpenAI.
-- [Hebbia gets the right answer in 40% fewer steps with GPT-6.3](https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra) — With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.
-- [Building with the GPT-5 Model Series: A Practical Guide](https://openai.com/business/guides-and-resources/a-practical-guide-to-building-with-ai) — A practical guide for startups on migrating to the Responses API, designing agents, tuning prompts, steering GPT-5 models, and building reliable AI workflows.
-- [How Small Teams Win with ChatGPT](https://openai.com/business/guides-and-resources/chatgpt-business-smb-guide) — A practical guide showing how small teams use ChatGPT to analyze data, create marketing materials, manage budgets, run meetings, and make better decisions.
-- [Chatgpt usage and adoption patterns at work](https://openai.com/business/guides-and-resources/chatgpt-usage-and-adoption-patterns-at-work)
-- [OpenAI and AWS partnership](https://openai.com/business/partners/aws) — Explore the OpenAI and AWS partnership. Find the latest initiatives, resources, and ways to connect at AWS re:Invent.
-- [AgencyAnalytics plugin for ChatGPT](https://openai.com/business/plugins/agencyanalytics) — Automate client reporting
-- [Amplemarket plugin for ChatGPT](https://openai.com/business/plugins/amplemarket) — Prospect, research and engage
-- [CompanyCam plugin for ChatGPT](https://openai.com/business/plugins/companycam) — Jobsite photos and projects
 
-## developers.openai.com (576 pages en anglais)
+## developers.openai.com (575 pages en anglais)
 
 - [OpenAI Developers](https://developers.openai.com/) — Docs and resources to help you build with, for, and on OpenAI.
 - [Ads | OpenAI Developers](https://developers.openai.com/ads) — Programmatically create and track performance of ChatGPT Ads
@@ -138,7 +138,7 @@
 - [OpenAI Platform](https://platform.openai.com/login)
 - [OpenAI Platform](https://platform.openai.com/tokenizer)
 
-## cookbook.openai.com (599 pages en anglais)
+## cookbook.openai.com (590 pages en anglais)
 
 - [Cookbook](https://cookbook.openai.com/) — Cookbooks to help you build with OpenAI models.
 - [Ads](https://cookbook.openai.com/ads)
