@@ -1,12 +1,15 @@
 # Atlas Perplexity — index machine-lisible de tout ce qui existe publiquement chez Perplexity
 
-> Généré le 2026-12-31 — 32684 URL (dont 2146 en anglais) sur 13 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2027-01-01 — 32684 URL (dont 2146 en anglais) sur 13 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
 ## www.perplexity.ai (1887 pages en anglais)
 
+- [Perplexity Privacy Notice](https://www.perplexity.ai/hub/legal/privacy-notice) — Perplexity's Privacy Notice explaining what personal data we collect across our websites, Comet browser, and apps, and how we use, share, and protect it.
+- [Perplexity Обавјештење о приватности](https://www.perplexity.ai/sr-Cyrl-ME/hub/legal/privacy-notice) — Обавјештење о приватности компаније Perplexity које објашњава које личне податке прикупљамо на нашим веб-сајтовима, прегледачу Comet и апликацијама, и како их користимо, дијелимо и штитимо.
+- [Obaveštenje o privatnosti kompanije Perplexity](https://www.perplexity.ai/sr-Latn/hub/legal/privacy-notice) — Perplexity Obaveštenje o privatnosti koje objašnjava koje lične podatke prikupljamo na našim veb-sajtovima, pretraživaču Comet i aplikacijama, i kako ih koristimo, delimo i štitimo.
 - [AI for Cybersecurity Teams | Perplexity Enterprise](https://www.perplexity.ai/hub/solutions/security) — How security teams use AI agents to triage alerts, fix reachable flaws, and prep for audits with cited evidence.
 - [Прегледач Comet наспрам Chrome: кључне разлике и поређење](https://www.perplexity.ai/sr-Cyrl-ME/hub/blog/comet-browser-vs-chrome) — Упоредите прегледач Comet и Chrome по претрази, AI асистентима, агентском прегледању, приватности и додацима.
 - [Kako Perplexity gradi preciznost u naprednoj VI](https://www.perplexity.ai/sr-Cyrl-ME/hub/blog/how-perplexity-builds-accuracy-into-frontier-ai) — Naš centralni fokus je oduvek bio da ugradimo preciznost u naprednu veštačku inteligenciju. Prvi put delimo deo tehnologije koja stoji iza načina na koji to radimo.
@@ -64,9 +67,6 @@
 - [Latham & Watkins Legal AI Case Study | Perplexity](https://www.perplexity.ai/hub/guides/latham-watkins-case-study) — See how Latham & Watkins' market research team uses Perplexity Enterprise for cited research, plus three tips from its workflow.
 - [PayPal AI Adoption Strategy | Perplexity Enterprise](https://www.perplexity.ai/hub/guides/paypal-case-study) — See how PayPal got 3,700+ employees using Perplexity Enterprise every week by letting them pick their AI tools.
 - [Enterprise AI Case Study: Ramp | Perplexity Enterprise](https://www.perplexity.ai/hub/guides/ramp-gtm-case-study) — See how Ramp's go-to-market team got a 47% average productivity increase with Perplexity Enterprise. Free PDF download.
-- [Rho Product Team Case Study | Perplexity Enterprise](https://www.perplexity.ai/hub/guides/rho-story) — See how Rho's product development team cut weekly meeting time by 90% and saved 120 work hours over a 12-week project with Perplexity Computer.
-- [alice прави одредишне странице 8 пута брже уз Perplexity](https://www.perplexity.ai/sr-Cyrl-ME/hub/customers/alice) — Бренд чоколаде с гљивама забиљежио је око 15 поена већи удио одабира претплате на првој страници направљеној уз Computer.
-- [Gunderson Dettmer: студија случаја о вјештачкој интелигенцији у правним пословима | Perplexity](https://www.perplexity.ai/sr-Cyrl-ME/hub/guides/gunderson-dettmer-case-study) — Сазнајте зашто је канцеларија Gunderson Dettmer увела Perplexity Enterprise поред сопственог алата заснованог на вјештачкој интелигенцији и како га сада 80% њених адвоката користи за савјетовање клијената.
 
 ## docs.perplexity.ai (228 pages en anglais)
 

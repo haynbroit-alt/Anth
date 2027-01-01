@@ -1,15 +1,22 @@
 # Atlas OpenAI — index machine-lisible de tout ce qui existe publiquement chez OpenAI
 
-> Généré le 2026-12-31 — 3770 URL (dont 3747 en anglais) sur 18 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2027-01-01 — 3775 URL (dont 3752 en anglais) sur 18 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 - [OpenAI at AWS re:Invent](https://openai.com/events/aws-reinvent) — date inconnue — Meet OpenAI at AWS re:Invent. Explore event details, participating leaders, and request a meeting with our team.
 
-## openai.com (2543 pages en anglais)
+## openai.com (2548 pages en anglais)
 
+- [Animating worlds](https://openai.com/index/animating-worlds)
 - [Surprising agent behavior in eim1](https://openai.com/index/surprising-agent-behavior-in-eim1)
+- [Terms & policies](https://openai.com/policies) — Terms & policies at OpenAI
 - [Release notes](https://openai.com/products/release-notes)
+- [ChatGPT search data access for vetted researchers](https://openai.com/researcher-program/vetted-researchers) — Learn what ChatGPT search data you can request under Article 40(4) of the EU Digital Services Act.
+- [Researcher API Terms of Use](https://openai.com/researcher-program/terms-of-use) — Review the conditions for using OpenAI’s Researcher API
+- [Researcher access to ChatGPT search](https://openai.com/researcher-program) — Learn about researcher access to ChatGPT search under the EU Digital Services Act, including eligibility, available data and how to apply.
+- [Ads Library API Terms of Use](https://openai.com/ads-library/terms-of-use) — Read OpenAI’s terms for accessing the Ads Library API and using the ad data it returns.
+- [OpenAI Ads Library and API](https://openai.com/ads-library) — Explore OpenAI’s public Ads Library and learn how to apply for read-only API access.
 - [OpenAI Bug Bounty programs](https://openai.com/bug-bounty) — OpenAI’s bug bounty programs invite independent researchers to help us discover security vulnerabilities and safety risks we may have missed.
 - [Business](https://openai.com/business)
 - [Hebbia gets the right answer in 40% fewer steps with GPT-6.3](https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra) — With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.
@@ -25,7 +32,6 @@
 - [Project primrose](https://openai.com/compute-campus/project-primrose)
 - [Amp puts AI agents to work beyond code with OpenAI models](https://openai.com/index/amp-beyond-coding) — See how Amp pushes the frontier of what agents can do with GPT-6 Astra, Ultrafast, GPT-Live-1, and Sign in with ChatGPT.
 - [Anima helps clinics cut call waits by 75% with GPT-6 and GPT-Live](https://openai.com/index/anima) — Anima expands what care teams can do with OpenAI models, giving them more capacity to respond to patients.
-- [Animating worlds](https://openai.com/index/animating-worlds)
 - [BNY builds “AI for everyone, everywhere” with OpenAI](https://openai.com/index/bny) — BNY uses OpenAI to expand AI adoption enterprise-wide through Eliza, where 20,000+ employees build AI agents that improve efficiency and client outcomes.
 - [Cisco and OpenAI redefine enterprise engineering with Codex](https://openai.com/index/cisco) — Cisco and OpenAI are redefining enterprise engineering with Codex, helping Cisco scale AI-native development, accelerate AI Defense work, and automate defect remediation.
 - [CodeRabbit scales agentic software development and ships 20x more](https://openai.com/index/coderabbit-codex-daybreak) — CodeRabbit uses OpenAI models to govern and trust AI-generated code and Codex to ship 20 times more software with the same engineering team.
@@ -58,16 +64,10 @@
 - [Warp’s big bet on building open source with GPT-5.5](https://openai.com/index/warp) — Warp uses GPT-5.5 and OpenAI models to coordinate coding agents across local, cloud, and open-source development workflows.
 - [Signals](https://openai.com/signals) — A hub for data, research, analysis, and stories from the OpenAI Economic Research Team.
 - [awork plugin for ChatGPT](https://openai.com/business/plugins/awork) — Agency project management
-- [Terms & policies](https://openai.com/policies) — Terms & policies at OpenAI
 - [Adobe Workfront plugin for ChatGPT](https://openai.com/business/plugins/adobe-workfront) — Manage work in Workfront
 - [Brex plugin for ChatGPT](https://openai.com/business/plugins/brex) — Automate expense workflows
 - [Front plugin for ChatGPT](https://openai.com/business/plugins/front) — Triage and reply to customers
 - [RingCentral Chat plugin for ChatGPT](https://openai.com/business/plugins/ringcentral-chat) — Team chat, tasks, and files
-- [An update on OpenAI’s approach to safety cases](https://openai.com/index/openai-safety-cases-update) — OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.
-- [base.com plugin for ChatGPT](https://openai.com/business/plugins/base-com) — Integration with base.com
-- [Capsule CRM plugin for ChatGPT](https://openai.com/business/plugins/capsule-crm) — Get instant customer insights
-- [DeepL plugin for ChatGPT](https://openai.com/business/plugins/deepl) — Translate text and documents
-- [Fellow.ai plugin for ChatGPT](https://openai.com/business/plugins/fellow-ai) — Access your meeting knowledge
 
 ## developers.openai.com (575 pages en anglais)
 

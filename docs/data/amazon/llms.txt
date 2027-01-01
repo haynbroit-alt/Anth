@@ -1,15 +1,16 @@
 # Atlas Amazon IA — index machine-lisible de tout ce qui existe publiquement chez Amazon IA
 
-> Généré le 2026-12-31 — 7652 URL (dont 7652 en anglais) sur 8 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2027-01-01 — 7653 URL (dont 7653 en anglais) sur 8 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## www.amazon.science (7645 pages en anglais)
+## www.amazon.science (7646 pages en anglais)
 
+- [VIGIL: Towards edge-extended agentic AI for enterprise IT support](https://www.amazon.science/publications/vigil-towards-edge-extended-agentic-ai-for-enterprise-it-support) — Enterprise IT support is constrained by heterogeneous devices, evolving policies, and long-tail failure modes that are difficult to resolve centrally. We present VIGIL, an edge-extended agentic AI system that deploys desktop-resident agents
 - [Multi-layer frequency-selective surface design for RF interference mitigation](https://www.amazon.science/publications/multi-layer-frequency-selective-surface-design-for-rf-interference-mitigation) — This paper presents a space-constrained frequency-selective surface (FSS) approach for mitigating RF interference in highly integrated systems with locked design constraints. The dominant coupling path between an external noise source and a
-- [Temporal moment generation: A new recommendation task and cost-efficient distillation for outbound marketing at scale](https://www.amazon.science/publications/temporal-moment-generation-a-new-recommendation-task-and-cost-efficient-distillation-for-outbound-marketing-at-scale) — Outbound marketing at scale relies on content-first programs and item-ranking pipelines that match a fixed catalog to recent activity, missing the long-horizon interests and seasonal context (e.g., back-to-school, Earth Day) that make a mes
 - [Position: Safety analysis for self-improving agents requires causal inference](https://www.amazon.science/publications/position-safety-analysis-for-self-improving-agents-requires-causal-inference) — Agents that persistently modify memory, skills, prompts, or configuration can differ from the versions that were evaluated. This position paper argues that safety analysis for such agents should separate three causal questions. Certificatio
+- [Temporal moment generation: A new recommendation task and cost-efficient distillation for outbound marketing at scale](https://www.amazon.science/publications/temporal-moment-generation-a-new-recommendation-task-and-cost-efficient-distillation-for-outbound-marketing-at-scale) — Outbound marketing at scale relies on content-first programs and item-ranking pipelines that match a fixed catalog to recent activity, missing the long-horizon interests and seasonal context (e.g., back-to-school, Earth Day) that make a mes
 - [Amazon Science](https://www.amazon.science/) — Amazon's approach to customer-obsessed science. Get the latest news about innovations in artificial intelligence and machine learning, including job opportunities, publications, conferences, events and more.
 - [A decade of NFL Next Gen Stats innovation](https://www.amazon.science/blog/a-decade-of-nfl-next-gen-stats-innovation) — Every NFL game generates millions of tracking data points from 22 RFID-equipped players. Seventy-five machine learning models running on AWS process that data in under a second, transforming football into a sport where every movement is mea
 - [Finding communities in a token graph speeds up long-context LLM inference](https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference) — Grouping tokens by how they attend to one another lets a model read only the relevant parts of its memory without retraining, speeding up long-context generation by as much as 71%.
@@ -66,7 +67,6 @@
 - [Ning Zhang](https://www.amazon.science/research-awards/recipients/ning-zhang) — Amazon Research Award recipient
 - [Nuno Vasconcelos](https://www.amazon.science/research-awards/recipients/nuno-vasconcelos) — Amazon Research Award recipient
 - [Pan Li](https://www.amazon.science/research-awards/recipients/pan-li) — Amazon Research Award recipient
-- [Pepa Atanasova](https://www.amazon.science/research-awards/recipients/pepa-atanasova) — Amazon Research Award recipient
 
 ## bsky.app (1 pages en anglais)
 

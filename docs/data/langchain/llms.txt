@@ -1,17 +1,32 @@
 # Atlas LangChain — index machine-lisible de tout ce qui existe publiquement chez LangChain
 
-> Généré le 2026-12-31 — 697 URL (dont 697 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2027-01-01 — 698 URL (dont 698 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## www.langchain.com (694 pages en anglais)
+## www.langchain.com (695 pages en anglais)
 
+- [www.langchain.com](https://www.langchain.com/)
+- [LangSmith Plans and Pricing](https://www.langchain.com/pricing) — Pricing for LangChain products for teams of any size. Choose the plan that suits your needs, whether you're an individual developer or enterprise.
+- [The 6 Best AI Agent Sandboxes for Isolated Code Execution](https://www.langchain.com/resources/best-agent-sandboxes) — Compare six AI agent sandboxes by isolation, credentials, egress, state, deployment model, and lifecycle cost.
+- [LangSmith for Startups](https://www.langchain.com/startups) — Up to $10K in LangSmith credits, discounted pricing, and founder programming for early-stage startups.
+- [5 Questions Engineering Leaders Should Ask to Drive ROI](https://www.langchain.com/blog/engineering-leaders-roi) — Measure coding agent ROI with cost per merged pull request and cost per completed task, plus five questions engineering leaders should ask about spend.
+- [How we built raven-1 to evaluate million-token agent trajectories](https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories) — How raven-1 pairs a 70M-parameter projection model with a pruned mixture-of-experts decision model to evaluate trajectories of up to 5M tokens at low cost.
+- [What classic machine learning finds in your eval scores](https://www.langchain.com/blog/machine-learning-eval-scores) — Train a classic ML surrogate on your LangSmith eval scores to see what drives each evaluator, where evaluators need aligning, and which agent changes to test.
+- [Deep Agents: Open Source Agent Harness | LangChain](https://www.langchain.com/deep-agents) — Deep Agents handles planning, context management, and subagent orchestration, so agents can run long, complex work like research and coding.
+- [LangChain: Open Source AI Agent Framework for Any Model](https://www.langchain.com/langchain) — Build agents in minutes with LangChain, the open source framework with pre-built agent architectures and 1,000+ integrations.
+- [LangGraph: Agent Orchestration Framework for Reliable AI Agents](https://www.langchain.com/langgraph) — Control agent workflows with LangGraph: durable execution, memory, streaming, and human-in-the-loop.
+- [LangSmith Managed Agents | LangChain](https://www.langchain.com/langsmith/managed-agents) — Build, deploy, and improve persistent agents on a single platform.
+- [Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines](https://www.langchain.com/blog/customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone-and-latam-airlines) — Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines
+- [Eval Engineering Skill: Build Evals From Repo Context and Traces](https://www.langchain.com/blog/towards-automating-eval-engineering) — LangChain's Eval Engineering Skill inspects your agent's repo and traces, proposes evals through user interviews, and outputs runnable Harbor tasks.
+- [LangSmith: AI Agent & LLM Observability and Evals Platform](https://www.langchain.com/langsmith-platform) — LangSmith is the complete framework agnostic AI agent and LLM observability, evaluation, and deployment platform.
+- [Contact the LangChain Sales Team](https://www.langchain.com/contact-sales) — You can expect a conversation with a LangSmith expert to assess if LangSmith fits your company's needs.
+- [Fleet](https://www.langchain.com/langsmith/fleet) — LangSmith Fleet enables anyone to build powerful agents using natural language.
+- [LLM Gateway for AI Agent & Model Governance | LangSmith](https://www.langchain.com/langsmith/llm-gateway) — Centralize model routing, control spend, and ensure reliability. LangSmith LLM Gateway provides model fallbacks, spending caps, and real-time cost monitoring for your agents.
 - [LangChain Blog](https://www.langchain.com/blog) — Explore tutorials, case studies, and technical insights on building AI agents with LangSmith, Deep Agents, LangGraph, and LangChain. Learn from experts.
 - [Everything You Need to Take an Agent to Production](https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production) — A pre-build checklist for serving agents in production, with seven design questions and the infrastructure each one calls for.
 - [How current models misbehave](https://www.langchain.com/blog/how-current-models-misbehave) — We ran 13 models through four realistic agent scenarios and recorded when they used a teammate's credentials or money, and when their reports left it out.
-- [What classic machine learning finds in your eval scores](https://www.langchain.com/blog/machine-learning-eval-scores) — Train a classic ML surrogate on your LangSmith eval scores to see what drives each evaluator, where evaluators need aligning, and which agent changes to test.
-- [LangSmith Plans and Pricing](https://www.langchain.com/pricing) — Pricing for LangChain products for teams of any size. Choose the plan that suits your needs, whether you're an individual developer or enterprise.
 - [Building Persistent Agents](https://www.langchain.com/blog/building-persistent-agents) — Persistent agents work toward goals, stay always on, improve over time, and span teams and tools. Learn how to design, observe, and govern their behavior.
 - [How to Build a Company Coding Agent with LangSmith](https://www.langchain.com/blog/how-to-build-a-company-coding-agent) — A step-by-step guide to building a company coding agent with LangSmith Managed Agents that writes code in a sandbox and opens pull requests for human approval.
 - [Support Plans](https://www.langchain.com/support-plans)
@@ -26,7 +41,6 @@
 - [How We Built Our Design Agent](https://www.langchain.com/blog/design-agent) — How LangChain built Content Studio, an open-source design agent in Slack that makes on-brand videos, graphics and decks, and the harness that powers it.
 - [Evaluation of agentic products powered by langsmith at expedia group](https://www.langchain.com/blog/evaluation-of-agentic-products-powered-by-langsmith-at-expedia-group)
 - [How our GTM Agent builds consistent, high-quality sales artifacts](https://www.langchain.com/blog/gtm-agent-high-quality-sales-artifacts) — Learn how LangChain built GTM Agent on Deep Agents to build high-quality, custom sales artifacts trained on business context.
-- [How we built raven-1 to evaluate million-token agent trajectories](https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories) — How raven-1 pairs a 70M-parameter projection model with a pruned mixture-of-experts decision model to evaluate trajectories of up to 5M tokens at low cost.
 - [How We Optimized Browser Use for Deep Agents](https://www.langchain.com/blog/how-we-optimized-browser-use-for-deep-agents) — We compared seven browser toolsets for Deep Agents, picked Stagehand from Browserbase, and tuned it with LangSmith traces and evals. Here's what we learned.
 - [Everything we shipped at Interrupt](https://www.langchain.com/blog/interrupt-2026-overview) — From autonomous debugging to one-line deploys, here's every product LangChain launched at Interrupt 2026 to help teams build, test, and ship agents in production.
 - [How to build a knowledge factory for AI agents](https://www.langchain.com/blog/knowledge-factory) — The knowledge factory is how LangChain keeps its agents' company knowledge current: agents flag what's missing, and a curator agent fixes it in the background.
@@ -42,7 +56,6 @@
 - [raven-1: a model for evaluating agent trajectories](https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories) — raven-1 evaluates agent trajectories spanning millions of tokens at 90% of Opus 5.5's accuracy for 450x less, and points to the evidence behind each answer.
 - [How to build great out-of-the-box user experiences with Managed Agents](https://www.langchain.com/blog/slack-sdk-managed-deep-agents) — Managed Agents includes a new API for managing reactions for your distributed agents, and a system to dynamically assign emoji responses with your instrument of choice. Learn more.
 - [Why managed agents are the next big thing in agent building](https://www.langchain.com/blog/why-managed-agents-are-the-next-big-thing-in-agent-building) — Managed Agents gives developers a managed way to build, run, and deploy Deep Agents with built-in runtime, streaming, sandboxes, evals, memory, and auth.
-- [www.langchain.com](https://www.langchain.com/)
 - [Build persistent agents with LangSmith Managed Agents](https://www.langchain.com/blog/langsmith-managed-agents) — LangSmith Managed Agents gives teams a simple path to build, deploy and improve persistent agents on any model provider, in LangSmith Cloud, BYOC or self-hosted.
 - [Protein binder design with Deep Agents and open-weight models](https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models) — Deep Agents running Kimi K3 and GLM-5.3 designed protein binders for five disease targets, often matching frontier closed models on the small targets.
 - [LangChain vs LlamaIndex: from retrieval to reliable AI agents](https://www.langchain.com/resources/langchain-vs-llamaindex) — Compare LangChain and LlamaIndex for building production-grade AI agents.
@@ -54,19 +67,6 @@
 - [December 2026 LangChain Newsletter: State of Agent Engineering findings and new releases](https://www.langchain.com/blog/december-2026-langchain-newsletter) — Top findings from our 2027 State of Agent Engineering report, from 1,100+ agent engineers and executives, plus LangSmith Managed Agents and Engine Goals.
 - [How we build evals for Deep Agents](https://www.langchain.com/blog/how-we-build-evals-for-deep-agents) — Build targeted evals for Deep Agents that measure real behaviors. Discover data curation, metrics, and testing strategies to improve agent accuracy.
 - [How we rebuilt LangSmith Chat into a persistent agent](https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent) — We rebuilt LangSmith Chat as a persistent agent. Here's how we handled ongoing work, identity, tool access, and evals, with patterns you can reuse.
-- [November 2026 LangChain Newsletter: Our $300M Series C and what's next for agents](https://www.langchain.com/blog/november-2026-langchain-newsletter) — LangChain raised a $300M Series C led by CapitalG. This month: a live session with Harrison on the future of agents and a new LangChain Academy course on Managed Agents.
-- [The Runtime Behind Production Deep Agents](https://www.langchain.com/blog/runtime-behind-production-deep-agents) — Deploying long horizon agents in production requires purpose-built infrastructure. This guide covers durable execution, memory, HITL, observability, and how deepagents deploy ships it all to production.
-- [LangSmith Engine](https://www.langchain.com/langsmith/engine) — LangSmith Engine analyzes production traces, groups related failures, and recommends fixes so your team can improve agent quality faster.
-- [LangSmith: AI Agent & LLM Model Evaluation Platform](https://www.langchain.com/langsmith/evaluation) — Test prompts, monitor quality, debug agent failures with our LLM & AI agent evaluation platform. Catch regressions before users do.
-- [What It Actually Takes to Build on the Second Frontier of Intelligence](https://www.langchain.com/blog/second-frontier-of-intelligence) — How we used LangSmith to cut our agent’s costs by 42% without sacrificing quality.
-- [Privacy Policy | LangChain](https://www.langchain.com/privacy-policy) — Learn how LangChain collects, uses, and shares personal information, and how to exercise your privacy rights.
-- [State of AI Agents](https://www.langchain.com/2026-state-of-agent-engineering) — LangChain provides the engineering platform and open source frameworks developers use to build, test, and deploy reliable AI agents.
-- [LangChain Partner Network Form](https://www.langchain.com/langchain-partner-network-form) — Solve your biggest AI challenges with LangChain’s network of cloud and services partners.
-- [2027 State of Agent Engineering | LangChain](https://www.langchain.com/state-of-agent-engineering) — We surveyed over 1,100 professionals about how their companies are prioritizing AI investments and engineering time. These are the results.
-- [The Citizen Evaluator: the missing half of the Citizen Developer](https://www.langchain.com/blog/citizen-evaluator-developer) — To get agents into production successfully, SMEs also need to evaluate and improve agent behavior over time. We call this role the Citizen Evaluator. Learn more.
-- [Toward goal-oriented agent improvement with LangSmith Engine](https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine) — LangChain introduces Goals in LangSmith Engine. Users describe what they want to achieve in natural language, and Engine uses that objective to decide where to investigate and which improvements to pursue. Learn more.
-- [How cogent security is building the first ai native cyber defense factory with langsmith](https://www.langchain.com/blog/how-cogent-security-is-building-the-first-ai-native-cyber-defense-factory-with-langsmith)
-- [[WIP] Pricing - First month free preview](https://www.langchain.com/draft-pages/pricing-first-month-free-preview)
 
 ## twitter.com (1 pages en anglais)
 

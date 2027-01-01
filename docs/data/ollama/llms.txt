@@ -1,12 +1,13 @@
 # Atlas Ollama — index machine-lisible de tout ce qui existe publiquement chez Ollama
 
-> Généré le 2026-12-31 — 369 URL (dont 369 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2027-01-01 — 370 URL (dont 370 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## ollama.com (366 pages en anglais)
+## ollama.com (367 pages en anglais)
 
+- [kimi-k3.2-flash](https://ollama.com/library/kimi-k3.2-flash) — Kimi K3.2 Flash is a fast, cost-efficient multimodal reasoning model from Moonshot AI, and the first Flash tier in the Kimi family.
 - [inkling-2-small](https://ollama.com/library/inkling-2-small) — 594B Mixture-of-Experts model (17B active) with image input and up to 1M tokens of context, built for agentic coding and knowledge work.
 - [phonon](https://ollama.com/library/phonon) — Phonon is Gradium's text-to-speech family. It turns written text into spoken audio as it generates, making it useful for reading assistant replies, narrating passages, and adding a voice to local apps.
 - [nemotron-3.5-super](https://ollama.com/library/nemotron-3.5-super) — Nemotron 3.5 Super is NVIDIA’s vision-language model for coding, reasoning, tool use, and document understanding
@@ -66,7 +67,6 @@
 - [nemotron-3.5-lightning](https://ollama.com/library/nemotron-3.5-lightning) — NVIDIA Nemotron 3.5 Lightning is an open 30B mixture-of-experts (MoE) model with 3B active parameters built for always-on agents.
 - [lfm2.5](https://ollama.com/library/lfm2.5) — LFM2.5-8B-A1B, an edge model built for fast, reliable tool calling on consumer hardware.
 - [muse-spark-open](https://ollama.com/library/muse-spark-open) — Muse Spark Open is a natively multimodal model with 816B total parameters (42B active) and a 1M-token context window. Built for coding and agentic work, it excels at long-horizon tasks, complex software engineering, and multi-step reasoning
-- [clef-flash](https://ollama.com/library/clef-flash) — Clef-Flash is a 9B multimodal model that turns a state and a schema of typed questions into decisions.
 
 ## docs.ollama.com (1 pages en anglais)
 
