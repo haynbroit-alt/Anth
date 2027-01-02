@@ -1,4 +1,4 @@
-{"meta":{"generated":"2027-01-01","run":33,"total":23102,"live":22865,"hosts":["deepmind.google","ai.google","research.google","ai.google.dev","blog.google","gemini.google","developers.googleblog.com","aistudio.google.com","cloud.google.com","console.cloud.google.com","discord.gg","docs.cloud.google.com","labs.google","notebooklm.google","www.youtube.com","x.com"],"profile":"google","name":"Google IA","root":"Google IA","labels":{"deepmind.google":"DeepMind","ai.google":"Google AI","research.google":"Google Research","ai.google.dev":"Gemini API","blog.google":"Blog Google (IA)","gemini.google":"Gemini","developers.googleblog.com":"Blog développeurs","labs.google":"Labs","cloud.google.com":"Cloud / Vertex"},"per_host_all_langs":{"ai.google":22,"ai.google.dev":15,"aistudio.google.com":3,"blog.google":988,"cloud.google.com":11,"console.cloud.google.com":13,"deepmind.google":776,"developers.googleblog.com":25,"discord.gg":1,"docs.cloud.google.com":6,"gemini.google":4,"labs.google":12,"notebooklm.google":1,"research.google":20985,"www.youtube.com":1,"x.com":2},"langs":{"en":22865},"sources":{"deepmind":775,"aigoogle":22,"research":21036,"aidev":117,"blog":27125,"gemini":1,"deepmind-home":16,"aidev-home":31,"devblog":28,"labs":17,"vertex":27},"enriched":22920},"cols":["p","h","k","s","t","x","d","ev","g","f","cf","src"],"rows":[
+{"meta":{"generated":"2027-01-02","run":34,"total":23105,"live":22868,"hosts":["deepmind.google","ai.google","research.google","ai.google.dev","blog.google","gemini.google","developers.googleblog.com","aistudio.google.com","cloud.google.com","console.cloud.google.com","discord.gg","docs.cloud.google.com","labs.google","notebooklm.google","www.youtube.com","x.com"],"profile":"google","name":"Google IA","root":"Google IA","labels":{"deepmind.google":"DeepMind","ai.google":"Google AI","research.google":"Google Research","ai.google.dev":"Gemini API","blog.google":"Blog Google (IA)","gemini.google":"Gemini","developers.googleblog.com":"Blog développeurs","labs.google":"Labs","cloud.google.com":"Cloud / Vertex"},"per_host_all_langs":{"ai.google":22,"ai.google.dev":15,"aistudio.google.com":3,"blog.google":988,"cloud.google.com":11,"console.cloud.google.com":13,"deepmind.google":776,"developers.googleblog.com":25,"discord.gg":1,"docs.cloud.google.com":6,"gemini.google":4,"labs.google":12,"notebooklm.google":1,"research.google":20988,"www.youtube.com":1,"x.com":2},"langs":{"en":22868},"sources":{"deepmind":775,"aigoogle":22,"research":21038,"aidev":117,"blog":27125,"gemini":1,"deepmind-home":16,"aidev-home":31,"devblog":28,"labs":17,"vertex":27},"enriched":22923},"cols":["p","h","k","s","t","x","d","ev","g","f","cf","src"],"rows":[
 ["/",0,"home","(accueil)","Google DeepMind","","2026-12-18","","","2026-12-06","","deepmind"],
 ["/about",0,"about","about","About Google DeepMind — Google DeepMind","","2026-06-25","","","2026-12-06","","deepmind"],
 ["/accelerators",0,"accelerators","accelerators","Google DeepMind Accelerator Programs — Google DeepMind","","2026-09-10","","carrières","2026-12-06","","deepmind"],
@@ -3460,6 +3460,7 @@
 ["/people/adarshkowdle",2,"people","people","Adarsh Kowdle","","2024-08-12","","","2026-12-06","","research"],
 ["/people/adityasrinivastimmaraju",2,"people","people","Aditya Srinivas Timmaraju","","","","","2026-12-06","","research"],
 ["/people/adriennefelt",2,"people","people","Adrienne Porter Felt","","2024-08-12","","","2026-12-06","","research"],
+["/people/ahmedmahmood",2,"people","people","Ahmed R. Mahmood","","","","","2027-01-02","","research"],
 ["/people/ahmedomran",2,"people","people","Ahmed Omran","","2024-08-12","","","2026-12-06","","research"],
 ["/people/ahmetiscen",2,"people","people","Ahmet Iscen","","2024-08-12","","","2026-12-06","","research"],
 ["/people/aidadavani",2,"people","people","Aida Davani","","2024-08-12","","","2026-12-06","","research"],
@@ -4555,6 +4556,7 @@
 ["/people/roycejwilson",2,"people","people","Royce J Wilson","","2024-08-12","","","2026-12-06","","research"],
 ["/people/royfrostig",2,"people","people","Roy Frostig","","2024-08-12","","","2026-12-06","","research"],
 ["/people/roywant",2,"people","people","Roy Want","","2024-08-12","","","2026-12-06","","research"],
+["/people/ruichenjiang",2,"people","people","Ruichen Jiang","","","","","2027-01-02","","research"],
 ["/people/ruimeng",2,"people","people","Rui Meng","","","","","2026-12-06","","research"],
 ["/people/rujunhan",2,"people","people","Rujun Han","","","","","2026-12-06","","research"],
 ["/people/ruofeidu",2,"people","people","Ruofei Du","","2024-08-12","","","2026-12-06","","research"],
@@ -10612,6 +10614,7 @@
 ["/pubs/f-soft-software-verification-platform",2,"pubs","pubs","F-Soft: Software Verification Platform","","","","","2026-12-06","","research"],
 ["/pubs/f-vlm-open-vocabulary-object-detection-upon-frozen-vision-and-language-models",2,"pubs","pubs","F-VLM: Open-Vocabulary Object Detection upon Frozen Vision and Language Models","","","","modèles,multimodal","2026-12-06","","research"],
 ["/pubs/f1-a-distributed-sql-database-that-scales",2,"pubs","pubs","F1: A Distributed SQL Database That Scales","","","","","2026-12-06","","research"],
+["/pubs/f1-geo-distributed-geospatial-support-in-f1-query",2,"pubs","pubs","F1 Geo: Distributed Geospatial Support in F1 Query","","","","","2027-01-02","","research"],
 ["/pubs/f1-lightning-htap-as-a-service",2,"pubs","pubs","F1 Lightning: HTAP as a Service","","","","","2026-12-06","","research"],
 ["/pubs/f1-query-declarative-querying-at-scale",2,"pubs","pubs","F1 Query: Declarative Querying at Scale","","","","","2026-12-06","","research"],
 ["/pubs/f1-the-fault-tolerant-distributed-rdbms-supporting-googles-ad-business",2,"pubs","pubs","F1 - The Fault-Tolerant Distributed RDBMS Supporting Google's Ad Business","","","","","2026-12-06","","research"],

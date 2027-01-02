@@ -1,6 +1,6 @@
 # Atlas LangChain — index machine-lisible de tout ce qui existe publiquement chez LangChain
 
-> Généré le 2027-01-01 — 698 URL (dont 698 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2027-01-02 — 698 URL (dont 698 en anglais) sur 4 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -10,8 +10,8 @@
 - [www.langchain.com](https://www.langchain.com/)
 - [LangSmith Plans and Pricing](https://www.langchain.com/pricing) — Pricing for LangChain products for teams of any size. Choose the plan that suits your needs, whether you're an individual developer or enterprise.
 - [The 6 Best AI Agent Sandboxes for Isolated Code Execution](https://www.langchain.com/resources/best-agent-sandboxes) — Compare six AI agent sandboxes by isolation, credentials, egress, state, deployment model, and lifecycle cost.
-- [LangSmith for Startups](https://www.langchain.com/startups) — Up to $10K in LangSmith credits, discounted pricing, and founder programming for early-stage startups.
 - [5 Questions Engineering Leaders Should Ask to Drive ROI](https://www.langchain.com/blog/engineering-leaders-roi) — Measure coding agent ROI with cost per merged pull request and cost per completed task, plus five questions engineering leaders should ask about spend.
+- [LangSmith for Startups](https://www.langchain.com/startups) — Up to $10K in LangSmith credits, discounted pricing, and founder programming for early-stage startups.
 - [How we built raven-1 to evaluate million-token agent trajectories](https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories) — How raven-1 pairs a 70M-parameter projection model with a pruned mixture-of-experts decision model to evaluate trajectories of up to 5M tokens at low cost.
 - [What classic machine learning finds in your eval scores](https://www.langchain.com/blog/machine-learning-eval-scores) — Train a classic ML surrogate on your LangSmith eval scores to see what drives each evaluator, where evaluators need aligning, and which agent changes to test.
 - [Deep Agents: Open Source Agent Harness | LangChain](https://www.langchain.com/deep-agents) — Deep Agents handles planning, context management, and subagent orchestration, so agents can run long, complex work like research and coding.

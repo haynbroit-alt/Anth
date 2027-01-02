@@ -1,6 +1,6 @@
 # Atlas OpenAI — index machine-lisible de tout ce qui existe publiquement chez OpenAI
 
-> Généré le 2027-01-01 — 3775 URL (dont 3752 en anglais) sur 18 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2027-01-02 — 3775 URL (dont 3752 en anglais) sur 18 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -8,16 +8,16 @@
 
 ## openai.com (2548 pages en anglais)
 
+- [OpenAI Bug Bounty programs](https://openai.com/bug-bounty) — OpenAI’s bug bounty programs invite independent researchers to help us discover security vulnerabilities and safety risks we may have missed.
 - [Animating worlds](https://openai.com/index/animating-worlds)
 - [Surprising agent behavior in eim1](https://openai.com/index/surprising-agent-behavior-in-eim1)
+- [OpenAI Ads Library and API](https://openai.com/ads-library) — Explore OpenAI’s public Ads Library and learn how to apply for read-only API access.
+- [Ads Library API Terms of Use](https://openai.com/ads-library/terms-of-use) — Read OpenAI’s terms for accessing the Ads Library API and using the ad data it returns.
 - [Terms & policies](https://openai.com/policies) — Terms & policies at OpenAI
 - [Release notes](https://openai.com/products/release-notes)
-- [ChatGPT search data access for vetted researchers](https://openai.com/researcher-program/vetted-researchers) — Learn what ChatGPT search data you can request under Article 40(4) of the EU Digital Services Act.
-- [Researcher API Terms of Use](https://openai.com/researcher-program/terms-of-use) — Review the conditions for using OpenAI’s Researcher API
 - [Researcher access to ChatGPT search](https://openai.com/researcher-program) — Learn about researcher access to ChatGPT search under the EU Digital Services Act, including eligibility, available data and how to apply.
-- [Ads Library API Terms of Use](https://openai.com/ads-library/terms-of-use) — Read OpenAI’s terms for accessing the Ads Library API and using the ad data it returns.
-- [OpenAI Ads Library and API](https://openai.com/ads-library) — Explore OpenAI’s public Ads Library and learn how to apply for read-only API access.
-- [OpenAI Bug Bounty programs](https://openai.com/bug-bounty) — OpenAI’s bug bounty programs invite independent researchers to help us discover security vulnerabilities and safety risks we may have missed.
+- [Researcher API Terms of Use](https://openai.com/researcher-program/terms-of-use) — Review the conditions for using OpenAI’s Researcher API
+- [ChatGPT search data access for vetted researchers](https://openai.com/researcher-program/vetted-researchers) — Learn what ChatGPT search data you can request under Article 40(4) of the EU Digital Services Act.
 - [Business](https://openai.com/business)
 - [Hebbia gets the right answer in 40% fewer steps with GPT-6.3](https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra) — With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.
 - [Long Lake ships specialized agents in a day with the Agents API](https://openai.com/business/customer-stories/long-lake-agents-api) — How Long Lake pairs its managed agents platform with the Codex harness to accelerate building frontier agents across its companies.

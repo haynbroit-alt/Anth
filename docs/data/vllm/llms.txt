@@ -1,6 +1,6 @@
 # Atlas vLLM — index machine-lisible de tout ce qui existe publiquement chez vLLM
 
-> Généré le 2027-01-01 — 345 URL (dont 345 en anglais) sur 10 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2027-01-02 — 345 URL (dont 345 en anglais) sur 10 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 

@@ -1,6 +1,6 @@
 # Atlas Anthropic — index machine-lisible de tout ce qui existe publiquement chez Anthropic
 
-> Généré le 2027-01-01 — 30094 URL (dont 8488 en anglais) sur 21 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2027-01-02 — 30114 URL (dont 8497 en anglais) sur 21 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -332,7 +332,7 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [Interpretability team priorities update](https://transformer-circuits.pub/2026/priorities-update/index.html) — We describe our team's current research directions, which are now geared toward present-day safety applications. We're focusing on monitoring unverbalized misalignment and root-causing unwanted behaviors, alongside basic science of model co
 - [Workspace](https://transformer-circuits.pub/2026/workspace/index.html)
 
-## claude.com (4336 pages en anglais)
+## claude.com (4344 pages en anglais)
 
 - [claude.com](https://claude.com/)
 - [Changelog](https://claude.com/changelog)
@@ -397,6 +397,12 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 
 ## code.claude.com (236 pages en anglais)
 
+- [Artifacts](https://code.claude.com/docs/en/artifacts)
+- [Set up Code Review](https://code.claude.com/docs/en/code-review-setup) — Turn on Code Review for your Claude organization: connect GitHub, install the Claude GitHub App, choose repositories, and set when reviews run
+- [Errors](https://code.claude.com/docs/en/errors)
+- [Work with PR Steward on a pull request](https://code.claude.com/docs/en/pr-steward-pull-requests) — See what PR Steward adds to your GitHub pull request, give it instructions, start or stop it with a comment or a label, and limit what it does for you
+- [Server managed settings](https://code.claude.com/docs/en/server-managed-settings)
+- [Get started with Claude Code in the cloud](https://code.claude.com/docs/en/web-quickstart) — Run Claude Code in the cloud from your browser or phone. Connect a GitHub repository, submit a task, and review the PR without local setup.
 - [Python](https://code.claude.com/docs/en/agent-sdk/python)
 - [User input](https://code.claude.com/docs/en/agent-sdk/user-input)
 - [Agent view](https://code.claude.com/docs/en/agent-view)
@@ -439,7 +445,6 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [TypeScript SDK V2 session API (removed)](https://code.claude.com/docs/en/agent-sdk/typescript-v2-preview) — Reference for the removed V2 TypeScript Agent SDK session API, with session-based send/stream patterns for multi-turn conversations.
 - [Agent teams](https://code.claude.com/docs/en/agent-teams)
 - [Set up Claude Approvals](https://code.claude.com/docs/en/approvals-setup) — Turn on Claude Approvals in a GitHub repository: start in observe mode, enforce the policy, require the check, limit what it spends, and turn it off
-- [Artifacts](https://code.claude.com/docs/en/artifacts)
 - [Authentication](https://code.claude.com/docs/en/authentication)
 - [Best practices](https://code.claude.com/docs/en/best-practices)
 - [Channels reference](https://code.claude.com/docs/en/channels-reference)
@@ -452,11 +457,6 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [Cli reference](https://code.claude.com/docs/en/cli-reference)
 - [Code mode](https://code.claude.com/docs/en/code-mode)
 - [Code Review costs and usage](https://code.claude.com/docs/en/code-review-costs) — Estimate and cap what your organization spends on Claude Code Review: how reviews are billed through usage credits, what drives cost, and where to track usage.
-- [Review locally with /code-review](https://code.claude.com/docs/en/code-review-local) — Run /code-review in a Claude Code session to find bugs in your branch's changes, point the review at a pull request or path, and have Claude apply the fixes.
-- [Troubleshoot Code Review](https://code.claude.com/docs/en/code-review-troubleshooting) — Fix a Code Review that didn't start, failed, or was skipped for budget, find missing findings, and resolve setup and REVIEW.md problems.
-- [Commands](https://code.claude.com/docs/en/commands)
-- [Explore the context window](https://code.claude.com/docs/en/context-window) — An interactive simulation of how Claude Code's context window fills during a session. See what loads automatically, what each file read costs, and when rules and hooks fire.
-- [Debug your configuration](https://code.claude.com/docs/en/debug-your-config) — Diagnose why CLAUDE.md, settings, hooks, MCP servers, or skills aren't taking effect. Use /context, /doctor, /hooks, and /mcp to see what actually loaded.
 
 ## platform.claude.com (1386 pages en anglais)
 
@@ -647,8 +647,9 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [AI capabilities and limitations · AI Fluency for pK–12 educators · Claude Academy](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/ai-capabilities-and-limitations) — AI capabilities and limitations — AI Fluency for pK–12 educators on Claude Academy
 - [AI's constitution, pedagogy, and you · AI Fluency for pK–12 educators · Claude Academy](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/ai-s-constitution-pedagogy-and-you) — AI's constitution, pedagogy, and you — AI Fluency for pK–12 educators on Claude Academy
 
-## support.claude.com (439 pages en anglais)
+## support.claude.com (440 pages en anglais)
 
+- [Chat titles and location data erroneously shared with our fraud prevention provider](https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider)
 - [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)
 - [Important considerations before enabling single sign-on (SSO) and JIT/SCIM provisioning](https://support.claude.com/en/articles/10276682-important-considerations-before-enabling-single-sign-on-sso-and-jit-scim-provisioning)
 - [Use Claude Code with your Pro, Max, or Ultra plan](https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-max-or-ultra-plan)
@@ -708,7 +709,6 @@ On Inside Anthropic, you’ll meet the people researching and building AI here. 
 - [What are artifacts and how do I use them?](https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them)
 - [Unified Claude Coverage for HIPAA customers](https://support.claude.com/en/articles/17318731-unified-claude-coverage-for-hipaa-customers)
 - [Get started with Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)
-- [Run your endpoint detection and response (EDR) sensor in Claude Cowork on Claude Desktop](https://support.claude.com/en/articles/17828685-run-your-endpoint-detection-and-response-edr-sensor-in-claude-cowork-on-claude-desktop)
 
 ## anthropic.com (4 pages en anglais)
 

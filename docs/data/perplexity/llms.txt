@@ -1,12 +1,14 @@
 # Atlas Perplexity — index machine-lisible de tout ce qui existe publiquement chez Perplexity
 
-> Généré le 2027-01-01 — 32684 URL (dont 2146 en anglais) sur 13 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2027-01-02 — 32684 URL (dont 2146 en anglais) sur 13 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
 ## www.perplexity.ai (1887 pages en anglais)
 
+- [Врсте претраживача: краулери, мета-претраживачи и AI](https://www.perplexity.ai/sr-Cyrl-ME/hub/blog/types-of-search-engine) — Објашњене врсте претраживача: претраживачи засновани на краулерима, метапретраживачи и AI мотори за одговоре, као и претраживачи усмјерени на приватност, вертикални и други.
+- [Vrste pretraživača: roboti za indeksiranje, metapretraga i AI](https://www.perplexity.ai/sr-Latn/hub/blog/types-of-search-engine) — Objašnjavamo vrste pretraživača: zasnovani na robotima za indeksiranje, metapretraživači i AI mašine za odgovore, kao i pretraživači usmereni na privatnost, vertikalni i drugi.
 - [Perplexity Privacy Notice](https://www.perplexity.ai/hub/legal/privacy-notice) — Perplexity's Privacy Notice explaining what personal data we collect across our websites, Comet browser, and apps, and how we use, share, and protect it.
 - [Perplexity Обавјештење о приватности](https://www.perplexity.ai/sr-Cyrl-ME/hub/legal/privacy-notice) — Обавјештење о приватности компаније Perplexity које објашњава које личне податке прикупљамо на нашим веб-сајтовима, прегледачу Comet и апликацијама, и како их користимо, дијелимо и штитимо.
 - [Obaveštenje o privatnosti kompanije Perplexity](https://www.perplexity.ai/sr-Latn/hub/legal/privacy-notice) — Perplexity Obaveštenje o privatnosti koje objašnjava koje lične podatke prikupljamo na našim veb-sajtovima, pretraživaču Comet i aplikacijama, i kako ih koristimo, delimo i štitimo.
@@ -65,8 +67,6 @@
 - [alice builds landing pages 8x faster with Perplexity](https://www.perplexity.ai/hub/customers/alice) — The mushroom chocolate brand saw subscription opt-in about 15 points higher on the first page it built with Computer.
 - [Gunderson Dettmer Legal AI Case Study | Perplexity](https://www.perplexity.ai/hub/guides/gunderson-dettmer-case-study) — See why Gunderson Dettmer added Perplexity Enterprise alongside its own AI, and how 80% of its lawyers now use it to advise clients.
 - [Latham & Watkins Legal AI Case Study | Perplexity](https://www.perplexity.ai/hub/guides/latham-watkins-case-study) — See how Latham & Watkins' market research team uses Perplexity Enterprise for cited research, plus three tips from its workflow.
-- [PayPal AI Adoption Strategy | Perplexity Enterprise](https://www.perplexity.ai/hub/guides/paypal-case-study) — See how PayPal got 3,700+ employees using Perplexity Enterprise every week by letting them pick their AI tools.
-- [Enterprise AI Case Study: Ramp | Perplexity Enterprise](https://www.perplexity.ai/hub/guides/ramp-gtm-case-study) — See how Ramp's go-to-market team got a 47% average productivity increase with Perplexity Enterprise. Free PDF download.
 
 ## docs.perplexity.ai (228 pages en anglais)
 

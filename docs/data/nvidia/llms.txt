@@ -1,11 +1,11 @@
 # Atlas NVIDIA — index machine-lisible de tout ce qui existe publiquement chez NVIDIA
 
-> Généré le 2027-01-01 — 9370 URL (dont 9370 en anglais) sur 2 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2027-01-02 — 9369 URL (dont 9369 en anglais) sur 2 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
 
-## blogs.nvidia.com (2374 pages en anglais)
+## blogs.nvidia.com (2373 pages en anglais)
 
 - [NVIDIA Blog](https://blogs.nvidia.com/) — Keep up to date with the latest news from the world leader in accelerated computing.
 - [NVIDIA Open Models Invite Researchers to Break Ground Across Fields](https://blogs.nvidia.com/blog/neurips-open-models-research) — At NeurIPS, NVIDIA is spotlighting new research and open models for faster agents, smarter robots and advances in climate science.

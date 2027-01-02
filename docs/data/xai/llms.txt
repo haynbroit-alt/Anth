@@ -1,6 +1,6 @@
 # Atlas xAI / Grok — index machine-lisible de tout ce qui existe publiquement chez xAI / Grok
 
-> Généré le 2027-01-01 — 1247 URL (dont 1247 en anglais) sur 5 sites. Source : sitemaps officiels + pages hub. Index non officiel.
+> Généré le 2027-01-02 — 1247 URL (dont 1247 en anglais) sur 5 sites. Source : sitemaps officiels + pages hub. Index non officiel.
 
 ## Conférences et événements
 
@@ -14,11 +14,13 @@
 - [Community integrations | SpaceXSI Docs](https://docs.x.ai/developers/community) — Integrations provided by the developer community that supports Grok API
 - [Files overview | SpaceXSI Docs](https://docs.x.ai/developers/files) — Learn how to upload files or leverage their public URLs for chat conversations with AI models.
 - [Grok 4.7 developer guide | SpaceXSI Docs](https://docs.x.ai/developers/grok-4-7) — Technical overview of Grok 4.7, SpaceX Super Intelligence's frontier model for coding, agentic tasks, and knowledge work: 500k context, pricing, reasoning effort, and API usage.
+- [Grok 5 Beta | SpaceXSI Docs](https://docs.x.ai/developers/grok-5-beta) — Overview of Grok 5 Beta (grok-5-beta), SpaceX's frontier model in beta: access, reasoning effort, API usage, and promotional pricing.
 - [Voice overview | SpaceXSI Docs](https://docs.x.ai/developers/model-capabilities/audio/voice) — Build voice agents that speak, think, and act. Real-time conversations and text-to-speech powered by Grok.
 - [Image & Video Overview | SpaceXSI Docs](https://docs.x.ai/developers/model-capabilities/imagine) — Generate and edit images and videos with the image & video API.
 - [Structured outputs](https://docs.x.ai/developers/model-capabilities/text/structured-outputs)
 - [Grok models & pricing | SpaceXSI Docs](https://docs.x.ai/developers/models) — Compare all current Grok models: capabilities, context windows, and per-token API pricing for text, image, video, and voice.
 - [Grok 4.7 | SpaceXSI Docs](https://docs.x.ai/developers/models/grok-4.7) — SpaceXSI's frontier model for coding, agentic tasks, and knowledge work.
+- [Grok 5 Beta | SpaceXSI Docs](https://docs.x.ai/developers/models/grok-5-beta) — SpaceX's frontier model for coding, agentic tasks, and knowledge work. API access is limited to selected enterprise teams during the beta.
 - [API Pricing | SpaceXSI Docs](https://docs.x.ai/developers/pricing) — Pricing for tools, batch API, files and collections, and other SpaceXSI platform charges. Per-token Grok model pricing is on the Models page.
 - [Grok API quickstart: Get your API key | SpaceXSI Docs](https://docs.x.ai/developers/quickstart) — Official Grok API quickstart: create an account, generate your Grok API key, and make your first request in minutes with Python, JavaScript, or curl.
 - [Release notes | SpaceXSI Docs](https://docs.x.ai/developers/release-notes) — The changelog on SpaceX Super Intelligence product updates.
@@ -29,8 +31,6 @@
 - [Overview](https://docs.x.ai/grok-bot/overview)
 - [Welcome to Grok | SpaceXSI Docs](https://docs.x.ai/grok/overview) — A quick overview of Grok on grok.com and the iOS and Android apps — what you can do and where to go next.
 - [Grok API documentation | SpaceXSI Docs](https://docs.x.ai/overview) — Official Grok API documentation from SpaceXSI. Build with Grok: chat, image and video generation, voice, tool calling, and structured outputs. Quickstarts, guides, and API reference.
-- [Grok 5 Beta | SpaceXSI Docs](https://docs.x.ai/developers/grok-5-beta) — Overview of Grok 5 Beta (grok-5-beta), SpaceX's frontier model in beta: access, reasoning effort, API usage, and promotional pricing.
-- [Grok 5 Beta | SpaceXSI Docs](https://docs.x.ai/developers/models/grok-5-beta) — SpaceX's frontier model for coding, agentic tasks, and knowledge work. API access is limited to selected enterprise teams during the beta.
 
 ## grok.com (552 pages en anglais)
 
@@ -111,21 +111,28 @@
 
 ## docs.grok.com (663 pages en anglais)
 
+- [Pool](https://docs.grok.com/build/agents-window/cloud-agent/self-hosted/pool)
+- [Workload identity | SpaceXSI Docs](https://docs.grok.com/build/agents-window/security/workload-identity) — Replace stored secrets with signed OIDC tokens: let Cloud Agents sign in to your cloud, and let your workloads run a self-hosted pool without an API key.
+- [Origin](https://docs.grok.com/build/agents-window/api/origin)
+- [Changelog](https://docs.grok.com/build/agents-window/api/origin/changelog)
+- [Origin MCP | SpaceXSI Docs](https://docs.grok.com/build/agents-window/api/origin/mcp) — Connect agents to Origin repositories and pull requests through the Origin MCP server: endpoints, transport, permissions, confirmation, and errors.
+- [Origin MCP tool reference | SpaceXSI Docs](https://docs.grok.com/build/agents-window/api/origin/mcp/tools) — Every tool the Origin MCP server lists, with its access level, required scopes, parameters, limits, and returned fields.
+- [Origin Migration API | SpaceXSI Docs](https://docs.grok.com/build/agents-window/api/origin/migrations) — Reference for transitioning and detaching GitHub mirrors in Origin and reading their transition jobs.
 - [Apps | SpaceXSI Docs](https://docs.grok.com/build/agents-window/cloud-agent/apps) — Have a Cloud Agent build and host a live web app, then share it with your team or specific people.
 - [Agent troubleshooting | SpaceXSI Docs](https://docs.grok.com/build/agents-window/help/troubleshooting/agent-issues) — Fix common Agent issues with file access, rules, and terminal commands.
 - [Reporting a bug | SpaceXSI Docs](https://docs.grok.com/build/agents-window/help/troubleshooting/reporting-bugs) — How to file a bug report with the right information, including Request IDs.
 - [Models & pricing | SpaceXSI Docs](https://docs.grok.com/build/agents-window/models-and-pricing) — Compare plans on The X Subscription, see what the weekly usage pool covers, and check per-model rates for third-party models.
 - [Gemini 3.8 Flash | SpaceXSI Docs](https://docs.grok.com/build/agents-window/models/gemini-3-8-flash) — Gemini 3.8 Flash in the Agents Window: Google's previous speed-tier model with a 1M-token context window and high, medium, and low effort levels.
+- [Grok 5 Beta | SpaceXSI Docs](https://docs.grok.com/build/agents-window/models/grok-5-beta) — Learn about Grok 5 Beta, a frontier model for coding and knowledge work, plus its limited beta access, effort levels, and pricing.
 - [Output watermarking | SpaceXSI Docs](https://docs.grok.com/developers/advanced-api-usage/watermarking) — How the SpaceX Super Intelligence API marks text and voice audio generated by Grok models with invisible watermarks, which outputs they cover, and how to turn them on or off.
+- [Grok 5 Beta | SpaceXSI Docs](https://docs.grok.com/developers/grok-5-beta) — Overview of Grok 5 Beta (grok-5-beta), SpaceX's frontier model in beta: access, reasoning effort, API usage, and promotional pricing.
 - [Best practices guide | SpaceXSI Docs](https://docs.grok.com/developers/model-capabilities/text/best-practices) — Best practices for Grok text and reasoning models on the Grok API: the Responses API, encrypted reasoning, prompt caching, request settings, agent loops, and evaluations.
 - [Reasoning | SpaceXSI Docs](https://docs.grok.com/developers/model-capabilities/text/reasoning) — Guide on using models with reasoning capability.
 - [Grok models & pricing | SpaceXSI Docs](https://docs.grok.com/developers/models) — Compare all current Grok models: capabilities, context windows, and per-token API pricing for text, image, video, and voice.
+- [Grok 5 Beta | SpaceXSI Docs](https://docs.grok.com/developers/models/grok-5-beta) — SpaceX's frontier model for coding, agentic tasks, and knowledge work. API access is limited to selected enterprise teams during the beta.
 - [Rate Limits | SpaceXSI Docs](https://docs.grok.com/developers/rate-limits) — Understand rate limit tiers and per-model RPS/TPM limits for the Grok API.
 - [Release notes | SpaceXSI Docs](https://docs.grok.com/developers/release-notes) — The changelog on SpaceX Super Intelligence product updates.
 - [Grok Bot Apps | SpaceXSI Docs](https://docs.grok.com/grok-bot/apps) — Ask Grok Bot to build and host a live web app through Cloud Agents in Grok Build, then share it with your team or specific people.
-- [Grok 5 Beta | SpaceXSI Docs](https://docs.grok.com/build/agents-window/models/grok-5-beta) — Learn about Grok 5 Beta, a frontier model for coding and knowledge work, plus its limited beta access, effort levels, and pricing.
-- [Grok 5 Beta | SpaceXSI Docs](https://docs.grok.com/developers/grok-5-beta) — Overview of Grok 5 Beta (grok-5-beta), SpaceX's frontier model in beta: access, reasoning effort, API usage, and promotional pricing.
-- [Grok 5 Beta | SpaceXSI Docs](https://docs.grok.com/developers/models/grok-5-beta) — SpaceX's frontier model for coding, agentic tasks, and knowledge work. API access is limited to selected enterprise teams during the beta.
 - [Admin api](https://docs.grok.com/build/agents-window/account/teams/admin-api)
 - [Agent SDK | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk) — Build, test, and deploy bots and agents as code with the Agent SDK.
 - [Build with a coding agent (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/building-with-agents) — Delegate Agent SDK creation, capability work, verification, and measured improvement to a coding agent.
@@ -164,10 +171,3 @@
 - [Extensions (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/reference/extensions) — Mount a namespaced package of tools, skills, connections, and other agent capabilities, then inspect or override what it adds.
 - [Hooks (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/reference/hooks) — Run code after session events for audit logs, metrics, and transcript mirrors.
 - [Hosted route results (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/reference/hosted-results) — Read the session a hosted custom route started: the 202 fields, the events route, shared session keys, status values, and limits.
-- [HTTP API (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/reference/http-api) — Public session, discovery, and channel routes callers use.
-- [Instructions (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/reference/instructions) — The always-on system prompt: authoring forms, how a local turn and a turn in the cloud receive it, and what makes instructions hold up.
-- [Limits (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/reference/limits) — How many deployments and deploys a team can have on Grok Build-managed hosting, how many sessions one deployment runs at once, and what happens at each cap.
-- [Memory (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/reference/memory) — Save every turn so later sessions can recall it, per user, per channel, or in one shared journal.
-- [Playground (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/reference/playground) — The built-in web UI: chat with streaming, Try buttons and slash commands, session replay, and dev-mode dispatch.
-- [Project layout (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/reference/project-layout) — The canonical bot/ folder layout and its path-derived naming rules.
-- [Schedules & reminders (Agent SDK) | SpaceXSI Docs](https://docs.grok.com/build/agents-window/agent-sdk/reference/schedules) — Cron-driven runs defined at deploy time, and per-session durable wakes created at runtime.
